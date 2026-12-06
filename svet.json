@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Svet",
+  "categorySlug": "svet",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_daf1ef8a4fc92cbd",
+      "title": "Petoro mrtvih u incidentu u ruskom nuklearnom centru: zvaničnici",
+      "snippet": "Ključni istraživački objekat u zatvorenom gradu Sarovu prijavio je vanrednu situaciju, ali lokalni zvaničnici tvrde da nema razloga za zabrinutost.",
+      "url": "https://www.bbc.com/serbian/articles/c68x09258rw9o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F46a8%2Flive%2Ffb8105e0-efd7-11f1-99a1-253766e7ad8b.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T10:55:13.000Z",
+      "updatedAt": "2026-12-05T21:08:50.000Z",
+      "mediaCount": 6,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/pet-poginulih-u-misterioznom-incidentu-u-ruskom-nuklearnom-centru-sarov-vlasti-tvrde-da-nema-opasnosti-od-radijacije/261204078",
+          "publishedAt": "2026-12-04T09:19:00.000Z"
+        },
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c68x09258rw9o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T10:55:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/petoro-mrtvih-u-incidentu-u-ruskom-nuklearnom-centru-zvanicnici",
+          "publishedAt": "2026-12-04T11:54:32.278Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6099038/eksplozija-u-ruskom-nuklearnom-centru-pet-osoba-poginulo-srbatom-nema-povecanja-radioaktivnosti.html",
+          "publishedAt": "2026-12-04T12:34:42.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/otkriven-uzrok-smrtonosne-eksplozije-u-ruskom-nuklearnom-centru/",
+          "publishedAt": "2026-12-04T13:09:25.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/samodetonacija-barutnog-punjenja-izazvala-eksploziju-u-ruskom-nuklearnom-centru/q93tmbh",
+          "publishedAt": "2026-12-04T15:04:53.000Z"
+        }
+      ],
+      "score": 1.3401,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_358114594d7b85f8",
+      "title": "Pogubljen ubica iz američke vojne baze Fort Hud",
+      "snippet": "Pogubljenje streljanjem, prvo koje je izvršila američka vojska od 1961. godine, bilo je predmet višegodišnje pravne bitke.",
+      "url": "https://www.bbc.com/serbian/articles/cq0l3jxw4d72o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F02a6%2Flive%2F12b78e20-f008-11f1-8975-399a36592ce4.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:05:37.000Z",
+      "updatedAt": "2026-12-05T22:53:00.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sad-pred-prvim-vojnim-pogubljenjem-od-1961-godine-vrhovni-sud-odbio-zahtev-za-odlaganje/",
+          "publishedAt": "2026-12-04T23:35:56.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/sutra-prvo-vojno-pogubljenje-streljanjem-u-sad-od-drugog-svetskog-rata/5sn3r2z",
+          "publishedAt": "2026-12-04T23:59:00.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/nidal-hasan-danas-ce-biti-pogubljen-u-fort-hoodu-uradit-cemo-to-u-13-sati-kada-je-i-on-to-uradio/261205033",
+          "publishedAt": "2026-12-05T08:15:00.000Z"
+        },
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cq0l3jxw4d72o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T20:05:37.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/prvo-vojno-pogubljenje-streljanjem-u-sad-od-drugog-svetskog-rata-izvrsena-smrtna-kazna-nad-nidalom-hasanom",
+          "publishedAt": "2026-12-06T00:09:03.356Z"
+        }
+      ],
+      "score": 2.3702,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_def1c5184f58f6ec",
+      "title": "Alta banka Bitolj nije prodata ni u petom pokušaju, preostaje još jedan",
+      "snippet": "Za paket od 95,3 odsto akcija Alta banke Bitolj ni danas na petoj aukciji nije bilo zainteresovanih, iako je ponuđen po početnoj ceni od oko 15 miliona evra, objavila je Makedonska berza.",
+      "url": "https://www.danas.rs/vesti/ekonomija/alta-banka-bitolj-nije-prodata-ni-u-petom-pokusaju-preostaje-jos-jedan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F2-29-e1794416385360-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T14:35:03.000Z",
+      "updatedAt": "2026-12-05T18:59:51.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/neuspeo-i-cetvrti-pokusaj-prodaje-alta-banke-bitolj-ostaju-jos-dva/",
+          "publishedAt": "2026-12-03T14:42:59.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/alta-banka-bitolj-nije-prodata-ni-u-petom-pokusaju-preostaje-jos-jedan/",
+          "publishedAt": "2026-12-04T14:35:03.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/alta-banka-bitolj-nije-prodata-ni-na-petoj-aukciji-sesta-i-poslednja-7decembra/4hktync",
+          "publishedAt": "2026-12-05T18:59:51.000Z"
+        }
+      ],
+      "score": 0.5749,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_597312c1646e701f",
+      "title": "Oboren američki borbeni avion, oglasio se Tramp",
+      "snippet": "Američki lovački avion F-16 srušio se u petak u Ormuskom moreuzu, a njegovog pilota spasilo je američko bespisano plovilo.",
+      "url": "https://www.danas.rs/svet/oboren-americki-borbeni-avion-oglasio-se-tramp/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F12%2Fw_57255044-e1639570529198-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:51:33.000Z",
+      "updatedAt": "2026-12-05T17:47:00.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/americki-avion-f-16-pao-kod-hormuskog-moreuza-pilot-spasen-uz-pomoc-pomorskog-drona/261205002",
+          "publishedAt": "2026-12-05T06:20:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/oboren-americki-f-16-iznad-ormuskog-moreuza-pilot-spasen-snimljen-udar-i-pad/6rzw26w",
+          "publishedAt": "2026-12-05T08:33:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/oboren-americki-borbeni-avion-oglasio-se-tramp/",
+          "publishedAt": "2026-12-05T09:51:33.000Z"
+        }
+      ],
+      "score": 0.4545,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_092e31e458472941",
+      "title": "Zapalio se kamion u tunelu u Kini, poginulo 26 osoba",
+      "snippet": "Najmanje 26 osoba poginulo je nakon što se kamion zapalio u tunelu na auto-putu u južnoj kineskoj provinciji Fuđijan, javila je kineska državna televizija Si-Si-Ti-Vi. Vozač kamiona je priveden.",
+      "url": "https://www.rts.rs/vesti/svet/6099785/zapalio-se-kamion-u-tunelu-u-kini-poginulo-26-osoba.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F11%2F54%2F998%2F6132151%2Fthumbs%2F14630203%2FKina-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:58:35.000Z",
+      "updatedAt": "2026-12-05T13:00:41.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/video-tragedija-u-kini-26-poginulih-u-pozaru-kamiona-u-tunelu-vozac-priveden/cmd6t5d",
+          "publishedAt": "2026-12-05T08:10:50.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6099785/zapalio-se-kamion-u-tunelu-u-kini-poginulo-26-osoba.html",
+          "publishedAt": "2026-12-05T10:58:35.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/pozar-u-tunelu-na-auto-putu-u-kini-na-desetine-poginulih/",
+          "publishedAt": "2026-12-05T13:00:41.000Z"
+        }
+      ],
+      "score": 0.2519,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_34640ffaa15b7fef",
+      "title": "Stanivuković poručio Dodiku: Ne svađajte nas sa Srbijom, već smo platili 100 miliona KM za ispravljanje vaših grešaka",
+      "snippet": "Predsednik Pokreta sigurna Srpska (PSS) Draško Stanivuković reagovao je na izjavu lidera SNSD-a Milorada Dodika o Jovi Bakiću, šefu poslaničke grupe Studentske liste u Skupštini Srbije, i poručio mu da ne uvlači Republiku Srpsku u sukob sa Srbijom.",
+      "url": "https://www.danas.rs/svet/stanivukovic-dodik-bakic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F06%2FDrasko-Stanivukovic-e1687989037902-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:31:05.000Z",
+      "updatedAt": "2026-12-05T16:48:42.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/stanivukovic-dodik-bakic/",
+          "publishedAt": "2026-12-05T14:31:05.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/stanivukovic-ljut-na-dodika-ne-svadajte-nas-sa-srbijom-vec-smo-platili-100-miliona-km-za-ispravljanje-vasih-gresaka/261205089",
+          "publishedAt": "2026-12-05T15:03:50.433Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/ne-svadjaj-nas-sa-srbijom-stanivukovic-odbrusio-dodiku-nakon-njegovog-sukoba-s/62jmj8b",
+          "publishedAt": "2026-12-05T16:48:42.000Z"
+        }
+      ],
+      "score": 0.3854,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4d6329eedeb12964",
+      "title": "Njujork tajms otkriva: Hakeri povezani s Kinom koristili AI za upade u CIA i FBI",
+      "snippet": "Sumnja se da su hakeri povezani s Kinom koristili napredne alate zasnovane na veštačkoj inteligenciji za upade u nekoliko američkih državnih službi, uključujući CIA i FBI, objavio je list Njujork tajms, pozivajući se na američke zvaničnike.",
+      "url": "https://www.danas.rs/svet/hakeri-kina-ai-cia-fbi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F04%2Fshutterstock_2289453963-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:29:09.000Z",
+      "updatedAt": "2026-12-05T14:29:09.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/detalji-velikog-cyber-napada-hakeri-s-kineskim-ai-alatom-probili-cia-u-i-fbi-sumnja-se-na-peking/261204280",
+          "publishedAt": "2026-12-04T21:57:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/njujork-tajms-hakeri-povezani-sa-kinom-verovatno-stoje-iza-upada-u-nekoliko-agencija/4nfxfd9",
+          "publishedAt": "2026-12-05T12:12:23.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/hakeri-kina-ai-cia-fbi/",
+          "publishedAt": "2026-12-05T14:29:09.000Z"
+        }
+      ],
+      "score": 0.2761,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_38f167d8316011ac",
+      "title": "Tramp imenovao Majkla Volca za novog portparola Bele kuće",
+      "snippet": "Predsednik Sjedinjenih Američkih Država Donald Tramp izjavio je da će ambasador SAD pri Ujedinjenim nacijama Majkl Volc preuzeti funkciju sekretara za štampu Bele kuće 1. januara 2027. godine.",
+      "url": "https://www.rts.rs/vesti/svet/6099712/majkl-volc-bela-kuca-portparol.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F6%2F56%2F885%2F6131635%2Fthumbs%2F14628727%2FTan2026-11-1721361656_1.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T06:08:31.000Z",
+      "updatedAt": "2026-12-05T09:42:37.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6099712/majkl-volc-bela-kuca-portparol.html",
+          "publishedAt": "2026-12-05T06:08:31.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sekretar-za-stampu-bela-kuca/",
+          "publishedAt": "2026-12-05T09:42:37.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-imenovao-majkla-volca-za-novog-portparola-bele-kuce/zkm0224",
+          "publishedAt": "2026-12-05T11:11:51.256Z"
+        }
+      ],
+      "score": 0.18,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7c437e43235a5a8a",
+      "title": "Bez struje zbog ruskih napada",
+      "snippet": "Ministarstvo energetike Ukrajine saopštilo je danas da šest regiona u toj zemlji nema struju zbog ruskih vazdušnih napada prošle noći.",
+      "url": "https://www.danas.rs/svet/bez-struje-zbog-ruskih-napada/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F12015166-e1796296428109-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:34:59.000Z",
+      "updatedAt": "2026-12-05T13:34:59.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6099595/rat-u-ukrajini-.html",
+          "publishedAt": "2026-12-05T04:59:10.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/zelenski-ruski-napad-velikih-razmera-dronovima-i-raketama/",
+          "publishedAt": "2026-12-05T11:07:28.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/rusija-gadjala-kijev-balistickim-raketama-napadi-sirom-zemlje-najmanje-4-mrtvih/bbbxz1j",
+          "publishedAt": "2026-12-05T11:45:45.000Z"
+        }
+      ],
+      "score": 0.2469,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f775f02a66ed9b91",
+      "title": "Državljanin Crne Gore uhapšen pod sumnjom da je nožem napao dvojicu zaposlenih na aerodromu u Cirihu",
+      "snippet": "Dvojica muškaraca povređena su nožem tokom sukoba na aerodromu u Cirihu u petak uveče, a ubrzo nakon toga uhapšen je mladić star 20 godina zbog sumnje",
+      "url": "https://nova.rs/vesti/svet/drzavljanin-crne-gore-uhapsen-pod-sumnjom-da-je-nozem-napao-dvojicu-zaposlenih-na-aerodromu-u-cirihu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762942278_1645189756-profimedia-0308993459.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:24:40.000Z",
+      "updatedAt": "2026-12-05T23:24:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/mladic-iz-crne-gore-izbo-nozem-dvojicu-svajcaraca-na-aerodromu-u-cirihu/68eym7h",
+          "publishedAt": "2026-12-05T21:45:28.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/drzavljanin-crne-gore-uhapsen-pod-sumnjom-da-je-nozem-napao-dvojicu-zaposlenih-na-aerodromu-u-cirihu/",
+          "publishedAt": "2026-12-05T23:24:40.000Z"
+        }
+      ],
+      "score": 2.205,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6259ce6143c4a89",
+      "title": "Otac Elona Muska hospitalizovan u Rimu zbog sumnje na moždani udar",
+      "snippet": "Glasnogovornica bolnice Policlinico Umberto u Rimu potvrdila je da je Errol Musk (80), otac milijardera Elona Muska, u subotu primljen na intenzivnu njegu zbog sumnje na prolazni ishemijski napad, poznat i kao mini moždani udar.",
+      "url": "https://www.klix.ba/vijesti/svijet/otac-elona-muska-hospitalizovan-u-rimu-zbog-sumnje-na-mozdani-udar/261205138",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205138.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:46:00.000Z",
+      "updatedAt": "2026-12-05T23:15:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/otac-elona-muska-hospitalizovan-u-rimu-zbog-sumnje-na-mozdani-udar/261205138",
+          "publishedAt": "2026-12-05T16:46:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/otac-ilona-maska-hospitalizovan-u-rimu-pozlilo-mu-ovo-je-razlog/be16g3c",
+          "publishedAt": "2026-12-05T23:15:00.000Z"
+        }
+      ],
+      "score": 1.8215,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c74da0fdc7da5587",
+      "title": "Kremlj traži od Evropljana da pojasne stav o pregovorima o Ukrajini: \"Nastavak bi mogao biti potpuno besmislen\"",
+      "snippet": "Kremlj je poručio da Rusija želi da evropske zemlje pojasne svoj stav o mirovnim pregovorima o Ukrajini prije bilo kakve promjene formata pregovora, prenosi Reuters pozivajući se na ruske državne medije.",
+      "url": "https://www.klix.ba/vijesti/svijet/kremlj-trazi-od-evropljana-da-pojasne-stav-o-pregovorima-o-ukrajini-nastavak-bi-mogao-biti-potpuno-besmislen/261205110",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205110.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:44:00.000Z",
+      "updatedAt": "2026-12-05T22:04:25.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/kremlj-trazi-od-evropljana-da-pojasne-stav-o-pregovorima-o-ukrajini-nastavak-bi-mogao-biti-potpuno-besmislen/261205110",
+          "publishedAt": "2026-12-05T18:44:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/kremlj-zahteva-od-evrope-da-razjasni-stav-pre-novih-pregovora-o-ukrajini/d1d9sl4",
+          "publishedAt": "2026-12-05T22:04:25.000Z"
+        }
+      ],
+      "score": 1.0932,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a51e7b69903e23d0",
+      "title": "Lažni razgovor Makrona i Bernama: Šta time Kremlj hoće da postigne?",
+      "snippet": "Internetom kruži lažni transkript razgovora francuskog predsednika Emanuela Makrona i britanskog premijera Endija Bernama. Iako je reč o grubom falsifikatu punom grešaka, Kremlj ga koristi za optužbe protiv Zapada.",
+      "url": "https://www.danas.rs/svet/lazni-razgovor-makrona-i-bernama-sta-time-kremlj-hoce-da-postigne/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F05%2F70724672-scaled-e1721637436803-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:00:08.000Z",
+      "updatedAt": "2026-12-05T20:00:08.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/briselski-portal-rusija-makron-bernam/",
+          "publishedAt": "2026-12-05T07:31:27.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/trazi-li-putin-izgovor-za-novi-rat-kremlj-laznim-transkriptom-optuzuje-makrona-i-bernama-za-pripremu-nuklearnog-sukoba/",
+          "publishedAt": "2026-12-05T18:34:09.000Z"
+        }
+      ],
+      "score": 0.6559,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f07adb23db8e1475",
+      "title": "Nesvakidašnje obraćanje šefice MI6: Pripremite se za teška vremena – VI i Rusija među najvećim pretnjama svetu",
+      "snippet": "Britanska obaveštajna služba upozorava na sve složenije bezbednosne izazove, širenje hibridnog ratovanja i potencijalno katastrofalne rizike koje donosi veštačka inteligencija.",
+      "url": "https://www.rts.rs/vesti/svet/6099913/nesvakidasnje-obracanje-sefice-mi6-pripremite-se-za-teska-vremena--vi-i-rusija-medju-najvecim-pretnjama-svetu.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F17%2F39%2F58%2F6132931%2Fthumbs%2F14632267%2FTan2026-12-0516443062_8.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:05:49.000Z",
+      "updatedAt": "2026-12-05T17:39:02.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6099913/nesvakidasnje-obracanje-sefice-mi6-pripremite-se-za-teska-vremena--vi-i-rusija-medju-najvecim-pretnjama-svetu.html",
+          "publishedAt": "2026-12-05T17:05:49.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/upozorenje-sefice-mi6-rusija-i-vestacka-inteligencija-medju-najvecim-pretnjama-svetu/zv5z51r",
+          "publishedAt": "2026-12-05T17:39:02.000Z"
+        }
+      ],
+      "score": 0.4438,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_15d7c95ddd2fe677",
+      "title": "„Konačnu odluku će doneti Putin“: Peskov nakon navodnog procurelog razgovora Bernama i Makrona",
+      "snippet": "Portparol Kremlja Dmitrij Peskov izjavio je da bi razgovori s evropskim liderima o primirju u Ukrajini mogli da se pokažu kao \"besmisleni\", te da oni moraju da \"razjasne\" svoje stavove o potencijalnom okončavanju rata.",
+      "url": "https://www.danas.rs/svet/peskov-ukrajina-putin-bernam-makron/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F07%2F0201foto-EPA-Maxim-Shemetov-POOL-e1796485703970-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:48:40.000Z",
+      "updatedAt": "2026-12-05T15:48:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/bura-zbog-izmisljenog-razgovora-makrona-i-bernama-moskva-optuzuje-pariz-i-london/lhlqm7e",
+          "publishedAt": "2026-12-04T09:55:11.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/transkript-rusija-francuska-britanija-ambasadori/",
+          "publishedAt": "2026-12-04T13:30:49.000Z"
+        }
+      ],
+      "score": 0.3008,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8bf5a14d323b0171",
+      "title": "Osam poginulih u sukobima u Pakistanu, oslobođen još 301 talac",
+      "snippet": "Pakistanske vlasti saopštile su danas da je oslobođen još 301 talac iz rudarskog kompleksa Reko Dik u provinciji Beludžistan, na jugozapadu Pakistana, čime je ukupan broj oslobođenih i evakuisanih osoba od početka bezbednosne operacije porastao na 1.251, objavio je portal Glas…",
+      "url": "https://www.danas.rs/svet/osam-poginulih-u-sukobima-u-pakistanu-oslobodjen-jos-301-talac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14497686-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:45:13.000Z",
+      "updatedAt": "2026-12-05T22:45:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/osam-poginulih-u-sukobima-u-pakistanu-oslobodjen-jos-301-talac/",
+          "publishedAt": "2026-12-05T22:45:13.000Z"
+        }
+      ],
+      "score": 1.4373,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f25a0354a31a3534",
+      "title": "Lider Hezbolaha najavio političku kampanju za odbranu postojanja grupe",
+      "snippet": "Generalni sekretar Hezbolaha Naim Qassem najavio je u subotu političku kampanju za, kako je rekao, odbranu postojanja ove grupe, uz poruku da će se protesti protiv libanske vlade nastaviti.",
+      "url": "https://www.klix.ba/vijesti/svijet/lider-hezbolaha-najavio-politicku-kampanju-za-odbranu-postojanja-grupe/261205173",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205173.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:36:00.000Z",
+      "updatedAt": "2026-12-05T22:36:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/lider-hezbolaha-najavio-politicku-kampanju-za-odbranu-postojanja-grupe/261205173",
+          "publishedAt": "2026-12-05T22:36:00.000Z"
+        }
+      ],
+      "score": 1.1956,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4322cf57bc59203c",
+      "title": "Francuski ministar najavio da će broj turističkih viza za građane Rusije biti prepolovljen",
+      "snippet": "Broj turističkih viza koje Francuska izdaje državljanima Rusije biće smanjen za 50 odsto u 2027. godini u odnosu na 2025.",
+      "url": "https://www.danas.rs/svet/francuski-ministar-najavio-da-ce-broj-turistickih-viza-za-gradjane-rusije-biti-prepolovljen/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F03%2Fshutterstock_1080992315-e1711632301731-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:31:03.000Z",
+      "updatedAt": "2026-12-05T22:31:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/francuski-ministar-najavio-da-ce-broj-turistickih-viza-za-gradjane-rusije-biti-prepolovljen/",
+          "publishedAt": "2026-12-05T22:31:03.000Z"
+        }
+      ],
+      "score": 1.2995,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_65284fdedd7e6976",
+      "title": "”Operacija nepokolebljiva pravda”, prvo streljanje u američkoj vojsci posle više od 80 godina",
+      "snippet": "Streljački vod koji je činilo 14 dobrovoljaca streljao je u teksaškoj bazi Fort Hud Nidala Malika Hasana, vojnika koji je 2009. godine na istom tom mestu ubio 13 i ranio 32 osobe.",
+      "url": "https://www.rts.rs/vesti/svet/6100070/sad-islam-streljanje-fort-hud-hasan-hegset.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F22%2F1%2F952%2F6133579%2Fthumbs%2F14634625%2FTan2026-11-2504411579_5.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:50:44.000Z",
+      "updatedAt": "2026-12-05T21:50:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6100070/sad-islam-streljanje-fort-hud-hasan-hegset.html",
+          "publishedAt": "2026-12-05T21:50:44.000Z"
+        }
+      ],
+      "score": 1.1194,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7bcb74eb0beaa9ee",
+      "title": "Luigi Mangione se kaje zbog ubistva direktora osiguravajuće kuće, od sudije tražio najviše 25 godina zatvora",
+      "snippet": "Luigi Mangione, koji je priznao da je 2024. na ulici u Manhattanu ubio direktora kompanije UnitedHealthcare Briana Thompsona, zatražio je od američkog suda da ga osudi na najviše 25 godina zatvora.",
+      "url": "https://www.klix.ba/vijesti/svijet/luigi-mangione-se-kaje-zbog-ubistva-direktora-osiguravajuce-kuce-od-sudije-trazio-najvise-25-godina-zatvora/261205130",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205130.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:22:00.000Z",
+      "updatedAt": "2026-12-05T22:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/luigi-mangione-se-kaje-zbog-ubistva-direktora-osiguravajuce-kuce-od-sudije-trazio-najvise-25-godina-zatvora/261205130",
+          "publishedAt": "2026-12-05T22:22:00.000Z"
+        }
+      ],
+      "score": 1.0867,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1925da63d6abc0ec",
+      "title": "Ko je novi glasnogovornik Bijele kuće: Izazvao je aferu \"Signalgate\", a nedavno se šalio na račun Bećirovićeve visine",
+      "snippet": "Američki ambasador u UN-u Mike Waltz od 1. januara preuzima dužnost glasnogovornika Bijele kuće, a javnosti je najpoznatiji po skandalu \"Signalgate\" zbog kojeg je 2025. ostao bez funkcije savjetnika za nacionalnu sigurnost.",
+      "url": "https://www.klix.ba/vijesti/svijet/ko-je-novi-glasnogovornik-bijele-kuce-izazvao-je-aferu-signalgate-a-nedavno-se-salio-na-racun-beciroviceve-visine/261205181",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205181.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:46:00.000Z",
+      "updatedAt": "2026-12-05T21:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-prelomio-dosadasnji-ambasador-u-un-u-mike-waltz-postaje-novi-glasnogovornik-bijele-kuce/261205005",
+          "publishedAt": "2026-12-05T06:20:00.000Z"
+        }
+      ],
+      "score": 0.8715,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_98bba0ac2f1a091c",
+      "title": "Pod lupom kompanija koja je poslovala i u Srbiji: Mađarska istražuje Orbanovog zeta, poslovne veze sežu do Beograda",
+      "snippet": "Mađarsko tužilaštvo ponovo je otvorilo istragu o poslovanju kompanije Elios, čiji je suvlasnik nekada bio Ištvan Tiborc, zet bivšeg mađarskog premijer",
+      "url": "https://nova.rs/vesti/svet/pod-lupom-kompanija-koja-je-poslovala-i-u-srbiji-madjarska-istrazuje-orbanovog-zeta-poslovne-veze-sezu-do-beograda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762944014_1704972435-Istvan-Tiborcz.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:12:49.000Z",
+      "updatedAt": "2026-12-05T20:12:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/pod-lupom-kompanija-koja-je-poslovala-i-u-srbiji-madjarska-istrazuje-orbanovog-zeta-poslovne-veze-sezu-do-beograda/",
+          "publishedAt": "2026-12-05T20:12:49.000Z"
+        }
+      ],
+      "score": 0.6221,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0548d009f3ff7bcf",
+      "title": "Šokantan snimak iz Turske: Urušio se trotoar pod prolaznicima, troje ljudi upalo u rupu duboku nekoliko metara",
+      "snippet": "Troje prolaznika lakše je povrijeđeno kada se u petak u gradu Derince na sjeverozapadu Turske pod njima urušio trotoar. Prolaznici su pali u rupu duboku između četiri i šest metara, a trenutak urušavanja snimila je nadzorna kamera.",
+      "url": "https://www.klix.ba/vijesti/svijet/sokantan-snimak-iz-turske-urusio-se-trotoar-pod-prolaznicima-troje-ljudi-upalo-u-rupu-duboku-nekoliko-metara/261205174",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205174.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:28:00.000Z",
+      "updatedAt": "2026-12-05T21:28:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/sokantan-snimak-iz-turske-urusio-se-trotoar-pod-prolaznicima-troje-ljudi-upalo-u-rupu-duboku-nekoliko-metara/261205174",
+          "publishedAt": "2026-12-05T21:28:00.000Z"
+        }
+      ],
+      "score": 0.7891,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_99df420dfa39045b",
+      "title": "Podijelio potresnu ispovijest: Ukrajinski vojnik u napadu dronom ostao bez očiju, šaka i dijela lica",
+      "snippet": "Oleksandr Sasha Pylypets izgubio je oba oka, obje šake i veliki dio lica kada je ruski dron prošle jeseni pogodio njegovo vozilo. Šest sedmica bio je u komi, a njegova supruga Iryna danas poručuje da svijet ne smije okretati glavu od ranjenih vojnika.",
+      "url": "https://www.klix.ba/vijesti/svijet/podijelio-potresnu-ispovijest-ukrajinski-vojnik-u-napadu-dronom-ostao-bez-ociju-saka-i-dijela-lica/261205158",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205158.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:13:00.000Z",
+      "updatedAt": "2026-12-05T21:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/podijelio-potresnu-ispovijest-ukrajinski-vojnik-u-napadu-dronom-ostao-bez-ociju-saka-i-dijela-lica/261205158",
+          "publishedAt": "2026-12-05T21:13:00.000Z"
+        }
+      ],
+      "score": 0.7299,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dd6d5b9dc9ce4d1a",
+      "title": "Vrbuju se deca-vojnici, ljudi žive kao taoci na sopstvenoj zemlji, bande određuju i šta sme da se obuče: Mir u Kolumbiji je samo na papiru, danas hara još više oružanih grupa",
+      "snippet": "Prošla je decenija otkako je najveća gerilska levičarska grupa u Latinskoj Americi - Revolucionarne oružane snage Kolumbije (FARK) - položila oružje i potpisala istorijski mir, čime je okončan najduži unutrašnji rat na zapadnoj hemisferi: trajao je 52 godine, prema procenama na…",
+      "url": "https://www.blic.rs/vesti/svet/kolumbija-10-godina-od-mira-sa-fark-om-hara-jos-vise-oruzanih-grupa-nasilja-sve-vise/xt2nm0y",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FJOek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yMjQ1NTRjMTI5Y2E4NjdkZWM4ZDA5YmM1NjQzNGE5OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:54:51.000Z",
+      "updatedAt": "2026-12-05T20:54:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/kolumbija-10-godina-od-mira-sa-fark-om-hara-jos-vise-oruzanih-grupa-nasilja-sve-vise/xt2nm0y",
+          "publishedAt": "2026-12-05T20:54:51.000Z"
+        }
+      ],
+      "score": 0.5841,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b4da8b289c1d3ee9",
+      "title": "SZO: Pušenje kanabisa verovatno izaziva rak, utvrđena moguća veza sa rakom testisa",
+      "snippet": "Pušenje kanabisa verovatno je kancerogeno za ljude, zaključila je Međunarodna agencija za istraživanje raka Svetske zdravstvene organizacije (SZO), nakon analize naučnih studija koje ukazuju na povećan rizik od raka testisa.",
+      "url": "https://www.danas.rs/svet/szo-pusenje-kanabisa-verovatno-izaziva-rak-utvrdjena-moguca-veza-sa-rakom-testisa/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F07%2FDSF0428-scaled-e1658159240417-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:39:32.000Z",
+      "updatedAt": "2026-12-05T19:39:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/szo-pusenje-kanabisa-verovatno-izaziva-rak-utvrdjena-moguca-veza-sa-rakom-testisa/",
+          "publishedAt": "2026-12-05T19:39:32.000Z"
+        }
+      ],
+      "score": 0.5441,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0ce19c4f83490177",
+      "title": "Abbas Araghchi priznao da se još nije sastao niti čuo s vrhovnim vođom Irana Mojtabom Hameneijem",
+      "snippet": "Iranski ministar vanjskih poslova Abbas Araghchi izjavio je da se još nije sastao s vrhovnim vođom Mojtabom Hameneijem, koji je, prema izvještajima, teško povrijeđen u prvim udarima SAD-a i Izraela na Iran.",
+      "url": "https://www.klix.ba/vijesti/svijet/abbas-araghchi-priznao-da-se-jos-nije-sastao-niti-cuo-s-vrhovnim-vodom-irana-mojtabom-hameneijem/261205117",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205117.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:56:00.000Z",
+      "updatedAt": "2026-12-05T19:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/abbas-araghchi-priznao-da-se-jos-nije-sastao-niti-cuo-s-vrhovnim-vodom-irana-mojtabom-hameneijem/261205117",
+          "publishedAt": "2026-12-05T19:56:00.000Z"
+        }
+      ],
+      "score": 0.516,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cc8b05c6993f3457",
+      "title": "Ruski dron eksplodirao kod novogodišnje jelke u Zaporožju, ranjeni dvogodišnja devojčica i njen brat",
+      "snippet": "Dvoje dece ranjeno je danas u eksploziji ruskog drona u neposrednoj blizini novogodišnje jelke na trgu u Zaporožju, na jugoistoku Ukrajine, dok je u ruskim napadima širom zemlje poginulo najmanje 10 ljudi, objavio je Radio Slobodna Evropa (RSE).",
+      "url": "https://www.danas.rs/svet/ruski-dron-eksplodirao-kod-novogodisnje-jelke-u-zaporozju-ranjeni-dvogodisnja-devojcica-i-njen-brat/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2FZaporozje-3-300x225.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:59:19.000Z",
+      "updatedAt": "2026-12-05T18:59:19.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/ruski-dron-eksplodirao-kod-novogodisnje-jelke-u-zaporozju-ranjeni-dvogodisnja-devojcica-i-njen-brat/",
+          "publishedAt": "2026-12-05T18:59:19.000Z"
+        }
+      ],
+      "score": 0.4695,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_24258e115ce57dab",
+      "title": "Drama u jednom od najvećih nalazišta zlata na svijetu: Potvrđeno da su napadači ubili osam zaposlenika",
+      "snippet": "Pakistanska vlada saopćila je u subotu da je osam osoba, među kojima troje stranaca, ubijeno u napadu naoružanih separatista na kamp rudnika bakra i zlata Reko Diq na jugozapadu Pakistana, kojim upravlja kanadska kompanija Barrick.",
+      "url": "https://www.klix.ba/vijesti/svijet/drama-u-jednom-od-najvecih-nalazista-zlata-na-svijetu-potvrdeno-da-su-napadaci-ubili-osam-zaposlenika/261205150",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205150.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:29:00.000Z",
+      "updatedAt": "2026-12-05T19:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/drama-u-jednom-od-najvecih-nalazista-zlata-na-svijetu-potvrdeno-da-su-napadaci-ubili-osam-zaposlenika/261205150",
+          "publishedAt": "2026-12-05T19:29:00.000Z"
+        }
+      ],
+      "score": 0.4647,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e4d956e87b979489",
+      "title": "Bura u EU pred ključni samit: Merc spremio plan bez presedana za pomoći Ukrajini - ispostaviće ultimatum, pet zemalja se već pobunilo",
+      "snippet": "Poslednje četiri godine ruski predsednik Vladimir Putin računa na to da će se Evropska unija (EU) na kraju umoriti od podrške Ukrajini, ostavljajući tu zemlju bez finansijskih resursa i vojnih sredstava za odbranu.",
+      "url": "https://www.blic.rs/vesti/svet/mercov-ultimatum-pred-samit-eu-spremio-plan-za-milijarde-evra-pomoc-ukrajini/2yc6y0s",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F6r8k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zNzljZDk3NGNmZWQ0ZGUyYmQzNzIxMWM4YTdkMWU5MS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:55:39.000Z",
+      "updatedAt": "2026-12-05T19:55:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/mercov-ultimatum-pred-samit-eu-spremio-plan-za-milijarde-evra-pomoc-ukrajini/2yc6y0s",
+          "publishedAt": "2026-12-05T19:55:39.000Z"
+        }
+      ],
+      "score": 0.4509,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_212dd3531c42d3b7",
+      "title": "Šef UN-a pred kraj mandata uputio optužbe: Izrael održava što je moguće više nestabilnosti na Bliskom istoku",
+      "snippet": "Generalni sekretar Ujedinjenih nacija (UN) Antonio Guterres optužio je Izrael da ekspanzionističkom politikom u Gazi, na Zapadnoj obali, u Siriji i Libanu nastoji destabilizirati cijeli region.",
+      "url": "https://www.klix.ba/vijesti/svijet/sef-un-a-pred-kraj-mandata-uputio-optuzbe-izrael-odrzava-sto-je-moguce-vise-nestabilnosti-na-bliskom-istoku/261205104",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205104.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:21:00.000Z",
+      "updatedAt": "2026-12-05T18:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/sef-un-a-pred-kraj-mandata-uputio-optuzbe-izrael-odrzava-sto-je-moguce-vise-nestabilnosti-na-bliskom-istoku/261205104",
+          "publishedAt": "2026-12-05T18:21:00.000Z"
+        }
+      ],
+      "score": 0.3672,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a443e8b84df9241f",
+      "title": "Tramp između Kongresa, Irana i Rusije – kako će se menjati američka spoljna politika",
+      "snippet": "Novi saziv američkog Kongresa preuzima dužnost u januaru, nakon što su demokrate na nedavnim međuizborima osvojile kontrolu nad Predstavničkim domom i Senatom.",
+      "url": "https://www.rts.rs/vesti/svet/6099787/tramp-kongres-iran-rusija-izrael.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F12%2F5%2F798%2F6132271%2Fthumbs%2F14630503%2FTan2026-12-0502382068_5.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:52:56.000Z",
+      "updatedAt": "2026-12-05T16:52:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6099787/tramp-kongres-iran-rusija-izrael.html",
+          "publishedAt": "2026-12-05T16:52:56.000Z"
+        }
+      ],
+      "score": 0.3544,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3458ea3eecb0a624",
+      "title": "Ovo je afera koja će srušiti Trampa?! Porede je sa najvećim skandalom u političkoj istoriji Amerike, leđa mu okrenuli i najbliži saradnici",
+      "snippet": "Sve više deluje da je to što je predsednik SAD Donald Tramp lično intervenisao kako bi obezbedio povratak na funkciju kompromitovanog direktora kompanije Nvidia, Džensena Huanga, bila zaista, zaista loša ideja.",
+      "url": "https://www.blic.rs/vesti/svet/ovo-je-afera-koja-ce-srusiti-trampa-ledja-mu-okrenuli-i-najblizi-saradnici/fvf1b3b",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fze7k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85MWM5ZjU0N2YzMGJiZGMwMzVlOGVlZWRkZjQ3NTUwZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:49:29.000Z",
+      "updatedAt": "2026-12-05T18:49:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/ovo-je-afera-koja-ce-srusiti-trampa-ledja-mu-okrenuli-i-najblizi-saradnici/fvf1b3b",
+          "publishedAt": "2026-12-05T18:49:29.000Z"
+        }
+      ],
+      "score": 0.353,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_57c3b0bcc2718d49",
+      "title": "Nova mapa Evroazije: Ambasador u penziji u autorskom tekstu za Danas o tome kako se povezuju Kina, Rusija, Iran, Severna Koreja i Pakistan",
+      "snippet": "Početkom decembra 2026. godine, u samo dva dana odigrala su se dva susreta koja mnogo govore o tome kuda ide Azija.",
+      "url": "https://www.danas.rs/svet/nova-mapa-evroazije-ambasador-u-penziji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14491759-1-e1796389041923-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:12:14.000Z",
+      "updatedAt": "2026-12-05T17:12:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/nova-mapa-evroazije-ambasador-u-penziji/",
+          "publishedAt": "2026-12-05T17:12:14.000Z"
+        }
+      ],
+      "score": 0.3363,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5c1910f99becefe8",
+      "title": "Suosnivač Skajpa upozorio na nekontrolisani razvoj veštačke inteligencije: Čovečanstvo bi moglo da izumre u narednih nekoliko godina",
+      "snippet": "Estonski milijarder, suosnivač Skajpa i jedan od vodećih investitora u kompaniju Antropik Jan Talin, upozorio je u intervjuu za BBC da bi čovečanstvo moglo da izumre u narednih nekoliko godina ukoliko se ne spreči da veštačka inteligencija izmakne ljudskoj kontroli.",
+      "url": "https://www.danas.rs/svet/skajp-covecanstvo-vestacka-inteligencija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F07%2Fshutterstock_2667735877-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:29:28.000Z",
+      "updatedAt": "2026-12-05T16:29:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/skajp-covecanstvo-vestacka-inteligencija/",
+          "publishedAt": "2026-12-05T16:29:28.000Z"
+        }
+      ],
+      "score": 0.2998,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b15730c4909cf134",
+      "title": "Dron pogodio ljude dok su se fotografisali ispred jelke u Ukrajini, među povrijeđenima i djeca",
+      "snippet": "Ruski dron pogodio je grupu ljudi koji su se fotografisali ispred jelke na glavnom trgu ukrajinskog Zaporožja. Povrijeđeno je pet osoba, među njima djevojčica od dvije godine i njen brat koji još nema ni godinu.",
+      "url": "https://www.klix.ba/vijesti/svijet/dron-pogodio-ljude-dok-su-se-fotografisali-ispred-jelke-u-ukrajini-medu-povrijedenima-i-djeca/261205125",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205125.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:21:00.000Z",
+      "updatedAt": "2026-12-05T16:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/dron-pogodio-ljude-dok-su-se-fotografisali-ispred-jelke-u-ukrajini-medu-povrijedenima-i-djeca/261205125",
+          "publishedAt": "2026-12-05T16:21:00.000Z"
+        }
+      ],
+      "score": 0.2607,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17f4d75149258e1b",
+      "title": "(Video) Građani se okupili pored novogodišnje jelke, a onda se DRON SRUČIO na njih! Među povređenima i BEBA, Zelenski hitno objavio snimak: \"Nema ni godinu dana!\"",
+      "snippet": "U napadu dronom na jedan od trgova u ukrajinskom gradu Zaporožju povređeno je pet osoba, uključujući i dvoje male dece, saopštio je ukrajinski predsednik Volodimir Zelenski.",
+      "url": "https://www.blic.rs/vesti/svet/ruski-dron-pogodio-trg-u-zaporozju-na-kom-su-se-okupili-gradjani-pored-jelke-video/7nmqx2q",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F1upk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hOWY0NjE2OGVlMjI5YTlkZGIzNDAxNDg3ZDIyNDk3OS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:01:05.000Z",
+      "updatedAt": "2026-12-05T17:01:05.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/ruski-dron-pogodio-trg-u-zaporozju-na-kom-su-se-okupili-gradjani-pored-jelke-video/7nmqx2q",
+          "publishedAt": "2026-12-05T17:01:05.000Z"
+        }
+      ],
+      "score": 0.2536,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_177549ddcc8d82b7",
+      "title": "Poslednji pokušaj da spreči pad vlade: Belgijski premijer pozvao na nastavak pregovora o budžetu",
+      "snippet": "Belgijski premijer Bart de Vever pozvao je lidere svoje koalicije, koju čini pet stranaka, da u ponedeljak, 7. decembra, nastave pregovore o budžetu u poslednjem pokušaju da spreči pad vlade.",
+      "url": "https://www.danas.rs/svet/poslednji-pokusaj-da-spreci-pad-vlade-belgijski-premijer-pozvao-na-nastavak-pregovora-o-budzetu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F10%2F13342563-1-e1761297658373-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:11:04.000Z",
+      "updatedAt": "2026-12-05T15:11:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/poslednji-pokusaj-da-spreci-pad-vlade-belgijski-premijer-pozvao-na-nastavak-pregovora-o-budzetu/",
+          "publishedAt": "2026-12-05T15:11:04.000Z"
+        }
+      ],
+      "score": 0.2478,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2618df49d2be8e8f",
+      "title": "Lavrov na Doha forumu pričao o pristupanju Ukrajine NATO",
+      "snippet": "Ministar spoljnih poslova Rusije Sergej Lavrov izjavio je danas na Doha forumu da Rusija nikada neće pristati na to da Ukrajina uđe u NATO.",
+      "url": "https://www.danas.rs/svet/lavrov-ukrajina-nato/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2F14238654-e1788417654985-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:42:02.000Z",
+      "updatedAt": "2026-12-05T14:42:02.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/lavrov-ukrajina-nato/",
+          "publishedAt": "2026-12-05T14:42:02.000Z"
+        }
+      ],
+      "score": 0.2323,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0970673942d81077",
+      "title": "Nagli porast napada na tankere kod Omana: Kako je poluotok Musandam postao nova linija fronta u ratu za naftu",
+      "snippet": "Poluotok Musandam na sjeveru Omana posljednjih sedmica postao je glavna linija fronta u iranskom ratu za kontrolu izvoza nafte, a broj napada na brodove u tom području naglo je porastao.",
+      "url": "https://www.klix.ba/vijesti/svijet/nagli-porast-napada-na-tankere-kod-omana-kako-je-poluotok-musandam-postao-nova-linija-fronta-u-ratu-za-naftu/261205109",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205109.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:32:00.000Z",
+      "updatedAt": "2026-12-05T15:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/nagli-porast-napada-na-tankere-kod-omana-kako-je-poluotok-musandam-postao-nova-linija-fronta-u-ratu-za-naftu/261205109",
+          "publishedAt": "2026-12-05T15:32:00.000Z"
+        }
+      ],
+      "score": 0.2312,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

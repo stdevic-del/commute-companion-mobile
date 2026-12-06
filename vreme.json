@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Vreme",
+  "categorySlug": "vreme",
+  "totalItems": 10,
+  "items": [
+    {
+      "id": "clu_f919682a5b2da09a",
+      "title": "Vreme danas oblačno i hladno",
+      "snippet": "U Srbiji će tokom dana biti oblačno, hladno i tmurno vreme, ponegde uz slabo provejavanje snega, saopštio je Republički hidrometeorološki zavod.",
+      "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F10%2FBeta-iebc3ne3yy-scaled-e1634045581501-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T23:55:07.000Z",
+      "updatedAt": "2026-12-05T20:33:32.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno/",
+          "publishedAt": "2026-12-04T23:55:07.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6099569/vremenska-prognoza.html",
+          "publishedAt": "2026-12-05T04:57:49.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/rhmz-otkrio-sta-nas-ceka-tokom-noci-ponovo-stize-opasna-pojava/1mp7rv1",
+          "publishedAt": "2026-12-05T20:33:32.000Z"
+        }
+      ],
+      "score": 0.8318,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_89d7fe30b4833f1e",
+      "title": "(Mape) Meteorolog otkrio kada stiže novi hladni front u Srbiju: Imaćemo i porast temperature, ali nemojte se prerano radovati",
+      "snippet": "Poledica širom Srbije, temperatura u minusu i crveni meteoalarm obeležili su današnji dan, a sudeći prema najavama Republičkog hidrometeorološkog zavoda i sutra nas čeka sličan scenario.",
+      "url": "https://www.blic.rs/vremenska-prognoza/meteorolog-otkrio-kada-stize-novi-hladni-front-u-srbiju-mape/sb5wc50",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FOuqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80Y2U0MzU2YTRmNmFkZDJiMDRhY2IzNjU5ODYwYjlkMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:01:18.000Z",
+      "updatedAt": "2026-12-05T22:01:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/meteorolog-otkrio-kada-stize-novi-hladni-front-u-srbiju-mape/sb5wc50",
+          "publishedAt": "2026-12-05T22:01:18.000Z"
+        }
+      ],
+      "score": 0.8342,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6f336d3cf3372d9c",
+      "title": "Vremenska prognoza 6. decembar 2026.",
+      "snippet": "Meteorolozi za drugi dan vikenda upozoravaju na potencijalno opasno vreme, jer iako će jutro biti manje hladno, ipak će biti mraza. Tokom dana u većem delu Srbije biće oblačno i tmurno, malo toplije ali i dalje hladno, ponegde i uz slab sneg.",
+      "url": "https://www.rts.rs/vesti/vreme/6099803/vremenska-prognoza-6-decembar-2026.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2023%2F2%2F9%2F12%2F43%2F953%2F1228116%2Fthumbs%2F14630653%2FVreme.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:56:29.000Z",
+      "updatedAt": "2026-12-05T17:56:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6098198/vremenska-prognoza-4-decembar-2026.html",
+          "publishedAt": "2026-12-03T17:48:13.000Z"
+        }
+      ],
+      "score": 0.4251,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a3910bcf723a8029",
+      "title": "Detaljna prognoza Nedeljka Todorovića: Najavio otopljenje od OVOG datuma, ali baš to može da stvori velike probleme: Evo šta kaže i za vreme oko praznika",
+      "snippet": "Zimski uslovi ne popuštaju, a Srbiju i narednih dana očekuju veoma hladna jutra, jak mraz i temperature koje će se spuštati i do -14 stepeni.",
+      "url": "https://www.blic.rs/vremenska-prognoza/detaljna-prognoza-nedeljka-todorovica-za-decembar-i-praznike/ce1d380",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FLEgk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85NGRlOTk2NDRmOGRkMWY0YWQ4YTY3OTE4Y2UwNmUyMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:35:13.000Z",
+      "updatedAt": "2026-12-05T09:35:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/detaljna-prognoza-nedeljka-todorovica-za-decembar-i-praznike/ce1d380",
+          "publishedAt": "2026-12-05T09:35:13.000Z"
+        }
+      ],
+      "score": 0.1038,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_24648d0d1c04cd67",
+      "title": "Bend „Masna kiselina“: Kada se spoje rok, harmonika i dobra hemija",
+      "snippet": "U kompaniji Dijamant znaju kako se pravi dobra formula, ali osmoro kolega pokazuje da se isti princip može primeniti i na rokenrol. „Masna kiselina” nastala je 2018.",
+      "url": "https://bizlife.rs/bend-masna-kiselina-kada-se-spoje-rok-harmonika-i-dobra-hemija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fkolage-1024x576-1.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T11:40:00.000Z",
+      "updatedAt": "2026-12-04T11:40:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/bend-masna-kiselina-kada-se-spoje-rok-harmonika-i-dobra-hemija/",
+          "publishedAt": "2026-12-04T11:40:00.000Z"
+        }
+      ],
+      "score": 0.0335,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_01247692615d45cf",
+      "title": "Smrzavanje u Srbiji se nastavlja: Vikend donosi snežne padavine i ledene dane, biće i do minus 17, a evo šta nas čeka do sredine decembra",
+      "snippet": "Već nekoliko dana u većem delu Srbije su gusti oblaci, uporna magla, jak mraz i veoma niske temperature, a zimski vremenski obrazac tek u potpunosti preuzima kontrolu.",
+      "url": "https://www.blic.rs/vremenska-prognoza/smrzavanje-u-srbiji-ledeni-talas-sneg-i-mrazevi-do-17-stepeni/ydnrp6s",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F-N6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xNDIwNjdjZTVmNTA0OTZlMDMzY2RkZmI5ZmFjNzQ5Yi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T05:27:00.000Z",
+      "updatedAt": "2026-12-05T05:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/smrzavanje-u-srbiji-ledeni-talas-sneg-i-mrazevi-do-17-stepeni/ydnrp6s",
+          "publishedAt": "2026-12-05T05:27:00.000Z"
+        }
+      ],
+      "score": 0.0743,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0433d36ef87895d1",
+      "title": "LEDENI DANI U SRBIJI Čuvajte se 3 opasne pojave ovog vikenda: RHMZ upalio alarme",
+      "snippet": "Sneg je danas već zabeleo pojedine delove Beograda, provejavao je na Banovom brdu i na Ledinama, dok je u prestonici zabeležen pravi ledeni dan sa najvišom temperaturom od svega -3 stepena.",
+      "url": "https://www.blic.rs/vremenska-prognoza/ledeni-dani-u-srbiji-rhmz-upalio-alarme-zbog-3-opasne-pojave/0g4vves",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FGc2k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lNzNjMTZmNGMxY2I4MDY2MWZmODUxYzMzNjFiODY5OC5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T18:59:32.000Z",
+      "updatedAt": "2026-12-04T18:59:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/ledeno-jutro-u-srbiji-u-sjenici-izmereno-19-stepeni-na-crnom-vrhu-subjektivni-osecaj/1hv29e4",
+          "publishedAt": "2026-12-04T06:11:12.000Z"
+        }
+      ],
+      "score": 0.0402,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9a5e66a8b249eac1",
+      "title": "SRBIJA I JUTROS OKOVANA ZIMOM, U OVOM GRADU -20 STEPENI, ALI TO NIJE SVE! Zabeležen je i jedan redak fenomen: RHMZ ponovo izdao hitno upozorenje za danas i sutra",
+      "snippet": "U celoj Srbiji jutros su temperature ispod nule, a najhladnije je u Sjenici, gde je u 6.00 sati bilo minus 20 stepeni Celzijusa, dok je najviša temperatura izmerena u Nišu i na Kopaoniku gde su zabeležena minus tri stepena, objavio je RHMZ.",
+      "url": "https://www.blic.rs/vremenska-prognoza/srbija-se-jutros-zaledila-u-sjenici-minus-20-stepeni-rhmz-izdao-upozorenje-zbog-mraza/8vzkk4p",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FgNQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83NjMzMzVkZTRkYTI4NmZkZWMyZGE5NDBiM2YzNGNiYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-03T06:12:41.000Z",
+      "updatedAt": "2026-12-04T05:10:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/srbija-se-jutros-zaledila-u-sjenici-minus-20-stepeni-rhmz-izdao-upozorenje-zbog-mraza/8vzkk4p",
+          "publishedAt": "2026-12-03T06:12:41.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6098533/vremenska-prognoza.html",
+          "publishedAt": "2026-12-04T05:10:42.000Z"
+        }
+      ],
+      "score": 0.0265,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_efa0363c2ee01fff",
+      "title": "Temperatura do daljeg ne prelazi nulu! Prva polovina decembra u debelom minusu, ledeni dani stežu li stežu, a Ristić upozorava i na novi sneg za vikend",
+      "snippet": "Zimski uslovi u potpunosti su preuzeli kontrolu nad vremenskim prilikama, donoseći oštar mraz, sivo nebo i gustu maglu koja stvara pravi januarski ambijent na samom početku decembra.",
+      "url": "https://www.blic.rs/vremenska-prognoza/prodor-ruskog-mraza-u-srbiju-sneg-magla-i-ledeni-dani-do-sredine-decembra/w04r6qh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fb5Ak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iMWI1NDNjNDI4NDU3NDViZWJjNzkwYzc0YTYxNmVjNy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T04:17:00.000Z",
+      "updatedAt": "2026-12-04T04:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/prodor-ruskog-mraza-u-srbiju-sneg-magla-i-ledeni-dani-do-sredine-decembra/w04r6qh",
+          "publishedAt": "2026-12-04T04:17:00.000Z"
+        }
+      ],
+      "score": 0.0225,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8261244091960d35",
+      "title": "Srbi masovno idu u Beč na doček Nove godine, a ovo je detaljna prognoza za praznične dane: Da li će 31. decembar biti najhladniji dan u godini?",
+      "snippet": "Beč, glavni grad Austrije, već godinama ponosno nosi titulu jedne od najtraženijih i najposećenijih evropskih destinacija tokom zimskih meseci, a doček Nove godine na njegovim ulicama i trgovima za mnoge predstavlja ostvarenje snova.",
+      "url": "https://www.blic.rs/vremenska-prognoza/vreme-u-becu-za-docek-nove-godine-i-bozicne-praznike/js3s8fm",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FOmHk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMTJiMzA5NDdjMjQ3YTNkZDc1ZjQxNDVhNzA5MTNjNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T03:31:00.000Z",
+      "updatedAt": "2026-12-04T03:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/vreme-u-becu-za-docek-nove-godine-i-bozicne-praznike/js3s8fm",
+          "publishedAt": "2026-12-04T03:31:00.000Z"
+        }
+      ],
+      "score": 0.022,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

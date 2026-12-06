@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Kultura",
+  "categorySlug": "kultura",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_fa5191a18926d59d",
+      "title": "Preminuo glumac Toma Trifunović, otac Sergeja i Branislava Trifunovića",
+      "snippet": "Glumac Toma Trifunović, otac glumaca Sergeja i Branislava Trifunovića, preminuo je u 80. godini, a vest o smrti objavio je Međunarodni festival akademskih pozorišta \"Čkaljini dani\" na svom Instagram profilu.",
+      "url": "https://www.danas.rs/kultura/preminuo-toma-trifunovic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Ftoma-trifunovic-e1796459588335-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:34:21.000Z",
+      "updatedAt": "2026-12-05T16:00:06.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/umro-glumac-toma-trifunovic-otac-sergeja-trifunovica/s2d4bbg",
+          "publishedAt": "2026-12-05T06:30:23.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/preminuo-toma-trifunovic/",
+          "publishedAt": "2026-12-05T08:34:21.000Z"
+        }
+      ],
+      "score": 0.3093,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c964a212041dc7f4",
+      "title": "Pronađeni novi posmrtni ostaci novorođenčadi u Irskoj u domu koji je vodila crkva",
+      "snippet": "Do sada je pronađeno ukupno 130 tela u operaciji koja traje od jula 2025.",
+      "url": "https://www.danas.rs/bbc-news-serbian/pronadjeni-novi-posmrtni-ostaci-novorodjencadi-u-irskoj-u-domu-koji-je-vodila-crkva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fa1.api.bbc.co.uk%2Fhit.xiti%2F%3Fs%3D598346%26p%3Dserbian.articles.cm15e0je8n52o.lat.page%26x1%3D%5Burn%3Abbc%3Aoptimo%3Aasset%3Acm15e0je8n52o%5D%26x4%3D%5Bsr-latn%5D%26x5%3D%5Bhttps%3A%2F%2Fwww.bbc.com%2Fserbian%2Farticles%2Fcm15e0je8n52o%2Flat%5D%26x7%3D%5Barticle%5D%26x8%3D%5Bsynd_nojs_ISAPI%5D%26x9%3D%5BProna%25C4%2591eni%2520novi%2520posmrtni%2520ostaci%2520novoro%25C4%2591en%25C4%258Dadi%2520u%2520Irskoj%2520u%2520domu%2520koji%2520je%2520vodila%2520crkva%5D%26x11%3D%5B2026-12-04T16%3A58%3A37.175Z%5D%26x12%3D%5B2026-12-04T16%3A58%3A37.175Z%5D%26x19%3D%5Bdanas.rs%5D&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T17:06:03.000Z",
+      "updatedAt": "2026-12-05T14:30:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/pronadjeni-novi-posmrtni-ostaci-novorodjencadi-u-irskoj-u-domu-koji-je-vodila-crkva/",
+          "publishedAt": "2026-12-04T17:06:03.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/u-irskoj-pronadeni-posmrtni-ostaci-21-bebe-u-nekadasnjem-domu-za-majke-i-bebe-ukupan-broj-pronadenih-oko-130/261205030",
+          "publishedAt": "2026-12-05T14:30:00.000Z"
+        }
+      ],
+      "score": 0.2515,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_74d9ecbf34c41130",
+      "title": "Iza fotografije uvek stoji čovek",
+      "snippet": "Festival Vizualizator",
+      "url": "https://radar.nova.rs/kultura-radar/vizualizator-festival/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FKnut-Egil-Vang-Nema-zime-VIZUALIZATOR-2026-7-300x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:03:00.000Z",
+      "updatedAt": "2026-12-05T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/vizualizator-festival/",
+          "publishedAt": "2026-12-05T23:03:00.000Z"
+        }
+      ],
+      "score": 1.6482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a0740353094806b8",
+      "title": "Plači, plači, plači – zbog svega",
+      "snippet": "Izložba Ivane Smiljanić u Galeriji FSU",
+      "url": "https://radar.nova.rs/kultura-radar/izlozba-ivana-smiljanic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_3778-300x171.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:03:00.000Z",
+      "updatedAt": "2026-12-05T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/izlozba-ivana-smiljanic/",
+          "publishedAt": "2026-12-05T23:03:00.000Z"
+        }
+      ],
+      "score": 1.6482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f86ca1d7febcc195",
+      "title": "Mijović: Molim ove iz bivše vlasti da prestanu da prave gluposti i da se smire, mešaju mi se u dramaturgiju",
+      "snippet": "Književnica Anja Mijović prva dama, laureatkinja nagrade \"Zlatni triler\" za najbolji regionalni triler roman, za delo \"Otpadnici, slučaj četvrti\", koj",
+      "url": "https://nova.rs/kultura/uvek-sam-sebe-dozivljavala-barabar-sa-muskarcima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796488581_Zlatni_triler_foto_Filip_Kraincanic_Nova_rs_10.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:38:33.000Z",
+      "updatedAt": "2026-12-05T18:38:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/anji-mijovic-nagrada-zlatni-triler/",
+          "publishedAt": "2026-12-05T16:57:10.000Z"
+        }
+      ],
+      "score": 0.4374,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a46dfa1dc8fee3d7",
+      "title": "Odloženo objavljivanje novog romana Mišela Uelbeka nakon optužbi za silovanje",
+      "snippet": "Objavljivanje novog romana francuskog pisca Mišela Uelbeka odloženo je, potvrdio je njegov izdavač, nakon što se ime književnika, zajedno sa imenom glumca Žerara Depardjea, našlo u policijskoj istrazi povodom navodnog grupnog silovanja na filmskom setu.",
+      "url": "https://www.danas.rs/kultura/odlozen-roman-misela-uelbeka-optuzbe/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1137039961-e1796472843440-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:15:07.000Z",
+      "updatedAt": "2026-12-05T12:15:07.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/odlozeno-objavljivanje-novog-romana-uelbeka/",
+          "publishedAt": "2026-12-04T12:41:09.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/odlozen-roman-misela-uelbeka-optuzbe/",
+          "publishedAt": "2026-12-05T12:15:07.000Z"
+        }
+      ],
+      "score": 0.193,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e088d7c94451489c",
+      "title": "Dejvid Džejson, zvezda „Mućki“ prvi put o optužbama: „Moram da skinem ljagu sa svog imena“",
+      "snippet": "Glumac Dejvid Džejson, zvezda serije „Mućke“, odgovorio je na optužbe koje se protiv njega šire internetom, poručivši: „Nisam seksualni predator i nikada nisam predstavljao opasnost za žene. Ali mi se sudi na internetu.“",
+      "url": "https://www.danas.rs/kultura/dejvid-dzejson-prvi-put-o-optuzbama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0822171759-e1796376028119-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T09:21:02.000Z",
+      "updatedAt": "2026-12-05T08:00:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/dejvid-dzejson-prvi-put-o-optuzbama/",
+          "publishedAt": "2026-12-04T09:21:02.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/zvezda-mucki-ostala-bez-nove-uloge-zbog-optuzbi-za-zlostavljanje-zena-nisam-predator/qjxnt6m",
+          "publishedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ],
+      "score": 0.1293,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_803bfa58c4746670",
+      "title": "Pre nego što je postao holivudska zvezda, Bred Pit snimio film zbog kojeg danas žali: \"To je horor u kojem ništa nije strašno osim njegovog postojanja\"",
+      "snippet": "Ako nemaju dovoljno sreće da već u svom glumačkom debiju ostvare ulogu vrednu Oskara, prve godine karijere za glumce obično podrazumevaju igranje uloga zbog kojih će kasnije zažaliti. To najbolje zna Bred Pit.",
+      "url": "https://www.blic.rs/kultura/pre-nego-sto-je-postao-holivudska-zvezda-bred-pit-snimio-film-zbog-kojeg-danas-zali/5l15z8h",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FNklk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82NmIwMjRjMTdkNTJlYzg1MTM2MWQyNGYzNDk2Mjg3OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "updatedAt": "2026-12-05T17:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/pre-nego-sto-je-postao-holivudska-zvezda-bred-pit-snimio-film-zbog-kojeg-danas-zali/5l15z8h",
+          "publishedAt": "2026-12-05T17:00:00.000Z"
+        }
+      ],
+      "score": 0.2529,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a050d5bd10c3da4c",
+      "title": "„Praktična magija 2“ stiže ekskluzivno na HBO Max 11. decembra",
+      "snippet": "Film „Praktična magija 2“ (Practical Magic 2) studija Warner Bros. Pictures premijerno će biti prikazan 11. decembra, ekskluzivno na striming platformi HBO Max.",
+      "url": "https://www.danas.rs/kultura/prakticna-magija-2-size-na-hbo-max/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fpractical-magic-2_6b13e948bc9c9-e1796467073636-300x169.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:00:48.000Z",
+      "updatedAt": "2026-12-05T21:00:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/prakticna-magija-2-size-na-hbo-max/",
+          "publishedAt": "2026-12-05T21:00:48.000Z"
+        }
+      ],
+      "score": 0.7729,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44d117636877ea04",
+      "title": "INTERVJU Martin Klensi: AI je pretnja ljudskoj kreativnosti i alat koji umetnicima otvara mogućnosti, ali možemo li da učinimo da sve to bude pravedno?",
+      "snippet": "Irski muzičar, autor i stručnjak za veštačku inteligenciju u muzičkoj industriji dr Martin Klensi (Dr. Martin Clancy) učestvovaće na međunarodnoj konferenciji RUNDA Digital Day vol. 8.0, koja će biti održana u beogradskom Sava Centru.",
+      "url": "https://www.danas.rs/kultura/intervju-martin-klensi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-80-e1796402842685-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:00:59.000Z",
+      "updatedAt": "2026-12-05T19:00:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/intervju-martin-klensi/",
+          "publishedAt": "2026-12-05T19:00:59.000Z"
+        }
+      ],
+      "score": 0.4723,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4969ea87142f5ffa",
+      "title": "Džef Bridžis otkrio šta se dešava kada se glumac stvarno napije za scenu pijanstva: \"Nikad više!\"",
+      "snippet": "Ako treba da snimite scenu u kojoj je vaš lik pijan, zar ne bi bilo lakše da zaista popijete koju čašicu? Mnogi glumci su pribegavali upravo tome, bilo da je scena zahtevala da deluju pijano ili su jednostavno želeli da se malo opuste pred neki zahtevniji trenutak na ekranu.",
+      "url": "https://www.blic.rs/kultura/dzef-bridzis-otkrio-sta-se-desava-kada-se-glumac-stvarno-napije-za-scenu-pijanstva/qkx4eky",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fkoek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MjM5MDJiZDM2N2MwMTMyNjliMDNjNzQ5NzkxY2Q0Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:45:00.000Z",
+      "updatedAt": "2026-12-05T15:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/dzef-bridzis-otkrio-sta-se-desava-kada-se-glumac-stvarno-napije-za-scenu-pijanstva/qkx4eky",
+          "publishedAt": "2026-12-05T15:45:00.000Z"
+        }
+      ],
+      "score": 0.2087,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9c3f0e814d90ac78",
+      "title": "Previše rata, premalo fudbala: Novi Netfliksov film izazvao oprečne reakcije",
+      "snippet": "Nova ratna drama „The Mosquito Bowl“ reditelja Pitera Berga, dostupna na Netfliksu od 25. novembra, izazvala je potpuno suprotne reakcije publike i kritike. Dok su je gledaoci odlično prihvatili, filmski kritičari uglavnom su joj dali negativne ocene.",
+      "url": "https://www.danas.rs/kultura/novi-netfliksov-film-rat-fudbal/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1140718460-e1796466110350-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:10:55.000Z",
+      "updatedAt": "2026-12-05T17:10:55.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/novi-netfliksov-film-rat-fudbal/",
+          "publishedAt": "2026-12-05T17:10:55.000Z"
+        }
+      ],
+      "score": 0.3351,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c79ba5b07b69135a",
+      "title": "Najavljeno treće izdanje niškog CHUDO festivala elektronske muzike: 11 izvođača objavljeno u prvom talasu",
+      "snippet": "CHUDO festival se priprema za treće izdanje na četiri bine sa, ovog puta, još savremenijim programom.",
+      "url": "https://www.danas.rs/kultura/najavljen-treci-chudo-festival/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FPhoto-by-Teodor-Kopicl-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:00:50.000Z",
+      "updatedAt": "2026-12-05T15:00:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/najavljen-treci-chudo-festival/",
+          "publishedAt": "2026-12-05T15:00:50.000Z"
+        }
+      ],
+      "score": 0.2422,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_62037ee97e07c9b4",
+      "title": "Nova verzija \"Gordosti i predrasude\" podelila kritičare: Olivija Kolman ukrala šou, glavni glumci bez hemije",
+      "snippet": "Koliko god puta gledali kako se Elizabet Benet i gospodin Darsi zaljubljuju, čini se da publici njihove priče nikada nije dosta.",
+      "url": "https://www.blic.rs/kultura/nova-verzija-ponosa-i-predrasuda-podelila-kriticare-olivija-kolman-ukrala-sou-glavni/381z120",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F0r5k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wNTZkNWI5ZGYwNjUxYmNmNWQxNGUxNTdiMDUzZjgyZi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "updatedAt": "2026-12-05T15:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/nova-verzija-ponosa-i-predrasuda-podelila-kriticare-olivija-kolman-ukrala-sou-glavni/381z120",
+          "publishedAt": "2026-12-05T15:00:00.000Z"
+        }
+      ],
+      "score": 0.188,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aa7d1eac9d3b6264",
+      "title": "Radomir Mihailović Točak za Danas: Rok zanimanje spada u jedno od najlepših, i isto vreme jedno od najtežih i najneizvesnijih",
+      "snippet": "Radomir Mihailović Točak predvodiće svoj Smak 16. decembra na svirci u beogradskoj Areni.",
+      "url": "https://www.danas.rs/kultura/intervju-radomir-mihailovic-tocak/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F09%2F1101foto-Stanislav-Milojkovic-1-e1662452301437-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:55:04.000Z",
+      "updatedAt": "2026-12-05T13:55:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/intervju-radomir-mihailovic-tocak/",
+          "publishedAt": "2026-12-05T13:55:04.000Z"
+        }
+      ],
+      "score": 0.2103,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_98050f8208dba2b9",
+      "title": "Zašto je važno pogledati film „Tri nedelje posle“?",
+      "snippet": "Film „Tri nedelje posle” reditelja Miroslava Terzića od četvrtka, 26. novembra, nalazi se na repertoaru bioskopa širom Srbije.",
+      "url": "https://www.danas.rs/kultura/zasto-je-vazan-film-tri-nedelje-posle/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F3-WEEKS-AFTER-4-300x162.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:00:48.000Z",
+      "updatedAt": "2026-12-05T13:00:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/zasto-je-vazan-film-tri-nedelje-posle/",
+          "publishedAt": "2026-12-05T13:00:48.000Z"
+        }
+      ],
+      "score": 0.189,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b76ea6903ffe199",
+      "title": "Jedna scena sa Metjuom Perijem, bezbroj pokušaja: Salma Hajek otkrila da joj je to najgore iskustvo u karijeri",
+      "snippet": "Za Salmu Hajek najteži trenutak u karijeri nije bila scena u kojoj je, uprkos paničnom strahu od zmija, morala da pleše sa jednom od njih obmotanom oko vrata.",
+      "url": "https://www.blic.rs/kultura/jedna-scena-sa-metjuom-perijem-bezbroj-pokusaja-salma-hajek-otkrila-da-joj-je-to/qmrheef",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FqUyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lNzk0ZjlhMTUyM2FmOTYwZjgyYmUwMTE2ZDdkMTI0OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:00:00.000Z",
+      "updatedAt": "2026-12-05T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/jedna-scena-sa-metjuom-perijem-bezbroj-pokusaja-salma-hajek-otkrila-da-joj-je-to/qmrheef",
+          "publishedAt": "2026-12-05T14:00:00.000Z"
+        }
+      ],
+      "score": 0.1653,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_40acac6ee952b23f",
+      "title": "OBOREN REKORD Srebrna činija za supu iz 18. veka prodata za više od 14 miliona evra: \"Ono što je Rembrant u slikarstvu, to je ovaj predmet u dekorativnoj umetnosti\" (FOTO, VIDEO)",
+      "snippet": "Više od 20 kilograma srebra prodato je za 14,5 miliona evra. Posuda za supu, koja je 1. decembra prodata na aukciji kuće Kristi u Londonu, izrađena je u 18. veku prema zamisli francuskog majstora Žista-Orela Meisonijea.",
+      "url": "https://www.blic.rs/kultura/srebrna-cinija-za-supu-iz-18-veka-prodata-za-vise-od-14-miliona-evra-video/lhvmxjz",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FooNk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84N2RiOGFiNjI3Y2EyNjFhMWFhZmJlNWNjY2I5Y2Y4ZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:30:00.000Z",
+      "updatedAt": "2026-12-05T13:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/srebrna-cinija-za-supu-iz-18-veka-prodata-za-vise-od-14-miliona-evra-video/lhvmxjz",
+          "publishedAt": "2026-12-05T13:30:00.000Z"
+        }
+      ],
+      "score": 0.1556,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b5028ec7cf22e9c",
+      "title": "Represent Communications BiH osvojio pet nagrada na NO LIMIT BH Advertising Festivalu 2026",
+      "snippet": "Agencija Represent Communications BiH ostvarila je značajan uspeh na 11. izdanju NO LIMIT BH Advertising Festivala, osvojivši ukupno pet nagrada – jednu srebrnu i četiri bronzane.",
+      "url": "https://bizlife.rs/represent-communications-bih-osvojio-pet-nagrada-na-no-limit-bh-advertising-festivalu-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FCAM19874-1024x683.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:57:11.000Z",
+      "updatedAt": "2026-12-05T10:57:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/represent-communications-bih-osvojio-pet-nagrada-na-no-limit-bh-advertising-festivalu-2026/",
+          "publishedAt": "2026-12-05T10:57:11.000Z"
+        }
+      ],
+      "score": 0.135,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bc5789b1864396e8",
+      "title": "Džodi Foster imala je 12 godina kada je dobila ulogu koja je zabrinula i nadležne organe: Porodica angažovala advokata da dokaže da je dovoljno zrela",
+      "snippet": "Malo je glumačkih uloga koje su od deteta zahtevale toliko toga kao lik Ajris u filmu „Taksista“. Džodi Foster imala je samo 12 godina kada je zaigrala devojčicu koja se bavi prostitucijom u mračnoj priči o njujorškom podzemlju, koju je režirao Martin Skorseze.",
+      "url": "https://www.blic.rs/kultura/dzodi-foster-imala-je-12-godina-kada-je-dobila-ulogu-koja-je-zabrinula-i-nadlezne/mfw5bgn",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F_cnk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zZjlmMjcxM2RmZTRhMzYwMjdjYTFmOTRiNGMzMGU2Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "updatedAt": "2026-12-05T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/dzodi-foster-imala-je-12-godina-kada-je-dobila-ulogu-koja-je-zabrinula-i-nadlezne/mfw5bgn",
+          "publishedAt": "2026-12-05T13:00:00.000Z"
+        }
+      ],
+      "score": 0.1468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7a07dd9a4f7a4253",
+      "title": "Slikar svetlosti i vremena: 100 godina od smrti francuskog impresioniste Kloda Monea",
+      "snippet": "Danas se navršava sto godina od smrti francuskog impresioniste Kloda Monea, koji je preminuo 5. decembra 1926. u Živerniju.",
+      "url": "https://www.blic.rs/kultura/slikar-svetlosti-i-vremena-100-godina-od-smrti-francuskog-impresioniste-kloda-monea/51yygep",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FRd7k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mYTZmZGFlOGJlY2NlNWI5ZWRkODhmNDg1YjJmZDA4YS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "updatedAt": "2026-12-05T12:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/slikar-svetlosti-i-vremena-100-godina-od-smrti-francuskog-impresioniste-kloda-monea/51yygep",
+          "publishedAt": "2026-12-05T12:30:00.000Z"
+        }
+      ],
+      "score": 0.1388,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7d7748da3bea2bd5",
+      "title": "Prikaz stripa „Lenon“: Tanka linija između genija i egoiste",
+      "snippet": "Džon Lenon je jedno od najpoznatijih imena u istoriji pop-kulture, koje ide ruku pod ruku sa slavom Bitlsa, ali i tragičnim završetkom.",
+      "url": "https://www.danas.rs/kultura/prikaz-stripa-lenon/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FLenon_preview-page-003-1-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:30:26.000Z",
+      "updatedAt": "2026-12-05T09:30:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/prikaz-stripa-lenon/",
+          "publishedAt": "2026-12-05T09:30:26.000Z"
+        }
+      ],
+      "score": 0.1325,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_57ee3a830670f576",
+      "title": "Al Paćino propustio kultni film iz 1973. zbog jednog neobičnog straha: \"Pitao sam se da li ću se živ vratiti\"",
+      "snippet": "Samokontrola je osobina koja mnogim glumcima nedostaje, a Al Paćino je sedamdesetih godina prošlog veka bio jedan od onih koji su se s njom teško nosili. Zato je pomalo iznenađujuće što je odbio put u Meksiko kako bi snimio jedan od najboljih kultnih filmova te decenije.",
+      "url": "https://www.blic.rs/kultura/al-pacino-propustio-kultni-film-zbog-jednog-neobicnog-straha-pitao-sam-se-da-li-cu-se/925hhlq",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FoDmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yYTg3NjcwZGFkMDExNWQ0YzQ4MTUxYzQwMzdlOWEyMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-05T12:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/al-pacino-propustio-kultni-film-zbog-jednog-neobicnog-straha-pitao-sam-se-da-li-cu-se/925hhlq",
+          "publishedAt": "2026-12-05T12:00:00.000Z"
+        }
+      ],
+      "score": 0.1315,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37d918768cf762f4",
+      "title": "Turska kroz šoljicu kafe: Tradicija koja spaja ljude i otkriva kulturu",
+      "snippet": "Upoznavanje sa ukusima pojedine destinacije može biti prvi korak ka otkrivanju njene kulture, svakodnevnih običaja i načina na koji ljudi komuniciraju.",
+      "url": "https://bizlife.rs/turska-kroz-soljicu-kafe-tradicija-koja-spaja-ljude-i-otkriva-kulturu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FTurska-kafa-za-uzivanje--1024x683.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:30:00.000Z",
+      "updatedAt": "2026-12-05T10:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/turska-kroz-soljicu-kafe-tradicija-koja-spaja-ljude-i-otkriva-kulturu/",
+          "publishedAt": "2026-12-05T10:30:00.000Z"
+        }
+      ],
+      "score": 0.1292,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41ae2974ae690a74",
+      "title": "Nagrade po izboru kritičara 2027: Nolanova „Odiseja“ oborila rekord sa 19 nominacija",
+      "snippet": "Objavljene su nominacije za Nagrade po izboru kritičara (Critics Choice Awards) za 2027. godinu, koje se dodeljuju najboljim filmskim i televizijskim ostvarenjima.",
+      "url": "https://www.danas.rs/kultura/nagrade-po-izboru-kriticara-2027-nominacije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1096917701-e1796461605719-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:07:54.000Z",
+      "updatedAt": "2026-12-05T09:07:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/nagrade-po-izboru-kriticara-2027-nominacije/",
+          "publishedAt": "2026-12-05T09:07:54.000Z"
+        }
+      ],
+      "score": 0.1282,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6c19fc114a21dc3f",
+      "title": "Džon Vejn odbio ponudu Spilberga i žestoko iskritikovao njegov film: \"To je najveća antiamerička glupost\"",
+      "snippet": "Stiven Spilberg (80) sarađivao je sa najvećim glumačkim imenima Holivuda. Gotovo da ne postoji zvezda koja bi odbila ponudu za ulogu u filmu ovog reditelja.",
+      "url": "https://www.blic.rs/kultura/dzon-vejn-odbio-ponudu-spilberga-i-zestoko-iskritikovao-njegov-film-to-je-najveca/5ttjtd4",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F6bNk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mNDllOWNhZDBmNTRlZTFmNmU5OWQ4M2E0MGQ3MjNlZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "updatedAt": "2026-12-05T11:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/dzon-vejn-odbio-ponudu-spilberga-i-zestoko-iskritikovao-njegov-film-to-je-najveca/5ttjtd4",
+          "publishedAt": "2026-12-05T11:00:00.000Z"
+        }
+      ],
+      "score": 0.1187,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_76d0e8ad611c0de9",
+      "title": "Patrik Svejzi je na snimanju filma 1997. polomio obe noge, ali nije odustao: Na sledećem projektu tri člana ekipe povređena u eksploziji",
+      "snippet": "Početkom devedesetih godina prošlog veka malo je glumaca bilo popularno kao Patrik Svejzi. Međutim, pred kraj decenije njegova zvezda počela je da bledi, a snimanje dva filma umalo je koštalo života i njega i članove filmske ekipe.",
+      "url": "https://www.blic.rs/kultura/patrik-svejzi-je-na-snimanju-filma-1997-polomio-obe-noge-ali-nije-odustao-trpeo-sam/f845etj",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FmZuk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zN2MyMmQ2YjFhMGUzMDliODUwNzZiMTQ5MTRmY2FlZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "updatedAt": "2026-12-05T11:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/patrik-svejzi-je-na-snimanju-filma-1997-polomio-obe-noge-ali-nije-odustao-trpeo-sam/f845etj",
+          "publishedAt": "2026-12-05T11:00:00.000Z"
+        }
+      ],
+      "score": 0.1187,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_45696fee6f26a59c",
+      "title": "Kada je kraljica krimića postala glavni lik misterije: 11 dana u kojima je nestala Agata Kristi",
+      "snippet": "Jedna od najpoznatijih svetskih spisateljica krimi romana, Agata Kristi, u decembru 1926. godine nestala je bez traga.",
+      "url": "https://bizlife.rs/kada-je-kraljica-krimica-postala-glavni-lik-misterije-11-dana-u-kojima-je-nestala-agata-kristi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F2147737706.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:30:00.000Z",
+      "updatedAt": "2026-12-05T09:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/kada-je-kraljica-krimica-postala-glavni-lik-misterije-11-dana-u-kojima-je-nestala-agata-kristi/",
+          "publishedAt": "2026-12-05T09:30:00.000Z"
+        }
+      ],
+      "score": 0.1177,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ccb5526344a18f3d",
+      "title": "Netflix oživeo jednu od najpoznatijih priča: Ovog puta pažnju privlači druga junakinja",
+      "snippet": "Priča o Elizabet Benet i gospodinu Darsiju dobila je još jednu televizijsku adaptaciju. Nova serija „Ponos i predrasude”, zasnovana na romanu Džejn Ostin, premijerno je prikazana na Netflixu 3. decembra, a svih šest epizoda dostupno je za gledanje.",
+      "url": "https://bizlife.rs/netflix-oziveo-jednu-od-najpoznatijih-prica-ovog-puta-paznju-privlaci-druga-junakinja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F2147771084.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:30:00.000Z",
+      "updatedAt": "2026-12-05T08:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/netflix-oziveo-jednu-od-najpoznatijih-prica-ovog-puta-paznju-privlaci-druga-junakinja/",
+          "publishedAt": "2026-12-05T08:30:00.000Z"
+        }
+      ],
+      "score": 0.1079,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2a3e11f3cf27a65b",
+      "title": "Čišćenje Sikstinske kapele otkrilo nove tajne \"Strašnog suda\": Mikelanđelo preneo vajarsku tehniku na fresku",
+      "snippet": "Nedavno čišćenje monumentalne Mikelanđelove freske „Strašni sud“ u Sikstinskoj kapeli otkrilo je nove tragove o tome kako je renesansni majstor stvarao svoje remek-delo.",
+      "url": "https://www.blic.rs/kultura/ciscenje-sikstinske-kapele-otkrilo-nove-tajne-strasnog-suda-mikelandjelo-preneo/nsvtmc9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fjgdk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iYTA5ZDVmZDk4MWY5MmE5YWQwYWNiN2RlNmFkYjVmYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "updatedAt": "2026-12-05T10:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/ciscenje-sikstinske-kapele-otkrilo-nove-tajne-strasnog-suda-mikelandjelo-preneo/nsvtmc9",
+          "publishedAt": "2026-12-05T10:00:00.000Z"
+        }
+      ],
+      "score": 0.1078,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8d5254316bec6f32",
+      "title": "Liste najboljih serija 2026. po kritičarkama Varajetija",
+      "snippet": "Od raskošnih istorijskih drama i napetih špijunskih priča do medicinskih serija, horora i duhovitih portreta savremenog života — televizijsku 2026. godinu obeležila je raznovrsna ponuda.",
+      "url": "https://www.danas.rs/kultura/liste-najboljih-serija-2026-varajeti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0885454312-e1796391065427-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:00:46.000Z",
+      "updatedAt": "2026-12-05T07:00:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/liste-najboljih-serija-2026-varajeti/",
+          "publishedAt": "2026-12-05T07:00:46.000Z"
+        }
+      ],
+      "score": 0.1075,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6d3fe1dd14de535",
+      "title": "Ukradena bronzana statua vredna 400.000 evra: Zadkinov Orfej nestao iz parka u Francuskoj (FOTO)",
+      "snippet": "Bronzana statua teška 380 kilograma, delo ruskog vajara Osipa Zadkina, ukradena je krajem prošlog meseca iz parka Mihalon u Grenoblu, u Francuskoj. Vest je objavio francuski javni servis Franceinfo.",
+      "url": "https://www.blic.rs/kultura/ukradena-bronzana-statua-vredna-400000-evra-zadkinov-orfej-nestao-iz-parka-u/k01l6nn",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHf6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85ZTI2NDBlYjEwMmIwNDI2MWFiMjBlMmU5MGQ4MmRkZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "updatedAt": "2026-12-05T09:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/ukradena-bronzana-statua-vredna-400000-evra-zadkinov-orfej-nestao-iz-parka-u/k01l6nn",
+          "publishedAt": "2026-12-05T09:00:00.000Z"
+        }
+      ],
+      "score": 0.0986,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9171dc81ca0f00d1",
+      "title": "\"PIJ ĐOKO KAFU, PIJ ĐOKO SOK\" Toma Trifunović glumio omiljenog lika u seriji \"Srećni ljudi\": \"Od malih parčića sam pravio uloge koje su ostale upamćene\"",
+      "snippet": "Glumac Toma Trifunović umro je u 80. godini života, ostavivši iza sebe neizbrisiv trag u domaćoj kinematografiji i pozorištu, a mnogi ga pamte po ulozi u seriji \"Srećni ljudi\".",
+      "url": "https://www.blic.rs/sudbine/toma-trifunovic-glumio-omiljenog-lika-u-seriji-srecni-ljudi/yhlepnn",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F_IKk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kN2IyMzliYzIzMzljNTA0NjJjOTE1ZTY1ZWZmNDhmNi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:57:07.000Z",
+      "updatedAt": "2026-12-05T07:57:07.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/toma-trifunovic-glumio-omiljenog-lika-u-seriji-srecni-ljudi/yhlepnn",
+          "publishedAt": "2026-12-05T07:57:07.000Z"
+        }
+      ],
+      "score": 0.0902,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a101f2adcc724e23",
+      "title": "Zbogom, Zmajevo gnezdo",
+      "snippet": "Povodom rušenja Muzeja kinoteke",
+      "url": "https://radar.nova.rs/kultura-radar/rusenje-muzej-kinoteke/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-03-at-12-26-10-Goodbye-Dragon-Inn-2003-copy-300x174.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T23:03:00.000Z",
+      "updatedAt": "2026-12-04T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/rusenje-muzej-kinoteke/",
+          "publishedAt": "2026-12-04T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0638,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0fe090530b73c5f9",
+      "title": "\"Bio bih najsrećniji da nešto snimim sa mojim sinovima\": Tomi Trifunoviću se najveća želja nije ostvarila",
+      "snippet": "Poznati srpski glumac Toma Trifunović umro je u 80. godini života. Iza sebe je ostavio brojne zapažene uloge, ali i jednu veliku profesionalnu želju koja mu se nikada u potpunosti nije ostvarila.",
+      "url": "https://www.blic.rs/sudbine/tomi-trifunovicu-se-najveca-zelja-nije-ostvarila/kh3q3d0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FE6Vk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NjlmYmNkOTc5NTdjMDY0YjgzOGNlN2Y3N2I5MTM5Ni5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:27:23.000Z",
+      "updatedAt": "2026-12-05T07:27:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/tomi-trifunovicu-se-najveca-zelja-nije-ostvarila/kh3q3d0",
+          "publishedAt": "2026-12-05T07:27:23.000Z"
+        }
+      ],
+      "score": 0.0866,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_58663098329257cf",
+      "title": "ScreenX i 4DX u CineStar bioskopima donose dve potpuno različite dimenzije blokbastera „Osvetnici: Uspon Doktora Duma”",
+      "snippet": "Sedam godina nakon filma „Osvetnici: Kraj igre”, koji je obeležio čitavu eru pop-kulture, Marvel ponovno okuplja svoje superheroje na velikom platnu. Ovoga puta pred njima je jedan od najmoćnijih negativaca Marvelovog svemira – Doktor Dum, koga tumači Robert Dauni Džunior.",
+      "url": "https://www.danas.rs/kultura/osvetnici-uspon-doktora-duma-cinestar/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FAVD_SCREENX_ExclusiveArtwork_INTL_Dated_DECEMBER_HORZ_1940x900-e1796392356204-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T21:00:04.000Z",
+      "updatedAt": "2026-12-04T21:00:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/osvetnici-uspon-doktora-duma-cinestar/",
+          "publishedAt": "2026-12-04T21:00:04.000Z"
+        }
+      ],
+      "score": 0.0572,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0def29ceb44cb4e1",
+      "title": "Četiri filmska ostvarenja iz Kana i Venecije stižu u domaće bioskope",
+      "snippet": "Četiri ostvarenja koja su ove godine privukla pažnju na Filmskom festivalu u Kanu i Međunarodnom filmskom festivalu u Veneciji uskoro stižu pred domaću publiku.",
+      "url": "https://www.danas.rs/kultura/cetiri-filmska-ostvarenja-iz-kana-i-venecije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FLBN_20251031_0740_carlaoset_web-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T17:00:34.000Z",
+      "updatedAt": "2026-12-04T17:00:34.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/cetiri-filmska-ostvarenja-iz-kana-i-venecije/",
+          "publishedAt": "2026-12-04T17:00:34.000Z"
+        },
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/cetiri-filmska-ostvarenja-iz-kana-i-venecije-stizu-u-domace-bioskope",
+          "publishedAt": "2026-12-05T10:14:14.782Z"
+        }
+      ],
+      "score": 0.0524,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1b5334f450e9ae3b",
+      "title": "Miroslav Terzić: Čeka nas ozbiljno čišćenje",
+      "snippet": "Nažalost, jezik nasilja je ovde normalizovan. Imate nasilje sa malih ekrana, s interneta, kaže za Nova.rs reditelj Miroslav Terzić.",
+      "url": "https://nova.rs/kultura/miroslav-terzic-ceka-nas-ozbiljno-ciscenje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F19%2F1795092895_Miroslav_Terzic_2.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T17:20:44.000Z",
+      "updatedAt": "2026-12-04T17:20:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/miroslav-terzic-ceka-nas-ozbiljno-ciscenje/",
+          "publishedAt": "2026-12-04T17:20:44.000Z"
+        }
+      ],
+      "score": 0.0479,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dac14068e7c889d2",
+      "title": "Novi Netfliksov triler „Trinity“ osvojio gledaoce širom sveta, kritičari ga oštro ocenili",
+      "snippet": "Novi Netfliksov politički triler „Trinity“ odmah nakon premijere postao je globalni hit i zauzeo vrhove lista gledanosti. Platforma nudi širok izbor trilera, a 2026.",
+      "url": "https://www.danas.rs/kultura/novi-netfliksov-triler-trinity/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1157207971-e1796380185611-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T19:02:13.000Z",
+      "updatedAt": "2026-12-04T19:02:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/novi-netfliksov-triler-trinity/",
+          "publishedAt": "2026-12-04T19:02:13.000Z"
+        }
+      ],
+      "score": 0.0519,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c86a2562f050feb6",
+      "title": "Brisanje razlika: U Vranju u organizaciji Udruženja gluvih i nagluvih održan 13. festival pantomime",
+      "snippet": "U Vranju je sinoć održan 13. međunarodni festival pantomime, P(h)antomfest. Manifestaciju je oraganizovalo međuopštinsko udruženje gluvih i nagluvih.",
+      "url": "https://www.rts.rs/vesti/srbija-danas/6099071/brisanje-razlika-u-vranju-u-organizaciji-udruzenja-gluvih-i-nagluvih-odrzan-13-festival-pantomime.html",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T14:50:23.000Z",
+      "updatedAt": "2026-12-04T14:50:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/srbija-danas/6099071/brisanje-razlika-u-vranju-u-organizaciji-udruzenja-gluvih-i-nagluvih-odrzan-13-festival-pantomime.html",
+          "publishedAt": "2026-12-04T14:50:23.000Z"
+        }
+      ],
+      "score": 0.0477,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

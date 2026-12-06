@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Region",
+  "categorySlug": "region",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_e6287a32892fada2",
+      "title": "Slučaj seksualnog zlostavljanja učenice u Nikšiću: Uhapšeno ukupno sedam osoba",
+      "snippet": "Crnogorska policija uhapsila je još pet maloletnika u okviru istrage slučaja seksualnog zlostavljanja učenice Srednje ekonomsko-ugostiteljske škole u Nikšiću, čime je ukupan broj uhapšenih porastao na sedam, saopštilo je danas Više državno tužilaštvo u Podgorici, prenela je…",
+      "url": "https://www.danas.rs/svet/region/slucaj-seksualnog-zlostavljanja-ucenice-u-niksicu-uhapseno-ukupno-sedam-osoba/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F09%2FUcionica-Foto-Nenad-Kovacevic-e1655370053636-1000x560-1-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:43:37.000Z",
+      "updatedAt": "2026-12-05T21:43:37.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/uzas-u-niksicu-dvoje-maloljetnika-uhapseno-zbog-snimka-seksualnog-zlostavljanja-ucenice-srednje-skole/261204222",
+          "publishedAt": "2026-12-04T22:05:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/u-niksicu-uhapseno-jos-petoro-maloletnika-zbog-slucaja-seksualnog-zlostavljanja-jedne-srednjoskolke/",
+          "publishedAt": "2026-12-05T21:10:42.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/slucaj-seksualnog-zlostavljanja-ucenice-u-niksicu-uhapseno-ukupno-sedam-osoba/",
+          "publishedAt": "2026-12-05T21:43:37.000Z"
+        }
+      ],
+      "score": 1.1821,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_80bd9ae2551dafa1",
+      "title": "Radnici Gradske uprave Bijeljina bez plata od oktobra, najavili proteste za ponedjeljak",
+      "snippet": "Radnici Gradske uprave Bijeljina u ponedjeljak, 7. decembra, organizuju mirnu protestnu šetnju, a pozvali su da im se pridruže radnici gradskih preduzeća, sportski klubovi, udruženja, poljoprivrednici i svi nezadovoljni načinom na koji se upravlja gradom.",
+      "url": "https://www.klix.ba/vijesti/bih/radnici-gradske-uprave-bijeljina-bez-plata-od-oktobra-najavili-proteste-za-ponedjeljak/261205156",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205156.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:30:00.000Z",
+      "updatedAt": "2026-12-05T22:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/radnici-gradske-uprave-bijeljina-bez-plata-od-oktobra-najavili-proteste-za-ponedjeljak/261205156",
+          "publishedAt": "2026-12-05T22:30:00.000Z"
+        }
+      ],
+      "score": 1.1468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dfd327b5413ece4c",
+      "title": "Hakerski napad na hrvatsku Finu: Mogla su biti izložena imena, OIB-i i brojevi telefona korisnika",
+      "snippet": "Hrvatska Financijska agencija (Fina) saopćila je da je 1. decembra utvrđena povreda ličnih podataka korisnika njene internet stranice, nakon hakerskog napada na vanjskog dobavljača koji održava jedan od servisa na stranici.",
+      "url": "https://www.klix.ba/vijesti/regija/hakerski-napad-na-hrvatsku-finu-mogla-su-biti-izlozena-imena-oib-i-i-brojevi-telefona-korisnika/261205172",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205172.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:01:00.000Z",
+      "updatedAt": "2026-12-05T21:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/hakerski-napad-na-hrvatsku-finu-mogla-su-biti-izlozena-imena-oib-i-i-brojevi-telefona-korisnika/261205172",
+          "publishedAt": "2026-12-05T21:01:00.000Z"
+        }
+      ],
+      "score": 0.6877,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e6850b0082c5aa59",
+      "title": "Reisul-ulema Grabus posjetio Prijedor i majku Havu Tatarević kojoj je ubijeno šest sinova",
+      "snippet": "Reisul-ulema Islamske zajednice u Bosni i Hercegovini Nedžad-ef. Grabus danas je posjetio Prijedor, gdje se sastao s imamima, obišao Memorijalni centar Čarakovo i posjetio majku Havu Tatarević, kojoj su u ratu ubijeni šest sinova i suprug.",
+      "url": "https://www.klix.ba/vijesti/bih/reisul-ulema-grabus-posjetio-prijedor-i-majku-havu-tatarevic-kojoj-je-ubijeno-sest-sinova/261205165",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205165.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:53:00.000Z",
+      "updatedAt": "2026-12-05T20:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/reisul-ulema-grabus-posjetio-prijedor-i-majku-havu-tatarevic-kojoj-je-ubijeno-sest-sinova/261205165",
+          "publishedAt": "2026-12-05T20:53:00.000Z"
+        }
+      ],
+      "score": 0.6617,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a5b1623f8f6a8c67",
+      "title": "Svjetski dan zemljišta: Trećina tla u svijetu već je degradirana, a iz njega potiče 95 posto hrane koju jedemo",
+      "snippet": "Danas se obilježava Svjetski dan zemljišta, a prema procjenama UN-a oko trećine zemljišta u svijetu već je degradirano. Ovogodišnja kampanja posebno upozorava na zbijanje tla, jedan od ozbiljnih oblika njegove fizičke degradacije.",
+      "url": "https://www.klix.ba/scitech/nauka/svjetski-dan-zemljista-trecina-tla-u-svijetu-vec-je-degradirana-a-iz-njega-potice-95-posto-hrane-koju-jedemo/261205118",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205118.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:49:00.000Z",
+      "updatedAt": "2026-12-05T20:49:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/svjetski-dan-zemljista-trecina-tla-u-svijetu-vec-je-degradirana-a-iz-njega-potice-95-posto-hrane-koju-jedemo/261205118",
+          "publishedAt": "2026-12-05T20:49:00.000Z"
+        }
+      ],
+      "score": 0.6493,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_05a3e995cb18dd4d",
+      "title": "Drake zvijezda Fortnite eventa: Istovremeno igralo gotovo 17 miliona ljudi, najviše u njihovoj historiji",
+      "snippet": "Reper Drake bio je glavna zvijezda večerašnjeg Fortnite eventa \"Out of Time\", kojim je završeno sedmo poglavlje igre. Prije početka događaja igru je istovremeno igralo gotovo 17 miliona ljudi, najviše u historiji Fortnitea.",
+      "url": "https://www.klix.ba/scitech/gaming/drake-zvijezda-fortnite-eventa-istovremeno-igralo-gotovo-17-miliona-ljudi-najvise-u-njihovoj-historiji/261205164",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205164.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:11:00.000Z",
+      "updatedAt": "2026-12-05T20:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/gaming/drake-zvijezda-fortnite-eventa-istovremeno-igralo-gotovo-17-miliona-ljudi-najvise-u-njihovoj-historiji/261205164",
+          "publishedAt": "2026-12-05T20:11:00.000Z"
+        }
+      ],
+      "score": 0.5488,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_eb00902bf82848a8",
+      "title": "Njemačka vratila Grčkoj više od 8.000 artefakata iz kamenog doba koje je 1941. iskopao nacistički arheolog",
+      "snippet": "Njemačka pokrajina Saska-Anhalt vratila je Grčkoj više od 8.000 artefakata iz kamenog doba koje je 1941. godine iz pećine kod Tebe iskopao nacistički arheolog, a koji su decenijama smatrani izgubljenim.",
+      "url": "https://www.klix.ba/scitech/nauka/njemacka-vratila-grckoj-vise-od-8000-artefakata-iz-kamenog-doba-koje-je-1941-iskopao-nacisticki-arheolog/261205115",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205115.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:29:00.000Z",
+      "updatedAt": "2026-12-05T18:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/njemacka-vratila-grckoj-vise-od-8000-artefakata-iz-kamenog-doba-koje-je-1941-iskopao-nacisticki-arheolog/261205115",
+          "publishedAt": "2026-12-05T18:29:00.000Z"
+        }
+      ],
+      "score": 0.3768,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4a5b2e891fe2d54e",
+      "title": "Ovo su dizelske legende koje su obilježile 2000-te godine: Zlatna era prije dolaska Euro 5 norme",
+      "snippet": "Tokom 2000-ih godina dizel motori doživjeli su svoj vrhunac. Bili su štedljivi, snažni, izdržljivi i sve češće sposobni ponuditi performanse koje su do tada bile rezervisane za benzinske automobile.",
+      "url": "https://www.klix.ba/auto/ovo-su-dizelske-legende-koje-su-obiljezile-2000-te-godine-zlatna-era-prije-dolaska-euro-5-norme/261205137",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205137.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:06:00.000Z",
+      "updatedAt": "2026-12-05T18:06:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/ovo-su-dizelske-legende-koje-su-obiljezile-2000-te-godine-zlatna-era-prije-dolaska-euro-5-norme/261205137",
+          "publishedAt": "2026-12-05T18:06:00.000Z"
+        }
+      ],
+      "score": 0.3502,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7fb579d94f1f7c97",
+      "title": "Vraća se duša banjalučke čaršije: Čuvena Sahat-kula je srušena 1993. godine, a sada se ponovo gradi",
+      "snippet": "Na lokaciji u neposrednoj blizini Ferhat-pašine džamije (Ferhadije) u Banjoj Luci počela je ponovna izgradnja čuvene Sahat-kule, jednog od prepoznatljivih simbola nekadašnje banjalučke čaršije, koji je srušen 1993. godine.",
+      "url": "https://www.klix.ba/vijesti/bih/vraca-se-dusa-banjalucke-carsije-cuvena-sahat-kula-je-srusena-1993-godine-a-sada-se-ponovo-gradi/261205140",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205140.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:21:00.000Z",
+      "updatedAt": "2026-12-05T17:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vraca-se-dusa-banjalucke-carsije-cuvena-sahat-kula-je-srusena-1993-godine-a-sada-se-ponovo-gradi/261205140",
+          "publishedAt": "2026-12-05T17:21:00.000Z"
+        }
+      ],
+      "score": 0.3064,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6a9d8b32c122ab37",
+      "title": "Senat SAD-a u ponedjeljak glasa o potvrđivanju Ronalda Johnsona za ambasadora u BiH",
+      "snippet": "Senat Sjedinjenih Američkih Država (SAD) u ponedjeljak, 7. decembra, glasa o paketu od 103 nominacije, među kojima je i penzionisani general Ronald Johnson, kandidat za ambasadora SAD-a u Bosni i Hercegovini.",
+      "url": "https://www.klix.ba/vijesti/bih/senat-sad-a-u-ponedjeljak-glasa-o-potvrdivanju-ronalda-johnsona-za-ambasadora-u-bih/261205122",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205122.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:45:00.000Z",
+      "updatedAt": "2026-12-05T15:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/senat-sad-a-u-ponedjeljak-glasa-o-potvrdivanju-ronalda-johnsona-za-ambasadora-u-bih/261205122",
+          "publishedAt": "2026-12-05T15:45:00.000Z"
+        }
+      ],
+      "score": 0.2385,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_95735e106527ecc4",
+      "title": "Zamjenica šefa NATO-a Radmila Šekerinska: BiH treba pokazati da joj je stalo do vlastite sigurnosti",
+      "snippet": "Zamjenica generalnog sekretara NATO-a Radmila Šekerinska poručila je u intervjuu za Klix.ba da Savez nastavlja podržavati Bosnu i Hercegovinu, ali da od nje očekuje više brige o vlastitoj odbrani, uključujući podršku Oružanim snagama.",
+      "url": "https://www.klix.ba/vijesti/bih/zamjenica-sefa-nato-a-radmila-sekerinska-bih-treba-pokazati-da-joj-je-stalo-do-vlastite-sigurnosti/261205066",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205066.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:22:00.000Z",
+      "updatedAt": "2026-12-05T15:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zamjenica-sefa-nato-a-radmila-sekerinska-bih-treba-pokazati-da-joj-je-stalo-do-vlastite-sigurnosti/261205066",
+          "publishedAt": "2026-12-05T15:22:00.000Z"
+        }
+      ],
+      "score": 0.2259,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_95d8ffa698a4689b",
+      "title": "Dekarbonizacija motora: Zašto je posebno važna za automobile na bh. cestama",
+      "snippet": "Sve veći broj polovnih dizelaša na bh. cestama, često s velikom kilometražom i nepoznatom servisnom historijom, otvara pitanje važnosti dekarbonizacije kao načina održavanja čistoće motora, očuvanja performansi i smanjenja rizika od skupih kvarova.",
+      "url": "https://www.klix.ba/auto/savjeti/dekarbonizacija-motora-zasto-je-posebno-vazna-za-automobile-na-bh-cestama/261205091",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205091.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:20:00.000Z",
+      "updatedAt": "2026-12-05T15:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/savjeti/dekarbonizacija-motora-zasto-je-posebno-vazna-za-automobile-na-bh-cestama/261205091",
+          "publishedAt": "2026-12-05T15:20:00.000Z"
+        }
+      ],
+      "score": 0.2248,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cf9a89a872b24c13",
+      "title": "Nastavlja se štrajk u srednjim školama USK, sindikat čeka novu vladu",
+      "snippet": "Štrajk u srednjim školama Unsko-sanskog kantona bit će nastavljen do ispunjenja sindikalnih zahtjeva, odlučio je Kantonalni odbor Sindikata srednjeg obrazovanja USK.",
+      "url": "https://www.klix.ba/vijesti/bih/nastavlja-se-strajk-u-srednjim-skolama-usk-sindikat-ceka-novu-vladu/261205116",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205116.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:33:00.000Z",
+      "updatedAt": "2026-12-05T14:33:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/strajk-profesora-u-usk-ulazi-u-petu-sedmicu-dogovora-o-nastavi-jos-nema/261204211",
+          "publishedAt": "2026-12-04T21:41:00.000Z"
+        }
+      ],
+      "score": 0.2025,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_687379566e042f24",
+      "title": "Visoke koncentracije sumpor dioksida na području Kantona Sarajevo, nadležni izdali upute uz poruku da maske ne štite",
+      "snippet": "Zavod za javno zdravstvo Kantona Sarajevo savjetuje građanima da danas izlaze samo kad moraju, jer je koncentracija sumpor-dioksida u zraku izrazito visoka, a visok je i nivo lebdećih čestica.",
+      "url": "https://www.klix.ba/vijesti/bih/visoke-koncentracije-sumpor-dioksida-na-podrucju-kantona-sarajevo-nadlezni-izdali-upute-uz-poruku-da-maske-ne-stite/261205095",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205095.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:14:00.000Z",
+      "updatedAt": "2026-12-05T14:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/visoke-koncentracije-sumpor-dioksida-na-podrucju-kantona-sarajevo-nadlezni-izdali-upute-uz-poruku-da-maske-ne-stite/261205095",
+          "publishedAt": "2026-12-05T14:14:00.000Z"
+        }
+      ],
+      "score": 0.1945,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_35b455c13bb7e6e0",
+      "title": "Ledena kiša okovala i Beograd: Snimak prikazuje haos na ulicama, građani se jedva drže na nogama",
+      "snippet": "Ledena kiša i niske temperature izazvale su velike probleme u Beogradu i Zagrebu, gdje su brojne ceste i trotoari prekriveni ledom. U Beogradu je Hitna pomoć od jutros dobila više od 120 poziva zbog padova, a u Zagrebu je zabilježen niz saobraćajnih nesreća.",
+      "url": "https://www.klix.ba/vijesti/regija/ledena-kisa-okovala-i-beograd-snimak-prikazuje-haos-na-ulicama-gradani-se-jedva-drze-na-nogama/261205086",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205086.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:30:00.000Z",
+      "updatedAt": "2026-12-05T13:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/ledena-kisa-okovala-i-beograd-snimak-prikazuje-haos-na-ulicama-gradani-se-jedva-drze-na-nogama/261205086",
+          "publishedAt": "2026-12-05T13:30:00.000Z"
+        }
+      ],
+      "score": 0.1778,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f7e24f3bf3e494de",
+      "title": "Zbog nestanka struje slab pritisak vode od Marijin Dvora do Baščaršije, na listi još nekoliko naselja",
+      "snippet": "Nestanak električne energije na RPS Hrasno izazvao je poremećaj u radu pumpnih postrojenja, zbog čega će dio građana Sarajeva imati slabiji pritisak vode, saopćeno je iz KJKP Vodovod i kanalizacija.",
+      "url": "https://www.klix.ba/vijesti/bih/zbog-nestanka-struje-slab-pritisak-vode-od-marijin-dvora-do-bascarsije-na-listi-jos-nekoliko-naselja/261205093",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205093.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:10:00.000Z",
+      "updatedAt": "2026-12-05T13:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zbog-nestanka-struje-slab-pritisak-vode-od-marijin-dvora-do-bascarsije-na-listi-jos-nekoliko-naselja/261205093",
+          "publishedAt": "2026-12-05T13:10:00.000Z"
+        }
+      ],
+      "score": 0.171,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59d4285299895c06",
+      "title": "Košarac odbacio Plenkovićeve tvrdnje o Trgovskoj gori: BiH neće pristati da se političkim izjavama opravda sporni projekat",
+      "snippet": "Ministar vanjske trgovine i ekonomskih odnosa BiH Staša Košarac ocijenio je za Srnu neprihvatljivom tvrdnju hrvatskog premijera Andreja Plenkovića da je lokacija na Trgovskoj gori osigurana i da nema opasnosti za stanovništvo.",
+      "url": "https://www.klix.ba/vijesti/bih/kosarac-odbacio-plenkoviceve-tvrdnje-o-trgovskoj-gori-bih-nece-pristati-da-se-politickim-izjavama-opravda-sporni-projekat/261205079",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205079.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:17:00.000Z",
+      "updatedAt": "2026-12-05T12:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/kosarac-odbacio-plenkoviceve-tvrdnje-o-trgovskoj-gori-bih-nece-pristati-da-se-politickim-izjavama-opravda-sporni-projekat/261205079",
+          "publishedAt": "2026-12-05T12:17:00.000Z"
+        }
+      ],
+      "score": 0.1549,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f4dc516177e7b00f",
+      "title": "Bijeljina: Pukotine na zidovima devetospratnice zabrinule stanare, inspektori izašli na teren",
+      "snippet": "Stanari višespratnice u Bijeljini zabrinuti su za svoju bezbjednost nakon što su se na zidovima zgrade pojavile pukotine, zbog čega su na teren izašli građevinski inspektori.",
+      "url": "https://www.klix.ba/vijesti/bih/bijeljina-pukotine-na-zidovima-devetospratnice-zabrinule-stanare-inspektori-izasli-na-teren/261205084",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205084.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:11:00.000Z",
+      "updatedAt": "2026-12-05T12:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/bijeljina-pukotine-na-zidovima-devetospratnice-zabrinule-stanare-inspektori-izasli-na-teren/261205084",
+          "publishedAt": "2026-12-05T12:11:00.000Z"
+        }
+      ],
+      "score": 0.1533,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ff3fe7b2481128cc",
+      "title": "Vrtići u RS-u dobili novi pravilnik: Po dva odgajatelja u grupi, 30 sati sedmično s djecom",
+      "snippet": "Ministarstvo prosvjete i kulture Republike Srpske donijelo je novi pravilnik o radnom vremenu odgajatelja, stručnih saradnika i zdravstvenih radnika u vrtićima. Objavljen je u Službenom glasniku RS, a na snagu stupa 12. decembra.",
+      "url": "https://www.klix.ba/vijesti/bih/vrtici-u-rs-u-dobili-novi-pravilnik-po-dva-odgajatelja-u-grupi-30-sati-sedmicno-s-djecom/261205078",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205078.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:03:00.000Z",
+      "updatedAt": "2026-12-05T12:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vrtici-u-rs-u-dobili-novi-pravilnik-po-dva-odgajatelja-u-grupi-30-sati-sedmicno-s-djecom/261205078",
+          "publishedAt": "2026-12-05T12:03:00.000Z"
+        }
+      ],
+      "score": 0.1511,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1e980c160546f392",
+      "title": "Peugeot 3008 1.2 PureTech: Nestručna popravka i problemi s remenom u ulju završili zamjenom motora",
+      "snippet": "U jednom rumunskom servisu završio je Peugeot 3008 iz 2021. godine, s \"poznatim\" trocilindarskim 1.2 PureTech benzincem od 130 KS i automatskim mjenjačem.",
+      "url": "https://www.klix.ba/auto/savjeti/peugeot-3008-12-puretech-nestrucna-popravka-i-problemi-s-remenom-u-ulju-zavrsili-zamjenom-motora/261205071",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205071.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:32:00.000Z",
+      "updatedAt": "2026-12-05T11:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/savjeti/peugeot-3008-12-puretech-nestrucna-popravka-i-problemi-s-remenom-u-ulju-zavrsili-zamjenom-motora/261205071",
+          "publishedAt": "2026-12-05T11:32:00.000Z"
+        }
+      ],
+      "score": 0.1431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ad6fde1e42760143",
+      "title": "SDA odgovorila NiP-u: Izborni gubitnici neće diktirati rokove, a mi nećemo javnost uvjeravati u \"promijenjenog Dodika\"",
+      "snippet": "SDA je odgovorila Narodu i pravdi (NiP), koji je danas zatražio da se bez odlaganja formira novo Vijeće ministara BiH, poručivši da izborni gubitnici nisu u poziciji da toj stranci ispostavljaju zahtjeve i određuju rokove.",
+      "url": "https://www.klix.ba/vijesti/bih/sda-odgovorila-nip-u-izborni-gubitnici-nece-diktirati-rokove-a-mi-necemo-javnost-uvjeravati-u-promijenjenog-dodika/261205074",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205074.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:32:00.000Z",
+      "updatedAt": "2026-12-05T11:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sda-odgovorila-nip-u-izborni-gubitnici-nece-diktirati-rokove-a-mi-necemo-javnost-uvjeravati-u-promijenjenog-dodika/261205074",
+          "publishedAt": "2026-12-05T11:32:00.000Z"
+        }
+      ],
+      "score": 0.1431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5117b6f090dbea9c",
+      "title": "Bodiroga objavio imena: Deset članova vrha SDS-a glasalo za dogovor s PSS-om, niko za dogovor s Vukanovićem",
+      "snippet": "Šef Kluba poslanika SDS-a u Narodnoj skupštini RS Ognjen Bodiroga objavio je ko je u rukovodstvu stranke za šta glasao kada se odlučivalo o kandidatima za Dom naroda PSBiH i Vijeće naroda RS, uz poruku da odgovara na neistine koje se šire društvenim mrežama.",
+      "url": "https://www.klix.ba/vijesti/bih/bodiroga-objavio-imena-deset-clanova-vrha-sds-a-glasalo-za-dogovor-s-pss-om-niko-za-dogovor-s-vukanovicem/261205050",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205050.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:25:00.000Z",
+      "updatedAt": "2026-12-05T11:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/bodiroga-objavio-imena-deset-clanova-vrha-sds-a-glasalo-za-dogovor-s-pss-om-niko-za-dogovor-s-vukanovicem/261205050",
+          "publishedAt": "2026-12-05T11:25:00.000Z"
+        }
+      ],
+      "score": 0.1414,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3e0221b275144886",
+      "title": "Više od mjesec dana traga se za Velidom Gradišićem iz Vogošće, nadležni mole građane za pomoć",
+      "snippet": "Općina Vogošća uputila je novi apel građanima za pomoć u potrazi za Velidom Gradišićem, čiji je nestanak njegova sestra prijavila u Policijskoj stanici Vogošća prije više od mjesec dana.",
+      "url": "https://www.klix.ba/vijesti/bih/vise-od-mjesec-dana-traga-se-za-velidom-gradisicem-iz-vogosce-nadlezni-mole-gradane-za-pomoc/261205035",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205035.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:22:00.000Z",
+      "updatedAt": "2026-12-05T11:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vise-od-mjesec-dana-traga-se-za-velidom-gradisicem-iz-vogosce-nadlezni-mole-gradane-za-pomoc/261205035",
+          "publishedAt": "2026-12-05T11:22:00.000Z"
+        }
+      ],
+      "score": 0.1407,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_71af58ac2e468302",
+      "title": "Nekad SANU, danas Zahiragićevi oponenti: Kad kritika za SDA postane hibridni rat",
+      "snippet": "Kantonalni zastupnik SDA Kerim Balić je danas kritike šefu Kluba SDA u Predstavničkom domu Parlamenta BiH Harisu Zahiragiću zbog izjave da Bošnjaci trebaju \"prestati glumiti samo žrtve\" i da je \"genocid bio pa bio\" pripisao navodnom hibridnom ratu koji se vodi protiv ove stranke.",
+      "url": "https://www.klix.ba/vijesti/bih/nekad-sanu-danas-zahiragicevi-oponenti-kad-kritika-za-sda-postane-hibridni-rat/261205070",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205070.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:12:00.000Z",
+      "updatedAt": "2026-12-05T11:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nekad-sanu-danas-zahiragicevi-oponenti-kad-kritika-za-sda-postane-hibridni-rat/261205070",
+          "publishedAt": "2026-12-05T11:12:00.000Z"
+        }
+      ],
+      "score": 0.1384,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d595ff82f00e6cc",
+      "title": "GTA 6 ima osam nominacija na The Game Awards, dodjela nagrada zakazana za 10. decembar",
+      "snippet": "Dodjela nagrada The Game Awards održava se u četvrtak, 10. decembra, u Los Angelesu, a po bh. vremenu počinje u petak u 1.30 sati.",
+      "url": "https://www.klix.ba/scitech/gaming/gta-6-ima-osam-nominacija-na-the-game-awards-dodjela-nagrada-zakazana-za-10-decembar/261205053",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205053.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:09:00.000Z",
+      "updatedAt": "2026-12-05T10:09:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/gaming/gta-6-ima-osam-nominacija-na-the-game-awards-dodjela-nagrada-zakazana-za-10-decembar/261205053",
+          "publishedAt": "2026-12-05T10:09:00.000Z"
+        }
+      ],
+      "score": 0.125,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7c0de2c2ac5483b0",
+      "title": "Travnik dobio besplatan javni Wi-Fi u Bosanskoj ulici",
+      "snippet": "U užem centru Travnika od jučer je dostupna besplatna javna bežična mreža WiFi4WB, na koju se građani i turisti mogu povezati bez lozinke. Mreža istovremeno može podržati više od 100 korisnika.",
+      "url": "https://www.klix.ba/vijesti/bih/travnik-dobio-besplatan-javni-wi-fi-u-bosanskoj-ulici/261205058",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205058.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:58:00.000Z",
+      "updatedAt": "2026-12-05T09:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/travnik-dobio-besplatan-javni-wi-fi-u-bosanskoj-ulici/261205058",
+          "publishedAt": "2026-12-05T09:58:00.000Z"
+        }
+      ],
+      "score": 0.1229,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_10ffe53fd6d07fec",
+      "title": "Sarajevo: Automobil proklizao i ostao visiti na zadnjim točkovima",
+      "snippet": "Pripadnici Dobrovoljnog vatrogasnog društva (DVD) Vratnik su u sarajevskoj ulici Ćebedžije gornje izvukli automobil koji je proklizao i ostao visiti na zadnjim točkovima. Prijetila je opasnost da vozilo udari u kuće.",
+      "url": "https://www.klix.ba/vijesti/bih/sarajevo-automobil-proklizao-i-ostao-visiti-na-zadnjim-tockovima/261205047",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205047.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:56:00.000Z",
+      "updatedAt": "2026-12-05T09:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sarajevo-automobil-proklizao-i-ostao-visiti-na-zadnjim-tockovima/261205047",
+          "publishedAt": "2026-12-05T09:56:00.000Z"
+        }
+      ],
+      "score": 0.1225,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c3f282d69dc5381c",
+      "title": "NiP traži od SDA da bez odlaganja formira Vijeće ministara BiH: \"Odmah, bez lažnih izgovora\"",
+      "snippet": "Narod i pravda (NiP) pozvao je SDA da s partnerima iz SNSD-a i HDZ-a BiH hitno završi imenovanje Vijeća ministara BiH, nakon što je, kako je SDA tvrdila, izborom rukovodstva Predstavničkog doma ispunjen ključni preduvjet za to.",
+      "url": "https://www.klix.ba/vijesti/bih/nip-trazi-od-sda-da-bez-odlaganja-formira-vijece-ministara-bih-odmah-bez-laznih-izgovora/261205054",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205054.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:39:00.000Z",
+      "updatedAt": "2026-12-05T09:39:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nip-trazi-od-sda-da-bez-odlaganja-formira-vijece-ministara-bih-odmah-bez-laznih-izgovora/261205054",
+          "publishedAt": "2026-12-05T09:39:00.000Z"
+        }
+      ],
+      "score": 0.1194,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e71bae97dcd70ebc",
+      "title": "Prof. Lejla Balić: Zahtjev NSRS-a za odlazak stranih sudija Ustavnog suda BiH nema pravno uporište",
+      "snippet": "Profesorica Pravnog fakulteta UNSA Lejla Balić ocijenila je za Fenu da zahtjev NSRS-a za ostavke međunarodnih sudija Ustavnog suda BiH nema pravno dejstvo.",
+      "url": "https://www.klix.ba/vijesti/bih/prof-lejla-balic-zahtjev-nsrs-a-za-odlazak-stranih-sudija-ustavnog-suda-bih-nema-pravno-uporiste/261205048",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205048.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:26:00.000Z",
+      "updatedAt": "2026-12-05T09:26:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/prof-lejla-balic-zahtjev-nsrs-a-za-odlazak-stranih-sudija-ustavnog-suda-bih-nema-pravno-uporiste/261205048",
+          "publishedAt": "2026-12-05T09:26:00.000Z"
+        }
+      ],
+      "score": 0.117,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_431a6dd49f204cee",
+      "title": "Studentski pokret posjetio Ambasadu Palestine u Srbiji: \"Stradanje palestinskog naroda nazvat ćemo genocidom\"",
+      "snippet": "Delegacija studentskog pokreta posjetila je Ambasadu Palestine u Beogradu, gdje je poslanik Studentske liste Mirza Ramusović ambasadoru Mohamedu Al Namuru rekao da će Srbija obustaviti proizvodnju i izvoz oružja za Izrael.",
+      "url": "https://www.klix.ba/vijesti/regija/studentski-pokret-posjetio-ambasadu-palestine-u-srbiji-stradanje-palestinskog-naroda-nazvat-cemo-genocidom/261205018",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205018.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:13:00.000Z",
+      "updatedAt": "2026-12-05T09:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/studentski-pokret-posjetio-ambasadu-palestine-u-srbiji-stradanje-palestinskog-naroda-nazvat-cemo-genocidom/261205018",
+          "publishedAt": "2026-12-05T09:13:00.000Z"
+        }
+      ],
+      "score": 0.1148,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6545096ee893aa16",
+      "title": "Skrivena funkcija automatskog mjenjača koju mnogi vozači zanemaruju: Šta zapravo znači položaj B?",
+      "snippet": "Mimo standardnih položaja za vožnju automobila s automatskim mjenjačem D i R, na mnogim modernim automobilima s asistencijom elektrifikacije postoji još jedna pozicija, odnosno slovo \"B\" koje vrijedi upoznati.",
+      "url": "https://www.klix.ba/auto/savjeti/skrivena-funkcija-automatskog-mjenjaca-koju-mnogi-vozaci-zanemaruju-sta-zapravo-znaci-polozaj-b/261205044",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205044.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:49:00.000Z",
+      "updatedAt": "2026-12-05T08:49:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/savjeti/skrivena-funkcija-automatskog-mjenjaca-koju-mnogi-vozaci-zanemaruju-sta-zapravo-znaci-polozaj-b/261205044",
+          "publishedAt": "2026-12-05T08:49:00.000Z"
+        }
+      ],
+      "score": 0.1108,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_578b1c824e9c0f1a",
+      "title": "Dragan Čović dobio počasno zvanje profesora emeritusa Sveučilišta u Mostaru",
+      "snippet": "Sveučilište u Mostaru obilježilo je u petak 49. godišnjicu rada svečanom sjednicom Senata, na kojoj su dodijeljena četiri počasna zvanja profesor emeritus, među kojima i Draganu Čoviću.",
+      "url": "https://www.klix.ba/vijesti/bih/dragan-covic-dobio-pocasno-zvanje-profesora-emeritusa-sveucilista-u-mostaru/261205041",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205041.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:46:00.000Z",
+      "updatedAt": "2026-12-05T08:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dragan-covic-dobio-pocasno-zvanje-profesora-emeritusa-sveucilista-u-mostaru/261205041",
+          "publishedAt": "2026-12-05T08:46:00.000Z"
+        }
+      ],
+      "score": 0.1104,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c98712724d3b8dbb",
+      "title": "Ledena kiša i poledica otežavaju saobraćaj na širem području Krajine",
+      "snippet": "Saobraćaj se jutros odvija otežano na širem području Krajine zbog ledene kiše i poledice na kolovozima, saopćeno je 5. decembra iz BiHAMK-a.",
+      "url": "https://www.klix.ba/vijesti/bih/ledena-kisa-i-poledica-otezavaju-saobracaj-na-sirem-podrucju-krajine/261205045",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205045.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:42:00.000Z",
+      "updatedAt": "2026-12-05T08:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/ledena-kisa-i-poledica-otezavaju-saobracaj-na-sirem-podrucju-krajine/261205045",
+          "publishedAt": "2026-12-05T08:42:00.000Z"
+        }
+      ],
+      "score": 0.1097,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_525ac76569c654a1",
+      "title": "Sarajevu prijeti ponavljanje januarskog haosa: Nema uprave ni novih vozila, a tender za gorivo se zatvara tek krajem godine",
+      "snippet": "KJKP Rad ovu zimu dočekuje bez direktora, bez ijednog novog vozila za snijeg i bez potpisanog sporazuma s Kantonom Sarajevo. Prema e-Nabavkama, tenderi za gorivo i so još traju, a više od trećine ovogodišnjih nabavki preduzeća poništeno je potpuno ili djelimično.",
+      "url": "https://www.klix.ba/vijesti/bih/sarajevu-prijeti-ponavljanje-januarskog-haosa-nema-uprave-ni-novih-vozila-a-tender-za-gorivo-se-zatvara-tek-krajem-godine/261205042",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205042.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:34:00.000Z",
+      "updatedAt": "2026-12-05T08:34:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sarajevu-prijeti-ponavljanje-januarskog-haosa-nema-uprave-ni-novih-vozila-a-tender-za-gorivo-se-zatvara-tek-krajem-godine/261205042",
+          "publishedAt": "2026-12-05T08:34:00.000Z"
+        }
+      ],
+      "score": 0.1085,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9aaa9aeb1643d241",
+      "title": "Slovenci sutra odlučuju o 'superzakonu' za poreze, socijalu i zdravstvo",
+      "snippet": "Slovenski birači u nedjelju izlaze na referendum o vladinom 'superzakonu' kojim se mijenja deset propisa iz područja poreza, rada, penzija i zdravstva.",
+      "url": "https://www.klix.ba/vijesti/regija/slovenci-sutra-odlucuju-o-superzakonu-za-poreze-socijalu-i-zdravstvo/261205040",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205040.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:22:00.000Z",
+      "updatedAt": "2026-12-05T08:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/slovenci-sutra-odlucuju-o-superzakonu-za-poreze-socijalu-i-zdravstvo/261205040",
+          "publishedAt": "2026-12-05T08:22:00.000Z"
+        }
+      ],
+      "score": 0.1067,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4a1a0bcfdf5b0c1d",
+      "title": "Dvije godine nakon razornih poplava počeli radovi na zaštiti Donje Jablanice od bujičnih voda",
+      "snippet": "U Donjoj Jablanici, koju su u oktobru 2024. godine pogodile katastrofalne poplave, počeli su radovi na zaštiti od debritnog toka i regulaciji površinskih voda u slivu potoka Doca, saopćeno je iz Općine Jablanica.",
+      "url": "https://www.klix.ba/vijesti/bih/dvije-godine-nakon-razornih-poplava-poceli-radovi-na-zastiti-donje-jablanice-od-bujicnih-voda/261205029",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205029.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:52:00.000Z",
+      "updatedAt": "2026-12-05T07:52:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dvije-godine-nakon-razornih-poplava-poceli-radovi-na-zastiti-donje-jablanice-od-bujicnih-voda/261205029",
+          "publishedAt": "2026-12-05T07:52:00.000Z"
+        }
+      ],
+      "score": 0.1023,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_eb4b7b47ed812755",
+      "title": "Matej se vratio kući nakon 114 dana borbe i 40 operacija: Pogledajte kako su ga dočekali prijatelji kod Čapljine",
+      "snippet": "Matej Jovanović (17) iz Čeljeva kod Čapljine vratio se kući nakon 114 dana liječenja u Klinici za dječje bolesti u Zagrebu i 40 operacija, a mještani su ga dočekali bakljama i vatrometom.",
+      "url": "https://www.klix.ba/vijesti/bih/matej-se-vratio-kuci-nakon-114-dana-borbe-i-40-operacija-pogledajte-kako-su-ga-docekali-prijatelji-kod-capljine/261205021",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205021.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:24:00.000Z",
+      "updatedAt": "2026-12-05T07:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/matej-se-vratio-kuci-nakon-114-dana-borbe-i-40-operacija-pogledajte-kako-su-ga-docekali-prijatelji-kod-capljine/261205021",
+          "publishedAt": "2026-12-05T07:24:00.000Z"
+        }
+      ],
+      "score": 0.0985,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c7caedd6f9760c61",
+      "title": "Hladna subota u BiH: Jutro do -8 °C, sunce samo na jugu zemlje",
+      "snippet": "Subota će u većem dijelu Bosne i Hercegovine biti oblačna i hladna, s minusima ujutro i dnevnom temperaturom oko nule, dok se na jugu zemlje očekuje sunčano vrijeme, prognoza je Federalnog hidrometeorološkog zavoda (FHMZ) BiH.",
+      "url": "https://www.klix.ba/vijesti/bih/hladna-subota-u-bih-jutro-do-8-c-sunce-samo-na-jugu-zemlje/261205026",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205026.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T07:19:00.000Z",
+      "updatedAt": "2026-12-05T07:19:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/hladna-subota-u-bih-jutro-do-8-c-sunce-samo-na-jugu-zemlje/261205026",
+          "publishedAt": "2026-12-05T07:19:00.000Z"
+        }
+      ],
+      "score": 0.0979,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_70465d21a974d78d",
+      "title": "Vozili smo Daciju Striker: Rumunski karavan u \"allroad\" stilu osvaja prostorom i cijenom",
+      "snippet": "Dacia Striker spaja praktičnost karavana s robusnim izgledom crossovera i povišenim podvozjem. S dužinom od 4,62 metra, prtljažnikom od 600 litara i elektrificiranim motorima cilja porodice koje traže prostran automobil, a ne žele plaćati skuplje konkurente.",
+      "url": "https://www.klix.ba/auto/testovi/vozili-smo-daciju-striker-rumunski-karavan-u-allroad-stilu-osvaja-prostorom-i-cijenom/261204206",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204206.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T06:44:00.000Z",
+      "updatedAt": "2026-12-05T06:44:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/testovi/vozili-smo-daciju-striker-rumunski-karavan-u-allroad-stilu-osvaja-prostorom-i-cijenom/261204206",
+          "publishedAt": "2026-12-05T06:44:00.000Z"
+        }
+      ],
+      "score": 0.0935,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6122868eb3128c4",
+      "title": "Preminuo Mensud Lagumdžija, ratni komandant Prve brdske brigade Armije RBiH",
+      "snippet": "Mensud Lagumdžija, ratni komandant Prve brdske brigade Armije Republike BiH i učesnik bitke za Trebević, preminuo je 2. decembra u Sarajevu u 74. godini. Sahranjen je u petak u Aleji veterana na groblju Vlakovo.",
+      "url": "https://www.klix.ba/vijesti/bih/preminuo-mensud-lagumdzija-ratni-komandant-prve-brdske-brigade-armije-rbih/261205013",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205013.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T06:39:00.000Z",
+      "updatedAt": "2026-12-05T06:39:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/preminuo-mensud-lagumdzija-ratni-komandant-prve-brdske-brigade-armije-rbih/261205013",
+          "publishedAt": "2026-12-05T06:39:00.000Z"
+        }
+      ],
+      "score": 0.0929,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

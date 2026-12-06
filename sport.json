@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Sport",
+  "categorySlug": "sport",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_092c688f05e19dae",
+      "title": "Od Enfilda do Harvarda: Čudesan put heroja navijača Liverpula",
+      "snippet": "Origi ima samo 31 godinu, ali dečak koji je odrastao u Belgiji ostvario je brojne snove, od postizanja golova za reprezentaciju na Svetskom prvenstvu do osvajanja Premijer lige i Lige šampiona sa Liverpulom.",
+      "url": "https://www.bbc.com/serbian/articles/ck0jx57gv62yo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F6482%2Flive%2Fa354dec0-ef26-11f1-9997-39ed46de714d.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:22:56.000Z",
+      "updatedAt": "2026-12-05T12:22:56.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/ck0jx57gv62yo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T12:22:56.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/od-enfilda-do-harvarda-cudesan-put-heroja-navijaca-liverpula",
+          "publishedAt": "2026-12-05T14:17:34.572Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/od-enfilda-do-harvarda-cudesan-put-heroja-navijaca-liverpula/c231z67",
+          "publishedAt": "2026-12-05T14:17:34.572Z"
+        }
+      ],
+      "score": 0.2349,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c5612030b39d3248",
+      "title": "Jedan od najvećih dijamanata na svetu biće isečen i ponuđen na aukciji",
+      "snippet": "Jedan od najvećih i najređih dijamanata, „Zvezda Bocvane“, težine 1.098 karata, biće isečen u nekoliko dragih kamenova.",
+      "url": "https://www.bbc.com/serbian/articles/cm9q8p99404yo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Ff1b0%2Flive%2Fb556bd40-efd1-11f1-9292-6b87721b96f9.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:13:49.000Z",
+      "updatedAt": "2026-12-05T08:13:49.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cm9q8p99404yo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T08:13:49.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/jedan-od-najvecih-dijamanata-na-svetu-bice-isecen-i-ponudjen-na-aukciji/kgb65st",
+          "publishedAt": "2026-12-05T10:14:14.782Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/jedan-od-najvecih-dijamanta-na-svetu-bice-isecen-i-ponudjen-na-aukciji",
+          "publishedAt": "2026-12-05T10:14:14.782Z"
+        }
+      ],
+      "score": 0.1582,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8751ece41a4f0bc1",
+      "title": "Selektorka Srbije: Sve ispod 10 razlike protiv Nemačke za mene je kao pobeda",
+      "snippet": "Sandra Kolaković, selektorka ženske rukometne reprezentacije Srbije, najavila je da bi sve igračice trebalo da dobiju šansu u predstojećoj utakmici pr",
+      "url": "https://nova.rs/sport/sport-ostalo/rukomet-sandra-kolakovic-selektorka-srbija-nemacka-izjava-najava/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796512334_profimedia-1157617541.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:21:34.000Z",
+      "updatedAt": "2026-12-05T23:21:34.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/prve-reci-selektorke-srbije-posle-remija-na-evropskom-prvenstvu/",
+          "publishedAt": "2026-12-04T22:36:51.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/srbija-nemacka-rukomet-uzivo-prenos/",
+          "publishedAt": "2026-12-05T13:55:46.000Z"
+        }
+      ],
+      "score": 2.1441,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8c5153b2aaf2796a",
+      "title": "\"Uspeli smo da odmorimo neke igrače\": Evo šta kaže Penjaroja posle ubedljive pobede Partizana",
+      "snippet": "Đoan Penjaroja, trener Partizana, izneo je svoje utiske nakon pobede nad Ilirijom u Ljubljani (71:102) u okviru 10. kola ABA lige.",
+      "url": "https://nova.rs/sport/kosarka/uspeli-smo-da-odmorimo-neke-igrace-evo-sta-kaze-penjaroja-posle-ubedljive-pobede-partizana/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796511893_PARTIZAN-MACCABI_19.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:09:51.000Z",
+      "updatedAt": "2026-12-05T23:09:51.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/penjaroja-uspeli-smo-da-odmorimo-neke-igrace-rasporedimo-minutazu/",
+          "publishedAt": "2026-12-05T22:20:46.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/uspeli-smo-da-odmorimo-neke-igrace-evo-sta-kaze-penjaroja-posle-ubedljive-pobede-partizana/",
+          "publishedAt": "2026-12-05T23:09:51.000Z"
+        }
+      ],
+      "score": 1.9373,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6afdb3231361f6e8",
+      "title": "Partizan ubedljiv protiv Ilirije, osam trojki Marinkovića",
+      "snippet": "Košarkaši Partizana pobedili su večeras u gostima Iliriju sa 102:71 (19:27, 24:11, 31:14, 28:19), u utakmici desetog kola Grupe B ABA lige.",
+      "url": "https://www.danas.rs/sport/partizan-ubedljiv-protiv-ilirije-osam-trojki-marinkovica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FBeta-vjacuxzyan-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:10:17.000Z",
+      "updatedAt": "2026-12-05T21:10:17.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/uzivo-ilirija-partizan-aba-liga-10-kolo-sezona-2026-27/",
+          "publishedAt": "2026-12-05T18:22:27.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/partizan-ubedljiv-protiv-ilirije-osam-trojki-marinkovica/",
+          "publishedAt": "2026-12-05T21:10:17.000Z"
+        }
+      ],
+      "score": 0.8999,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c8ad857b61de561d",
+      "title": "Rijera: Poslali smo snažnu poruku",
+      "snippet": "Trener fudbalera Crvene zvezde Albert Rijera izjavio je da je njegova ekipa bila nadmoćna u odnosu na Železničar u današnjem meču Super lige Srbije i dodao da su crveno-beli tako poslali snažnu poruku.",
+      "url": "https://www.danas.rs/sport/rijera-poslali-smo-snaznu-poruku/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fgent-zvezda-143336-e1795730791813-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:10:40.000Z",
+      "updatedAt": "2026-12-05T18:10:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/crvena-zvezda-zeleznicar-uzivo-prenos-live-2026-2027-18-kolo/",
+          "publishedAt": "2026-12-05T14:59:33.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/fudbaleri-zvezde-pobedili-zeleznicar-u-super-ligi/",
+          "publishedAt": "2026-12-05T17:19:52.000Z"
+        }
+      ],
+      "score": 0.4442,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e7f799ce7ce480ea",
+      "title": "Odložen meč Partizana i Radničkog - ništa od fudbala u Kragujevcu",
+      "snippet": "Utakmica 18. kola Superlige Srbije između Radničkog 1923 i Partizana, koja je trebalo da bude odigrana u nedelju od 13 časova u Kragujevcu, odložena j",
+      "url": "https://nova.rs/sport/fudbal/odlozen-mec-partizana-i-radnickog-nista-od-fudbala-u-kragujevcu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796474964_PARTIZAN-RADNICKI_1923_170.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:03:02.000Z",
+      "updatedAt": "2026-12-05T14:03:02.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/superliga-srbije-zvezda-partizan-fudbal/",
+          "publishedAt": "2026-12-04T14:56:47.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/odlozen-mec-partizana-i-radnickog-nista-od-fudbala-u-kragujevcu/",
+          "publishedAt": "2026-12-05T14:03:02.000Z"
+        }
+      ],
+      "score": 0.2376,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ec9b6641a222601b",
+      "title": "Francuzi pobedili Srbiju, pa nahvalili golmana \"orlića\": Evo i zbog čega",
+      "snippet": "Kadetska fudbalska reprezentacija Srbije (U17) završila je premijerni nastup na Svetskom prvenstvu u Kataru u osmini finala, pošto je posle velike bor",
+      "url": "https://nova.rs/sport/fudbal/francuzi-pobedili-srbiju-pa-nahvalili-golmana-orlica-evo-i-zbog-cega/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F23%2F1795443215_serbia-russia-u18-54365456.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:50:21.000Z",
+      "updatedAt": "2026-12-05T13:50:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/srbija-francuska-mundijalito/",
+          "publishedAt": "2026-12-03T14:49:41.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/francuska-je-tezak-protivnik-ovo-je-ostvarenje-sna-orlici-pucaju-od-optimizma-pred-spektakl-na-mundijalu/",
+          "publishedAt": "2026-12-03T15:31:06.000Z"
+        }
+      ],
+      "score": 0.2315,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1da75b5bd6590daa",
+      "title": "“Ona je teniska hijena godine, odvratna žena”: Oštre reakcije posle izjava Svitoline na račun Sabalenke i Monfisa",
+      "snippet": "Ukrajinska teniserka Elina Svitolina izazvala je veliki broj negativnih komentara poslednjih dana.",
+      "url": "https://www.danas.rs/sport/svitolina-reakcije-sabalenka-monfis/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14447219-e1796291915556-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T12:28:43.000Z",
+      "updatedAt": "2026-12-05T12:28:43.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/elina-svitolina-na-meti-kritika-posle-intervjua-teniska-hijena-godine/",
+          "publishedAt": "2026-12-05T09:55:26.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/svitolina-reakcije-sabalenka-monfis/",
+          "publishedAt": "2026-12-05T12:28:43.000Z"
+        }
+      ],
+      "score": 0.1978,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8a89a48c5991e104",
+      "title": "Auto sleteo 600 metara u provaliju, četiri fudbalera poginula - užasna nesreća u Peruu",
+      "snippet": "Četvorica fudbalera izgubila su život u saobraćajnoj nesreći u južnom Peruu, kada je vozilo kojim su se vraćali sa turnira sletelo sa puta i palo u pr",
+      "url": "https://nova.rs/sport/fudbal/auto-sleteo-600-metara-u-provaliju-cetiri-fudbalera-poginula-uzasna-nesreca-u-peruu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796475659_profimedia-1035651372.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:02:49.000Z",
+      "updatedAt": "2026-12-05T13:02:49.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/cetvorica-nogometasa-poginula-u-peruu-vozilo-palo-u-provaliju/261205069",
+          "publishedAt": "2026-12-05T11:33:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/auto-sleteo-600-metara-u-provaliju-cetiri-fudbalera-poginula-uzasna-nesreca-u-peruu/",
+          "publishedAt": "2026-12-05T13:02:49.000Z"
+        }
+      ],
+      "score": 0.2108,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b192e9c19a9054a8",
+      "title": "Užasna tragedija: Borac (38) preminuo posle udarca u ringu",
+      "snippet": "Poljski borac Januš Magdon preminuo je u petak u 38. godini života, nakon što je nokautiran snažnim udarcem u telo na borilačkoj priredbi „GROMDA 27“",
+      "url": "https://nova.rs/sport/sport-ostalo/uzasna-tragedija-borac-38-preminuo-posle-udarca-u-ringu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F2%2F1770025981_Najnovija_vest_XSexw5W.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T06:14:41.000Z",
+      "updatedAt": "2026-12-05T11:20:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/uzasna-tragedija-borac-38-preminuo-posle-udarca-u-ringu/",
+          "publishedAt": "2026-12-05T06:14:41.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/borilacki-sportovi/poljski-borac-janusz-magdon-38-preminuo-nakon-udarca-u-prvoj-rundi/261205009",
+          "publishedAt": "2026-12-05T11:20:00.000Z"
+        }
+      ],
+      "score": 0.1753,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7fd943193bf16b3c",
+      "title": "Silovita igra Katalonaca: Barcelona deklasirala Celtu, Raphinha dvostruki strijelac",
+      "snippet": "Nogometaši Barcelone večeras su na Camp Nouu u okviru 16. kola Primere deklasirali Celtu rezultatom 4:1 i tako suvereno nastavili svoj put ka odbrani titule.",
+      "url": "https://www.klix.ba/sport/nogomet/silovita-igra-katalonaca-barcelona-deklasirala-celtu-raphinha-dvostruki-strijelac/261205183",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205183.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:00:00.000Z",
+      "updatedAt": "2026-12-05T22:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/silovita-igra-katalonaca-barcelona-deklasirala-celtu-raphinha-dvostruki-strijelac/261205183",
+          "publishedAt": "2026-12-05T22:00:00.000Z"
+        }
+      ],
+      "score": 0.946,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e5cca97f42225abc",
+      "title": "Moćna Barselona vezala osam pobeda - Rafinja nastavio dominaciju u odsustvu Jamala",
+      "snippet": "Fudbaleri Barselone zabeležili su i 15. pobedu u La ligi/Primeri, odnosno osmu vezanu u svim takmičenjima, pošto su na svom terenu savladali Seltu iz",
+      "url": "https://nova.rs/sport/fudbal/mocna-barselona-vezala-osam-pobeda-rafinja-nastavio-dominaciju-u-odsustvu-jamala/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796509442_profimedia-1157971012.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:48:05.000Z",
+      "updatedAt": "2026-12-05T22:48:05.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/mocna-barselona-vezala-osam-pobeda-rafinja-nastavio-dominaciju-u-odsustvu-jamala/",
+          "publishedAt": "2026-12-05T22:48:05.000Z"
+        }
+      ],
+      "score": 1.4681,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_005df338a51cbe41",
+      "title": "Junajted pobedom odgovorio na blokadu, ali je i dalje u zoni ispadanja - bizaran kiks Sitija može da odluči šampionsku trku",
+      "snippet": "U subotu je odigrano sedam utakmica 14. kola engleske Premijer lige, a ponajviše pažnje privukli su mečevi dva mančesterska tima.",
+      "url": "https://nova.rs/sport/fudbal/junajted-pobedom-odgovorio-na-blokadu-ali-je-i-dalje-u-zoni-ispadanja-bizaran-kiks-sitija-moze-da-odluci-sampionsku-trku/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796508015_profimedia-1157961647.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:21:36.000Z",
+      "updatedAt": "2026-12-05T22:21:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/junajted-pobedom-odgovorio-na-blokadu-ali-je-i-dalje-u-zoni-ispadanja-bizaran-kiks-sitija-moze-da-odluci-sampionsku-trku/",
+          "publishedAt": "2026-12-05T22:21:36.000Z"
+        }
+      ],
+      "score": 1.2193,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_81faa4cd6670e591",
+      "title": "Manchester City ispustio pobjedu u Londonu: Brentford u finišu utakmice izborio remi",
+      "snippet": "Nogometaši Manchester Cityja remizirali su na gostovanju kod Brentforda, a na kraju je bilo 1:1 u 14. kolu Premier lige.",
+      "url": "https://www.klix.ba/sport/nogomet/manchester-city-ispustio-pobjedu-u-londonu-brentford-u-finisu-utakmice-izborio-remi/261205184",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205184.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:54:00.000Z",
+      "updatedAt": "2026-12-05T21:54:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/manchester-city-ispustio-pobjedu-u-londonu-brentford-u-finisu-utakmice-izborio-remi/261205184",
+          "publishedAt": "2026-12-05T21:54:00.000Z"
+        }
+      ],
+      "score": 0.9128,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9dea2a531d29730d",
+      "title": "VIDEO Srbin igrao u ludom meču: Osam golova i haos u završnici za pamćenje, Inter propustio priliku za prvo mesto",
+      "snippet": "Fudbaleri Frozinonea i Intera remizirali su u 14. kolu italijanske Serije A rezultatom 4:4, u jednoj od najboljih utakmica ove sezone.",
+      "url": "https://nova.rs/sport/fudbal/frozinone-inter-4-4-serija-a-sezona-2026-27/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796506904_profimedia-1157954502.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:54:15.000Z",
+      "updatedAt": "2026-12-05T21:54:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/frozinone-inter-4-4-serija-a-sezona-2026-27/",
+          "publishedAt": "2026-12-05T21:54:15.000Z"
+        }
+      ],
+      "score": 1.0284,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a1baa2fa3640aa4f",
+      "title": "\"Protiv Federera je nekad bilo nemoguće, protiv Đokovića još teže\": Nadal o pisanju istorije tenisa i čuvenim rivalstvima",
+      "snippet": "Toni Nadal, stric i trener slavnog tenisera Rafaela Nadala, prisetio se rivalstva između članova \"velike trojke\" u tenisu.",
+      "url": "https://nova.rs/sport/tenis/toni-nadal-protiv-federera-je-nekad-bilo-nemoguce-protiv-djokovica-jos-teze/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796505706_profimedia-1017682801.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:31:23.000Z",
+      "updatedAt": "2026-12-05T21:31:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/rafael-nadal-prica-novak-djokovic-finale-australijan-open-2012-prekretnica/",
+          "publishedAt": "2026-12-05T19:51:18.000Z"
+        }
+      ],
+      "score": 0.904,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a95acd07861ea892",
+      "title": "Preminuo dugogodišnji delegat Premijer lige Bosne i Hercegovine Haris Idrizović",
+      "snippet": "Haris Idrizović, dugogodišnji delagat sa utakmica WWin lige BiH iznenada je preminuo u 58. godini, saopćeno je iz NS BiH.",
+      "url": "https://www.klix.ba/sport/nogomet/preminuo-dugogodisnji-delegat-premijer-lige-bosne-i-hercegovine-haris-idrizovic/261205178",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205178.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:22:00.000Z",
+      "updatedAt": "2026-12-05T21:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/preminuo-dugogodisnji-delegat-premijer-lige-bosne-i-hercegovine-haris-idrizovic/261205178",
+          "publishedAt": "2026-12-05T21:22:00.000Z"
+        }
+      ],
+      "score": 0.7645,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7adec232c5c0e04b",
+      "title": "Zvezda se oporavlja od bolnih poraza, Navaro i Davidovac najavili teško gostovanje",
+      "snippet": "Košarkaši Crvene zvezde u subotu su otputovali za Ljubljanu, gde ih u nedelju od 17 sati očekuje utakmica 10. kola grupe A u ABA ligi sa Cedevita Olim",
+      "url": "https://nova.rs/sport/kosarka/cedevita-olimpija-crvena-zvezda-najava-ibon-navaro-dejan-davidovac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796504636_ZVEZDA-MACCABI_125.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:12:47.000Z",
+      "updatedAt": "2026-12-05T21:12:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/zvezda-prima-po-100-poena-i-ide-na-teska-gostovanja/",
+          "publishedAt": "2026-12-04T18:10:26.000Z"
+        }
+      ],
+      "score": 0.8202,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_131c5fcb4a6d0816",
+      "title": "Esmir Bajraktarević junak iz sjene: Zmaj u nadoknadi namjestio gol za trijumf PSV-a u derbiju",
+      "snippet": "Nogometaši PSV Eindhovena večeras su u velikom derbiju nizozemske Eredivise slavili na gostovanju kod AZ Alkmaara, a bilo je 1:2.",
+      "url": "https://www.klix.ba/sport/nogomet/esmir-bajraktarevic-junak-iz-sjene-zmaj-u-nadoknadi-namjestio-gol-za-trijumf-psv-a-u-derbiju/261205176",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205176.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:11:00.000Z",
+      "updatedAt": "2026-12-05T21:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/esmir-bajraktarevic-junak-iz-sjene-zmaj-u-nadoknadi-namjestio-gol-za-trijumf-psv-a-u-derbiju/261205176",
+          "publishedAt": "2026-12-05T21:11:00.000Z"
+        }
+      ],
+      "score": 0.7226,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a1cb23cf15018ea2",
+      "title": "Zvezda skoro maksimalna, niko joj nije blizu, Partizan sramotno daleko - pogledajte tabelu Superlige Srbije",
+      "snippet": "Fudbaleri Crvene zvezde pobedom protiv Železničara iz Pančeva (3:0) u 18. kolu Superlige Srbije okončali su jesenji deo sezone kao ubedljivi šampioni.",
+      "url": "https://nova.rs/sport/fudbal/tabela-18-kolo-superliga-srbija-sezona-2026-27/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796500758_ZVEZDA-ZELEZNICAR_116.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:08:12.000Z",
+      "updatedAt": "2026-12-05T20:08:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/tabela-18-kolo-superliga-srbija-sezona-2026-27/",
+          "publishedAt": "2026-12-05T20:08:12.000Z"
+        }
+      ],
+      "score": 0.6102,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3d2fd1646eea1ded",
+      "title": "Bild tvrdi: Džeko neće od prve minute protiv Dortmunda, napad predvodi Sylla",
+      "snippet": "Trener Schalkea Miron Muslić u nedjeljnom derbiju protiv Borussije Dortmund neće računati na Edina Džeku od prve minute, piše njemački Bild.",
+      "url": "https://www.klix.ba/sport/nogomet/bild-tvrdi-dzeko-nece-od-prve-minute-protiv-dortmunda-napad-predvodi-sylla/261205170",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205170.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:30:00.000Z",
+      "updatedAt": "2026-12-05T20:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/bild-tvrdi-dzeko-nece-od-prve-minute-protiv-dortmunda-napad-predvodi-sylla/261205170",
+          "publishedAt": "2026-12-05T20:30:00.000Z"
+        }
+      ],
+      "score": 0.5955,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_467ed2933818f84b",
+      "title": "Rayo igrao s devetoricom bez crvenog kartona, kriva spora izmjena",
+      "snippet": "Nogometaši Rayo Vallecana minutu su igrali s dva igrača manje u pobjedi protiv Levantea (2:1), iako niko nije isključen. Razlog je pravilo koje igračima daje deset sekundi da napuste teren prilikom izmjene.",
+      "url": "https://www.klix.ba/sport/nogomet/rayo-igrao-s-devetoricom-bez-crvenog-kartona-kriva-spora-izmjena/261205167",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205167.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:16:00.000Z",
+      "updatedAt": "2026-12-05T20:16:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/rayo-igrao-s-devetoricom-bez-crvenog-kartona-kriva-spora-izmjena/261205167",
+          "publishedAt": "2026-12-05T20:16:00.000Z"
+        }
+      ],
+      "score": 0.5605,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6f4ab5ee7d1375e5",
+      "title": "Kad opet gledamo Đokovića - brže nego što mislite",
+      "snippet": "Novak Đoković, najbolji teniser svih vremena, neslavno je okončao sezonu, pošto nije izborio plasman na Završni masters u Torinu, gde je želeo da igra",
+      "url": "https://nova.rs/sport/tenis/kad-opet-gledamo-djokovica-brze-nego-sto-mislite/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F25%2F1795630457_profimedia-1148951133.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:23:22.000Z",
+      "updatedAt": "2026-12-05T19:23:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/kad-opet-gledamo-djokovica-brze-nego-sto-mislite/",
+          "publishedAt": "2026-12-05T19:23:22.000Z"
+        }
+      ],
+      "score": 0.5119,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_891236a020543cef",
+      "title": "Kraj avanture na pomolu: Dumfries nezadovoljan statusom, ni Mourinho ga nije uspio ubijediti",
+      "snippet": "Dolazak Denzela Dumfriesa u Real Madrid daleko je od uspješnog. Nizozemski reprezentativac sa 82 nastupa sve više vremena provodi na klupi, što ostavlja traga na njegovom raspoloženju.",
+      "url": "https://www.klix.ba/sport/nogomet/kraj-avanture-na-pomolu-dumfries-nezadovoljan-statusom-ni-mourinho-ga-nije-uspio-ubijediti/261205168",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205168.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:15:00.000Z",
+      "updatedAt": "2026-12-05T20:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/kraj-avanture-na-pomolu-dumfries-nezadovoljan-statusom-ni-mourinho-ga-nije-uspio-ubijediti/261205168",
+          "publishedAt": "2026-12-05T20:15:00.000Z"
+        }
+      ],
+      "score": 0.5581,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b10e5a7ee72ebb11",
+      "title": "\"Ljudi u srpskom fudbalu postavljani od političkih struktura, sport treba da bude vraćen narodu\"",
+      "snippet": "Mirko Poledica, bivši srpski fudbaler i predsednik Udruženja profesionalnih fudbalera \"Nezavisnost\", kritički je pričao o stanju u srpskom fudbalu.",
+      "url": "https://nova.rs/sport/fudbal/mirko-poledica-fudbalski-savez-srbije-kritika-politika/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796496905_fss-izbori-64734.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:57:39.000Z",
+      "updatedAt": "2026-12-05T18:57:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/mirko-poledica-fudbalski-savez-srbije-kritika-politika/",
+          "publishedAt": "2026-12-05T18:57:39.000Z"
+        }
+      ],
+      "score": 0.4668,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a2475378e61f329b",
+      "title": "Stižu pohvale na račun Sergeja Jakirovića: \"Njegovi taktički planovi su briljantni\"",
+      "snippet": "Irski stoper Hull Cityja John Egan nakon pobjede 2:0 na gostovanju kod Bournemoutha nahvalio je bh. trenera Sergeja Jakirovića, a Jakirović je Egana nazvao liderom ekipe.",
+      "url": "https://www.klix.ba/sport/nogomet/stizu-pohvale-na-racun-sergeja-jakirovica-njegovi-takticki-planovi-su-briljantni/261205159",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205159.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:24:00.000Z",
+      "updatedAt": "2026-12-05T19:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/stizu-pohvale-na-racun-sergeja-jakirovica-njegovi-takticki-planovi-su-briljantni/261205159",
+          "publishedAt": "2026-12-05T19:24:00.000Z"
+        }
+      ],
+      "score": 0.4561,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_79337a23c9cd8ec3",
+      "title": "Pomerala je granice i bila Putinova miljenica, a u 44. godini privukla ogromnu pažnju FOTO",
+      "snippet": "Nekadašnja kraljica skoka motkom Jelena Isinbajeva, prva žena u istoriji koja je preskočila magičnu granicu od pet metara, ponovo je skrenula pažnju j",
+      "url": "https://nova.rs/sport/sport-ostalo/pomerala-je-granice-i-bila-putinova-miljenica-a-u-44-godini-privukla-ogromnu-paznju-foto/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F9%2F4%2F1788538210_profimedia-0484056126.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:29:35.000Z",
+      "updatedAt": "2026-12-05T18:29:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/pomerala-je-granice-i-bila-putinova-miljenica-a-u-44-godini-privukla-ogromnu-paznju-foto/",
+          "publishedAt": "2026-12-05T18:29:35.000Z"
+        }
+      ],
+      "score": 0.4247,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_df08a74350a78a45",
+      "title": "FOTO Legendarnu Hrvaticu varao, a onda postali prvi poznati par Balkana u otvorenom braku: Živi sa njom i ljubavnicom",
+      "snippet": "Ruben van Guht, belgijski novinar, privukao je veliku pažnju javnosti kada je priznao da se godinama nalazi u otvorenom braku sa bivšom hrvatskom atle",
+      "url": "https://nova.rs/sport/sport-ostalo/blanka-vlasic-foto-screenshot-instagram-blankavlasic_official/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762945191_1666601714-Blanka-Vlasic.width-1200.png&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:26:27.000Z",
+      "updatedAt": "2026-12-05T18:26:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/blanka-vlasic-foto-screenshot-instagram-blankavlasic_official/",
+          "publishedAt": "2026-12-05T18:26:27.000Z"
+        }
+      ],
+      "score": 0.4204,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d0afe04fff489fc7",
+      "title": "Luda utakmica u Italiji: Frosinone prokockao tri gola prednosti protiv Intera",
+      "snippet": "Nogometaši Frosinonea i Intera večeras su odigrali fenomenalnu utakmicu u okviru 14. kola italijanske Serie A. Na kraju je u pravoj golijadi bilo 4:4.",
+      "url": "https://www.klix.ba/sport/nogomet/luda-utakmica-u-italiji-frosinone-prokockao-tri-gola-prednosti-protiv-intera/261205154",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205154.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:56:00.000Z",
+      "updatedAt": "2026-12-05T18:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/luda-utakmica-u-italiji-frosinone-prokockao-tri-gola-prednosti-protiv-intera/261205154",
+          "publishedAt": "2026-12-05T18:56:00.000Z"
+        }
+      ],
+      "score": 0.4126,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8f08574886ed2c39",
+      "title": "Zalog za budućnost srpskog fudbala i ruže koje tek treba da procvetaju",
+      "snippet": "Kadetska reprezentacija Srbije (U17) završila je istorijski debi na Svetskom prvenstvu u osmini finala, golom Francuske u 90+1. minutu (0:1).",
+      "url": "https://nova.rs/sport/fudbal/zalog-za-buducnost-srpskog-fudbala-i-ruze-koje-tek-treba-da-procvetaju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Foriginal_images%2F2026%2F12%2F1%2F1796142406_output_3.webp&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:08:26.000Z",
+      "updatedAt": "2026-12-05T18:08:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/zalog-za-buducnost-srpskog-fudbala-i-ruze-koje-tek-treba-da-procvetaju/",
+          "publishedAt": "2026-12-05T18:08:26.000Z"
+        }
+      ],
+      "score": 0.397,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f7be03e579ea8f4d",
+      "title": "VIDEO Mitrović rešeta mreže kao nekada: Pogledajte dve majstorije Srbina",
+      "snippet": "Srpski reprezentativac Aleksandar Mitrović bio je dvostruki strelac u pobedi Al Rajana nad Lusailom rezultatom 2:1, čime je stigao do svog osmog pogot",
+      "url": "https://nova.rs/sport/fudbal/video-mitrovic-reseta-mreze-kao-nekada-pogledajte-dve-majstorije-srbina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F21%2F1795286355_profimedia-1094063071.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:07:11.000Z",
+      "updatedAt": "2026-12-05T18:07:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/video-mitrovic-reseta-mreze-kao-nekada-pogledajte-dve-majstorije-srbina/",
+          "publishedAt": "2026-12-05T18:07:11.000Z"
+        }
+      ],
+      "score": 0.3954,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f3725c8ecae8a8a8",
+      "title": "Manchester United nakon drame i blokade navijača srušio Coventry za drugu pobjedu u sezoni",
+      "snippet": "Nogometaši Manchester Uniteda, koji su zbog blokade navijača na Old Trafford stigli s više od dva sata zakašnjenja, savladali su danas u okviru 14. kola Premier lige ekipu Coventryja rezultatom 3:1.",
+      "url": "https://www.klix.ba/sport/nogomet/manchester-united-nakon-drame-i-blokade-navijaca-srusio-coventry-za-drugu-pobjedu-u-sezoni/261205153",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205153.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:31:00.000Z",
+      "updatedAt": "2026-12-05T18:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/haos-u-engleskoj-odgoden-pocetak-utakmice-izmedu-manchester-uniteda-i-coventryja/261205113",
+          "publishedAt": "2026-12-05T14:26:00.000Z"
+        }
+      ],
+      "score": 0.3793,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_42918618d586cfb2",
+      "title": "Pochettino stao pred bijesne navijače Uniteda: \"Usred smo oluje, ali sada moramo ostati ujedinjeni\"",
+      "snippet": "Mauricio Pochettino razgovarao je kroz ogradu trening-centra Carrington s navijačima Manchester Uniteda koji su blokirali izlazak autobusa s igračima. Na snimku koji kruži društvenim mrežama navijači mu objašnjavaju zbog čega protestuju, a on ih poziva na jedinstvo.",
+      "url": "https://www.klix.ba/sport/nogomet/pochettino-stao-pred-bijesne-navijace-uniteda-usred-smo-oluje-ali-sada-moramo-ostati-ujedinjeni/261205152",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205152.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:11:00.000Z",
+      "updatedAt": "2026-12-05T18:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/navijaci-uniteda-blokirali-igrace-na-carringtonu-uoci-meca-s-coventryjem-stigla-i-policija/261205102",
+          "publishedAt": "2026-12-05T13:36:00.000Z"
+        }
+      ],
+      "score": 0.3557,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2f231d395456e201",
+      "title": "Jokićeve reči moraju da čuju vlasnici Denvera, inače ih čeka dug post",
+      "snippet": "Treći uzastopni poraz Denver Nagetsa, ovog puta od oslabljenih Filadelfija Seventisiksersa rezultatom 119:103, ogolio je ozbiljne probleme u igri ekip",
+      "url": "https://nova.rs/sport/kosarka/jokiceve-reci-moraju-da-cuju-vlasnici-denvera-inace-ih-ceka-dug-post/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F4%2F1796368018_profimedia-1150614690.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:00:03.000Z",
+      "updatedAt": "2026-12-05T17:00:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/jokiceve-reci-moraju-da-cuju-vlasnici-denvera-inace-ih-ceka-dug-post/",
+          "publishedAt": "2026-12-05T17:00:03.000Z"
+        }
+      ],
+      "score": 0.3252,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f99ffd1f50fbd6e",
+      "title": "Sport: Barcelona ne mijenja planove s Ćatovićem uprkos teškoj povredi",
+      "snippet": "Barcelona ne namjerava mijenjati planove s Mirzom Ćatovićem iako će mladi veznjak zbog loma lisne kosti izbivati s terena nešto manje od četiri mjeseca, piše katalonski Sport.",
+      "url": "https://www.klix.ba/sport/nogomet/sport-barcelona-ne-mijenja-planove-s-catovicem-uprkos-teskoj-povredi/261205149",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205149.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:50:00.000Z",
+      "updatedAt": "2026-12-05T17:50:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/sport-barcelona-ne-mijenja-planove-s-catovicem-uprkos-teskoj-povredi/261205149",
+          "publishedAt": "2026-12-05T17:50:00.000Z"
+        }
+      ],
+      "score": 0.3335,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e405b61ed51ca3f1",
+      "title": "Prva pol pozicija u karijeri: Francuz šokirao konkurenciju u Formuli 1",
+      "snippet": "Vozač Red Bula Isak Hadžar rekao je da je napravio iskorak i da je veoma srećan što je u današnjim kvalifikacijama za poslednju trku u sezoni Formule",
+      "url": "https://nova.rs/sport/sport-ostalo/prva-pol-pozicija-u-karijeri-francuz-sokirao-konkurenciju-u-formuli-1/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796488588_profimedia-1157855737.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:40:44.000Z",
+      "updatedAt": "2026-12-05T16:40:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/prva-pol-pozicija-u-karijeri-francuz-sokirao-konkurenciju-u-formuli-1/",
+          "publishedAt": "2026-12-05T16:40:44.000Z"
+        }
+      ],
+      "score": 0.3087,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41a6fa6a6e94554d",
+      "title": "Regoje: Znao sam da će Horić odlučiti utakmicu protiv Željezničara",
+      "snippet": "Trener Čelika Bojan Regoje čestitao je igračima na pobjedi 2:1 protiv Željezničara u 17. kolu WWin lige BiH, posebno na prvom poluvremenu, ali je priznao da nije zadovoljan drugim dijelom i završnicom utakmice.",
+      "url": "https://www.klix.ba/sport/nogomet/regoje-znao-sam-da-ce-horic-odluciti-utakmicu-protiv-zeljeznicara/261205148",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205148.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:17:00.000Z",
+      "updatedAt": "2026-12-05T17:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/danas-se-igraju-dva-duela-prvenstva-bih-radnik-i-bsk-otvaraju-kolo-celik-zeli-iskoristiti-krizu-zeljeznicara/261205015",
+          "publishedAt": "2026-12-05T06:41:00.000Z"
+        }
+      ],
+      "score": 0.303,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4eed2e18a677982f",
+      "title": "Derviši nakon poraza od Čelika: Drugo poluvrijeme mi daje nadu",
+      "snippet": "Trener FK Željezničar Admir Derviši kazao je nakon novog prvenstvenog poraza njegovog tima u Zenici od Čelika (2:1) da drugo poluvrijeme utakmice daje nadu.",
+      "url": "https://www.klix.ba/sport/nogomet/dervisi-nakon-poraza-od-celika-drugo-poluvrijeme-mi-daje-nadu/261205146",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205146.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:15:00.000Z",
+      "updatedAt": "2026-12-05T17:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/dervisi-nakon-poraza-od-celika-drugo-poluvrijeme-mi-daje-nadu/261205146",
+          "publishedAt": "2026-12-05T17:15:00.000Z"
+        }
+      ],
+      "score": 0.3013,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e8bcefa48e7ec61",
+      "title": "Ilić zablistao prvi put ove sezone, Srbin konačno postigao gol u Bundesligi VIDEO",
+      "snippet": "Povremeni srpski reprezentativac Andrej Ilić postigao je prvi gol u aktuelnoj sezoni Bundeslige, zatresavši mrežu u 20. minutu utakmice u Berlinu za i",
+      "url": "https://nova.rs/sport/fudbal/ilic-zablistao-prvi-put-ove-sezone-srbin-konacno-postigao-gol-u-bundesligi-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796485274_profimedia-1157833712.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:48:23.000Z",
+      "updatedAt": "2026-12-05T15:48:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/ilic-zablistao-prvi-put-ove-sezone-srbin-konacno-postigao-gol-u-bundesligi-video/",
+          "publishedAt": "2026-12-05T15:48:23.000Z"
+        }
+      ],
+      "score": 0.2705,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

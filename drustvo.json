@@ -1,0 +1,1236 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Društvo",
+  "categorySlug": "drustvo",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_11f5dc68e4926652",
+      "title": "MUP o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula",
+      "snippet": "Ministarstvo unutrašnjih poslova saopštilo je danas da su se od ponoći na putevima širom Srbije, zbog poledice i nepovoljnih uslova za vožnju, dogodile 302 saobraćajne nesreće, u kojima je jedna osoba poginula, pet teže, a 30 lakše povređeno, prenosi agencija Beta.",
+      "url": "https://www.danas.rs/vesti/drustvo/mup-o-poledici-od-ponoci-302-saobracajne-nesrece-35-povredjenih-jedna-osoba-poginula/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fpoledica-e1796487008747-300x170.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:12:36.000Z",
+      "updatedAt": "2026-12-05T16:12:36.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/sleper-sleteo-sa-puta-i-zavrsio-na-livadi-saobracaj-ka-novom-sadu-otezan/pg45e2t",
+          "publishedAt": "2026-12-04T09:26:31.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6099726/poledica-na-putevima-opasnost-i-za-pesake--tokom-noci-187-saobracajnih-nezgoda.html",
+          "publishedAt": "2026-12-05T07:31:56.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/pukovnik-policije-tokom-noci-187-saobracajnih-nezgoda-jedna-osoba-poginula-90-povredjeno/",
+          "publishedAt": "2026-12-05T08:33:16.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ministarstvo-o-poledici-od-ponoci-302-saobracajne-nesrece-35-povredjenih-jedna-osoba-poginula",
+          "publishedAt": "2026-12-05T18:23:30.551Z"
+        }
+      ],
+      "score": 0.3829,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aca5db84fcd8b7ac",
+      "title": "Napadnut nastavnik OŠ \"Danilo Kiš\" u Beogradu, otkazana nastava",
+      "snippet": "U Ulici genarala Štefanika na Voždovcu jutros oko osam sati napadnut je nastavnik škole \"Danilo Kiš\". Nastavnik je zbrinut u Urgentnom centru.",
+      "url": "https://www.rts.rs/vesti/hronika/6098836/napadnut-nastavnik-os-danilo-kis-u-beogradu-otkazana-nastava.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F4%2F10%2F17%2F340%2F6127264%2Fthumbs%2F14617408%2Fs4-900x400.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T09:53:13.000Z",
+      "updatedAt": "2026-12-05T12:11:44.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/pretucen-nastavnik-os-danilo-kis-u-beogradu-nastava-popodne-otkazana/b6rpkk3",
+          "publishedAt": "2026-12-04T08:53:29.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/nastavnik-u-osnovnoj-skoli-danilo-kis-pretucen-dok-je-dolazio-na-posao/",
+          "publishedAt": "2026-12-04T09:13:05.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6098836/napadnut-nastavnik-os-danilo-kis-u-beogradu-otkazana-nastava.html",
+          "publishedAt": "2026-12-04T09:53:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/napadnut-ucitelj-os-danilo-kis/",
+          "publishedAt": "2026-12-04T10:42:08.000Z"
+        }
+      ],
+      "score": 0.2494,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2f0698772a7f143a",
+      "title": "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu",
+      "snippet": "Doktor Urgentnog centra u Beogradu Uroš Novaković izjavio je, govoreći o povredama nastalim usled pada na ledu i poledici, da je večeras do 19 časova u toj zravstvenoj ustanovi obavljeno oko 400 ortopedskih pregleda.",
+      "url": "https://www.danas.rs/vesti/drustvo/u-beogradskom-urgentnom-centru-400-pregleda-zbog-padova-na-ledu-povecan-broj-i-u-novom-sadu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F12%2F0801foto-BETAPHOTO-MILOS-MISKOV-e1796211604809-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:44:32.000Z",
+      "updatedAt": "2026-12-05T20:18:25.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/u-beogradskom-urgentnom-centru-400-pregleda-zbog-padova-na-ledu-povecan-broj-i-u-novom-sadu/",
+          "publishedAt": "2026-12-05T19:44:32.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/urgentni-centar-pun-zbog-poledice-saveti-lekara-za-hod-po-ledu/6xmfy3y",
+          "publishedAt": "2026-12-05T20:18:25.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/u-beogradskom-urgentnom-centru-400-pregleda-zbog-padova-na-ledu-povecan-broj-i-u-novom-sadu",
+          "publishedAt": "2026-12-05T22:39:27.015Z"
+        }
+      ],
+      "score": 0.7786,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a9b81c6d3db42d72",
+      "title": "Budistički monah, pacovi 'superzvezde' i otkrivanje protivpešadijskih mina",
+      "snippet": "Radio je sa istraživačima sa Univerziteta u Antverpenu u Belgiji na testiranju teorije da pacovi precizno mogu da otkrivaju mine.",
+      "url": "https://www.bbc.com/serbian/articles/cmkgvy2jg15do/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F4422%2Flive%2Fc6036830-ee5c-11f1-b874-cd6f22e3a956.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T14:40:15.000Z",
+      "updatedAt": "2026-12-05T14:40:15.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmkgvy2jg15do/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T14:40:15.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/budisticki-monah-pacovi-superzvezde-i-otkrivanje-protivpesadijskih-mina",
+          "publishedAt": "2026-12-05T17:32:13.259Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/budisticki-monah-pacovi-superzvezde-i-otkrivanje-protivpesadijskih-mina/fgg4x25",
+          "publishedAt": "2026-12-05T17:32:13.259Z"
+        }
+      ],
+      "score": 0.3085,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7bf3fd3262a1b6f3",
+      "title": "Elektronski dnevnik nije dostupan za roditelje i nastavnike",
+      "snippet": "Elektronski dnevnik neće biti dostupan korisnicima u narednom periodu zbog tehničke nadogradnje, saopštilo je Ministarstvo prosvete.",
+      "url": "https://www.rts.rs/vesti/drustvo/6099044/elektronski-dnevnik-nije-dostupan-za-roditelje-i-nastavnike.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F4%2F13%2F34%2F80%2F6128254%2Fthumbs%2F14619721%2FEs.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T12:52:12.000Z",
+      "updatedAt": "2026-12-05T14:34:15.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/elektronski-dnevnik-ne-radi-do-daljnjeg/",
+          "publishedAt": "2026-12-03T17:32:20.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/elektronski-dnevnik-nije-u-funkciji-oglasilo-se-ministarstvo-prosvete/2r12d43",
+          "publishedAt": "2026-12-04T12:34:43.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6099044/elektronski-dnevnik-nije-dostupan-za-roditelje-i-nastavnike.html",
+          "publishedAt": "2026-12-04T12:52:12.000Z"
+        }
+      ],
+      "score": 0.3045,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e5c3b7c058f2b336",
+      "title": "Motociklista (19) lakše povređen u saobraćajnoj nezgodi u Beogradu",
+      "snippet": "U saobraćajnoj nezgodi u Beogradu sinoć je lakše povređen 19-godišnji motociklista, rečeno je Beti u Hitnoj pomoći.",
+      "url": "https://nova.rs/vesti/hronika/motociklista-19-lakse-povredjen-u-saobracajnoj-nezgodi-u-beogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768861162_hitna-pomoc-hitna-hitna-pomoc-344188_QFAHnNo.width-1200.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T06:36:05.000Z",
+      "updatedAt": "2026-12-05T06:59:13.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/hitna-pomoc-imala-127-intervencija-hitne-pomoci-motociklista-povredjen-kod-pionira/hmtt3rq",
+          "publishedAt": "2026-12-04T05:43:29.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/motociklista-19-lakse-povredjen-u-saobracajnoj-nezgodi-u-beogradu/",
+          "publishedAt": "2026-12-04T06:36:05.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/hitna-pomoc-motociklista-19-lakse-povredjen-u-saobracajnoj-nezgodi-u-beogradu",
+          "publishedAt": "2026-12-04T08:47:13.035Z"
+        }
+      ],
+      "score": 0.1311,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b64c13e889c1fdd3",
+      "title": "Ekološki ustanak: Ispitati prodaju zemljišta na Forlandu, na levoj obali Dunava",
+      "snippet": "Predstavnica Ekološkog ustanka Danijela Nestorović pozvala je danas tužilaštvo da ispita okolnosti navodne prodaje zemljišta na Forlandu, plavnom poja",
+      "url": "https://nova.rs/vesti/drustvo/ekoloski-ustanak-ispitati-prodaju-zemljista-na-forlandu-na-levoj-obali-dunava/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764069854_1679215147-1679215000420-1024x683.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:39:56.000Z",
+      "updatedAt": "2026-12-05T21:39:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/ko-prodaje-zemljiste-na-obali-dunava-u-beogradu-ekoloski-ustanak-trazi-reakciju-tuzilastva/",
+          "publishedAt": "2026-12-05T21:01:16.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/ekoloski-ustanak-ispitati-prodaju-zemljista-na-forlandu-na-levoj-obali-dunava/",
+          "publishedAt": "2026-12-05T21:39:56.000Z"
+        }
+      ],
+      "score": 1.0527,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1dfdcdab7e9f307e",
+      "title": "Studenti pozvali na novu akciju čišćenja prilaza bolnicama u nedelju",
+      "snippet": "Studentski pokret pozvao je građane da sutra, u nedelju, od 10 časova u akciji \"koridor 2.0\" pomognu u čišćenju prilaza bolnicama u Beogradu, nakon što su sličnu akciju organizovali i prošle zime.",
+      "url": "https://www.danas.rs/vesti/drustvo/studenti-pozvali-na-novu-akciju-ciscenja-prilaza-bolnicama-u-nedelju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F01%2FBeta-tnf7vkpikd-300x197.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:29:17.000Z",
+      "updatedAt": "2026-12-05T21:29:17.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/zima-je-stigla-nadlezni-nisu-studenti-pozvali-gradjana-sutra-na-akciju-ciscenja-prilaza-bolnicama/",
+          "publishedAt": "2026-12-05T20:26:26.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/studenti-pozvali-na-novu-akciju-ciscenja-prilaza-bolnicama-u-nedelju/",
+          "publishedAt": "2026-12-05T21:29:17.000Z"
+        }
+      ],
+      "score": 0.9932,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_af23eebe4fc66719",
+      "title": "Putevi Srbije: Na terenu širom Srbije 1820 putara sa 185 vozila, 510 kamiona sa opremom i 195 mašina",
+      "snippet": "Svi autoputevi i državni putevi prvog i drugog reda, kao i prilazi graničnim prelazima i zimskim turističkim centrima, prohodni su za saobraćaj uprkos",
+      "url": "https://nova.rs/vesti/drustvo/putevi-srbije-na-terenu-sirom-srbije-1820-putara-sa-185-vozila-510-kamiona-sa-opremom-i-195-masina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796503828_profimedia-1056172032.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:54:39.000Z",
+      "updatedAt": "2026-12-05T20:54:39.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/putevi-srbije-otkrili-zasto-je-na-vise-deonica-auto-puteva-bio-obustavljen-saobracaj/hfcqe02",
+          "publishedAt": "2026-12-05T20:52:29.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-na-terenu-sirom-srbije-1820-putara-sa-185-vozila-510-kamiona-sa-opremom-i-195-masina/",
+          "publishedAt": "2026-12-05T20:54:39.000Z"
+        }
+      ],
+      "score": 0.8337,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_86bae8369f0fa347",
+      "title": "\"Umesto na adventu u Temišvaru, ceo dan se mrznuli na granici\": Kako se završio jednodnevni izlet putnika iz Vršca i Pančeva",
+      "snippet": "Jednodnevni izlet u Temišvar, koji je za grupu putnika iz Pančeva i Vršca trebalo da bude kratak praznični izlet i put dug svega oko 80 kilometara, za",
+      "url": "https://nova.rs/vesti/drustvo/umesto-na-adventu-u-temisvaru-ceo-dan-se-mrznuli-na-granici-kako-se-zavrsio-jednodnevni-izlet-putnika-iz-vrsca-i-panceva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796475469_collage_4vt5DFT.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:50:47.000Z",
+      "updatedAt": "2026-12-05T20:50:47.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/putnici-iz-srbije-umesto-na-novogodisnji-advent-u-temisvar-pola-dana-zarobljeni-na/gsj6gc7",
+          "publishedAt": "2026-12-05T14:28:45.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/umesto-na-adventu-u-temisvaru-ceo-dan-se-mrznuli-na-granici-kako-se-zavrsio-jednodnevni-izlet-putnika-iz-vrsca-i-panceva/",
+          "publishedAt": "2026-12-05T20:50:47.000Z"
+        }
+      ],
+      "score": 0.8185,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1174f5d064ff86a9",
+      "title": "AMSS: Zbog jakog mraza i slabe kiše, ni so na kolovozu nema pravi efekat na poledicu",
+      "snippet": "Auto-moto savez Srbije (AMSS) saopštio je večeras da jak mraz i slaba rosulja (sipeća kiša) koja povremeno pada, praćeni maglom i sumaglicom, utiču na pojavu jake poledice zbog koje ni so bačena na kolovoz nema puni i pravi efekat.",
+      "url": "https://www.danas.rs/vesti/drustvo/amss-zbog-jakog-mraza-i-slabe-kise-ni-so-na-kolovozu-nema-pravi-efekat-na-poledicu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1000047265_b-e1795879073326-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:57:30.000Z",
+      "updatedAt": "2026-12-05T17:57:30.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/amss-upozorio-na-poledicu-i-maglu/",
+          "publishedAt": "2026-12-03T07:43:27.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/amss-opasnost-od-poledice-magla-po-kotlinama-i-duz-recnih-tokova/",
+          "publishedAt": "2026-12-04T07:22:58.000Z"
+        }
+      ],
+      "score": 0.4264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_24a0cfb12fb0d45f",
+      "title": "\"Za krov nad glavom\": Uprkos dva apela Studentskog pokreta još jedno prinudno iseljenje u decembru",
+      "snippet": "Organizacija \"Za krov nad glavom\" saopštila je danas da će u ponedeljak, 7.decembra skupšinskoj većini i Odboru za pravosuđe dostaviti zahtev da stave",
+      "url": "https://nova.rs/vesti/drustvo/za-krov-nad-glavom-uprkos-dva-apela-studentskog-pokreta-imamo-informacije-o-jos-jednom-prinudnom-iseljenju-u-decembru/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764254475_krov-nad-glavom-logo.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:49:12.000Z",
+      "updatedAt": "2026-12-05T17:49:12.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/uprkos-apelu-studenata-jos-jedno-prinudno-iseljenje-zakazano-u-decembru/",
+          "publishedAt": "2026-12-05T17:10:43.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/za-krov-nad-glavom-uprkos-dva-apela-studentskog-pokreta-imamo-informacije-o-jos-jednom-prinudnom-iseljenju-u-decembru/",
+          "publishedAt": "2026-12-05T17:49:12.000Z"
+        }
+      ],
+      "score": 0.4159,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a48e3b1409dd9274",
+      "title": "VJT: Pritvor do 30 dana za zastupnicu udruženja koja je oštetila budžete AP Vojvodine i Novog Sada",
+      "snippet": "Više javno tužilaštvo (VJT) u Novom Sadu saopštilo je danas da je određen pritvor do 30 dana uhapšenoj J.J, zastupnici udruženja građana \"Proakta\", koja je uhapšena 4. novembra zbog sumnje da je oštetila budžete Grada Novog Sada i Autonomne Pokrajine Vojvodine za ukupno 11,4…",
+      "url": "https://www.danas.rs/vesti/drustvo/vjt-pritvor-do-30-dana-za-zastupnicu-udruzenja-koja-je-ostetila-budzete-ap-vojvodine-i-novog-sada/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F12%2Fzgrada-Pokrajinske-vlade-Vojvodine-Banovina-2-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:43:40.000Z",
+      "updatedAt": "2026-12-05T17:43:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vjt-pritvor-do-30-dana-za-zastupnicu-udruzenja-koja-je-ostetila-budzete-ap-vojvodine-i-novog-sada/",
+          "publishedAt": "2026-12-05T17:43:40.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/vjt-pritvor-do-30-dana-za-zastupnicu-udruzenja-proakta-koja-je-ostetila-budzete-ap-vojvodine-i-novog-sada",
+          "publishedAt": "2026-12-05T20:19:00.415Z"
+        }
+      ],
+      "score": 0.4091,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_11ccd8ad812c9294",
+      "title": "Na više putnih pravaca u Srbiji na snazi zabrana za šlepere",
+      "snippet": "Preduzeće Putevi Srbije saopštilo je danas da su na više putnih pravaca u Srbiji na snazi zabrane za šlepere i kamione sa prikolicom.",
+      "url": "https://www.danas.rs/vesti/drustvo/na-vise-putnih-pravaca-u-srbiji-na-snazi-zabrana-za-slepere/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F04%2FBeta-3mos9xg9gm-scaled-e1623862791148-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:15:22.000Z",
+      "updatedAt": "2026-12-05T17:42:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/na-vise-putnih-pravaca-u-srbiji-na-snazi-zabrana-za-slepere/",
+          "publishedAt": "2026-12-05T17:15:22.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/oglasili-se-putevi-srbije-na-ovim-putnim-pravcima-na-snazi-zabrana-za-2-vrste-vozila/dtml0c2",
+          "publishedAt": "2026-12-05T17:42:21.000Z"
+        }
+      ],
+      "score": 0.4075,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7193f3d036a3c5e3",
+      "title": "Beograd u pokretu: Besplatna pravna pomoć i zastupanje svim građanima povređenim zbog poledice",
+      "snippet": "Organizacija „Beograd u pokretu“ obaveštava građane da će njen pravni tim pružiti besplatnu pravnu pomoć svim Beograđanima koji su se danas povredili",
+      "url": "https://nova.rs/vesti/drustvo/beograd-u-pokretu-besplatna-pravna-pomoc-i-zastupanje-svim-gradjanima-povredjenim-zbog-poledice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F5%2F1796488382_Posledice_poledice_u_Bgd_Velimir_Ilic_2_b.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:40:14.000Z",
+      "updatedAt": "2026-12-05T16:40:14.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/organizacija-beograd-u-pokretu-nudi-besplatnu-pravnu-pomoc-gradjanima-povredjenim-zbog-poledice/",
+          "publishedAt": "2026-12-05T12:48:17.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/beograd-u-pokretu-besplatna-pravna-pomoc-i-zastupanje-svim-gradjanima-povredjenim-zbog-poledice/",
+          "publishedAt": "2026-12-05T16:40:14.000Z"
+        }
+      ],
+      "score": 0.3426,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0c80913a3117c5d6",
+      "title": "Studenti upozorili na opasne uslove na putevima širom Srbije: „Građani ne smeju da budu prepušteni sami sebi“",
+      "snippet": "Studenti u blokadi upozorili su na opasne uslove na putevima širom Srbije zbog poledice i zavejanih kolovoza, ocenjujući da je reč o nedopustivoj situ",
+      "url": "https://nova.rs/vesti/drustvo/studenti-upozorili-na-opasne-uslove-na-putevima-sirom-srbije-gradjani-ne-smeju-da-budu-prepusteni-sami-sebi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1769101304_1733946548-Protest-studenata-ispred-Predsednistva-Srbije.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:55:45.000Z",
+      "updatedAt": "2026-12-05T15:55:45.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/studenti-u-blokadi-se-oglasili-o-ledu-na-putevima-srbije-nedopustivo-i-opasno/5tlmp5n",
+          "publishedAt": "2026-12-05T14:58:09.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/studenti-upozorili-na-opasne-uslove-na-putevima-sirom-srbije-gradjani-ne-smeju-da-budu-prepusteni-sami-sebi/",
+          "publishedAt": "2026-12-05T15:55:45.000Z"
+        }
+      ],
+      "score": 0.306,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6fae485e95b3f848",
+      "title": "Posmrtni ostaci Jovovića, atentatora na Pavelića, sutra u Beogradu",
+      "snippet": "Posmtni ostaci Blagoja Jovovića, atentatora na ustaškog poglavnika Antu Pavelića, stići će u nedelju rano ujutru iz Argentine u Beograd, i biće sahranjeni u Aleji zaslužnih građana na Novom groblju u Beogradu, pišu današnje Večernje novosti.",
+      "url": "https://www.danas.rs/vesti/drustvo/posmrtni-ostaci-jovovica-atentatora-na-pavelica-sutra-u-beogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2FSpomenik-Blagoje-Jovovic-Jagodina-e1776861507238-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:03:55.000Z",
+      "updatedAt": "2026-12-05T12:38:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/posmrtni-ostaci-jovovica-atentatora-na-pavelica-sutra-u-beogradu/",
+          "publishedAt": "2026-12-05T09:03:55.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/posmrtni-ostaci-blagoja-jovovica-atentatora-na-antu-pavelica-stizu-u-beograd/261205077",
+          "publishedAt": "2026-12-05T12:38:00.000Z"
+        }
+      ],
+      "score": 0.2012,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e59ee48311f5b48",
+      "title": "Deo Novog Beograda i Zemuna bez grejanja zbog kvara na toplovodu",
+      "snippet": "Zbog kvara na magistralnom toplovodu u novobeogradskom bloku 30, bez grejanja su potrošači u više blokova Novog Beograda i na području Zemuna. Normalizacija isporuke toplotne energije očekuje se u narednih nekoliko sati, saopštile su Beogradske elektrane.",
+      "url": "https://www.rts.rs/vesti/servisne-informacije/6099796/grejanje-novi-beograd-zemun.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F12%2F45%2F962%2F6132283%2Fthumbs%2F14630539%2Fradijator.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:44:12.000Z",
+      "updatedAt": "2026-12-05T11:44:12.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/zapalio-se-automobil-u-ulici-omladinskih-brigada/nzyhns5",
+          "publishedAt": "2026-12-03T19:28:54.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6099796/grejanje-novi-beograd-zemun.html",
+          "publishedAt": "2026-12-05T11:44:12.000Z"
+        }
+      ],
+      "score": 0.201,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c11a9182a31cdfb6",
+      "title": "\"Zima svake godine 'iznenadi' službe. Beograd je okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave\"",
+      "snippet": "Beograd je danas okovan ledom, a životi i bezbednost građana su direktno ugroženi zbog potpunog raspada komunalnog sistema pod vođstvom gradonačelnika",
+      "url": "https://nova.rs/vesti/drustvo/zima-svake-godine-iznenadi-sluzbe-beograd-je-okovan-ledom-zbog-totalnog-kolapsa-i-nemara-sapiceve-gradske-uprave/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768858983_1643119435-VEC_6811-01.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:57:57.000Z",
+      "updatedAt": "2026-12-05T11:57:57.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ovanovic-cls-beograd-okovan-ledom-zbog-nemara-sapiceve-gradske-uprave/",
+          "publishedAt": "2026-12-05T11:17:59.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/zima-svake-godine-iznenadi-sluzbe-beograd-je-okovan-ledom-zbog-totalnog-kolapsa-i-nemara-sapiceve-gradske-uprave/",
+          "publishedAt": "2026-12-05T11:57:57.000Z"
+        }
+      ],
+      "score": 0.1872,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09b8fe4f5605b56e",
+      "title": "Forum škola Srbije traži hitno odlaganje uputstva za korišćenje esDnevnika",
+      "snippet": "Forum škola Srbije zatražio je od Ministarstva prosvete Srbije u tehničkom mandatu da hitno odloži primenu novog uputstva za korišćenje esDnevnika, kojim se odeljenjskim starešinama nameće obaveza dvostepenske autentifikacije putem sopstvenih, privatnih mobilnih telefona i…",
+      "url": "https://www.danas.rs/vesti/drustvo/forum-skola-odlaganje-uputstva-esdnevnik/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot_1-300x139.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:02:56.000Z",
+      "updatedAt": "2026-12-05T11:02:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/forum-skola-srbije-nastavnici-ne-mogu-da-imaju-obavezu-da-privatne-telefone-i-internet-koriste-za-pristup-ednevniku/",
+          "publishedAt": "2026-12-04T18:23:51.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/forum-skola-srbije-es-dnevnik/",
+          "publishedAt": "2026-12-05T08:19:04.000Z"
+        }
+      ],
+      "score": 0.1704,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_269d7a7883885f7d",
+      "title": "Zbog gradilišta na susednim kućama i zgradama pucaju zidovi: Ko je odgovoran ako dođe do nesreće",
+      "snippet": "U Ulici vojvode Sime Popovića već mesecima teška mehanizacija na gradilištu. Ipak, zbog toga što je investitor čekao različite dozvole, pojedini radovi dočekali su poznu jesen - kiše, sneg i led.",
+      "url": "https://www.blic.rs/vesti/drustvo/pukotine-na-kucama-i-dvoristima-zbog-gradnje-novih-zgrada-ko-je-odgovoran/bx2e6gz",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fbdzk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wN2NmMWMyYmZkMjcwOWE4ZDEyYjlkMzk1MTAyZjM0ZS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:52:00.000Z",
+      "updatedAt": "2026-12-05T10:52:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6099601/gradiliste-pukotine-ulice-sima-popovic-krnjaca.html",
+          "publishedAt": "2026-12-05T04:58:05.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/pukotine-na-kucama-i-dvoristima-zbog-gradnje-novih-zgrada-ko-je-odgovoran/bx2e6gz",
+          "publishedAt": "2026-12-05T10:52:00.000Z"
+        }
+      ],
+      "score": 0.1339,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5c85af8247ef9572",
+      "title": "Hitna pomoć: Veliki broj povreda zbog poledice, tokom noći 160 intervencija",
+      "snippet": "Veliki broj povreda bio je noćas usled padova zbog poledice, dvoje kolega zadobilo je prelome, rečeno je u beogradskoj Hitnoj pomoći agenciji Beta.",
+      "url": "https://nova.rs/vesti/drustvo/hitna-pomoc-veliki-broj-povreda-zbog-poledice-tokom-noci-160-intervencija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F5%2F28%2F1779976693_tirsova_15082022_0010.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T08:17:23.000Z",
+      "updatedAt": "2026-12-05T08:17:23.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/veliki-broj-povreda-zbog-poledice-tokom-prethodne-noci-dva-radnika-hitne-pomoci-zadobila-prelome/",
+          "publishedAt": "2026-12-05T07:41:36.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/hitna-pomoc-veliki-broj-povreda-zbog-poledice-tokom-noci-160-intervencija/",
+          "publishedAt": "2026-12-05T08:17:23.000Z"
+        }
+      ],
+      "score": 0.1325,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37eb4332e071a1e4",
+      "title": "Rekonstrukcija Pančevačkog mosta: Izrada projekta u završnoj fazi, a početak radova zavisi od 3 faktora",
+      "snippet": "Projektovanje rekonstrukcije Pančevačkog mosta je u završnoj fazi, a početak radova zavisi od dobijanja građevinske dozvole, rešavanja imovinskih pitanja i izbora izvođača.",
+      "url": "https://www.blic.rs/vesti/beograd/rekonstrukcija-pancevackog-mosta-projekat-u-zavrsnoj-fazi-a-pocetak-radova-zavisi-od/lqxefdl",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FABOk9lLaHR0cDovL29jZG4uZXUvaW1hZ2VzL3B1bHNjbXMvTkRZN01EQV8vZmY1OTkzZDc0MjVmZDljMDg5MWVkOThhYTVlOTNmYjkuanBnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:00:45.000Z",
+      "updatedAt": "2026-12-05T10:00:45.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6099596/rekonstrukcija-pancevackog-mosta-u-fazama--nove-rampe-produzetak-dunavske-ulice-i-metro-stanica.html",
+          "publishedAt": "2026-12-05T04:59:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/rekonstrukcija-pancevackog-mosta-projekat-u-zavrsnoj-fazi-a-pocetak-radova-zavisi-od/lqxefdl",
+          "publishedAt": "2026-12-05T10:00:45.000Z"
+        }
+      ],
+      "score": 0.1234,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0c74c1f1d4eb1cc6",
+      "title": "U ponedeljak deo potrošača opštine Zemun bez vode",
+      "snippet": "Zbog planiranih radova na vodovodnoj mreži u opštini Zemun, u ponedeljak, 7. decembra doći će do prekida u vodosnabdevanju.",
+      "url": "https://www.blic.rs/vesti/beograd/u-ponedeljak-deo-potrosaca-opstine-zemun-bez-vode/bcesb0l",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fvebk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZTMyY2VlZGE3ZGI4NjEzYTA1Y2Q4MTQzZjNiYmU3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-06T00:01:00.000Z",
+      "updatedAt": "2026-12-06T00:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/u-ponedeljak-deo-potrosaca-opstine-zemun-bez-vode/bcesb0l",
+          "publishedAt": "2026-12-06T00:01:00.000Z"
+        }
+      ],
+      "score": 2.245,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e834b08570842b64",
+      "title": "Mašina za diskreditaciju na izdisaju",
+      "snippet": "Poslednji film Centra za društvenu stabilnost",
+      "url": "https://radar.nova.rs/drustvo/centar-za-drustvenu-stabilnost-sns-kraj/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2026-11-30-123949-300x289.png&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:03:00.000Z",
+      "updatedAt": "2026-12-05T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/drustvo/centar-za-drustvenu-stabilnost-sns-kraj/",
+          "publishedAt": "2026-12-05T23:03:00.000Z"
+        }
+      ],
+      "score": 1.6482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b5087db1620c4f6d",
+      "title": "Kreni-Promeni: Zaposleni u Kliničkom centru prijavljuju hladne bolničke sobe i zaleđene prilaze",
+      "snippet": "Pokret Kreni-Promeni saopštio je večeras da je dobio alarmantne informacije od zaposlenih u Univerzitetskom kliničkom centru Srbije (UKCS) da su izuzetno niske temperature na odeljenjima i u sobama Urgentnog centra, kao i da su nebezbedni prilazi klinikama.",
+      "url": "https://www.danas.rs/vesti/drustvo/kreni-promeni-zaposleni-u-klinickom-centru-prijavljuju-hladne-bolnicke-sobe-i-zaledjene-prilaze/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F09%2F1402foto-BETAPHOTO-MILAN-OBRADOVIC-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:00:36.000Z",
+      "updatedAt": "2026-12-05T23:00:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/kreni-promeni-zaposleni-u-klinickom-centru-prijavljuju-hladne-bolnicke-sobe-i-zaledjene-prilaze/",
+          "publishedAt": "2026-12-05T23:00:36.000Z"
+        }
+      ],
+      "score": 1.6168,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f0e509173a16315",
+      "title": "Policija zaustavlja automobile u ovom delu Beograda: Proveravaju jednu stvar",
+      "snippet": "Pripadnici Ministarstva unutrašnjih poslova, Policijske stanice Palilula trenutno vrše pojačanu kontrolu vozila na kružnom toku Bogoslovija, gde je fokus na proveri posedovanja propisane zimske opreme, javljaju vozači.",
+      "url": "https://www.blic.rs/vesti/beograd/policija-zaustavlja-automobile-u-ovom-delu-beograda-proveravaju-jednu-stvar/d8smr1p",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FStNk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iMmY3ZGEyMzFjNmM4YzAyZGEzNDk3YjBkNmYwMzJkNC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T23:24:00.000Z",
+      "updatedAt": "2026-12-05T23:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/policija-zaustavlja-automobile-u-ovom-delu-beograda-proveravaju-jednu-stvar/d8smr1p",
+          "publishedAt": "2026-12-05T23:24:00.000Z"
+        }
+      ],
+      "score": 1.5342,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0a24378ed3799047",
+      "title": "Kamion sleteo sa puta na obilaznici ka Borči: Put klizav, saobraćaj otežan (Video)",
+      "snippet": "Na obilaznici od Pančeva ka Borči večeras je kamion sleteo sa puta usled klizavog kolovoza.",
+      "url": "https://www.blic.rs/vesti/beograd/kamion-sleteo-sa-klizavog-puta-na-obilaznici-ka-borci-video/6c1pdtd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F7Xhk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lYjAwODMyNzg3NmE5MDBmYjkwY2JlYTA1MTVmYjdmMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:16:49.000Z",
+      "updatedAt": "2026-12-05T22:16:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/kamion-sleteo-sa-klizavog-puta-na-obilaznici-ka-borci-video/6c1pdtd",
+          "publishedAt": "2026-12-05T22:16:49.000Z"
+        }
+      ],
+      "score": 0.9192,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4145590e8cc469c9",
+      "title": "Advokat Vučićevića negira tvrdnje o brisanju dokaza: Postoje propisi kako se čuva program televizija",
+      "snippet": "Advokat Dragoslav Ljubičanović, branilac glavnog urednika Informera Dragana Vučićevića izjavio je danas da su tvrdnje advokata Ivana S.",
+      "url": "https://www.danas.rs/vesti/drustvo/advokat-vucicevica-negira-tvrdnje-o-brisanju-dokaza-postoje-propisi-kako-se-cuva-program-televizija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F03%2F1-158-e1680448853113-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T20:30:37.000Z",
+      "updatedAt": "2026-12-05T20:30:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/advokat-vucicevica-negira-tvrdnje-o-brisanju-dokaza-postoje-propisi-kako-se-cuva-program-televizija/",
+          "publishedAt": "2026-12-05T20:30:37.000Z"
+        }
+      ],
+      "score": 0.6718,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9c6ce4f165a32b31",
+      "title": "Britanac proveo nekoliko meseci u Srbiji, sortirao gradove po kategorijama, pa izabrao najbolje za život: Ovo je njegova lista",
+      "snippet": "Pol Mekdugal, britanski bloger i putopisac, proputovao je brojne zemlje sveta, a među njima je i Srbija, u kojoj je boravio u nekoliko navrata poslednjih godina.",
+      "url": "https://www.blic.rs/vesti/beograd/britanski-turista-otkrio-ovo-su-najbolji-gradovi-u-srbiji-za-zivot/vhptwcg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FJxqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jYzlmMmNjMGI5ZTJkZGM1Y2NiOWUwOWQ5YjRlNTUwYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T22:12:49.000Z",
+      "updatedAt": "2026-12-05T22:12:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/britanski-turista-otkrio-ovo-su-najbolji-gradovi-u-srbiji-za-zivot/vhptwcg",
+          "publishedAt": "2026-12-05T22:12:49.000Z"
+        }
+      ],
+      "score": 0.896,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bcdba437665de6fd",
+      "title": "(Video) Automobil izgubio kontrolu, pa počeo da pravi \"piruetu\" nasred Novog Beograda! I dalje vreba opasnost zbog poledice, MUP izdao upozorenje",
+      "snippet": "Zbog leda, poledice i izuzetno nepovoljnih vremenskih uslova, jutros oko 7.20 časova u Ulici Jurija Gagarina zabeležen je dramatičan trenutak kada je jedno vozilo izgubilo kontrolu i potpuno se zarotiralo na kolovozu.",
+      "url": "https://www.blic.rs/vesti/beograd/haos-zbog-poledice-u-beogradu-automobil-napravio-piruetu-u-jurija-gagarina/4fscsyt",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FS_Yk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lZDc3MTMzZGVhYzhmMzkxYmFlMTJmNTFkYWEyMTNmZC5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:23:07.000Z",
+      "updatedAt": "2026-12-05T21:23:07.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/haos-zbog-poledice-u-beogradu-automobil-napravio-piruetu-u-jurija-gagarina/4fscsyt",
+          "publishedAt": "2026-12-05T21:23:07.000Z"
+        }
+      ],
+      "score": 0.6728,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cf9d36bb224e538a",
+      "title": "Pokret Novi optimizam proslavlja 22. rođendan: Dodeljuje se povelja „Dušan Mitrović“",
+      "snippet": "\"Desetog decembra 2004, na Međunarodni dan ljudskih prava, osnovan je Novi optimizam. Dvadeset dve godine kasnije, još smo tu.",
+      "url": "https://www.danas.rs/vesti/drustvo/pokret-novi-optimizam-proslavlja-22-rodjendan-dodeljuje-se-povelja-dusan-mitrovic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F12%2Fnovi-optimizam-300x171.png&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:44:11.000Z",
+      "updatedAt": "2026-12-05T19:44:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/pokret-novi-optimizam-proslavlja-22-rodjendan-dodeljuje-se-povelja-dusan-mitrovic/",
+          "publishedAt": "2026-12-05T19:44:11.000Z"
+        }
+      ],
+      "score": 0.554,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_814c12cb85b3654a",
+      "title": "Bivša verenica Bojana Simića iznela dokaze: Nakon izjave njegove majke, objavila glasovnu poruku: \"Napravila sam ogromnu grešku\"",
+      "snippet": "Nakon što je majka pokojnog Bojana Simića iznela u javnost svoju stranu i rekla kako ne poznaje bivšu verenicu svog sina, sada se oglasila i Olivera Ugoči. Ona je podelila privatne prepiske sa Bojanom kao i sa ženom koja joj je u imeniku memorisana kao njegova majka.",
+      "url": "https://www.blic.rs/sudbine/bivsa-verenica-bojana-simica-iznela-dokaze-napravila-sam-ogromnu-gresku/cwypwgd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FRBUk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84MDhhZTI3MzZhYTJmZDVmMDFhOGE5MzViZTZmMGY3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:20:00.000Z",
+      "updatedAt": "2026-12-05T21:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/majka-bojana-simica-zapretila-njegovoj-bivsoj-verenici-sudom-imam-prepiske/g5fksz0",
+          "publishedAt": "2026-12-05T15:46:57.000Z"
+        }
+      ],
+      "score": 0.662,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6fc4c45c884b71e1",
+      "title": "Zapošljavanje između dve vlade – ubrzano udomljavanje stranačkih aktivista posle izbora",
+      "snippet": "Ograničenje zapošljavanja u javnom sektoru kao mera koja će da pomogne fiskalnu konsolidaciju stupila je na snagu 1. januara 2014. sa idejom da važi dve godine.",
+      "url": "https://www.rts.rs/vesti/drustvo/6099907/zaposljavanje-stranka-javna-uprava.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F18%2F28%2F716%2F6133105%2Fthumbs%2F14632675%2Fstranacko-udomljavanje-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:08:04.000Z",
+      "updatedAt": "2026-12-05T19:08:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6099907/zaposljavanje-stranka-javna-uprava.html",
+          "publishedAt": "2026-12-05T19:08:04.000Z"
+        }
+      ],
+      "score": 0.538,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dd7bbfcefbb1ee68",
+      "title": "Teške optužbe, a nijedan odgovor - zašto tužilaštvo ćuti o smrti studentkinje Filozofskog fakulteta",
+      "snippet": "Tadašnji predsednik države slučaj je nazvao ubistvom. Ministri, u saglasju sa tabloidima, pozivali su na direktnu odgovornost rektora i dekana Filozofskog fakulteta.",
+      "url": "https://www.rts.rs/vesti/drustvo/6098122/teske-optuzbe-a-nijedan-odgovor---zasto-tuzilastvo-cuti-o-smrti-studentkinje-filozofskog-fakulteta.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F5%2F1%2F17%2F434%2F6131503%2Fthumbs%2F14628505%2FFilozofski_fakultet_komisija_tuzilastvo_smrt_studentkinje.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:09:21.000Z",
+      "updatedAt": "2026-12-05T18:09:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6098122/teske-optuzbe-a-nijedan-odgovor---zasto-tuzilastvo-cuti-o-smrti-studentkinje-filozofskog-fakulteta.html",
+          "publishedAt": "2026-12-05T18:09:21.000Z"
+        }
+      ],
+      "score": 0.4423,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ef85c6f0dc67af72",
+      "title": "Kako se tačno oseća talas vrućine - valung, u perimenopauzi i menopauzi: Bljesak vreline od 30 sekundi do 5 minuta",
+      "snippet": "Talasi vrućine, poznatiji kao valunzi, mogu potpuno da poremete svakodnevno funkcionisanje i san, pojavljujući se bez ikakve najave – ponekad i godinama pre same menopauze.",
+      "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/kako-se-tacno-oseca-i-koliko-traje-talas-vrucine-valunzi/xxmxbg8",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FhHGk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80NmY3ZmZmYjIyOTc5MmEyMzg0MmY1M2MzZThlNWZlMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T19:00:00.000Z",
+      "updatedAt": "2026-12-05T19:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/kako-se-tacno-oseca-i-koliko-traje-talas-vrucine-valunzi/xxmxbg8",
+          "publishedAt": "2026-12-05T19:00:00.000Z"
+        }
+      ],
+      "score": 0.3661,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_51eebbf212aec3b4",
+      "title": "Saičić se oglasio o zaleđenim putevima i ulicama u Srbiji: \"Pokušaj opstrukcije, takve stvari se namerno rade\"",
+      "snippet": "Kandidat grupe građana Studenti ponovo pobeđuju za predsednika Srbije Radomir Saičić rekao je danas, tokom posete Majdanpeku, da postoje pokušaji opstrukcije i naveo kao primer to što \"nadležni nisu posuli ulice solju\".",
+      "url": "https://www.blic.rs/vesti/drustvo/saicic-se-oglasio-o-poledici-i-zaledjenim-putevima-u-srbiji-to-se-namerno-radi/zcb5lcb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FZUlk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMDA2M2IyYWZjOWI3MTBmYWZmZTgzNzFjMzczODlmYy5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:06:39.000Z",
+      "updatedAt": "2026-12-05T18:06:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/saicic-se-oglasio-o-poledici-i-zaledjenim-putevima-u-srbiji-to-se-namerno-radi/zcb5lcb",
+          "publishedAt": "2026-12-05T18:06:39.000Z"
+        }
+      ],
+      "score": 0.307,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c050b0c953e2c732",
+      "title": "Studenti Saobraćajnog fakulteta: Održavanje puteva je zakonska obaveza, a ne dobra volja",
+      "snippet": "Studenti u blokadi Saobraćajnog fakulteta Univerziteta u Beogradu pozvali su danas nadležne organe, institucije i lokalne samouprave da redovno održavaju puteve zbog pojave leda i poledice, ističući da je to njihova zakonska obaveza, a ne dobra volja, prenosi Beta.",
+      "url": "https://www.danas.rs/vesti/drustvo/studenti-saobracajnog-fakulteta-odrzavanje-puteva-je-zakonska-obaveza-a-ne-dobra-volja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F02%2FIMG_20260217_104603_1-scaled-e1796488159675-300x171.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:32:04.000Z",
+      "updatedAt": "2026-12-05T16:32:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/studenti-saobracajnog-fakulteta-odrzavanje-puteva-je-zakonska-obaveza-a-ne-dobra-volja/",
+          "publishedAt": "2026-12-05T16:32:04.000Z"
+        }
+      ],
+      "score": 0.3018,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_70ba53f385d61209",
+      "title": "(Video) Dok se mi \"lomimo\" na poledici, komšije se kupaju u moru! Neverovatna razlika u temperaturi na samo 500 km od Beograda: Prizor usijao mreže",
+      "snippet": "Iako je decembar i u gradovima širom Srbije vladaju niske temperature, ledena kiša i poledica na kolovozima, na crnogorskom primorju danas prizori više podsećaju na kasno leto ili proleće nego na početak zime.",
+      "url": "https://www.blic.rs/vesti/drustvo/na-samo-500-km-od-beograda-komsije-se-kupaju-u-moru-usred-decembra-video/dp815d0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FNAXk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83ZDZkYTNlN2JlMDU3ZTIxY2JhNzk0NDMwNGUxNWQ4YS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T17:21:36.000Z",
+      "updatedAt": "2026-12-05T17:21:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/na-samo-500-km-od-beograda-komsije-se-kupaju-u-moru-usred-decembra-video/dp815d0",
+          "publishedAt": "2026-12-05T17:21:36.000Z"
+        }
+      ],
+      "score": 0.2686,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_816de3d5b2994c9b",
+      "title": "Sumnja na uništavanje dokaza: Advokat koji zastupa 97 građana u krivičnom postupku protiv glavnog urednika Informera",
+      "snippet": "Advokat Ivan S. Petrović iz Kraljeva, koji zastupa 97 građana u krivičnom postupku protiv glavnog urednika Informera Dragana J.",
+      "url": "https://www.danas.rs/vesti/drustvo/sumnja-na-unistavanje-dokaza-advokat-koji-zastupa-97-gradjana-u-krivicnom-postupku-protiv-glavnog-urednika-informera/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F2-37-e1796484944956-300x171.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:36:23.000Z",
+      "updatedAt": "2026-12-05T15:36:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sumnja-na-unistavanje-dokaza-advokat-koji-zastupa-97-gradjana-u-krivicnom-postupku-protiv-glavnog-urednika-informera/",
+          "publishedAt": "2026-12-05T15:36:23.000Z"
+        }
+      ],
+      "score": 0.2628,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:09:03.356Z",
+  "feedType": "category",
+  "category": "Tehnologija",
+  "categorySlug": "tehnologija",
+  "totalItems": 19,
+  "items": [
+    {
+      "id": "clu_0d920ceaf344ef7c",
+      "title": "Ko je Majk Volc, novi portparol Bele kuće",
+      "snippet": "Volc je prethodno obavljao funkciju savetnika za nacionalnu bezbednost, ali je napustio tu poziciju pošto je greškom dodao novinara u osetljivu prepisku na aplikaciji „Signal”.",
+      "url": "https://www.bbc.com/serbian/articles/ckpqrwe5ndrpo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fbf78%2Flive%2F23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T10:07:08.000Z",
+      "updatedAt": "2026-12-05T10:07:08.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/ckpqrwe5ndrpo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T10:07:08.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/ko-je-majk-volc-novi-portparol-bele-kuce",
+          "publishedAt": "2026-12-05T12:08:22.541Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/ko-je-majk-volc-novi-portparol-bele-kuce/f07y378",
+          "publishedAt": "2026-12-05T12:08:22.541Z"
+        }
+      ],
+      "score": 0.1869,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f17707d7a29bcc4b",
+      "title": "Šta se zna o upozorenju koje je uzdrmalo tehnološki svijet: AI pronašao slabosti u zaštiti interneta",
+      "snippet": "OpenAI i Anthropic potvrdili su u subotu da su njihovi istraživači, testirajući još neobjavljene modele vještačke inteligencije, pronašli slabosti u dijelu kriptografije koja štiti internet, čime je završena sedmica upozorenja koja je uzdrmala i tržište kriptovaluta.",
+      "url": "https://www.klix.ba/scitech/tehnologija/sta-se-zna-o-upozorenju-koje-je-uzdrmalo-tehnoloski-svijet-ai-pronasao-slabosti-u-zastiti-interneta/261205171",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205171.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:38:00.000Z",
+      "updatedAt": "2026-12-05T21:38:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/sta-se-zna-o-upozorenju-koje-je-uzdrmalo-tehnoloski-svijet-ai-pronasao-slabosti-u-zastiti-interneta/261205171",
+          "publishedAt": "2026-12-05T21:38:00.000Z"
+        }
+      ],
+      "score": 0.8332,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_db61bab29fb6a2cb",
+      "title": "Umjetna inteligencija dijagnosticirala kvar na automobilu, mehaničari potvrdili dijagnozu",
+      "snippet": "Jedan vozač uz pomoć Claude AI-ja otkrio je kvar na svom automobilu koristeći samo dvominutni audiozapis zvuka tokom vožnje, a mehaničar je sutradan potvrdio istu dijagnozu, prenosi Techradar.",
+      "url": "https://www.klix.ba/auto/savjeti/umjetna-inteligencija-dijagnosticirala-kvar-na-automobilu-mehanicari-potvrdili-dijagnozu/261205169",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205169.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T21:21:00.000Z",
+      "updatedAt": "2026-12-05T21:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/savjeti/umjetna-inteligencija-dijagnosticirala-kvar-na-automobilu-mehanicari-potvrdili-dijagnozu/261205169",
+          "publishedAt": "2026-12-05T21:21:00.000Z"
+        }
+      ],
+      "score": 0.7605,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dd07dab365eb2f54",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F07%2Fyoutube-music-icon.jpg%3Fresize%3D1200%2C800&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "updatedAt": "2026-12-05T18:51:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "techcrunch",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "publishedAt": "2026-12-05T18:51:03.000Z"
+        }
+      ],
+      "score": 0.4056,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dac3b2577dccf38d",
+      "title": "Telefoni i laptopovi mogli bi da poskupe 2027. godine, a najjeftinijih modela biće sve manje",
+      "snippet": "Kupce pametnih telefona i laptopova u 2027. godini očekuju više cene i uži izbor jeftinijih uređaja, prema najnovijoj prognozi analitičke kuće IDC.",
+      "url": "https://www.blic.rs/it/telefoni-i-laptopovi-mogli-bi-da-poskupe-2027-godine-a-najjeftinijih-modela-bice-sve/cjkh165",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FKr_k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82ZjA1YTU3NTRhNTI0OGI5NmZkMGRmZTRkM2I5YTE0Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T16:30:10.000Z",
+      "updatedAt": "2026-12-05T16:30:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/it/telefoni-i-laptopovi-mogli-bi-da-poskupe-2027-godine-a-najjeftinijih-modela-bice-sve/cjkh165",
+          "publishedAt": "2026-12-05T16:30:10.000Z"
+        }
+      ],
+      "score": 0.2336,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f6807942846350de",
+      "title": "Preminuo fotograf koji je snimio čuvenu pozadinu za Windows XP: Zeleno brdo ugledao je na putu do devojke",
+      "snippet": "Čarls Čak O’Rir, američki fotograf čiji je snimak zelenog brda pod plavim nebom postao prepoznatljivo lice operativnog sistema Windows XP, preminuo je u 84. godini. Fotografiju pod nazivom \"Bliss\" godinama su gledali korisnici na stotinama miliona računara širom sveta.",
+      "url": "https://www.blic.rs/it/preminuo-carls-cak-orir-fotograf-koji-je-snimio-cuvenu-pozadinu-za-windows-xp/qpy2r78",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHaGk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zZTgyMDA4ZmMxMDU0MTllNjA5YWEyNWZlNWI1MmY3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T15:00:11.000Z",
+      "updatedAt": "2026-12-05T15:00:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/it/preminuo-carls-cak-orir-fotograf-koji-je-snimio-cuvenu-pozadinu-za-windows-xp/qpy2r78",
+          "publishedAt": "2026-12-05T15:00:11.000Z"
+        }
+      ],
+      "score": 0.1881,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b0166a197b78bbf4",
+      "title": "YouTube stiže na Android Auto, video samo dok je auto parkiran",
+      "snippet": "Google je počeo uvoditi aplikaciju YouTube na Android Auto, sistem koji ekran telefona prebacuje na ekran automobila. Video se zasad može gledati samo dok vozilo stoji, a uvođenje je ograničeno.",
+      "url": "https://www.klix.ba/scitech/tehnologija/youtube-stize-na-android-auto-video-samo-dok-je-auto-parkiran/261205056",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205056.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T11:38:00.000Z",
+      "updatedAt": "2026-12-05T11:38:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/youtube-stize-na-android-auto-video-samo-dok-je-auto-parkiran/261205056",
+          "publishedAt": "2026-12-05T11:38:00.000Z"
+        }
+      ],
+      "score": 0.1446,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6100b11835b69c3f",
+      "title": "Instagram i Fejsbuk ukidaju preporuke za naloge koji objavljuju AI fotografije bez oznake: Ograničenje može da zahvati i ceo profil",
+      "snippet": "Instagram i Fejsbuk počeli su da isključuju iz preporuka realističan sadržaj napravljen veštačkom inteligencijom ako nema odgovarajuću oznaku.",
+      "url": "https://www.blic.rs/it/instagram-i-fejsbuk-smanjuju-ric-naloge-koji-objavljuju-ai-fotografije-bez-oznake/5js0jpl",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FKeIk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wMTczMTMyNDVhYzk3NzZkZTVjZWI0ODg0NzhhYzAwOS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T13:57:26.000Z",
+      "updatedAt": "2026-12-05T13:57:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/it/instagram-i-fejsbuk-smanjuju-ric-naloge-koji-objavljuju-ai-fotografije-bez-oznake/5js0jpl",
+          "publishedAt": "2026-12-05T13:57:26.000Z"
+        }
+      ],
+      "score": 0.1644,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5060da751386c8a3",
+      "title": "iOS 27.3 stiže u decembru s novom aplikacijom Health",
+      "snippet": "Apple bi u narednim danima trebao objaviti iOS 27.3, najveće ažuriranje iOS-a 27 od septembra, s potpuno redizajniranom aplikacijom Health i novim mogućnostima Siri AI asistenta.",
+      "url": "https://www.klix.ba/scitech/tehnologija/ios-273-stize-u-decembru-s-novom-aplikacijom-health/261205052",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261205052.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-05T09:46:00.000Z",
+      "updatedAt": "2026-12-05T09:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/ios-273-stize-u-decembru-s-novom-aplikacijom-health/261205052",
+          "publishedAt": "2026-12-05T09:46:00.000Z"
+        }
+      ],
+      "score": 0.1206,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5a1a6ea3e18c86d9",
+      "title": "Seks, laži i neprocenjivi čipovi",
+      "snippet": "Ljubavni skandal koji je postao pitanje nacionalne bezbednosti SAD",
+      "url": "https://radar.nova.rs/global/dzensen-huang-nvidia-kineska-spijunka-tramp/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fprofimedia-1152015206-300x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T23:03:00.000Z",
+      "updatedAt": "2026-12-04T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/global/dzensen-huang-nvidia-kineska-spijunka-tramp/",
+          "publishedAt": "2026-12-04T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0638,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ecdf6e1ad5504548",
+      "title": "Burno saslušanje šefa Nvidije u Senatu: 'AI čipovi su krijumčareni u Kinu'",
+      "snippet": "Šef Nvidije suočio se sa oštrim ispitivanjem američkih zakonodavaca zbog krijumčarenja AI čipova, afere sa navodnom kineskom špijunkom i zabrinutosti za nacionalnu bezbednost.",
+      "url": "https://www.bbc.com/serbian/articles/cr62pnjxjqzvo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T07:25:19.000Z",
+      "updatedAt": "2026-12-04T07:25:19.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cr62pnjxjqzvo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T07:25:19.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/burno-saslusanje-sefa-nvidije-u-senatu-ai-cipovi-su-krijumcareni-u-kinu/e78ls3l",
+          "publishedAt": "2026-12-04T08:47:13.035Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/burno-saslusanje-sefa-nvidije-u-senatu-ai-cipovi-su-krijumcareni-u-kinu",
+          "publishedAt": "2026-12-04T09:53:43.433Z"
+        }
+      ],
+      "score": 0.043,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1186b5347bb2b6c3",
+      "title": "The Kindle is finally a great gadget",
+      "snippet": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all.",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F10%2F268820_Kindles_2026_AKrales_0031.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "theverge",
+      "sourceName": "The Verge",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "updatedAt": "2026-12-04T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "theverge",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+          "publishedAt": "2026-12-04T14:00:00.000Z"
+        }
+      ],
+      "score": 0.0368,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f1bf7bd61017a6d",
+      "title": "Google uvodi opciju da vaše pretrage ne koristi za trening AI-ja",
+      "snippet": "Google uvodi novu postavku kojom korisnici mogu zadržati historiju pretrage, a istovremeno zabraniti da se njihove buduće aktivnosti u pretraživaču, Mapama i Shoppingu koriste za treniranje generativnih AI modela.",
+      "url": "https://www.klix.ba/scitech/tehnologija/google-uvodi-opciju-da-vase-pretrage-ne-koristi-za-trening-ai-ja/261204048",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204048.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T12:12:00.000Z",
+      "updatedAt": "2026-12-04T12:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/google-uvodi-opciju-da-vase-pretrage-ne-koristi-za-trening-ai-ja/261204048",
+          "publishedAt": "2026-12-04T12:12:00.000Z"
+        }
+      ],
+      "score": 0.0342,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3cb17f831b3da172",
+      "title": "OpenAI-jev model za 20 minuta otkrio ko je nacrtao skicenjak iz 1808.",
+      "snippet": "Najnoviji OpenAI-jev model ChatGPT 6.2 Astra za oko 20 minuta otkrio je ko je vjerovatno nacrtao anonimni skicenjak iz 1808. godine s prizorima Velikih jezera u tadašnjoj kolonijalnoj Kanadi, piše TechCrunch.",
+      "url": "https://www.klix.ba/scitech/tehnologija/openai-jev-model-za-20-minuta-otkrio-ko-je-nacrtao-skicenjak-iz-1808/261204049",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204049.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T09:25:00.000Z",
+      "updatedAt": "2026-12-04T09:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/openai-jev-model-za-20-minuta-otkrio-ko-je-nacrtao-skicenjak-iz-1808/261204049",
+          "publishedAt": "2026-12-04T09:25:00.000Z"
+        }
+      ],
+      "score": 0.0308,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7a5cb327c2d3cfea",
+      "title": "Razvojno okruženje za agentski inženjering je u cloudu: Kako i zašto se koriste sandboxi — razgovor i demo sa Dorijem Zidonom, 9. decembra u Beogradu",
+      "snippet": "Dori Zidon o sandbox okruženjima u oblaku: put od poruke u Slacku do pregledanog pull requesta, uz demo uživo.",
+      "url": "https://startit.rs/razvojno-okruzenje-za-agentski-inzenjering-je-u-cloudu-kako-i-zasto-se-koriste-sandboxi-razgovor-i-demo-sa-dorijem-zidonom-9-decembra-u-beogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstartit.rs%2Fmedia%2Ffoto-dory-zidon.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "startit",
+      "sourceName": "Startit",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T05:34:53.000Z",
+      "updatedAt": "2026-12-04T05:34:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "startit",
+          "name": "Startit",
+          "url": "https://startit.rs/razvojno-okruzenje-za-agentski-inzenjering-je-u-cloudu-kako-i-zasto-se-koriste-sandboxi-razgovor-i-demo-sa-dorijem-zidonom-9-decembra-u-beogradu/",
+          "publishedAt": "2026-12-04T05:34:53.000Z"
+        }
+      ],
+      "score": 0.0269,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_baf0c89d4a876c92",
+      "title": "Apple izabrao najbolje aplikacije i igre 2026. godine",
+      "snippet": "Apple je objavio dobitnike ovogodišnjih App Store nagrada. Među 17 nagrađenih aplikacija i igara titulu iPhone aplikacije godine ponijela je (Not Boring) Camera, a najboljom igrom za iPhone proglašena je BALL x PIT.",
+      "url": "https://www.klix.ba/scitech/tehnologija/apple-izabrao-najbolje-aplikacije-i-igre-2026-godine/261204050",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204050.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T08:33:00.000Z",
+      "updatedAt": "2026-12-04T08:33:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/apple-izabrao-najbolje-aplikacije-i-igre-2026-godine/261204050",
+          "publishedAt": "2026-12-04T08:33:00.000Z"
+        }
+      ],
+      "score": 0.0298,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3a76f7c1a8c98fbe",
+      "title": "Objavljen digitalni bosansko-njemački rječnik urađen uz pomoć AI",
+      "snippet": "Profesor Vedad Smailagić objavio je novi digitalni bosansko-njemački rječnik, koji je uz njegove instrukcije većinom uradila vještačka inteligencija. Za Klix govori o nastanku rječnika, narednim projektima i tome šta AI znači za nauku i posao.",
+      "url": "https://www.klix.ba/scitech/nauka/objavljen-digitalni-bosansko-njemacki-rjecnik-uraden-uz-pomoc-ai/261204060",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204060.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T08:29:00.000Z",
+      "updatedAt": "2026-12-04T08:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/objavljen-digitalni-bosansko-njemacki-rjecnik-uraden-uz-pomoc-ai/261204060",
+          "publishedAt": "2026-12-04T08:29:00.000Z"
+        }
+      ],
+      "score": 0.0297,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_72c542146da660e3",
+      "title": "Factory objavio besplatan skill koji AI agentu pomaže da u vašem codebaseu pronađe šifrovanje koje treba zameniti post-kvantnim",
+      "snippet": "Agent pravi spisak mesta sa ugroženim šifrovanjem i predlaže ispravke, a ljudi odlučuju šta ulazi u kod.",
+      "url": "https://startit.rs/factory-objavio-besplatan-skill-koji-ai-agentu-pomaze-da-u-vasem-codebaseu-pronade-sifrovanje-koje-treba-zameniti-post-kvantnim/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstartit.rs%2Fmedia%2Ffactory-migrate-post-quantum-naslovna.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "startit",
+      "sourceName": "Startit",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T05:01:30.000Z",
+      "updatedAt": "2026-12-04T05:01:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "startit",
+          "name": "Startit",
+          "url": "https://startit.rs/factory-objavio-besplatan-skill-koji-ai-agentu-pomaze-da-u-vasem-codebaseu-pronade-sifrovanje-koje-treba-zameniti-post-kvantnim/",
+          "publishedAt": "2026-12-04T05:01:30.000Z"
+        }
+      ],
+      "score": 0.0264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_835b339a9b0d3045",
+      "title": "Metin AI uređaj Muse Charm u prodaji za 299 dolara",
+      "snippet": "Meta je počela prodavati Muse Charm, mali uređaj s vlastitim ekranom i mobilnom vezom namijenjen njenom AI asistentu Muse. Košta 299 dolara, a ne kupuje se klasično, nego tako što asistenta zamolite da ga naruči.",
+      "url": "https://www.klix.ba/scitech/tehnologija/metin-ai-uredaj-muse-charm-u-prodaji-za-299-dolara/261204051",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261204051.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-04T08:24:00.000Z",
+      "updatedAt": "2026-12-04T08:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/metin-ai-uredaj-muse-charm-u-prodaji-za-299-dolara/261204051",
+          "publishedAt": "2026-12-04T08:24:00.000Z"
+        }
+      ],
+      "score": 0.0297,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}
