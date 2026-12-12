@@ -1,0 +1,1086 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Biznis i Finansije",
+  "categorySlug": "biznis-i-finansije",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_95886b85e2cae91d",
+      "title": "Ponovo produžena licenca NIS-u, MOL i dalje čeka zeleno svetlo iz Amerike",
+      "snippet": "MOL je završio poslovne pregovore sa Srbijom i prodavcem, ali za odobrenje celokupne transakcije i dalje je potreban veoma složen, višefazni proces pribavljanja dozvola, rekao je strateški izvršni direktor MOL grupe Đerđ Bača, preneli su mađarski mediji.",
+      "url": "https://www.bbc.com/serbian/articles/cm0ldrd4w5rro/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F2273%2Flive%2Ff0262100-d914-11f1-a81d-35e942472442.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T16:59:03.000Z",
+      "updatedAt": "2026-12-11T22:09:00.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cm0ldrd4w5rro/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T16:59:03.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6105071/mol-u-produzena-licenca-za-pregovore-o-kupovini-nis-a.html",
+          "publishedAt": "2026-12-11T20:44:04.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/mol-u-produzena-licenca/mmpzl3d",
+          "publishedAt": "2026-12-11T22:09:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/produzena-licenca-molu-za-kupovinu-nisa",
+          "publishedAt": "2026-12-12T02:54:54.963Z"
+        }
+      ],
+      "score": 0.1299,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_096b500c6c6543e4",
+      "title": "Procurili lični podaci pola miliona putnika Ryanaira",
+      "snippet": "Lični podaci pola miliona putnika aviokompanije Ryanair kompromitovani su u incidentu kod Apexxa, vanjskog pružaoca platnih usluga, saopćili su iz Ryanaira. Tvrde da podaci o plaćanju nisu kompromitovani.",
+      "url": "https://www.klix.ba/biznis/ekonomija/procurili-licni-podaci-pola-miliona-putnika-ryanaira/261212160",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212160.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:01:00.000Z",
+      "updatedAt": "2026-12-12T17:01:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/hakovani-podaci-pola-miliona-korisnika-hitno-se-oglasio-rajaner/ebeq1by",
+          "publishedAt": "2026-12-11T21:55:28.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/ekonomija/procurili-licni-podaci-pola-miliona-putnika-ryanaira/261212160",
+          "publishedAt": "2026-12-12T17:01:00.000Z"
+        }
+      ],
+      "score": 2.0476,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8c87f84df20a57ca",
+      "title": "Ponovo odbačen zahtev za građevinsku dozvolu firmi Milenijum tima za kompleks na mestu hotela Jugoslavije",
+      "snippet": "Ministarstvo građevinarstva, saobraćaja i infrastrukture danas je odbacilo usaglašeni zahtev firme Danube Riverside, koja je u vlasništvu Milenijum ti",
+      "url": "https://nova.rs/vesti/biznis/ponovo-odbacen-zahtev-za-gradjevinsku-dozvolu-firmi-milenijum-tima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1794230685_hotel_jugoslavija_gradiliste_091126_foto_goran_srdano.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:20:31.000Z",
+      "updatedAt": "2026-12-11T21:20:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/milenijum-tim-imamo-dozvole-za-hotel-jugoslavija/",
+          "publishedAt": "2026-12-11T20:15:23.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/ponovo-odbacen-zahtev-za-gradjevinsku-dozvolu-firmi-milenijum-tima/",
+          "publishedAt": "2026-12-11T21:20:31.000Z"
+        }
+      ],
+      "score": 0.0946,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6638c66b02b94d09",
+      "title": "Siniša Mali se oglasio nakon sednice vlade: Država će obezbediti novac za sve koji su ostali bez domova u Bariču",
+      "snippet": "Vlada Srbije obezbediće finansijska sredstva za pomoć svim građanima koji su ostali bez svojih domova nakon tragedije u Bariču, najavio je ministar finansija u tehničkom mandatu Siniša Mali.",
+      "url": "https://www.blic.rs/biznis/vesti/vlada-srbije-obezbedice-finansijsku-pomoc-gradjanima-koji-su-ostali-bez-domova-u/bk3qg1e",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fw-Ek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lZmYwOGEzNDA5YzZhZjU1ZDAxMjU2N2E4OThkMGE3NS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:21:09.000Z",
+      "updatedAt": "2026-12-12T17:21:09.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/vlada-srbije-obezbedice-finansijsku-pomoc-gradjanima-koji-su-ostali-bez-domova-u/bk3qg1e",
+          "publishedAt": "2026-12-12T17:21:09.000Z"
+        }
+      ],
+      "score": 1.9462,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8ebfdafd14669814",
+      "title": "Hitno povlačenje slatkiša pred praznik: U medenjacima mogu biti komadići plastike, proizvođač upozorio i one koji su ih kupovali za poklon",
+      "snippet": "Poznati nemački proizvođač slatkiša „Lebkuchen-Schmidt“ iz Nirnberga povukao je iz prodaje dve vrste čokoladnih medenjaka zbog sumnje da se u njima mogu naći komadići plave plastike. Potrošačima se savetuje da provere ambalažu i da proizvode iz sporne serije ne konzumiraju.",
+      "url": "https://www.blic.rs/biznis/vesti/povlace-se-dve-vrste-cokoladnih-medenjaka-zbog-moguce-plastike-proverite-broj-serije/s0b6lzj",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FtdCk9lLaHR0cDovL29jZG4uZXUvaW1hZ2VzL3B1bHNjbXMvWmpVN01EQV8vNjc0MTg1NDM4NjE2NDkzMTk3ZDY1MTJiM2Y5OTNjMjAuanBnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:12:21.000Z",
+      "updatedAt": "2026-12-12T17:12:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/povlace-se-dve-vrste-cokoladnih-medenjaka-zbog-moguce-plastike-proverite-broj-serije/s0b6lzj",
+          "publishedAt": "2026-12-12T17:12:21.000Z"
+        }
+      ],
+      "score": 1.7771,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0b4b746a385bc163",
+      "title": "Podružnica Crvenog krsta Zastava oružje poziva građane da daju krv za postradale u Bariču sutra u Plavoj sali Upravne zgrade",
+      "snippet": "Podružnica Crvenog krsta Zastava oružje AD i odeljenje KBC uputili su poziv građanstvu da sutra dobrovoljno daju krv kao pomoć nastradalima u Bariču nakon eksplozije u fabrici „Prva iskra”.",
+      "url": "https://www.danas.rs/vesti/ekonomija/podruznica-crvenog-krsta-zastava-oruzje-poziva-gradjane-da-daju-krv-za-postradale-u-baricu-sutra-u-plavoj-sali-upravne-zgrade/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F08%2F1501foto-Z-S-M-e1797093203758-300x202.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:34:54.000Z",
+      "updatedAt": "2026-12-12T16:34:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/podruznica-crvenog-krsta-zastava-oruzje-poziva-gradjane-da-daju-krv-za-postradale-u-baricu-sutra-u-plavoj-sali-upravne-zgrade/",
+          "publishedAt": "2026-12-12T16:34:54.000Z"
+        }
+      ],
+      "score": 1.6344,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ec41499b85a3d5cb",
+      "title": "Hitna odluka u \"Krušiku\" nakon tragedije u Bariču: Proizvodnja se obustavlja, sledi provera bezbednosti",
+      "snippet": "Imajući u vidu da se i valjevska fabrika namenske industrije nalazi u neposrednoj blizini stambenih objekata, Vamedia je nakon jutrošnje nesreće u Bariču uputila pitanja rukovodstvu \"Krušika\" u vezi sa bezbednošću zaposlenih i građana Valjeva, kao i eventualnim dodatnim merama…",
+      "url": "https://www.blic.rs/biznis/vesti/krusik-obustavlja-proizvodnju-nakon-tragedije-u-baricu/rmreve6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F2otk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85ODE3ZjhkNThmOTBiZmJlNjFhZjhjNWExODkzODIwNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:31:48.000Z",
+      "updatedAt": "2026-12-12T16:31:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/krusik-obustavlja-proizvodnju-nakon-tragedije-u-baricu/rmreve6",
+          "publishedAt": "2026-12-12T16:31:48.000Z"
+        }
+      ],
+      "score": 1.2403,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ae90d0feb480076b",
+      "title": "Koliko je dužna Srbija? Dug porastao za gotovo 2,8 milijardi evra od početka godine, evo na šta država troši najviše novca",
+      "snippet": "Javni dug Srbije na kraju oktobra 2026. godine iznosio je 42,105 milijardi evra, što je 43,5 odsto bruto domaćeg proizvoda (BDP), dok je deficit republičkog budžeta za prvih deset meseci ove godine dostigao 224,7 milijardi dinara, pokazuju najnoviji podaci Ministarstva finansija.",
+      "url": "https://www.blic.rs/biznis/vesti/javni-dug-srbije-premasio-42-milijarde-evra-budzetski-deficit-manji-od-planiranog/8t867y1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F_5Nk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82ZDk3ZjA1YTkxOGFlOWE2ZGU0NzI3OGIwNWQyZDQ2YS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:12:05.000Z",
+      "updatedAt": "2026-12-12T16:12:05.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/javni-dug-srbije-premasio-42-milijarde-evra-budzetski-deficit-manji-od-planiranog/8t867y1",
+          "publishedAt": "2026-12-12T16:12:05.000Z"
+        }
+      ],
+      "score": 1.0697,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7f2036829df56ba8",
+      "title": "Želite da pomognete evakuisanima iz Bariča? Evo gde i kako to možete da uradite",
+      "snippet": "Na društvenim mrežama jutros su objavljeni apeli za prikupljanje pomoći stanovnicima Bariča, okolnih naselja i Obrenovca, nakon eksplozije u fabrici „Prva iskra“.",
+      "url": "https://bizlife.rs/zelite-da-pomognete-evakuisanima-iz-barica-evo-gde-i-kako-to-mozete-da-uradite/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F9768-1.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T11:00:21.000Z",
+      "updatedAt": "2026-12-12T11:00:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/zelite-da-pomognete-evakuisanima-iz-barica-evo-gde-i-kako-to-mozete-da-uradite/",
+          "publishedAt": "2026-12-12T11:00:21.000Z"
+        }
+      ],
+      "score": 0.3121,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aeaf876019c92380",
+      "title": "Šta poručujemo employer branding oglasom?",
+      "snippet": "Pojedine države počele su eksperimentalno da uvode nauku u predškolske ustanove i upoznaju decu sa njenim postulatima. A sve iz jednog prostog razloga: da bi se deca pitala zašto je to tako.",
+      "url": "https://bizlife.rs/sta-porucujemo-employer-branding-oglasom/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "updatedAt": "2026-12-12T09:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/sta-porucujemo-employer-branding-oglasom/",
+          "publishedAt": "2026-12-12T09:00:00.000Z"
+        }
+      ],
+      "score": 0.2286,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5912a6eed5b047ba",
+      "title": "SNS izgubila republičku vlast, ali ima moć na lokalu: Šta to znači",
+      "snippet": "Srpska napredna stranka je izgubila moć u republičkom parlamentu, ali i dalje upravlja gradovima i opštinama, kao i javnim preduzećima.",
+      "url": "https://www.bbc.com/serbian/articles/cq2032r74mnko/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fbc5f%2Flive%2F643a3bd0-d456-11f1-906a-add2117fe3e6.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T02:54:54.963Z",
+      "updatedAt": "2026-12-12T02:54:54.963Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cq2032r74mnko/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T02:54:54.963Z"
+        }
+      ],
+      "score": 0.1454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b465edbd121aaf27",
+      "title": "Igra koja je obeležila detinjstvo mnogih vraća se posle više od dve decenije",
+      "snippet": "Ljubitelji videoigara dobili su vest koju su dugo priželjkivali – kultna igra iz 2003. godine vraća se u modernizovanom izdanju.",
+      "url": "https://bizlife.rs/igra-koja-je-obelezila-detinjstvo-mnogih-vraca-se-posle-vise-od-dve-decenije/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "updatedAt": "2026-12-12T08:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/igra-koja-je-obelezila-detinjstvo-mnogih-vraca-se-posle-vise-od-dve-decenije/",
+          "publishedAt": "2026-12-12T08:30:00.000Z"
+        }
+      ],
+      "score": 0.2134,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_463d6b70cf90e0d1",
+      "title": "Nekada je pravila i biodizel i auto-kozmetiku: Šta sve krije istorija „Prve iskre“ iz Bariča",
+      "snippet": "Jedna od najstarijih fabrika domaće namenske industrije ponovo je dospela u centar pažnje nakon jutrošnje eksplozije. Ipak, „Prva iskra“ ima mnogo dužu i neobičniju priču od one koja se danas vezuje za proizvodnju eksploziva.",
+      "url": "https://bizlife.rs/nekada-je-pravila-i-biodizel-i-auto-kozmetiku-sta-sve-krije-istorija-prve-iskre-iz-barica/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T07:59:35.000Z",
+      "updatedAt": "2026-12-12T07:59:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/nekada-je-pravila-i-biodizel-i-auto-kozmetiku-sta-sve-krije-istorija-prve-iskre-iz-barica/",
+          "publishedAt": "2026-12-12T07:59:35.000Z"
+        }
+      ],
+      "score": 0.1997,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e7d1d1b1ea3d8b4d",
+      "title": "Ministarstvo privrede sakrilo ugovor",
+      "snippet": "Hoće li TOK ispitati veze vlasnika Alta banke i doskorašnje ministarke Adrijane Mesarović",
+      "url": "https://radar.nova.rs/ekonomija/adrijana-mesarovic-alta-banka-tok/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F10%2Fstab_vanredne_situacije_12012026_0002-214x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:03:00.000Z",
+      "updatedAt": "2026-12-11T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/ekonomija/adrijana-mesarovic-alta-banka-tok/",
+          "publishedAt": "2026-12-11T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0959,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4606a8a573ffd29b",
+      "title": "Kerkentzes: Otkloniti sve prepreke da Ekspo bude organizovan, bezbednost najvažnija",
+      "snippet": "Generalni sekretar Međunarodnog biroa za izložbe (BIE) Dimitri Kerkentzes izjavio je danas u Beogradu da prepreke za organizovanje Ekspo izložbe treba da budu otklonjene kako bi ona počela 15. maja iduće godine, kada je i planirano.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6105025/dimitri-kerkentzes-ekspo-odrzavanje-bezbednost.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:14:38.000Z",
+      "updatedAt": "2026-12-11T21:14:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6105025/dimitri-kerkentzes-ekspo-odrzavanje-bezbednost.html",
+          "publishedAt": "2026-12-11T21:14:38.000Z"
+        }
+      ],
+      "score": 0.094,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4a52c3e80bb2633c",
+      "title": "Jerinić: Nova Vlada Srbije može da definiše sopstvenu viziju Ekspa",
+      "snippet": "Generalni direktor preduzeća \"Ekspo 2027\" Beograd Danilo Jerinić izjavio je večeras da je neophodno da nadležne institucije jasno utvrde dalji pravac Ekspo projekta, uslove njegove realizacije i odgovornosti svih koji u njemu učestvuju, i da nova Vlada Srbije može da definiše…",
+      "url": "https://www.danas.rs/vesti/ekonomija/jerinic-nova-vlada-nova-vizija-ekspo/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F08%2F2-12-e1792152097888-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:34:06.000Z",
+      "updatedAt": "2026-12-11T21:34:06.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/jerinic-nova-vlada-nova-vizija-ekspo/",
+          "publishedAt": "2026-12-11T21:34:06.000Z"
+        }
+      ],
+      "score": 0.0864,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_383a7aeaf8084ba7",
+      "title": "Grdosija dugačka 148 metara i teška 4.000 tona probila tunel ispod reke Jangce: Kroz njega će brzi vozovi juriti 350 kilometara na čas bez usporavanja",
+      "snippet": "\"Linghang“, najveća svetska mašina za bušenje tunela (TBM) za brze pruge, probila je u četvrtak prijemno okno broj 1 tunela Čongtaj ispod reke Jangce u Tajcangu, u provinciji Đangsu, čime je označen potpuni proboj tunela na brzoj pruzi Šangaj–Čongćing–Čengdu.",
+      "url": "https://www.blic.rs/biznis/vesti/najveca-masina-na-svetu-probila-tunel-ispod-reke-jangce-u-kini/kevngn6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fm1qk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lZTM3ZjkxMTczYzBjNzk1YjJjYjRlOTY0YTczOGM1Zi5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T00:03:00.000Z",
+      "updatedAt": "2026-12-12T00:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/najveca-masina-na-svetu-probila-tunel-ispod-reke-jangce-u-kini/kevngn6",
+          "publishedAt": "2026-12-12T00:03:00.000Z"
+        }
+      ],
+      "score": 0.0804,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5019bd7a4172a68a",
+      "title": "Delegacija EU sa predstavnicima Studentske liste i CEBAC-a o ekonomskoj budućnosti Srbije",
+      "snippet": "Delegacija Evropske unije (EU) u Srbiji saopštila je da je organizovala prvi razgovor predstavnika buduće administracije Studentske liste i evropske poslovne zajednice (CEBAC), na kojem je potvrđena posvećenost evropskih kompanija ekonomskoj budućnosti Srbije.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6105041/delegacija-eu-sa-predstavnicima-studentske-liste-i-cebac-a-o-ekonomskoj-buducnosti-srbije.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T18:43:27.000Z",
+      "updatedAt": "2026-12-11T18:43:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6105041/delegacija-eu-sa-predstavnicima-studentske-liste-i-cebac-a-o-ekonomskoj-buducnosti-srbije.html",
+          "publishedAt": "2026-12-11T18:43:27.000Z"
+        }
+      ],
+      "score": 0.0801,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4c2f4e4b39aff6e3",
+      "title": "Česi grade auto-put pod krovom: Kilometar ovog projekta košta više od 40 miliona evra",
+      "snippet": "Na planiranoj deonici između mesta Bzenec i Bzenec-Přívoz više od dva kilometra auto-puta dobiće krov. Trasa, naime, prolazi kroz područje Bzenecká Doubrava–Strážnické Pomoraví, koje pripada mreži Natura 2000.",
+      "url": "https://www.blic.rs/biznis/nekretnine/ceska-gradi-natkriveni-auto-put-vredan-40-miliona-evra-po-kilometru/88vy48j",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F2bEk9lMaHR0cDovL29jZG4uZXUvaW1hZ2VzL3B1bHNjbXMvTmpJN01EQV8vMDU3ZTNlMjVjMGFmNTc2MDMxZjFkZmNmYzkyNTY2MTMuanBlZ5GTBc0CQs0BgYEAAQ&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:32:00.000Z",
+      "updatedAt": "2026-12-11T23:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/nekretnine/ceska-gradi-natkriveni-auto-put-vredan-40-miliona-evra-po-kilometru/88vy48j",
+          "publishedAt": "2026-12-11T23:32:00.000Z"
+        }
+      ],
+      "score": 0.0773,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5ded43aa4aa13370",
+      "title": "Fond prodaje 75.000 dionica cementare u Kaknju, paket vrijedan 7,5 miliona KM",
+      "snippet": "Sarajevska berza zakazala je za 21. decembar vanrednu aukciju na kojoj će biti ponuđeno 75.000 dionica kompanije Heidelberg Materials Cement BiH d.d. Kakanj, po cijeni od 100 KM po dionici, saopćeno je iz Berze.",
+      "url": "https://www.klix.ba/biznis/finansije/fond-prodaje-75000-dionica-cementare-u-kaknju-paket-vrijedan-75-miliona-km/261211278",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211278.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:36:00.000Z",
+      "updatedAt": "2026-12-11T21:36:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/finansije/fond-prodaje-75000-dionica-cementare-u-kaknju-paket-vrijedan-75-miliona-km/261211278",
+          "publishedAt": "2026-12-11T21:36:00.000Z"
+        }
+      ],
+      "score": 0.077,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ea565a79c39c681c",
+      "title": "Sarajlija kojeg je odlikovala Finska: Fuad Strik o tome šta čini dobrog lidera i zašto investitori zaobilaze BiH",
+      "snippet": "Karijera duga gotovo pet decenija odvela je Sarajliju Fuada Strika od zlatnog doba domaćeg giganta Energoinvesta, preko čelne pozicije bh.",
+      "url": "https://www.klix.ba/biznis/ekonomija/sarajlija-kojeg-je-odlikovala-finska-fuad-strik-o-tome-sta-cini-dobrog-lidera-i-zasto-investitori-zaobilaze-bih/261211148",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211148.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:12:00.000Z",
+      "updatedAt": "2026-12-11T21:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/ekonomija/sarajlija-kojeg-je-odlikovala-finska-fuad-strik-o-tome-sta-cini-dobrog-lidera-i-zasto-investitori-zaobilaze-bih/261211148",
+          "publishedAt": "2026-12-11T21:12:00.000Z"
+        }
+      ],
+      "score": 0.075,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_087134836142f192",
+      "title": "Metan skočio na 191 dinar i topi uštedu svima koji su \"prepravljali\" automobile: Vozači pokrenuli peticiju za pojeftinjenje goriva",
+      "snippet": "Na portalu Peticije.online pokrenuta je inicijativa za smanjenje maloprodajne cene komprimovanog prirodnog gasa (CNG), poznatog kao metan.",
+      "url": "https://www.blic.rs/biznis/vesti/vozaci-traze-jeftiniji-metan-pokrenuta-peticija-za-nizu-cenu-goriva-na-pumpama/06zvj5g",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHq6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80YmZiYzM3YjU3ZjZiNGJhZDJkZGY4ZTU0MTgwZjAyOS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:46:43.000Z",
+      "updatedAt": "2026-12-11T21:46:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/vozaci-traze-jeftiniji-metan-pokrenuta-peticija-za-nizu-cenu-goriva-na-pumpama/06zvj5g",
+          "publishedAt": "2026-12-11T21:46:43.000Z"
+        }
+      ],
+      "score": 0.0682,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9385453ae29ccdc1",
+      "title": "Veče posvećeno Frenku Sinatri u centru Beograda",
+      "snippet": "Frank Sinatra, rođen 12. decembra 1915. godine, obeležio je istoriju popularne muzike svojim prepoznatljivim glasom, interpretacijama džez i pop standarda i karijerom koja je trajala više od pet decenija.",
+      "url": "https://bizlife.rs/vece-posveceno-frenku-sinatri-u-centru-beograda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FFrank-Sinatra-B-Day-vizual.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T16:30:00.000Z",
+      "updatedAt": "2026-12-11T16:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/vece-posveceno-frenku-sinatri-u-centru-beograda/",
+          "publishedAt": "2026-12-11T16:30:00.000Z"
+        }
+      ],
+      "score": 0.0564,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_45644bf4e84af794",
+      "title": "Tajm proglasio Darija Amodeija za ličnost 2026. godine: Šef Antropika među najuticajnijima u svetu veštačke inteligencije",
+      "snippet": "Američki magazin Tajm proglasio je izvršnog direktora kompanije Antropik (Anthropic) Darija Amodeija za ličnost 2026. godine, ističući njegovu ulogu u donošenju istorijskih odluka o tome kako će veštačka inteligencija promeniti svet, preneo je Rojters.",
+      "url": "https://www.danas.rs/vesti/ekonomija/tajm-proglasio-darija-amodeija-za-licnost-2026-godine-sef-antropika-medju-najuticajnijima-u-svetu-vestacke-inteligencije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fshutterstock_2801986151-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:25:09.000Z",
+      "updatedAt": "2026-12-11T09:36:05.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/tajm-proglasio-darija-amodeija-za-licnost-2026-godine-sef-antropika-medju-najuticajnijima-u-svetu-vestacke-inteligencije/",
+          "publishedAt": "2026-12-11T09:25:09.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/dario-amodei-proglasen-za-licnost-godine-po-izboru-americkog-magazina-tajm/cm604vh",
+          "publishedAt": "2026-12-11T09:36:05.000Z"
+        }
+      ],
+      "score": 0.0502,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2d45469b333bb599",
+      "title": "Zašto je taksi u Beogradu toliko skup, a do vozila je i dalje teško doći?",
+      "snippet": "Po sadašnjim cenama taksi prevoza u Beogradu, vožnja taksijem za mnoge predstavlja luksuz koji sebi priušte samo u posebnim prilikama, poput odlaska na slavu.",
+      "url": "https://bizlife.rs/zasto-je-taksi-u-beogradu-toliko-skup-a-do-vozila-je-i-dalje-tesko-doci/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "updatedAt": "2026-12-11T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/zasto-je-taksi-u-beogradu-toliko-skup-a-do-vozila-je-i-dalje-tesko-doci/",
+          "publishedAt": "2026-12-11T14:00:00.000Z"
+        }
+      ],
+      "score": 0.0494,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a2089167a9c91f97",
+      "title": "NIS ponovo čeka odluku Vašingtona – nova licenca na mesec dana ili korak bliže trajnom rešenju",
+      "snippet": "NIS-u danas ističe američka licenca za rad, dok se na odobrenje dogovora o preuzimanju ruskog udela u kompaniji i dalje čeka. Sagovornice RTS-a očekuju produženje licence, ali različito ocenjuju izglede za prodaju akcija mađarskom MOL-u.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6104140/nis-ponovo-ceka-odluku-vasingtona--nova-licenca-na-mesec-dana-ili-korak-blize-trajnom-resenju.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:44:44.000Z",
+      "updatedAt": "2026-12-11T08:44:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6104140/nis-ponovo-ceka-odluku-vasingtona--nova-licenca-na-mesec-dana-ili-korak-blize-trajnom-resenju.html",
+          "publishedAt": "2026-12-11T08:44:44.000Z"
+        }
+      ],
+      "score": 0.0484,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c05de123af6e5752",
+      "title": "Kreativnost nema luksuz ponavljanja – otvorene su prijave za Dane komunikacija",
+      "snippet": "Dani komunikacija od 6. do 9. maja 2027. godine u Rovinju okupljaju komunikacijsku industriju, međunarodne perspektive i ljude koji imaju šta da kažu o njenom razvoju.",
+      "url": "https://bizlife.rs/kreativnost-nema-luksuz-ponavljanja-otvorene-su-prijave-za-dane-komunikacija/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T13:30:00.000Z",
+      "updatedAt": "2026-12-11T13:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/kreativnost-nema-luksuz-ponavljanja-otvorene-su-prijave-za-dane-komunikacija/",
+          "publishedAt": "2026-12-11T13:30:00.000Z"
+        }
+      ],
+      "score": 0.0482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7e57ae9c933d1d40",
+      "title": "Kada se različiti ritmovi spoje u bend",
+      "snippet": "Kažu da dobar tim mora da bude dobro uigran. „MU(VERS)”, bend kompanije Milšped, taj izraz shvata bukvalno.",
+      "url": "https://bizlife.rs/kada-se-razliciti-ritmovi-spoje-u-bend/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FUntitled-5684-1024x683.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:50:27.000Z",
+      "updatedAt": "2026-12-11T12:50:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/kada-se-razliciti-ritmovi-spoje-u-bend/",
+          "publishedAt": "2026-12-11T12:50:27.000Z"
+        }
+      ],
+      "score": 0.0467,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5d9e1ac24961975c",
+      "title": "Otkriveno kolika bi bila minimalna odšteta ukoliko bi Srbija otkazala izložbu Ekspo",
+      "snippet": "Generalni sekretar Međunarodnog biroa za izložbe Dimitrije Kerkenzes rekao je novinarima da bi minimalna odšteta koju bi Srbija platila ukoliko bi otk",
+      "url": "https://nova.rs/vesti/biznis/otkriveno-kolika-bi-bila-minimalna-odsteta-ukoliko-bi-srbija-otkazala-izlozbu-ekspo/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1796979619_Surcin_Expo_gradiliste_111226_foto_Filip_Kraincanic.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:12:47.000Z",
+      "updatedAt": "2026-12-11T09:12:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/otkriveno-kolika-bi-bila-minimalna-odsteta-ukoliko-bi-srbija-otkazala-izlozbu-ekspo/",
+          "publishedAt": "2026-12-11T09:12:47.000Z"
+        }
+      ],
+      "score": 0.0444,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9894b04ba1560d5c",
+      "title": "Mihailo Ponjavić je novi predsednik Upravnog odbora IAB Serbia",
+      "snippet": "Na sednici Upravnog odbora IAB Serbia, održanoj 10. decembra 2026. godine, za novog predsednika Upravnog odbora izabran je Mihailo Ponjavić, Media Director u kompaniji Media House i dugogodišnji član Upravnog odbora Udruženja.",
+      "url": "https://bizlife.rs/mihailo-ponjavic-je-novi-predsednik-upravnog-odbora-iab-serbia/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:30:00.000Z",
+      "updatedAt": "2026-12-11T12:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/mihailo-ponjavic-je-novi-predsednik-upravnog-odbora-iab-serbia/",
+          "publishedAt": "2026-12-11T12:30:00.000Z"
+        }
+      ],
+      "score": 0.0459,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_64ae350923c4d842",
+      "title": "Osnovana Generali The Human Safety Net Fondacija, prvi donatori okupili se u Ambasadi Italije",
+      "snippet": "U Ambasadi Italije u Beogradu obeležen je početak rada Generali The Human Safety Net Fondacije, čime je krunisana gotovo decenija podrške koju kompanija Generali kroz istoimenu inicijativu pruža porodicama sa malom decom širom Srbije.",
+      "url": "https://bizlife.rs/osnovana-generali-the-human-safety-net-fondacija-prvi-donatori-okupili-se-u-ambasadi-italije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FOsnovana-Generali-The-Human-Safety-Net-Fondacija_3-1024x683.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:20:00.000Z",
+      "updatedAt": "2026-12-11T12:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/osnovana-generali-the-human-safety-net-fondacija-prvi-donatori-okupili-se-u-ambasadi-italije/",
+          "publishedAt": "2026-12-11T12:20:00.000Z"
+        }
+      ],
+      "score": 0.0455,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f9ad295576c33867",
+      "title": "Generalni sekretar Biroa za izložbe Dimitrije Kerkenzes obilazi gradilište u Surčinu: Održavanje Ekspa zavisi od nove vlade, predstavnici studenata nisu to kategorički odbili FOTO",
+      "snippet": "Generalni sekretar Međunarodnog biroa za izložbe Dimitrije Kerkenzes obilazi gradilište na kom se završavaju objekti za Ekspo u Surčinu. On je izjavio",
+      "url": "https://nova.rs/vesti/biznis/generalni-sekretar-bie-dimitrije-kerkenzes-obilazi-gradilite-ekspa/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1796979605_Surcin_Expo_gradiliste_111226_foto_Filip_Kraincanic.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:55:54.000Z",
+      "updatedAt": "2026-12-11T08:55:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/generalni-sekretar-bie-dimitrije-kerkenzes-obilazi-gradilite-ekspa/",
+          "publishedAt": "2026-12-11T08:55:54.000Z"
+        }
+      ],
+      "score": 0.0439,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fbe678d2a9b429ff",
+      "title": "Hleb & Kifle u 2027. nastavlja da širi mrežu pekara i ulaže u kvalitet ponude",
+      "snippet": "Širenje mreže pekara, razvoj novih proizvoda, ulaganje u kvalitet asortimana i pokretanje programa lojalnosti obeležili su poslovanje kompanije Hleb & Kifle u 2026.",
+      "url": "https://bizlife.rs/hleb-kifle-u-2027-nastavlja-da-siri-mrezu-pekara-i-ulaze-u-kvalitet-ponude/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FHIK_event-34-1024x683.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "updatedAt": "2026-12-11T12:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/hleb-kifle-u-2027-nastavlja-da-siri-mrezu-pekara-i-ulaze-u-kvalitet-ponude/",
+          "publishedAt": "2026-12-11T12:00:00.000Z"
+        }
+      ],
+      "score": 0.0448,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b68d65e41949b241",
+      "title": "Kako odabrati betonsku ogradu",
+      "snippet": "Betonske ograde imaju mnogobrojne prednosti. Jedna od najistaknutijih je sigurnost koju pružaju, praćena lakoćom održavanja.",
+      "url": "https://www.danas.rs/vesti/ekonomija/kako-odabrati-betonsku-ogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fshutterstock_1440248936-e1796977389723-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:23:56.000Z",
+      "updatedAt": "2026-12-11T08:23:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/kako-odabrati-betonsku-ogradu/",
+          "publishedAt": "2026-12-11T08:23:56.000Z"
+        }
+      ],
+      "score": 0.0429,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_709fdb8356e8d6d7",
+      "title": "Skijanje nadomak jednog od najtoplijih gradova na svetu: Ovde zima izgleda sasvim drugačije",
+      "snippet": "Na samo nekoliko sati vožnje od vrelog Feniksa, u američkoj saveznoj državi Arizoni, nalazi se skijalište na kojem se zimi spušta niz snežne padine sa pogledom na Veliki kanjon.",
+      "url": "https://bizlife.rs/skijanje-nadomak-jednog-od-najtoplijih-gradova-na-svetu-ovde-zima-izgleda-sasvim-drugacije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F118.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "updatedAt": "2026-12-11T09:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/skijanje-nadomak-jednog-od-najtoplijih-gradova-na-svetu-ovde-zima-izgleda-sasvim-drugacije/",
+          "publishedAt": "2026-12-11T09:30:00.000Z"
+        }
+      ],
+      "score": 0.04,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8a18cb0333178884",
+      "title": "BIZLife vodič za novogodišnje poklone: Cegeri koji spajaju praktičnost, dizajn i originalne poruke",
+      "snippet": "Šta pokloniti prijateljima, kolegama ili članovima porodice za Novu godinu, a da to bude nešto što će zaista koristiti i što neće završiti na dnu fioke?",
+      "url": "https://bizlife.rs/bizlife-vodic-za-novogodisnje-poklone-cegeri-koji-spajaju-prakticnost-dizajn-i-originalne-poruke/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:30:00.000Z",
+      "updatedAt": "2026-12-11T08:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/bizlife-vodic-za-novogodisnje-poklone-cegeri-koji-spajaju-prakticnost-dizajn-i-originalne-poruke/",
+          "publishedAt": "2026-12-11T08:30:00.000Z"
+        }
+      ],
+      "score": 0.0383,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_032758babf71fc85",
+      "title": "Fond PIO objavio stanje na računu: Poznato i koliko je novca isplaćeno penzionerima",
+      "snippet": "Republički fond za penzijsko i invalidsko osiguranje raspolagao je sa 44 milijarde dinara na svojim računima na kraju septembra ove godine, dok je prosečna penzija u periodu od januara do septembra iznosila 56.836 dinara, pokazuju podaci o finansijskom poslovanju Fonda koje je…",
+      "url": "https://www.blic.rs/biznis/vesti/fond-pio-objavio-stanje-na-racunu-poznato-i-koliko-je-novca-isplaceno-penzionerima/3t42tgm",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F3Cik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MTE4NDliN2E3MmNiMjdmZjY4MjI1MGE5N2RhODMyMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:40:53.000Z",
+      "updatedAt": "2026-12-11T09:40:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/fond-pio-objavio-stanje-na-racunu-poznato-i-koliko-je-novca-isplaceno-penzionerima/3t42tgm",
+          "publishedAt": "2026-12-11T09:40:53.000Z"
+        }
+      ],
+      "score": 0.0353,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f78d18d62a40c6b4",
+      "title": "Čas muzike 1.800 dinara, čišćenje 1.000 po satu: Evo koliko se plaćaju poslovi za dodatnu zaradu",
+      "snippet": "Čas muzike najskuplji je među šest usluga koje je BizLife uporedio na osnovu oglasa, sa srednjom cenom od 1.800 dinara. Časovi za studente su na 1.600, privatni časovi na 1.400, dok je srednja satnica za čišćenje i negu starijih 1.000 dinara.",
+      "url": "https://www.blic.rs/biznis/moj-novac/za-sat-vremena-zarada-1800-dinara-ovo-su-najtrazeniji-honorarni-poslovi-u-srbiji/g7tgv22",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FwvCk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lOTg1MDkzNzgyZmQ3MTM1MjIyOTk3YjJlYmIzOGVhZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:36:57.000Z",
+      "updatedAt": "2026-12-11T09:36:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novac/za-sat-vremena-zarada-1800-dinara-ovo-su-najtrazeniji-honorarni-poslovi-u-srbiji/g7tgv22",
+          "publishedAt": "2026-12-11T09:36:57.000Z"
+        }
+      ],
+      "score": 0.0352,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_49c2dc21c209c94f",
+      "title": "Dupli pas starih poznanika, doskorašnjeg ministra i bivšeg košarkaša",
+      "snippet": "Istražujemo: Zašto je ugovor za gradnju Prokopa bio štetan za državu i ko je profitirao",
+      "url": "https://radar.nova.rs/ekonomija/zasto-je-ugovor-za-prokop-stetan-za-drzavu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1763980896_1676793022-331353519_1455081991968838_46225299715716273-240x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T23:03:00.000Z",
+      "updatedAt": "2026-12-10T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/ekonomija/zasto-je-ugovor-za-prokop-stetan-za-drzavu/",
+          "publishedAt": "2026-12-10T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0302,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_485202d8e52afb46",
+      "title": "\"Dovedite nekog nezavisnog!\" Prvi čovek BIE traži od Srbije da angažuje stranu firmu za proveru bezbednosti objekata na Ekspu",
+      "snippet": "Generalni sekretar Međunarodnog biroa za izložbe (BIE) Dimitri Kerkentzes izjavio je danas tokom obilaska gradilista Ekspo kompleksa u Surčinu da je predložio da Srbija angažuje nezavisnu međunarodnu kompaniju da izvrši procenu bezbednosti objekata za Ekspo i da će nastaviti da…",
+      "url": "https://www.blic.rs/biznis/vesti/kerkentzes-dovedite-nekog-nezavisnog-da-izvrsi-proveru-bezbednosti-objekata-za-ekspo/sc9xnk1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FE0tk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kN2I0ZDVlZThlN2IwMzQ1OTE0NWEzNDlhZWExNDE1ZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:30:38.000Z",
+      "updatedAt": "2026-12-11T09:30:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/kerkentzes-dovedite-nekog-nezavisnog-da-izvrsi-proveru-bezbednosti-objekata-za-ekspo/sc9xnk1",
+          "publishedAt": "2026-12-11T09:30:38.000Z"
+        }
+      ],
+      "score": 0.035,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

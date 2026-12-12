@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Kultura",
+  "categorySlug": "kultura",
+  "totalItems": 23,
+  "items": [
+    {
+      "id": "clu_7615e4e652c9808d",
+      "title": "Holivud ponovo otkriva Odri Hepbern: U pripremi dva konkurentska filma o legendarnoj glumici",
+      "snippet": "Više od 30 godina nakon smrti filmske ikone Odri Hepbern, neki od najistaknutijih holivudskih filmskih stvaralaca rade na dva konkurentska dugometražna filma o njenom životu.",
+      "url": "https://www.danas.rs/kultura/stizu-dva-filma-o-odri-hepbern/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0826607515-e1797082668526-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:01:53.000Z",
+      "updatedAt": "2026-12-12T17:01:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/stizu-dva-filma-o-odri-hepbern/",
+          "publishedAt": "2026-12-12T17:01:53.000Z"
+        }
+      ],
+      "score": 2.0645,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_90be05dd6860a0d4",
+      "title": "Imala je 17 godina i plašila se da nije dovoljno dobra za \"Fantoma iz opere\": Onda je uradila nešto neobično",
+      "snippet": "Emi Rosum (40) okrenula se natprirodnom pre nego što je stala pred kamere za filmsku adaptaciju mjuzikla „Fantom iz opere” iz 2004. godine.",
+      "url": "https://www.blic.rs/kultura/imala-je-17-godina-i-plasila-se-da-nije-dovoljno-dobra-za-fantoma-iz-opere-onda-je/jy388n0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FhE8k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZmJkYWJjMGU0NGFiMTVjNzU4NjY5MjJhYWRiMWJhYS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "updatedAt": "2026-12-12T17:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/imala-je-17-godina-i-plasila-se-da-nije-dovoljno-dobra-za-fantoma-iz-opere-onda-je/jy388n0",
+          "publishedAt": "2026-12-12T17:00:00.000Z"
+        }
+      ],
+      "score": 1.5778,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_55dba4402171539c",
+      "title": "Odlažu se koncerti The Buzzcocks, Goblina i TBF",
+      "snippet": "Zbog tragedije koja se dogodila u Bariču, koncerti bendova The Buzzcocks i Goblini, zakazani za večeras, 12. decembra, u Zappa Bazi i Zappa Barci, odl",
+      "url": "https://nova.rs/kultura/odlazu-se-koncerti-the-buzzcocks-goblina-i-tbf/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F8%2F13%2F1786610051_profimedia-1031628082.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:29:16.000Z",
+      "updatedAt": "2026-12-12T16:29:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/odlazu-se-koncerti-the-buzzcocks-goblina-i-tbf/",
+          "publishedAt": "2026-12-12T16:29:16.000Z"
+        }
+      ],
+      "score": 1.5633,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5b3920713a80f53e",
+      "title": "\"MISLIO SAM DA NEĆE PREŽIVETI\" Glumac se oglasio nakon što mu je majka završila u Urgentnom posle detonacije u Bariču: \"Sutra joj je rođendan\"",
+      "snippet": "Majka glumca Peđe Damnjanovića povređena je tokom detonacije u Bariču, gde živi, i trenutno je u Urgentnom centru. Njeno stanje je bolje, kako je otkrio njen sin.",
+      "url": "https://www.blic.rs/sudbine/glumac-pedja-damjanovic-mislio-sam-da-mi-majka-nece-preziveti-posle-detonacije/546b63m",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FSlOk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84ZGU4ZTAwMTdkNzY0MTdlZDFiMmFkYTAzMDJjNDgyYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:25:00.000Z",
+      "updatedAt": "2026-12-12T16:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/glumac-pedja-damjanovic-mislio-sam-da-mi-majka-nece-preziveti-posle-detonacije/546b63m",
+          "publishedAt": "2026-12-12T16:25:00.000Z"
+        }
+      ],
+      "score": 1.1766,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e42317ea0ce23545",
+      "title": "Eksplozije u Bariču kod Beograda: Šta znamo do sada",
+      "snippet": "Došlo je do serije eksplozija u beogradskom naselju Barič, u fabrici namenske industrije, stanovništvo je evakuisano, više od 1.600 je povređeno, a ima i stradalih.",
+      "url": "https://www.bbc.com/serbian/articles/cw772gvj4j8go/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fef2b%2Flive%2Fe8424190-f632-11f1-a177-cdd300155b36.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T13:52:38.000Z",
+      "updatedAt": "2026-12-12T13:52:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cw772gvj4j8go/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T13:52:38.000Z"
+        }
+      ],
+      "score": 0.7117,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3d5c5e8ab2fe4709",
+      "title": "Solidarnost za Barič: Svi se prikuljučuju pružanju pomoći ugroženima (Spisak se dopunjava)",
+      "snippet": "Jutros oko 3:30 u fabrici u Bariču kod Obrenovca odjeknula je serija snažnih eksplozija. Veliki broj ljudi je povređen, a kuće su teško oštećene.",
+      "url": "https://bizlife.rs/solidarnost-za-baric-svi-se-prikuljucuju-pomoci-ugrozenima-spisak-se-dopunjava/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fs.w.org%2Fimages%2Fcore%2Femoji%2F17.0.2%2F72x72%2F2764.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T12:02:39.000Z",
+      "updatedAt": "2026-12-12T12:02:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/solidarnost-za-baric-svi-se-prikuljucuju-pomoci-ugrozenima-spisak-se-dopunjava/",
+          "publishedAt": "2026-12-12T12:02:39.000Z"
+        }
+      ],
+      "score": 0.3777,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_287edc1efdaad220",
+      "title": "Ljubav, kafa i jedan pogrešan poljubac: Zašto ne možemo da odolimo romantičnim komedijama?",
+      "snippet": "Za književni žanr čiji kraj uglavnom možemo da naslutimo već na prvim stranicama, ljubavni romani imaju neobičnu sposobnost da nas drže u neizvesnosti.",
+      "url": "https://bizlife.rs/ljubav-kafa-i-jedan-pogresan-poljubac-zasto-ne-mozemo-da-odolimo-romanticnim-komedijama/",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T09:30:00.000Z",
+      "updatedAt": "2026-12-12T09:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/ljubav-kafa-i-jedan-pogresan-poljubac-zasto-ne-mozemo-da-odolimo-romanticnim-komedijama/",
+          "publishedAt": "2026-12-12T09:30:00.000Z"
+        }
+      ],
+      "score": 0.2456,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fb88aa450748245c",
+      "title": "Veliki prevrati se ne izvode samo sa istomišljenicima",
+      "snippet": "Jurica Pavičić, pisac",
+      "url": "https://radar.nova.rs/kultura-radar/jurica-pavicic-pisac-intervju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FJurica-Pavicic-Foto-Filip-Kraincanic-Radar-18-200x300.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:03:00.000Z",
+      "updatedAt": "2026-12-11T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/jurica-pavicic-pisac-intervju/",
+          "publishedAt": "2026-12-11T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0959,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bbf967f8eaa6a8de",
+      "title": "„Zbog tebe, zbog sebe, zbog drugih“: Rade Šerbedžija u Sava Centru",
+      "snippet": "Vrsni umetnik Rade Šerbedžija se posle više od dve godine vraća pred beogradsku publiku. Sa svojim bendom Zapadni kolodvor 26. februara 2027.",
+      "url": "https://bizlife.rs/zbog-tebe-zbog-sebe-zbog-drugih-rade-serbedzija-u-sava-centru/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FRade-Serbedzija-foto-Vladan-Elakovic-1024x1024.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "updatedAt": "2026-12-11T16:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/zbog-tebe-zbog-sebe-zbog-drugih-rade-serbedzija-u-sava-centru/",
+          "publishedAt": "2026-12-11T16:00:00.000Z"
+        }
+      ],
+      "score": 0.0549,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d52822754661db55",
+      "title": "Film „Otadžbina“ Pavela Pavlikovskog otvara drugo izdanje Beograd Film Festivala",
+      "snippet": "Nagrađivani film, koji je osvojio priznanje za režiju u Kanu i dobio 11 nominacija za Evropske filmske nagrade, konačno stiže pred domaću publiku. Drugo izdanje BFF-a biće održano od 29. januara do 5. februara 2027.",
+      "url": "https://bizlife.rs/film-otadzbina-pavela-pavlikovskog-otvara-drugo-izdanje-beograd-film-festivala/",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "updatedAt": "2026-12-11T15:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/film-otadzbina-pavela-pavlikovskog-otvara-drugo-izdanje-beograd-film-festivala/",
+          "publishedAt": "2026-12-11T15:00:00.000Z"
+        }
+      ],
+      "score": 0.052,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bae00e32909ab7f8",
+      "title": "Novi roman Jasminke Petrović „Plavetna ulica 15″",
+      "snippet": "U izdanju Kreativnog centra objavljena je Plavetna ulica 15, novi roman Jasminke Petrović, naše najnagrađivanije autorke za decu i mlade.",
+      "url": "https://www.danas.rs/kultura/jasminka-petrovic-plavetna-ulica-15-roman/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FPlavetna-ulica-15-vizual-e1796981160256-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:27:00.000Z",
+      "updatedAt": "2026-12-11T09:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/jasminka-petrovic-plavetna-ulica-15-roman/",
+          "publishedAt": "2026-12-11T09:27:00.000Z"
+        }
+      ],
+      "score": 0.0449,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d79dbc3206a5862f",
+      "title": "Ukrajina optužuje istaknute ruske arheologe za ratne zločine",
+      "snippet": "Stručnjaci muzeja Ermitaža u Sankt Peterburgu i Puškinovog muzeja likovnih umetnosti u Moskvi su među onima protiv kojih su podignute optužbe zbog višedecenijskih arheoloških istraživanja na okupiranom Krimu.",
+      "url": "https://www.bbc.com/serbian/articles/cwp83pl3k6k6o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fa9e3%2Flive%2F59f67020-c642-11f1-abff-0d918239b2e3.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T06:11:45.000Z",
+      "updatedAt": "2026-12-11T06:11:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cwp83pl3k6k6o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T06:11:45.000Z"
+        }
+      ],
+      "score": 0.0435,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17658a24ae812c72",
+      "title": "Izložba i proglašenje pobednika konkursa o Dilanu Dogu Kragujevac Comic Con u Narodnoj biblioteci",
+      "snippet": "Udruženje Svet stripa poziva medije, ljubitelje devete umetnosti i sve zainteresovane građane na proglašenje pobednika rođendanskih konkursa „Tri table za Dilana” i „Najbolja ilustracija Dilana Doga 2026” i otvaranje izložbe radova, koje će biti održano večeras, u kragujevačkoj…",
+      "url": "https://www.danas.rs/kultura/izlozba-i-proglasenje-pobednika-konkursa-o-dilanu-dogu-kragujevac-comic-con-u-narodnoj-biblioteci/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F09%2FDilan-Dog-geektyrant.com_-e1796977218771-300x173.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:31:41.000Z",
+      "updatedAt": "2026-12-11T08:31:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/izlozba-i-proglasenje-pobednika-konkursa-o-dilanu-dogu-kragujevac-comic-con-u-narodnoj-biblioteci/",
+          "publishedAt": "2026-12-11T08:31:41.000Z"
+        }
+      ],
+      "score": 0.0431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ecc5c3805f1c3f57",
+      "title": "Mansory tunirao Lamborghini Temerario, snaga do 1.100 KS",
+      "snippet": "Njemački tuner Mansory predstavio je paket za Lamborghini Temerario s karbonskim dijelovima karoserije, velikim stražnjim krilom, novim felgama i snagom hibridnog pogona povećanom do 1.100 KS.",
+      "url": "https://www.klix.ba/auto/tuning/mansory-tunirao-lamborghini-temerario-snaga-do-1100-ks/261211068",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211068.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:53:00.000Z",
+      "updatedAt": "2026-12-11T08:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/tuning/mansory-tunirao-lamborghini-temerario-snaga-do-1100-ks/261211068",
+          "publishedAt": "2026-12-11T08:53:00.000Z"
+        }
+      ],
+      "score": 0.0389,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_469a83ca84debe26",
+      "title": "Shelby za 60 godina Super Snakea predstavio Mustang s više od 850 KS",
+      "snippet": "Shelby American predstavio je Super Snake za 2027. godinu, kojim obilježava 60 godina od prvog Super Snakea.",
+      "url": "https://www.klix.ba/auto/noviteti/shelby-za-60-godina-super-snakea-predstavio-mustang-s-vise-od-850-ks/261211058",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211058.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:41:00.000Z",
+      "updatedAt": "2026-12-11T08:41:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/noviteti/shelby-za-60-godina-super-snakea-predstavio-mustang-s-vise-od-850-ks/261211058",
+          "publishedAt": "2026-12-11T08:41:00.000Z"
+        }
+      ],
+      "score": 0.0386,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9e8ae56e55818819",
+      "title": "Robert Kijosaki prodao sav Bitcoin: Upozorava na „Veliku depresiju” i tvrdi da će jedna stvar ponovo biti kralj",
+      "snippet": "Robert Kijosaki, autor knjige „Bogati otac, siromašni otac” i dugogodišnji zagovornik Bitcoina, saopštio je da je prodao sve svoje kriptovalute i prešao u gotovinu.",
+      "url": "https://bizlife.rs/robert-kijosaki-prodao-sav-bitcoin-upozorava-na-veliku-depresiju-i-tvrdi-da-ce-jedna-stvar-ponovo-biti-kralj/",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/robert-kijosaki-prodao-sav-bitcoin-upozorava-na-veliku-depresiju-i-tvrdi-da-ce-jedna-stvar-ponovo-biti-kralj/",
+          "publishedAt": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "score": 0.0375,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_490c5c5dd06ffd91",
+      "title": "U Srpskom istorijskom muzeju besplatna novogodišnja izložba \"Praznici s potpisom prošlosti\"",
+      "snippet": "Povodom predstojećih novogodišnjih i božićnih praznika, Srpski istorijski muzej u Beogradu poziva sve zainteresovane da sa decom, uzrasta od 5 do 11 godina, posete besplatnu novogodišnju poklon-izložbu „Praznici s potpisom prošlosti” u holu Muzeja od 11. decembra do 17. januara.",
+      "url": "https://www.blic.rs/kultura/u-srpskom-istorijskom-muzeju-besplatna-novogodisnja-izlozba-praznici-s-potpisom/z5s59rb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FNE9k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMThhNzAwOTU3ODEzZGZkYjU2OTc2NWMyODBlNGRkOC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "updatedAt": "2026-12-11T09:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/u-srpskom-istorijskom-muzeju-besplatna-novogodisnja-izlozba-praznici-s-potpisom/z5s59rb",
+          "publishedAt": "2026-12-11T09:30:00.000Z"
+        }
+      ],
+      "score": 0.035,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f413503c110f9564",
+      "title": "Gordost i predrasuda uživo: Filmska lokacija nove Netflix serije nudi jedinstvenu priliku za noćenje",
+      "snippet": "Platforma za smeštaj Airbnb u saradnji sa streaming servisom Netflix nudi jedinstvenu priliku da provedete noć u porodičnoj kući sestara Bennet u engleskom okrugu Hertfordshire, gde je snimana nova šestodelna adaptacija čuvenog romana Džejn Ostin sa Olivijom Kolman i Emom Korin…",
+      "url": "https://www.blic.rs/good-life/enterijer-i-dizajn/airbnb-i-netflix-nude-noc-u-kuci-iz-serije-ponos-i-predrasuda/5j0djsd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FU5ik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NDdlOWM3MDdhMTZiOTkxMGExYTZmNzc2ZGE0ZWU3My5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:03:06.000Z",
+      "updatedAt": "2026-12-11T09:03:06.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/good-life/enterijer-i-dizajn/airbnb-i-netflix-nude-noc-u-kuci-iz-serije-ponos-i-predrasuda/5j0djsd",
+          "publishedAt": "2026-12-11T09:03:06.000Z"
+        }
+      ],
+      "score": 0.0343,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_881ede47f4d3b070",
+      "title": "Wajda 100: Zapisi u ožiljcima života",
+      "snippet": "Izložba: Andžej Vajda i Japan",
+      "url": "https://radar.nova.rs/kultura-radar/wajda-100-andzej-vajda-japan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F03%2Fprofimedia-0290194014-300x208.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T23:03:00.000Z",
+      "updatedAt": "2026-12-10T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/wajda-100-andzej-vajda-japan/",
+          "publishedAt": "2026-12-10T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0302,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c91ce5d71ba16b34",
+      "title": "Prvo su joj rekli \"ne\" na audiciji, a onda su joj ponudili i da režira i da glumi u filmu",
+      "snippet": "Dajan Kiton bila je jedna od najprepoznatljivijih holivudskih glumica, ali uprkos brojnim uspesima tokom karijere, nije uvek dobijala uloge koje je želela.",
+      "url": "https://www.blic.rs/kultura/prvo-su-joj-rekli-ne-na-audiciji-a-onda-su-joj-ponudili-i-da-rezira-i-da-glumi-u/cj41p73",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHi5k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zODNkYTdiOGYyNDQ3NGYwNGFiNDZjOTk2MWQ1YWFjZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "updatedAt": "2026-12-11T09:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/prvo-su-joj-rekli-ne-na-audiciji-a-onda-su-joj-ponudili-i-da-rezira-i-da-glumi-u/cj41p73",
+          "publishedAt": "2026-12-11T09:00:00.000Z"
+        }
+      ],
+      "score": 0.0342,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a63527c7fb407d0a",
+      "title": "Najbolji filmovi 2026. godine po izboru kritičara magazina Variety",
+      "snippet": "Od dokumentarnih ostvarenja koja preispituju granice stvarnosti i fikcije, preko intimnih porodičnih drama i političkih trilera, do spektakularnih filmova o čudovištima – 2026. godina donela je niz ostvarenja koja su pomerila granice filmske umetnosti.",
+      "url": "https://www.danas.rs/kultura/najbolji-filmovi-2026-kriticari-variety/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1156883124-e1796897847541-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:02:47.000Z",
+      "updatedAt": "2026-12-10T19:02:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/najbolji-filmovi-2026-kriticari-variety/",
+          "publishedAt": "2026-12-10T19:02:47.000Z"
+        }
+      ],
+      "score": 0.0265,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9575c5903aee11c4",
+      "title": "„Sramno je kako Selaković brani zlodela u bioskopu Kinoteke“: Struka o nastupu eks ministra na sednici Odbora za kulturu",
+      "snippet": "Od ogromne \"zaostavštine\" vlasti koja je više od decenije, posebno poslednje dve godine, sistemski devastirala kulturna dostignuća, kulturnu baštinu, ustanove kulture, višedecenijske manifestacije sa međunarodnim ugledom i celu kulturnu scenu, tema skupštinske sednice novog…",
+      "url": "https://www.danas.rs/kultura/selakovic-bioskop-kinoteke-sednica-odbor-za-kulturu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F18-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T18:58:50.000Z",
+      "updatedAt": "2026-12-10T18:58:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/selakovic-bioskop-kinoteke-sednica-odbor-za-kulturu/",
+          "publishedAt": "2026-12-10T18:58:50.000Z"
+        }
+      ],
+      "score": 0.0265,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4c89d49f2322892b",
+      "title": "Izložba fotografija \"Beyond\" Srđana Petrovića u galeriji \"X vitamin\": Promocija brenda \"Maison Voyage\"",
+      "snippet": "U galeriji \"X vitamin\" u Resavskoj ulici večeras će biti otvorena izložba fotografija \"Beyond\" autora Srđana Petrovića, koja će istovremeno označiti p",
+      "url": "https://nova.rs/kultura/izlozba-fotografija-beyond-srdjana-petrovica-u-galeriji-x-vitamin-promocija-brenda-maison-voyage/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F10%2F1796927118_9b8f320a-d73b-41fd-8f95-aae2c53da0f3.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T18:30:27.000Z",
+      "updatedAt": "2026-12-10T18:30:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/izlozba-fotografija-beyond-srdjana-petrovica-u-galeriji-x-vitamin-promocija-brenda-maison-voyage/",
+          "publishedAt": "2026-12-10T18:30:27.000Z"
+        }
+      ],
+      "score": 0.0261,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

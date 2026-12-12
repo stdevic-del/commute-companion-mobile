@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Region",
+  "categorySlug": "region",
+  "totalItems": 20,
+  "items": [
+    {
+      "id": "clu_b680b86c0190f404",
+      "title": "U Republici Srpskoj dvodnevna žalost zbog tragedije u Bariču",
+      "snippet": "Vlada Republike Srpske proglasila je 13. i 14. decembar za dane žalosti u Republici Srpskoj, zbog tragičnih događaja u fabrici \"Prva iskra\" u Bariču.",
+      "url": "https://www.danas.rs/svet/region/u-republici-srpskoj-dvodnevna-zalost-zbog-tragedije-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F30c02701bf0245419a56aaca3dc0f6a8-0-c5c348523fa14b66ade01816ac673b75-scaled-e1797096893333-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:36:06.000Z",
+      "updatedAt": "2026-12-12T17:36:06.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/crna-gora-proglasila-14-i-15-decembar-danima-zalosti-zbog-tragedije-u-baricu/",
+          "publishedAt": "2026-12-12T15:00:37.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/vlada-republike-srpske-proglasila-dva-dana-zalosti/pmkng1r",
+          "publishedAt": "2026-12-12T17:10:19.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6105496/dani-zalosti-14-15-decembar-crna-gora.html",
+          "publishedAt": "2026-12-12T17:13:47.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vlada-republike-srpske-proglasila-dva-dana-zalosti-zbog-tragedije-kod-obrenovca/261212171",
+          "publishedAt": "2026-12-12T17:18:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/u-republici-srpskoj-dvodnevna-zalost-zbog-tragedije-u-baricu/",
+          "publishedAt": "2026-12-12T17:36:06.000Z"
+        }
+      ],
+      "score": 4.277,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f53358a5d574faa9",
+      "title": "Vanredno obraćanje Čupića: Sazvao Savjet za nacionalnu sigurnost i poručio da \"građani zaslužuju istinu\"",
+      "snippet": "Predsjednik Narodne skupštine i v.d. predsjednika Srbije Aleksandar Čupić sazvao je za nedjelju sjednicu Savjeta za nacionalnu sigurnost zbog eksplozija u fabrici \"Prva iskra\" u Bariču, u kojima je poginulo 11 osoba.",
+      "url": "https://www.klix.ba/vijesti/regija/vanredno-obracanje-cupica-sazvao-savjet-za-nacionalnu-sigurnost-i-porucio-da-gradani-zasluzuju-istinu/261212174",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212174.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:23:00.000Z",
+      "updatedAt": "2026-12-12T17:23:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/vanredno-obracanje-cupica-sazvao-savjet-za-nacionalnu-sigurnost-i-porucio-da-gradani-zasluzuju-istinu/261212174",
+          "publishedAt": "2026-12-12T17:23:00.000Z"
+        }
+      ],
+      "score": 2.2688,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_28b7f0b2d3d0c030",
+      "title": "Vanredne mjere u Srbiji: Fabrika oružja Krušik obustavila rad nakon tragedije u Bariču",
+      "snippet": "Državna fabrika oružja i municije Krušik iz Valjeva privremeno je obustavila rad i zaposlene uputila na plaćeno odsustvo do 18. decembra, nakon eksplozija u fabrici \"Prva iskra\" u Bariču kod Obrenovca u kojima je poginulo 11 osoba.",
+      "url": "https://www.klix.ba/vijesti/regija/vanredne-mjere-u-srbiji-fabrika-oruzja-krusik-obustavila-rad-nakon-tragedije-u-baricu/261212169",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:04:00.000Z",
+      "updatedAt": "2026-12-12T17:04:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/vanredne-mjere-u-srbiji-fabrika-oruzja-krusik-obustavila-rad-nakon-tragedije-u-baricu/261212169",
+          "publishedAt": "2026-12-12T17:04:00.000Z"
+        }
+      ],
+      "score": 1.8721,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c9dd3d52061e367b",
+      "title": "Hrvatska izrazila solidarnost sa narodom Srbije nakon eksplozija u Bariču",
+      "snippet": "Ministarstvo spoljnih i evropskih poslova Hrvatske izrazilo je solidarnost sa narodom Srbije nakon serije eksplozija u fabrici eksploziva u Bariču kod Obrenovca.",
+      "url": "https://www.danas.rs/svet/region/hrvatska-izrazila-solidarnost-sa-narodom-srbije-nakon-eksplozija-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-165-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:06:28.000Z",
+      "updatedAt": "2026-12-12T16:06:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/hrvatska-izrazila-solidarnost-sa-narodom-srbije-nakon-eksplozija-u-baricu/",
+          "publishedAt": "2026-12-12T16:06:28.000Z"
+        }
+      ],
+      "score": 1.3219,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bde5d654f82dc9ed",
+      "title": "Bijeljina, Šamac i Istočno Novo Sarajevo prikupljaju pomoć za stradale u eksploziji u Srbiji",
+      "snippet": "U Bijeljini, Šamcu i Istočnom Novom Sarajevu danas je počelo prikupljanje pomoći za stanovnike Bariča kod Obrenovca, gdje je u eksplozijama u fabrici namjenske industrije \"Prva iskra\" poginulo 11 osoba. Sutra se akcija širi na Pale i Foču.",
+      "url": "https://www.klix.ba/vijesti/humanitarne-akcije/bijeljina-samac-i-istocno-novo-sarajevo-prikupljaju-pomoc-za-stradale-u-eksploziji-u-srbiji/261212164",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212164.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:27:00.000Z",
+      "updatedAt": "2026-12-12T16:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/humanitarne-akcije/bijeljina-samac-i-istocno-novo-sarajevo-prikupljaju-pomoc-za-stradale-u-eksploziji-u-srbiji/261212164",
+          "publishedAt": "2026-12-12T16:27:00.000Z"
+        }
+      ],
+      "score": 1.3654,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bb624e434930524d",
+      "title": "Vještak za eksplozive objasnio razlog velikog razaranja eksplozije kod Obrenovca",
+      "snippet": "Bivši policajac i sudski vještak Tomislav Matović je izjavio da eksplozija u fabrici namjenske industrije \"Prva iskra\" u Bariču kod Obrenovca liči na lančanu reakciju, a da je najveće razaranje napravio udarni talas, a ne geleri.",
+      "url": "https://www.klix.ba/vijesti/regija/vjestak-za-eksplozive-objasnio-razlog-velikog-razaranja-eksplozije-kod-obrenovca/261212149",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212149.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:23:00.000Z",
+      "updatedAt": "2026-12-12T16:23:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/vjestak-za-eksplozive-objasnio-razlog-velikog-razaranja-eksplozije-kod-obrenovca/261212149",
+          "publishedAt": "2026-12-12T16:23:00.000Z"
+        }
+      ],
+      "score": 1.3245,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4477721c727ccfd9",
+      "title": "Vandalizam u centru Sarajeva: Tek postavljene štafle na klupama polomljene nakon samo dva dana",
+      "snippet": "U Velikom parku u centru Sarajeva jutros je zabilježen novi slučaj vandalizma, gdje su nepoznati počinioci polomili drvene štafle na klupama koje je KJKP Park zamijenio prije svega dva dana.",
+      "url": "https://www.klix.ba/vijesti/bih/vandalizam-u-centru-sarajeva-tek-postavljene-stafle-na-klupama-polomljene-nakon-samo-dva-dana/261211285",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211285.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:26:00.000Z",
+      "updatedAt": "2026-12-11T22:26:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vandalizam-u-centru-sarajeva-tek-postavljene-stafle-na-klupama-polomljene-nakon-samo-dva-dana/261211285",
+          "publishedAt": "2026-12-11T22:26:00.000Z"
+        }
+      ],
+      "score": 0.0816,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d4d55d1289597207",
+      "title": "Snježna idila na Jahorini: Posjetitelji uživaju i u noćnom skijanju",
+      "snippet": "Jahorina je pod snijegom, a staze i borove okovane bijelim pokrivačem pokazuju da je zima na olimpijskoj planini stigla u punoj snazi.",
+      "url": "https://www.klix.ba/vijesti/bih/snjezna-idila-na-jahorini-posjetitelji-uzivaju-i-u-nocnom-skijanju/261211273",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211273.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:13:00.000Z",
+      "updatedAt": "2026-12-11T22:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/snjezna-idila-na-jahorini-posjetitelji-uzivaju-i-u-nocnom-skijanju/261211273",
+          "publishedAt": "2026-12-11T22:13:00.000Z"
+        }
+      ],
+      "score": 0.0803,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b9cc3b37cc981ab",
+      "title": "Istraga u Zagrebu: Inspektorica tražila estetske zahvate od 6.500 eura da prikrije nepravilnosti u radu",
+      "snippet": "Viša tržišna inspektorica iz Zagreba sumnjiči se da je od direktora jedne zdravstvene ustanove za prešućivanje nepravilnosti uzela 500 eura (978 KM), a potom tražila i estetske zahvate vrijedne najmanje 6.500 eura (12.713 KM), za koje je platila samo 1.500 eura (2.934 KM).",
+      "url": "https://www.klix.ba/vijesti/regija/istraga-u-zagrebu-inspektorica-trazila-estetske-zahvate-od-6500-eura-da-prikrije-nepravilnosti-u-radu/261211253",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211253.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:55:00.000Z",
+      "updatedAt": "2026-12-11T21:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/istraga-u-zagrebu-inspektorica-trazila-estetske-zahvate-od-6500-eura-da-prikrije-nepravilnosti-u-radu/261211253",
+          "publishedAt": "2026-12-11T21:55:00.000Z"
+        }
+      ],
+      "score": 0.0787,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9153e3afeff4fae6",
+      "title": "Kina isporučila brod za transport automobila s jedrima i motorom na metanol",
+      "snippet": "Brod \"Hurong\", u koji stane 7.800 automobila, isporučen je u utorak u kineskom Nantongu. Ima dva čvrsta jedra visoka po 25 metara i motor koji može raditi na zeleni metanol, a na prvo putovanje prevozi gotovo 6.000 vozila u Brazil.",
+      "url": "https://www.klix.ba/scitech/kina-isporucila-brod-za-transport-automobila-s-jedrima-i-motorom-na-metanol/261211082",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211082.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:34:00.000Z",
+      "updatedAt": "2026-12-11T09:34:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/kina-isporucila-brod-za-transport-automobila-s-jedrima-i-motorom-na-metanol/261211082",
+          "publishedAt": "2026-12-11T09:34:00.000Z"
+        }
+      ],
+      "score": 0.0401,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_38a57c84a72d188e",
+      "title": "Nova većina zvanično uputila prijedlog: Faruk Kapidžić kandidat za mandatara Vlade Kantona Sarajevo",
+      "snippet": "Stranke nove većine u Skupštini Kantona Sarajevo predale su zvaničan pisani prijedlog da Faruk Kapidžić (SDA) bude mandatar za sastav nove Vlade Kantona Sarajevo, potvrđeno je za Klix.ba.",
+      "url": "https://www.klix.ba/vijesti/bih/nova-vecina-zvanicno-uputila-prijedlog-faruk-kapidzic-kandidat-za-mandatara-vlade-kantona-sarajevo/261211072",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211072.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:12:00.000Z",
+      "updatedAt": "2026-12-11T09:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nova-vecina-zvanicno-uputila-prijedlog-faruk-kapidzic-kandidat-za-mandatara-vlade-kantona-sarajevo/261211072",
+          "publishedAt": "2026-12-11T09:12:00.000Z"
+        }
+      ],
+      "score": 0.0395,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e1b3522c991655c0",
+      "title": "\"Odlaze mi jarani\": Kako je Milorad Dodik u samo nekoliko mjeseci ostao bez svih ključnih vanjskih saveznika",
+      "snippet": "Milorad Dodik čestitao je na X-u Gadiju Eisenkotu izbor za premijera Izraela, a vladi Benjamina Netanyahua zahvalio je na \"odličnoj saradnji\". Bila je to, u suštini, oproštajna poruka trećem velikom savezniku koji je ove godine ostao bez vlasti.",
+      "url": "https://www.klix.ba/vijesti/bih/odlaze-mi-jarani-kako-je-milorad-dodik-u-samo-nekoliko-mjeseci-ostao-bez-svih-kljucnih-vanjskih-saveznika/261211070",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211070.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:04:00.000Z",
+      "updatedAt": "2026-12-11T09:04:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/odlaze-mi-jarani-kako-je-milorad-dodik-u-samo-nekoliko-mjeseci-ostao-bez-svih-kljucnih-vanjskih-saveznika/261211070",
+          "publishedAt": "2026-12-11T09:04:00.000Z"
+        }
+      ],
+      "score": 0.0393,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f7ad5b83baf35b30",
+      "title": "Na Vlašiću se za vikend očekuje najmanje 10.000 noćenja",
+      "snippet": "Na Vlašiću će večeras zvanično biti otvorena zimska turistička sezona, a u Turističkoj zajednici Srednjobosanskog kantona za ovaj vikend očekuju najmanje 10.000 noćenja. Skijašku sezonu na centralnim stazama najavljuju za naredni vikend.",
+      "url": "https://www.klix.ba/vijesti/bih/na-vlasicu-se-za-vikend-ocekuje-najmanje-10000-nocenja/261211055",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211055.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:44:00.000Z",
+      "updatedAt": "2026-12-11T08:44:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/na-vlasicu-se-za-vikend-ocekuje-najmanje-10000-nocenja/261211055",
+          "publishedAt": "2026-12-11T08:44:00.000Z"
+        }
+      ],
+      "score": 0.0387,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_30b57cc5e0074f6b",
+      "title": "Nezgoda u Vidovdanskoj ulici u Banjoj Luci, kolovozi mokri i klizavi",
+      "snippet": "U Vidovdanskoj ulici u Banjoj Luci dogodila se saobraćajna nezgoda u kojoj su oštećena vozila. Kiša koja je jutros padala otežala je saobraćaj, a mokri i klizavi kolovozi povećavaju rizik od nezgoda.",
+      "url": "https://www.klix.ba/vijesti/bih/nezgoda-u-vidovdanskoj-ulici-u-banjoj-luci-kolovozi-mokri-i-klizavi/261211064",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211064.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:43:00.000Z",
+      "updatedAt": "2026-12-11T08:43:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nezgoda-u-vidovdanskoj-ulici-u-banjoj-luci-kolovozi-mokri-i-klizavi/261211064",
+          "publishedAt": "2026-12-11T08:43:00.000Z"
+        }
+      ],
+      "score": 0.0387,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d39bec8886cefd0",
+      "title": "Fetahović ispričao kako je naručio kafu iz Kolumbije, a o 30.000 KM koje je posudio firmi kaže: \"To nisu neke pare\"",
+      "snippet": "Na današnjem ročištu za određivanje pritvora obratio se i osumnjičeni za međunarodni transport narkotika Rifat Fetahović koji je uhapšen nakon što je u njegovoj pošiljci na Sarajevskom aerodromu pronađeno 213 kilograma kokaina.",
+      "url": "https://www.klix.ba/vijesti/bih/fetahovic-ispricao-kako-je-narucio-kafu-iz-kolumbije-a-o-30000-km-koje-je-posudio-firmi-kaze-to-nisu-neke-pare/261210250",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261210250.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:09:00.000Z",
+      "updatedAt": "2026-12-10T19:09:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/fetahovic-ispricao-kako-je-narucio-kafu-iz-kolumbije-a-o-30000-km-koje-je-posudio-firmi-kaze-to-nisu-neke-pare/261210250",
+          "publishedAt": "2026-12-10T19:09:00.000Z"
+        }
+      ],
+      "score": 0.0236,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9db086a79cf9b753",
+      "title": "Euro 7 donosi kraj uklanjanju DPF-a i gašenju EGR-a: Novi automobili mogli bi odbiti paljenje motora",
+      "snippet": "Automobili koji se homologiraju po novoj normi Euro 7 morat će imati sistem koji tokom vožnje prati emisije izduvnih gasova. Ako vozač ignoriše upozorenja o kvaru, nakon 2.400 kilometara vozilo može ostati bez mogućnosti pokretanja motora.",
+      "url": "https://www.klix.ba/auto/noviteti/euro-7-donosi-kraj-uklanjanju-dpf-a-i-gasenju-egr-a-novi-automobili-mogli-bi-odbiti-paljenje-motora/261209270",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261209270.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:03:00.000Z",
+      "updatedAt": "2026-12-10T19:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/noviteti/euro-7-donosi-kraj-uklanjanju-dpf-a-i-gasenju-egr-a-novi-automobili-mogli-bi-odbiti-paljenje-motora/261209270",
+          "publishedAt": "2026-12-10T19:03:00.000Z"
+        }
+      ],
+      "score": 0.0236,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59c4f621f683a045",
+      "title": "Općina Ilidža usvojila budžet od 55 miliona KM za 2027. godinu, kapitalni projekti u fokusu",
+      "snippet": "Na 22. redovnoj sjednici Općinskog vijeća Ilidža, održanoj 10. decembra 2026. godine u Multifunkcionalnoj sali Općine Ilidža, vijećnici su razmatrali i usvojili niz važnih odluka od značaja za daljnji razvoj općine i unapređenje kvaliteta života građana.",
+      "url": "https://www.klix.ba/vijesti/bih/opcina-ilidza-usvojila-budzet-od-55-miliona-km-za-2027-godinu-kapitalni-projekti-u-fokusu/261210271",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261210271.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:02:00.000Z",
+      "updatedAt": "2026-12-10T19:02:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/opcina-ilidza-usvojila-budzet-od-55-miliona-km-za-2027-godinu-kapitalni-projekti-u-fokusu/261210271",
+          "publishedAt": "2026-12-10T19:02:00.000Z"
+        }
+      ],
+      "score": 0.0236,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9683068e2381bb24",
+      "title": "Kad je zdravlje najveća želja: Prolab decembar posvetio humanosti",
+      "snippet": "Dok je za mnoge decembar mjesec praznika, darivanja i planova za budućnost, za brojne građane Bosne i Hercegovine i njihove porodice najveća želja ostaje samo jedna, a to je zdravlje. Upravo njima laboratorije Prolab odlučile su posvetiti posljednji mjesec ove godine.",
+      "url": "https://www.klix.ba/vijesti/bih/kad-je-zdravlje-najveca-zelja-prolab-decembar-posvetio-humanosti/261210148",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261210148.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "updatedAt": "2026-12-10T19:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/kad-je-zdravlje-najveca-zelja-prolab-decembar-posvetio-humanosti/261210148",
+          "publishedAt": "2026-12-10T19:00:00.000Z"
+        }
+      ],
+      "score": 0.0235,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3071f5dc68e4e604",
+      "title": "Imamović poziva firme da kupe vlastite kante i kontejnere: Slijedi novi sistem odlaganja otpada u Goraždu",
+      "snippet": "Gradonačelnik Goražda Ernest Imamović poručio je danas da je i definitivno stavljena tačka na korištenje deponije Šišeta kao lokacije za odlaganje otpada, iako se otpad na ovu deponiju ne odlaže još od 2. novembra ove godine.",
+      "url": "https://www.klix.ba/vijesti/bih/imamovic-poziva-firme-da-kupe-vlastite-kante-i-kontejnere-slijedi-novi-sistem-odlaganja-otpada-u-gorazdu/261210264",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261210264.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T18:27:00.000Z",
+      "updatedAt": "2026-12-10T18:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/imamovic-poziva-firme-da-kupe-vlastite-kante-i-kontejnere-slijedi-novi-sistem-odlaganja-otpada-u-gorazdu/261210264",
+          "publishedAt": "2026-12-10T18:27:00.000Z"
+        }
+      ],
+      "score": 0.0231,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9d6f6d78bab28e9e",
+      "title": "Građani Živinica u problemu sa snabdijevanjem strujom, nove trafostanice još čekaju priključenje",
+      "snippet": "Problemi u snabdijevanju električnom energijom ponovo su otvorili pitanje stanja i kapaciteta elektrodistributivne mreže na području Živinica.",
+      "url": "https://www.klix.ba/vijesti/bih/gradani-zivinica-u-problemu-sa-snabdijevanjem-strujom-nove-trafostanice-jos-cekaju-prikljucenje/261210179",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261210179.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T17:43:00.000Z",
+      "updatedAt": "2026-12-10T17:43:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/gradani-zivinica-u-problemu-sa-snabdijevanjem-strujom-nove-trafostanice-jos-cekaju-prikljucenje/261210179",
+          "publishedAt": "2026-12-10T17:43:00.000Z"
+        }
+      ],
+      "score": 0.0226,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

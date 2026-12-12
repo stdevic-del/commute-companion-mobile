@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Hronika",
+  "categorySlug": "hronika",
+  "totalItems": 39,
+  "items": [
+    {
+      "id": "clu_72c8ae6f8515b812",
+      "title": "Dačić: Na terenu 706 pripadnika MUP-a, ostaćemo do kraja – Barič nije sam",
+      "snippet": "Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić izjavio je da se na terenu u Bariču nalazi 706 pripadnika Ministarstva unutrašnjih poslova, koji će ostati angažovani sve dok to bude potrebno, poručujući građanima da Barič nisu sami i da će država učiniti sve kako…",
+      "url": "https://www.danas.rs/vesti/drustvo/dacic-na-terenu-706-pripadnika-mup-a-ostacemo-do-kraja-baric-nije-sam/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F3-25-300x192.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:36:35.000Z",
+      "updatedAt": "2026-12-12T17:36:35.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/spaseno-48-ljudi-iz-rusevina-nakon-eksplozije-u-baricu-oglasio-se-mup/wjgfctg",
+          "publishedAt": "2026-12-12T17:08:50.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/mup-spaseno-48-ljudi-iz-rusevina-u-baricu-na-terenu-706-pripadnika-mup-a/",
+          "publishedAt": "2026-12-12T17:26:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/dacic-na-terenu-706-pripadnika-mup-a-ostacemo-do-kraja-baric-nije-sam/",
+          "publishedAt": "2026-12-12T17:36:35.000Z"
+        }
+      ],
+      "score": 3.6399,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8a01409275c48a35",
+      "title": "U Tiršovoj pregledano 120 pacijenata, direktor dečje klinike: Devojčica koja je bila životno ugrožena je stabilno",
+      "snippet": "Direktor Univerzitetske dečje klinike u Tiršovoj Siniša Dučić rekao je za RTS da je tokom dana u toj zdravstvenoj ustanovi pregledano 120 pacijenata u",
+      "url": "https://nova.rs/vesti/hronika/devojcica-koja-je-bila-zivotno-ugrozena-sada-u-stabilnom-stanju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1797082917_baric_eksplozija_121226_foto_goran_srdanov_nova_rs_4.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:55:57.000Z",
+      "updatedAt": "2026-12-12T16:55:57.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/direktor-decje-klinike-u-tirsovoj-u-eksploziji-u-baricu-povredjene-i-bebe-ovo-je/de82e7y",
+          "publishedAt": "2026-12-12T16:40:45.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/direktor-decje-klinike-u-tirsovoj-devojcica-koja-je-bila-zivotno-ugrozena-u-stabilnom-stanju/",
+          "publishedAt": "2026-12-12T16:45:53.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/devojcica-koja-je-bila-zivotno-ugrozena-sada-u-stabilnom-stanju/",
+          "publishedAt": "2026-12-12T16:55:57.000Z"
+        }
+      ],
+      "score": 2.3893,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cc2a63896f02489e",
+      "title": "Uhapšen muškarac koji se tereti da je izazvao nesreću na gradilištu u Smederevu",
+      "snippet": "Tridesetčetvorogodišnjak je uhapšen zbog sumnje da na gradilištu u Smederevu kranom udario dizalicu na kojoj su bila trojica radnika, koji su pali sa visine od devet metara. Tom prilikom, jedan radnik je poginuo, a dvojica su teško povređena.",
+      "url": "https://www.rts.rs/vesti/hronika/6104209/uhapsen-muskarac-koji-se-tereti-da-je-izazvao-nesrecu-na-gradilistu-u-smederevu.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F2%2F4%2F14%2F23%2F202%2F5055917%2Fthumbs%2F14691803%2FPolicija-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:11:14.000Z",
+      "updatedAt": "2026-12-11T20:37:24.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/uzas-u-smederevu-kranom-udario-u-dizalicu-u-kojoj-su-bila-trojica-radnika-jedan/mdtlg5c",
+          "publishedAt": "2026-12-11T08:39:02.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapsen-rukovalac-krana-u-smederevu-nepaznjom-oborio-dizalicu-sa-trojicom-radnika-jedan-umro/",
+          "publishedAt": "2026-12-11T08:45:50.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6104209/uhapsen-muskarac-koji-se-tereti-da-je-izazvao-nesrecu-na-gradilistu-u-smederevu.html",
+          "publishedAt": "2026-12-11T09:11:14.000Z"
+        }
+      ],
+      "score": 0.1082,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9ba96604845c7af9",
+      "title": "Stravični snimci pre i posle eksplozije u Bariču! Katastrofa se vidi i iz svemira (Foto)",
+      "snippet": "Snažne eksplozije dogodile su se jutros u fabrici \"Prva iskra Namenska\" u Bariču kod Obrenovca. U eksplozijama ima mnogo povređenih, a iz sata u sat raste crni bilans stradalih.",
+      "url": "https://www.blic.rs/vesti/hronika/stravicni-snimci-pre-i-posle-eksplozije-u-baricu-foto/m3dt89k",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F5IQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81MTMyYmQxM2UwMzc4NjcwMzZmZjg2ODU1MWUyOTYwMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:56:28.000Z",
+      "updatedAt": "2026-12-12T17:31:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/eksplozija-u-fabrici-prva-iskra-baric-uzivo-11-osoba-stradalo-do-sada/tr07wpe",
+          "publishedAt": "2026-12-12T16:49:36.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105329/baric-eksplozija-prva-iskra.html",
+          "publishedAt": "2026-12-12T17:31:52.000Z"
+        }
+      ],
+      "score": 2.5046,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b131a61624a854e",
+      "title": "Uhapšen muškarac u Šapcu, policija mu u stanu pronašla dva poluautomatska pištolja i \"škorpion\"",
+      "snippet": "Pripadnici Ministarstva unutrašnjih poslova u Šapcu uhapsili su F. Đ. (29) zbog sumnje da je neovlašćeno držao oružje i municiju.",
+      "url": "https://nova.rs/vesti/hronika/uhapsen-muskarac-u-sapcu-policija-mu-u-stanu-pronasla-dva-poluautomatska-pistolja-i-skorpion/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769617725_1715263035-1690279790-1690279510538-1024x683.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:14:30.000Z",
+      "updatedAt": "2026-12-11T21:14:30.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/hapsenje-zbog-tri-pistolja/",
+          "publishedAt": "2026-12-11T21:04:44.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapsen-muskarac-u-sapcu-policija-mu-u-stanu-pronasla-dva-poluautomatska-pistolja-i-skorpion/",
+          "publishedAt": "2026-12-11T21:14:30.000Z"
+        }
+      ],
+      "score": 0.094,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_428617bc8ffcd114",
+      "title": "MUP: Uhapšena dva osumnjičena za požare i bacanje bombi u Obrenovcu, Ubu, Rakovici i Novom Beogradu",
+      "snippet": "Policija je u Beogradu uhapsila V.M. (21) i M.A. (21), osumnjičene da su izazvali više požara i bacili ručne bombe na više mesta u Obrenovcu, Ubu, Rakovici i Novom Beogradu, saopštilo je Ministarstvo unutrašnjih poslova.",
+      "url": "https://www.danas.rs/vesti/drustvo/mup-uhapseni-osumnjiceni-za-pozare-i-bombe/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F05%2Fshutterstock_1338116366-e1778004914862-300x161.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:25:27.000Z",
+      "updatedAt": "2026-12-11T20:34:36.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/mup-uhapseni-osumnjiceni-za-pozare-i-bombe/",
+          "publishedAt": "2026-12-11T20:25:27.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105064/hapsenja-u-beogradu-osumnjiceni-da-su-podmetnuli-vise-pozara.html",
+          "publishedAt": "2026-12-11T20:34:36.000Z"
+        }
+      ],
+      "score": 0.0899,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1358738348a347a1",
+      "title": "BLOG UŽIVO Sutra sednica Saveta za nacionalnu bezbednost, Čupić najavio proverene informacije, apeluje na javnost: \"Suzdržite se od komentarisanja i spekulisanja, to nikome ne pomaže\"",
+      "snippet": "U fabrici \"Prva iskra\" u Bariču jutros oko 3.30 sati došlo je do eksplozije u kojoj je prema dosadašnjim informacijama stradalo 11 osoba, a više od 1.",
+      "url": "https://nova.rs/vesti/hronika/zbog-tragedije-u-fabrici-prva-iskra-u-baricu-u-srbiji-proglaseno-tri-dana-zalosti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F12%2F1797093349_baric_eksplozija_kombo05.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:38:02.000Z",
+      "updatedAt": "2026-12-12T17:38:02.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/zbog-tragedije-u-fabrici-prva-iskra-u-baricu-u-srbiji-proglaseno-tri-dana-zalosti/",
+          "publishedAt": "2026-12-12T17:38:02.000Z"
+        }
+      ],
+      "score": 3.0305,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e6bc8fdf8a6ab000",
+      "title": "Tri decenije tragedija u srpskoj namenskoj industriji, 32 eksplozije i 45 žrtava",
+      "snippet": "Velika eksplozija u fabrici \"Prva iskra - Namenska\" u Bariču kod Obrenovca, u kojoj je prema do sada dostupnim podacima poginulo 11 i povređeno više od 1.600 ljudi, poslednja je u seriji nesreća koje su se događale u fabrikama namenske industrije u Srbiji od 1995.",
+      "url": "https://www.rts.rs/vesti/hronika/6105432/tri-decenije-tragedija-u-srpskoj-namenskoj-industriji-32-eksplozije-i-45-zrtava.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:17:43.000Z",
+      "updatedAt": "2026-12-12T17:17:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105432/tri-decenije-tragedija-u-srpskoj-namenskoj-industriji-32-eksplozije-i-45-zrtava.html",
+          "publishedAt": "2026-12-12T17:17:43.000Z"
+        }
+      ],
+      "score": 2.6817,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4b00f45339abd476",
+      "title": "\"Među poginulima pripadnica Žandarmerije i vatrogasac!\" Dačić se oglasio povodom tragedije u Bariču: \"Požar i dalje traje, 11 mrtvih\"",
+      "snippet": "Ivica Dačić oglasio se povodom tragedije u Bariču.",
+      "url": "https://www.blic.rs/vesti/hronika/dacic-se-oglasio-povodom-tragedije-u-baricu-medju-poginulima-i-pripadnica/fx1t8hj",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FMbbk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNDJlOGNkYmYyNzFjYmFkZDZhNTYyNzhhZjIwZjY0Ny5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:39:12.000Z",
+      "updatedAt": "2026-12-12T17:39:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/dacic-se-oglasio-povodom-tragedije-u-baricu-medju-poginulima-i-pripadnica/fx1t8hj",
+          "publishedAt": "2026-12-12T17:39:12.000Z"
+        }
+      ],
+      "score": 2.3907,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ce4eab417d3a313a",
+      "title": "Profesorka toksikologije upozorava nakon eksplozije u Bariču: Opasne materije mogu ugroziti pluća i srce",
+      "snippet": "Aleksandra Buha Đorđević, profesorka toksikologije na Univerzitetu u Beogradu, izjavila je za Rojters da se požar izazvan eksplozijom \"mnogo razlikuje od uobičajenih požara\".",
+      "url": "https://www.blic.rs/zdravlje/profesorka-toksikologije-o-eksploziji-u-baricu-materije-mogu-biti-opasne-za-pluca-i/zpglk1b",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FXnTk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNWZjY2VmYmZjMWY1NGMzNjFhMTg1OGNjYjNiYzkyZC5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:33:37.000Z",
+      "updatedAt": "2026-12-12T17:33:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/zdravlje/profesorka-toksikologije-o-eksploziji-u-baricu-materije-mogu-biti-opasne-za-pluca-i/zpglk1b",
+          "publishedAt": "2026-12-12T17:33:37.000Z"
+        }
+      ],
+      "score": 2.2365,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1d6b12b283ba67d0",
+      "title": "U sudaru automobila i teretnog vozila kod Han Pijeska poginula djevojka (26)",
+      "snippet": "U sudaru automobila i teretnog vozila u mjestu Mekote kod Han Pijeska večeras je poginula djevojka (26), potvrđeno je iz Policijske uprave Istočno Sarajevo.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/u-sudaru-automobila-i-teretnog-vozila-kod-han-pijeska-poginula-djevojka-26/261212166",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212166.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:42:00.000Z",
+      "updatedAt": "2026-12-12T16:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/u-sudaru-automobila-i-teretnog-vozila-kod-han-pijeska-poginula-djevojka-26/261212166",
+          "publishedAt": "2026-12-12T16:42:00.000Z"
+        }
+      ],
+      "score": 1.5396,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_27269b7d8ba070a2",
+      "title": "\"U ovom trenutku nije momenat za muziku\" Dara Bubamara otkazala koncert nakon stravične tragedije u Bariču: \"Saosećam sa narodom, vraćam se za Srbiju\"",
+      "snippet": "Nakon stravične tragedije, koja se dogodila sinoć u Bariču u kasnim noćnim satima, oglasili su se brojni pripadnici estrade, koji su javno apelovali za pomoć ugroženima u nesreći. Neki od njih otkazali su svoje koncerte, a među njima je i Dara Bubamara, koja se sada oglasila.",
+      "url": "https://www.blic.rs/sudbine/dara-bubamara-otkazala-koncert-nakon-stravicne-tragedije-u-baricu/pm5dy4c",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FCpUk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iM2I3MGQ2NjJjYTY2MDliZjNlODlkNGNiYzc1N2E2ZS5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:33:00.000Z",
+      "updatedAt": "2026-12-12T17:33:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/dara-bubamara-otkazala-koncert-nakon-stravicne-tragedije-u-baricu/pm5dy4c",
+          "publishedAt": "2026-12-12T17:33:00.000Z"
+        }
+      ],
+      "score": 2.2205,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2f6b12889a209d32",
+      "title": "SRBIJA ZAVIJENA U CRNO Iz minuta u minut stižu jezive slike i informacije o tragediji u Bariču: Vlada hitno zasedala, broje se žrtve i povređeni (Foto,video)",
+      "snippet": "U jezivoj seriji eksplozija koje su se desile tokom prethodne noći u fabrici Prva iskra u Bariču, zasad je prema prvim informacijama stradalo 11 osoba, dok broj povređenih iz sata u sat raste, premašivši brojku od 1.700.",
+      "url": "https://www.blic.rs/vesti/hronika/tragedija-u-fabrici-prva-iskra-baric-najnovije-informacije-o-eksploziji-uzivo/p5mvg3w",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHjPk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iN2NkNzJkYzEwYzA3N2RlYjFlNmQzMWQ2MzBkYjFiZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:07:14.000Z",
+      "updatedAt": "2026-12-12T17:07:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/tragedija-u-fabrici-prva-iskra-baric-najnovije-informacije-o-eksploziji-uzivo/p5mvg3w",
+          "publishedAt": "2026-12-12T17:07:14.000Z"
+        }
+      ],
+      "score": 1.6897,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_473078bec88b6b09",
+      "title": "AMSS stavio na raspolaganje sve kapacitete MUP-u nakon eksplozija u fabrici „Prva iskra“",
+      "snippet": "Auto-moto savez Srbije (AMSS) stavio je na raspolaganje sve svoje raspoložive kapacitete Ministarstvu unutrašnjih poslova (MUP) kako bi pomogao građan",
+      "url": "https://nova.rs/vesti/hronika/amss-stavio-na-raspolaganje-sve-kapacitete-mup-u-nakon-eksplozija-u-fabrici-prva-iskra/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F12%2F1797088803_profimedia-1159569894.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:11:48.000Z",
+      "updatedAt": "2026-12-12T16:11:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/amss-stavio-na-raspolaganje-sve-kapacitete-mup-u-nakon-eksplozija-u-fabrici-prva-iskra/",
+          "publishedAt": "2026-12-12T16:11:48.000Z"
+        }
+      ],
+      "score": 1.3725,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2347b751d98a214f",
+      "title": "Četvoro povređenih u eksploziji u Bariču pušteno na kućno lečenje: Oglasili se iz Univerzitetskog kliničkog centra Vojvodine",
+      "snippet": "Od pet pacijenata povređenih u eksploziji u Bariču, koji su zbrinuti u Univerzitetskom kliničkom centru Vojvodine u Novom Sadu, četvoro je pušteno na dalje kućno lečenje, rečeno je za Tanjug u toj ustanovi.",
+      "url": "https://www.blic.rs/vesti/hronika/cetvoro-povredjenih-u-eksploziji-u-baricu-pusteno-na-kucno-lecenje-oglasili-se-iz/pb3gx36",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FahZk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iMWE2NzE4ZGY3MjRhMWU1ODg0ZDRiODUzMDE5YjI3OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:04:34.000Z",
+      "updatedAt": "2026-12-12T17:04:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/cetvoro-povredjenih-u-eksploziji-u-baricu-pusteno-na-kucno-lecenje-oglasili-se-iz/pb3gx36",
+          "publishedAt": "2026-12-12T17:04:34.000Z"
+        }
+      ],
+      "score": 1.647,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9509cbbdbadf993c",
+      "title": "Vatrogasci u Bariču ne zaboravljaju životinje: Dok spasavaju ljude obilaze kuće i hrane pse VIDEO",
+      "snippet": "Stanovnici Bariča, Obrenovca i okolnih naselja najveće su žrtve stravične eksplozije koja se dogodila ovog jutra u fabrici namenske proizvodnje „Prva",
+      "url": "https://nova.rs/vesti/hronika/vatrogasci-u-baricu-ne-zaboravljaju-zivotinje-dok-spasavaju-ljude-obilaze-kuce-i-hrane-pse-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F12%2F1797074704_1797071241_loiupiopso.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T15:49:16.000Z",
+      "updatedAt": "2026-12-12T15:49:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/vatrogasci-u-baricu-ne-zaboravljaju-zivotinje-dok-spasavaju-ljude-obilaze-kuce-i-hrane-pse-video/",
+          "publishedAt": "2026-12-12T15:49:16.000Z"
+        }
+      ],
+      "score": 1.1781,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cec71117f51d0cee",
+      "title": "(Foto) Ima teško povređenih, kombi prepolovljen! Stravična nesreća na putu Dobrica-Alibunar: Saobraćaj obustavljen",
+      "snippet": "Teška saobraćajna nezgoda dogodila se na putu Dobrica-Alibunar, a prema prvim informacijama, tri osobe su teško povređene.",
+      "url": "https://www.blic.rs/vesti/hronika/ima-tesko-povredjenih-kombi-prepolovljen-stravicna-nesreca-na-putu-dobrica-alibunar/tcmn50m",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F3Aik9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mNWQ2NDk1MmIxYmRhMTZiMDc5N2UwZjM5MDEwZTk2Yy5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:20:34.000Z",
+      "updatedAt": "2026-12-12T16:20:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/ima-tesko-povredjenih-kombi-prepolovljen-stravicna-nesreca-na-putu-dobrica-alibunar/tcmn50m",
+          "publishedAt": "2026-12-12T16:20:34.000Z"
+        }
+      ],
+      "score": 1.138,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b33e51ebd1d5df91",
+      "title": "Svedokinja eksplozija u Bariču za RTS: Za pola sata ostali smo bez krova nad glavom",
+      "snippet": "Snažne detonacije u krugu fabrike „Prva iskra“ u Bariču oštetile su i kuće u neposrednoj okolini. Meštanka Bariča, koja je sa dvoje dece napustila svoj dom, svedoči za RTS o trenucima straha, rušenju delova kuće i neizvesnosti u kojoj su se našle brojne porodice.",
+      "url": "https://www.rts.rs/vesti/hronika/6105294/svedokinja-eksplozija-u-baricu-za-rts-za-pola-sata-ostali-smo-bez-krova-nad-glavom.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T11:36:17.000Z",
+      "updatedAt": "2026-12-12T11:36:17.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105294/svedokinja-eksplozija-u-baricu-za-rts-za-pola-sata-ostali-smo-bez-krova-nad-glavom.html",
+          "publishedAt": "2026-12-12T11:36:17.000Z"
+        }
+      ],
+      "score": 0.4342,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1e5a7fe1d8415a44",
+      "title": "Zbrinuto više od 1.000 povređenih, 122 pacijenta zadržana na lečenju i opservaciji",
+      "snippet": "Ministarstvo zdravlja Republike Srbije obaveštava javnost da se u beogradskim zdravstvenim ustanovama nastavlja intenzivno zbrinjavanje građana povređenih u tragičnom događaju u Bariču. Više od 1.000 ljudi je povređeno, 122 pacijenta zadržana na lečenju.",
+      "url": "https://www.rts.rs/vesti/hronika/6105316/zbrinuto-vise-od-1000-povredjenih-122-pacijenta-zadrzana-na-lecenju-i-opservaciji.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T11:06:08.000Z",
+      "updatedAt": "2026-12-12T11:06:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105316/zbrinuto-vise-od-1000-povredjenih-122-pacijenta-zadrzana-na-lecenju-i-opservaciji.html",
+          "publishedAt": "2026-12-12T11:06:08.000Z"
+        }
+      ],
+      "score": 0.3967,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e952aca7b7dcd123",
+      "title": "Avdić: Nema pravnih prepreka za izručenje Mandića Srbiji, imam potvrdu da je pronađen u stanu svog strica",
+      "snippet": "Sud Bosne i Hercegovine odredio je privremeni pritvor do 28. decembra Vladimiru Mandiću, koji je uhapšen u Istočnom Sarajevu po međunarodnoj poternici",
+      "url": "https://nova.rs/vesti/hronika/avdic-nema-pravnih-prepreka-za-izrucenje-mandica-srbiji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F11%2F1796993998_Screenshot_2026-12-11_135842.width-1200.png&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:38:28.000Z",
+      "updatedAt": "2026-12-11T22:38:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/avdic-nema-pravnih-prepreka-za-izrucenje-mandica-srbiji/",
+          "publishedAt": "2026-12-11T22:38:28.000Z"
+        }
+      ],
+      "score": 0.0931,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9e9cdde9028e7cd3",
+      "title": "Preminula žena povređena na pešačkom prelazu u Subotici, druga životno ugrožena",
+      "snippet": "Na dve žene koje su prelazile ulicu na zeleno svetlo juče je naleteo gradski autobus u Subototici. Protiv vozača biće podneta krivična prijava.",
+      "url": "https://www.rts.rs/vesti/hronika/6105308/subotica-udes-zena-preminula.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T10:56:33.000Z",
+      "updatedAt": "2026-12-12T10:56:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105308/subotica-udes-zena-preminula.html",
+          "publishedAt": "2026-12-12T10:56:33.000Z"
+        }
+      ],
+      "score": 0.3859,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_95824e46c7e0d8dd",
+      "title": "Gašić: Ne isključujemo nijednu mogućnost, pa ni diverzije",
+      "snippet": "Ministar odbrane u tehničkom mandatu Bratislav Gašić izjavio je da je duboko potresen onim što je jutros zatekao u Bariču, kao i da su razmere ove tragedije ogromne.",
+      "url": "https://www.rts.rs/vesti/hronika/6105295/gasicne-iskljucujemo-nijednu-mogucnost-pa-ni-diverzije.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T10:10:14.000Z",
+      "updatedAt": "2026-12-12T10:10:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105295/gasicne-iskljucujemo-nijednu-mogucnost-pa-ni-diverzije.html",
+          "publishedAt": "2026-12-12T10:10:14.000Z"
+        }
+      ],
+      "score": 0.3399,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_916e69401c08e419",
+      "title": "Pokrenuta akcija \"Vihor\" u Beogradu! Izboden mlađi muškarac na Čukarici, policija traga za napadačima",
+      "snippet": "Mlađi muškarac, večeras oko 22 časa izboden je u Ulici Kneza Višeslava na Čukarici.",
+      "url": "https://www.blic.rs/vesti/hronika/izboden-mladji-muskarac-na-cukarici-pokrenuta-akcija-vihor/3dvcc2m",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FMvqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ZDQ3MWRjOWUwZmRhMjQ1MzU2ZmE5MTZhNjYyYjc4Yi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:27:17.000Z",
+      "updatedAt": "2026-12-11T23:27:17.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/izboden-mladji-muskarac-na-cukarici-pokrenuta-akcija-vihor/3dvcc2m",
+          "publishedAt": "2026-12-11T23:27:17.000Z"
+        }
+      ],
+      "score": 0.0768,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22afa1f7dd7b38fc",
+      "title": "Snimci Bariča iz drona",
+      "snippet": "Razorne eksplozije u fabrici \"Prva iskra – Namenska\" u Bariču kod Obrenovca ostavile su za sobom teške posledice. Snimci sa lica mesta svedoče o silini detonacija i razmerama štete.",
+      "url": "https://www.rts.rs/vesti/hronika/6105293/snimci-barica-iz-drona.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T10:08:20.000Z",
+      "updatedAt": "2026-12-12T10:08:20.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105293/snimci-barica-iz-drona.html",
+          "publishedAt": "2026-12-12T10:08:20.000Z"
+        }
+      ],
+      "score": 0.3383,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fd65c40a0b287c35",
+      "title": "Između diskrecionog prava i samovolje – kako da postupe sudije i tužioci u slučaju spornih pomilovanja",
+      "snippet": "Kako da postupi sudija ili tužilac kada treba da primeni odluku o pomilovanju, a postoji sumnja da je postupak donošenja te odluke obeležen nezakonitim radnjama i mogućim krivičnim delima.",
+      "url": "https://www.rts.rs/vesti/hronika/6105012/izmedju-diskrecionog-prava-i-samovolje--kako-da-postupe-sudije-i-tuzioci-u-slucaju-spornih-pomilovanja.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:07:12.000Z",
+      "updatedAt": "2026-12-11T22:07:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6105012/izmedju-diskrecionog-prava-i-samovolje--kako-da-postupe-sudije-i-tuzioci-u-slucaju-spornih-pomilovanja.html",
+          "publishedAt": "2026-12-11T22:07:12.000Z"
+        }
+      ],
+      "score": 0.0998,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37540eee02e04e26",
+      "title": "Može li 34.000 dolara da vam kupi pristojan posao u Kini? Ova porodica je verovala da može",
+      "snippet": "Kineski diplomci izgubili su desetine miliona dolara zbog prevara povezanih sa lažnim zapošljavanja, pokazuje istraga BBC-ja.",
+      "url": "https://www.bbc.com/serbian/articles/credq4v3g773o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fbfbc%2Flive%2F111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:26:41.000Z",
+      "updatedAt": "2026-12-11T08:26:41.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/credq4v3g773o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T08:26:41.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/moze-li-34-000-dolara-da-vam-kupi-pristojan-posao-u-kini-ova-porodica-je-verovala-da-moze",
+          "publishedAt": "2026-12-11T09:46:47.905Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/moze-li-34000-dolara-da-vam-kupi-pristojan-posao-u-kini-ova-porodica-je-verovala-da/vp29jqz",
+          "publishedAt": "2026-12-11T09:46:47.905Z"
+        }
+      ],
+      "score": 0.0573,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22d0ed742260a6e4",
+      "title": "Mediji: Gradonačelnica Smedereva Jasmina Vojinović podnela ostavku iz pritvora",
+      "snippet": "Gradonačelnica Smedereva Jasmina Vojinović podnela je neopozivu ostavku na tu funkciju, navodeći da su razlozi lične prirode, prenose lokalni mediji.",
+      "url": "https://www.rts.rs/vesti/hronika/6104981/mediji-gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T16:56:47.000Z",
+      "updatedAt": "2026-12-11T16:56:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6104981/mediji-gradonacelnica-smedereva-jasmina-vojinovic-podnela-ostavku-iz-pritvora.html",
+          "publishedAt": "2026-12-11T16:56:47.000Z"
+        }
+      ],
+      "score": 0.0723,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ca35a61820d55784",
+      "title": "Šefu Nvidije Džensenu Huangu plata skresana na dolar godišnje",
+      "snippet": "Huangovo ponašanje pokrenulo je nekoliko istraga o poslovanju kompanije Nvidija, giganta u proizvodnji čipova.",
+      "url": "https://www.bbc.com/serbian/articles/c8n5094d29nko/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F320f%2Flive%2Fd064dfd0-f432-11f1-a177-cdd300155b36.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T07:59:39.000Z",
+      "updatedAt": "2026-12-11T08:34:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c8n5094d29nko/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T07:59:39.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/sefu-nvidije-plata-smanjena-sa-13-miliona-evra-na-jedan-dolar/",
+          "publishedAt": "2026-12-11T08:34:00.000Z"
+        }
+      ],
+      "score": 0.0528,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9178d515c972b58f",
+      "title": "Oglasio se UKC Kragujevac o SMRTI OCA preminule devojčice iz Jagodine: Evo šta je do sada pronađeno u njegovim brisevima",
+      "snippet": "Kod oca preminule devojčice iz Jagodine, N. J, koji je preminuo jutros, nakon što je sinoć primljen u UKC Kragujevac, izolovani su izolovani Adeno virus i parainfluenca virus, a ostale bakteriološke, mikrobiološke i serološke analize još uvek su u procesu izrade.",
+      "url": "https://www.blic.rs/vesti/drustvo/ukc-kragujevac-o-smrti-oca-devojcice-iz-jagodine-otkrili-sta-je-pronadjeno-u/nnl0dx9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVrxk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zYmZlNTE3ZTAxYTczYWZhODQ1MzI4ZWRlYTk5N2UwMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:41:43.000Z",
+      "updatedAt": "2026-12-11T09:41:43.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6104054/kragujevac-jagodina-bolnica.html",
+          "publishedAt": "2026-12-11T05:30:43.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/ukc-kragujevac-o-smrti-oca-devojcice-iz-jagodine-otkrili-sta-je-pronadjeno-u/nnl0dx9",
+          "publishedAt": "2026-12-11T09:41:43.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/posle-smrti-dvogodisnje-devojcice-iz-jagodine-preminuo-i-njen-otac",
+          "publishedAt": "2026-12-11T09:46:47.905Z"
+        }
+      ],
+      "score": 0.0454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44ef851250f373e8",
+      "title": "Ukinuta presuda za smrt 51 korisnika Gerontološkog centra u Nišu: Bivšem direktoru će se ponovo suditi",
+      "snippet": "Bivšem direktoru Gerontološkog centra Milanu Stevanoviću koji je 4. septembra prošle godine osuđen na devet godina zatvora zbog teškog dela protiv zdr",
+      "url": "https://nova.rs/vesti/hronika/ukinuta-presuda-za-smrt-51-korisnika-gerontoloskog-centra-u-nisu-bivsem-direktoru-ce-se-ponovo-suditi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762941222_milan_stevanovic_staracki_dom_2.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:38:58.000Z",
+      "updatedAt": "2026-12-11T09:38:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ukinuta-presuda-za-smrt-51-korisnika-gerontoloskog-centra-u-nisu-bivsem-direktoru-ce-se-ponovo-suditi/",
+          "publishedAt": "2026-12-11T09:38:58.000Z"
+        }
+      ],
+      "score": 0.0453,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5f109660c26a77cd",
+      "title": "BIA u saopštenju zapretila podnosiocima prijava protiv Vladimira Orlića, predsednik Odbora za bezbednost poručuje: \"Ne treba nam politička policija\"",
+      "snippet": "Bezbednosno-informativna agencija i njen direktor Vladimir Orlić su na tekst portala Nova.rs da je protiv njega podneto 10 krivičnih prijava za tri me",
+      "url": "https://nova.rs/vesti/hronika/bia-u-saopstenju-zapretila-podnosiocima-prijava-protiv-vladimira-orlica-predsednik-odbora-za-bezbednost-porucuje-ne-treba-nam-politicka-policija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F2%2F1770751307_Vladimir_Orlic_Orlic_1.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:06:48.000Z",
+      "updatedAt": "2026-12-11T08:06:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/bia-u-saopstenju-zapretila-podnosiocima-prijava-protiv-vladimira-orlica-predsednik-odbora-za-bezbednost-porucuje-ne-treba-nam-politicka-policija/",
+          "publishedAt": "2026-12-11T08:06:48.000Z"
+        }
+      ],
+      "score": 0.0424,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0d6b8eb317d45345",
+      "title": "Predao se Blaško Furtula, osumnjičen za pokušaj ubistva Amela Bogućanina na Vracama",
+      "snippet": "Blaško Furtula, osumnjičen za pokušaj ubistva i izazivanje opće opasnosti, predao se istražiteljima Ministarstva unutrašnjih poslova Kantona Sarajevo. Bit će sproveden u pritvor, koji mu je ranije određen nakon raspisivanja potjernice.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/predao-se-blasko-furtula-osumnjicen-za-pokusaj-ubistva-amela-bogucanina-na-vracama/261211083",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211083.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:37:00.000Z",
+      "updatedAt": "2026-12-11T09:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/predao-se-blasko-furtula-osumnjicen-za-pokusaj-ubistva-amela-bogucanina-na-vracama/261211083",
+          "publishedAt": "2026-12-11T09:37:00.000Z"
+        }
+      ],
+      "score": 0.0402,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41e7e28e4be61d1c",
+      "title": "Stefanović: Predao sam telefone policiji",
+      "snippet": "Glavni tužilac Višeg javnog tužilaštva u Beogradu Nenad Stefanović potvrdio je večeras za Njuzmaks Balkans da su policijski službenici SBPOK bili u VJT u Beogradu i da su sve uradili u skladu sa zakonom i po propisanoj proceduri.",
+      "url": "https://www.danas.rs/vesti/drustvo/stefanovic-predao-sam-telefone-policiji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F07%2F4-16-e1783665858352-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:11:05.000Z",
+      "updatedAt": "2026-12-10T19:11:05.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6103867/vjt-sbpok-tuzioci.html",
+          "publishedAt": "2026-12-10T17:52:24.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/tuzilac-nenad-stefanovic-potvrdio-da-su-pripadnici-sbpok-usli-u-vjt-predao-sam/025ccnw",
+          "publishedAt": "2026-12-10T17:58:48.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/predao-sam-telefone-policiji-u-skladu-sa-zakonom-nenad-stefanovic-potvrdio-pisanje-novars/",
+          "publishedAt": "2026-12-10T18:49:49.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/stefanovic-predao-sam-telefone-policiji/",
+          "publishedAt": "2026-12-10T19:11:05.000Z"
+        }
+      ],
+      "score": 0.0355,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_83e028407efd7191",
+      "title": "Evakuisano stanovništvo Srpske kuće: Pogođena kuća muškarca ručnim raketnim bacačem, specijalci MUP je izuzeli iz dvorišta",
+      "snippet": "Specijalizovane ekipe MUP - a za uklanjanje eksplozivnih sredstava, izuzele su spornu napravu iz porodične kuće M.I. u selu Srpska kuća kod Bujanovca i poslali je na veštačenje, potvrđeno je iz Policijske uprave Vranje.",
+      "url": "https://www.blic.rs/vesti/hronika/evakuisano-stanovnistvo-srpske-kuce-pogodjena-kuca-muskarca-rucnim-raketnim-bacacem/ksm3bym",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FoY4k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMzY1OGJlMTA3YmUzZTc1ZjA3N2YzZGQ4ZWM0NTBiNS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:42:03.000Z",
+      "updatedAt": "2026-12-11T09:42:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/evakuisano-stanovnistvo-srpske-kuce-pogodjena-kuca-muskarca-rucnim-raketnim-bacacem/ksm3bym",
+          "publishedAt": "2026-12-11T09:42:03.000Z"
+        }
+      ],
+      "score": 0.0353,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a58a5badd6b062b3",
+      "title": "Lokalizovan požar u Nišu, jedna osoba lakše povređena",
+      "snippet": "Jedna osoba je povređena u požaru koji je izbio u zgradi kod Palilulske rampe u Nišu. Stanovnici dela grada kod Palilulske rampe kažu da je goreo deo stare, zapuštene zgrade koju nazivaju \"stara Žandarmerija\".",
+      "url": "https://www.rts.rs/vesti/hronika/6104006/lokalizovan-pozar-u-nisu-jedna-osoba-lakse-povredjena.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T20:08:39.000Z",
+      "updatedAt": "2026-12-10T20:08:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6104006/lokalizovan-pozar-u-nisu-jedna-osoba-lakse-povredjena.html",
+          "publishedAt": "2026-12-10T20:08:39.000Z"
+        }
+      ],
+      "score": 0.0305,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44aae4ccae1e243f",
+      "title": "Dete tukla kaišem i koprivama, optužnica otkrila potresne detalje zlostavljanja devojčice, navodno kupljene u Srbiji: Na suđenju Srpkinji u Berlinu svedoči žrtva",
+      "snippet": "Suđenje Srpkinji Snežani O. (41), koju nemačko tužilaštvo tereti da je 2015.",
+      "url": "https://nova.rs/vesti/hronika/dete-tukla-kaisem-i-koprivama-optuznica-otkrila-potresne-detalje-zlostavljanja-devojcice-navodno-kupljene-u-srbiji-na-sudjenju-srpkinji-u-berlinu-svedoci-zrtva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762942634_1700759867-Tan2023-11-2308341743_0.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T19:08:51.000Z",
+      "updatedAt": "2026-12-10T19:08:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/dete-tukla-kaisem-i-koprivama-optuznica-otkrila-potresne-detalje-zlostavljanja-devojcice-navodno-kupljene-u-srbiji-na-sudjenju-srpkinji-u-berlinu-svedoci-zrtva/",
+          "publishedAt": "2026-12-10T19:08:51.000Z"
+        }
+      ],
+      "score": 0.0266,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_97926a03ea01e46f",
+      "title": "Uhapšena još dva osumnjičena za pljačku sefa u Svetogorskoj ulici: Ukrali 50.000 evra, četiri miliona dinara i zlatni nakit",
+      "snippet": "Prvo osnovno javno tužilaštvo u Beogradu predložilo je određivanje pritvora za još dve osobe osumnjičene za pljačku sefa u Svetogorskoj ulici, iz kog",
+      "url": "https://nova.rs/vesti/hronika/uhapsena-jos-dva-osumnjicena-za-pljacku-sefa-u-svetogorskoj-ulici-ukrali-50000-evra-cetiri-miliona-dinara-i-zlatni-nakit/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764261211_DRM_5797.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T17:52:31.000Z",
+      "updatedAt": "2026-12-10T17:52:31.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapsena-jos-dva-osumnjicena-za-pljacku-sefa-u-svetogorskoj-ulici-ukrali-50000-evra-cetiri-miliona-dinara-i-zlatni-nakit/",
+          "publishedAt": "2026-12-10T17:52:31.000Z"
+        }
+      ],
+      "score": 0.0256,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b8896c18beec34dd",
+      "title": "Oglasili se advokati Dragana J. Vučićevića nakon saslušanja svedoka, traže ukidanje pritvora",
+      "snippet": "Glavni urednik Informera Dragan J. Vučićević prisustvovao je saslušanju tri svedoka u Palati pravde po čijoj prijavi je uhapšen i zadržan u pritvoru do 30 dana.",
+      "url": "https://www.blic.rs/vesti/hronika/oglasili-se-advokati-dragana-j-vucicevica/ghg8epq",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FDUnk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xZWQ1YjVjMTk2YmI0YjFmZDI2YTFmNTgyYTVhMmJjMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T18:21:44.000Z",
+      "updatedAt": "2026-12-10T18:21:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/oglasili-se-advokati-dragana-j-vucicevica/ghg8epq",
+          "publishedAt": "2026-12-10T18:21:44.000Z"
+        }
+      ],
+      "score": 0.0202,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_80e28dc370863d13",
+      "title": "Upali u kuću u centru Beograda prerušeni u radnike, pa ukrali sef sa 100.000 evra i zlatnim nakitom! Plen izneli na građevinskim kolicima: Određen pritvor još dvojici saučesnika u krađi",
+      "snippet": "Prvo osnovno javno tužilaštvo u Beogradu zatražilo je određivanje pritvora za A. D. (22) i M.",
+      "url": "https://www.blic.rs/vesti/hronika/odredjen-pritvor-saucesnicima-koji-su-ucestvovali-u-kradju-sefa-sa-100000-evra-u/r1w7nc5",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FH1zk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83NGQ3MWYyY2ViNjczNjllZGYyNDQyYWRhNzY1MWVhMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-10T18:02:54.000Z",
+      "updatedAt": "2026-12-10T18:02:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/odredjen-pritvor-saucesnicima-koji-su-ucestvovali-u-kradju-sefa-sa-100000-evra-u/r1w7nc5",
+          "publishedAt": "2026-12-10T18:02:54.000Z"
+        }
+      ],
+      "score": 0.02,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

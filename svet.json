@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Svet",
+  "categorySlug": "svet",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_e2ac74ff72894a64",
+      "title": "„Kao da je pala atomska bomba“ – eksplozija u Bariču u fokusu svetskih medija",
+      "snippet": "Nesreća u fabrici „Prva iskra“ kod Beograda privukla je veliku pažnju međunarodne javnosti. O eksplozijama, poginulima, velikom broju povređenih i razaranju u Bariču izveštavaju vodeće svetske novinske agencije i televizijske kuće.",
+      "url": "https://www.rts.rs/vesti/svet/6105536/eksplozija-baric-prva-iskra-svetski-mediji-bibisi-cienen-gardijan-rojters.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F12%2F18%2F57%2F895%2F6163303%2Fthumbs%2F14710825%2Fmagazin-kolaz-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:19:45.000Z",
+      "updatedAt": "2026-12-12T17:19:45.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/live/cm752g4qzlwxt/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T09:19:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/blog-uzivo-serija-eksplozija-u-fabrici-prva-iskra-u-baricu-veliki-broj-povredjenih-pozar-i-dalje-bukti/",
+          "publishedAt": "2026-12-12T16:14:22.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/najmanje-11-stradalih-vise-od-1-600-povredjenih-u-eksploziji-u-baricu-blizu-beograda/",
+          "publishedAt": "2026-12-12T16:18:37.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6105536/eksplozija-baric-prva-iskra-svetski-mediji-bibisi-cienen-gardijan-rojters.html",
+          "publishedAt": "2026-12-12T17:19:45.000Z"
+        }
+      ],
+      "score": 3.5612,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0145dd935dcf38d3",
+      "title": "Pucnjava u islamskom centru u Milvokiju, dve osobe poginule",
+      "snippet": "Dve osobe su poginule, među kojima i osumnjičeni napadač koji je otvorio vatru u Islamskom centru \"Dava\" u gradu Milvokiju.",
+      "url": "https://www.rts.rs/vesti/svet/6105143/pucnjava-milvoki.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F11%2F23%2F33%2F311%2F6160799%2Fthumbs%2F14703713%2FMilvoki.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:37:46.000Z",
+      "updatedAt": "2026-12-11T22:55:31.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/pucnjava-u-islamskom-centru-u-americkom-milwaukeeju-dvije-osobe-poginule-medu-njima-i-napadac/261211276",
+          "publishedAt": "2026-12-11T21:19:00.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6105143/pucnjava-milvoki.html",
+          "publishedAt": "2026-12-11T22:37:46.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/oruzani-napad-u-islamskom-centru-u-sad-dve-osobe-mrtve/",
+          "publishedAt": "2026-12-11T22:55:31.000Z"
+        }
+      ],
+      "score": 0.1267,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cd1a40f87eb5b5c9",
+      "title": "Rumunija spremna da pruži Srbiji hitnu medicinsku pomoć",
+      "snippet": "Rumunija je spremna da pruži Srbiji hitnu medicinsku pomoć nakon eksplozija u fabrici namenske industrije \"Prva iskra\" u Bariču, a trenutno može da obezbedi 11 mesta za prijem pacijenata sa teškim politraumama u bolnicama u Temišvaru i Bukureštu, poručile su danas vlasti te…",
+      "url": "https://www.danas.rs/svet/rumunija-spremna-da-pruzi-srbiji-hitnu-medicinsku-pomoc/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fevakuacija_12122026_0043-scaled-e1797074853124-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:02:30.000Z",
+      "updatedAt": "2026-12-12T17:02:30.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/rumunija-nudi-medicinsku-pomoc-za-lecenje-povredjenih-u-eksplozijama-u-fabrici-u/r9fz3t0",
+          "publishedAt": "2026-12-12T16:45:40.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/rumunija-spremna-da-pruzi-srbiji-hitnu-medicinsku-pomoc/",
+          "publishedAt": "2026-12-12T17:02:30.000Z"
+        }
+      ],
+      "score": 2.3072,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e0fce2717066ed6f",
+      "title": "U Kelnu priveden Iračanin zbog sumnje na planiranje napada na božićni sajam",
+      "snippet": "Policija u Kelnu privela je 38-godišnjeg državljanina Iraka koji živi u tom njemačkom gradu, nakon dojave da učestvuje u planiranju napada vozilom na jedan od božićnih sajmova u Kelnu.",
+      "url": "https://www.klix.ba/vijesti/svijet/u-kelnu-priveden-iracanin-zbog-sumnje-na-planiranje-napada-na-bozicni-sajam/261211277",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211277.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:54:00.000Z",
+      "updatedAt": "2026-12-11T23:49:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/u-kelnu-priveden-iracanin-zbog-sumnje-na-planiranje-napada-na-bozicni-sajam/261211277",
+          "publishedAt": "2026-12-11T22:54:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/planirao-napad-vozilom-na-bozicni-vasar-nemacka-policija-hitno-privela-muskarca/mv09txy",
+          "publishedAt": "2026-12-11T23:49:00.000Z"
+        }
+      ],
+      "score": 0.1015,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dd9dcc97dc57dd5c",
+      "title": "Ljekari u Gazi spasili bebu iz utrobe majke ubijene u napadu Izraela: Beba je ranjena i u kritičnom stanju",
+      "snippet": "Ljekari u Gazi uspjeli su hitnom operacijom izvesti bebu iz utrobe majke koja je, zajedno sa suprugom, ubijena u izraelskom zračnom napadu na Khan Younis. Dječak je također ranjen i nalazi se u kritičnom stanju.",
+      "url": "https://www.klix.ba/vijesti/svijet/ljekari-u-gazi-spasili-bebu-iz-utrobe-majke-ubijene-u-napadu-izraela-beba-je-ranjena-i-u-kriticnom-stanju/261212134",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212134.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:38:00.000Z",
+      "updatedAt": "2026-12-12T17:38:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/ljekari-u-gazi-spasili-bebu-iz-utrobe-majke-ubijene-u-napadu-izraela-beba-je-ranjena-i-u-kriticnom-stanju/261212134",
+          "publishedAt": "2026-12-12T17:38:00.000Z"
+        }
+      ],
+      "score": 2.6927,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fd789b68e5ad758f",
+      "title": "Pućdemon pozvao na nezavisnost posle povratka u Španiju",
+      "snippet": "Bivši katalonski separatistički lider Karles Pućdemon ponovo je pozvao na nezavisnost nakon povratka u Španiju, posle devet godina provedenih u dobrovoljnom izgnanstvu.",
+      "url": "https://www.danas.rs/svet/pucdemon-pozvao-na-nezavisnost-posle-povratka-u-spaniju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2019%2F07%2Fpucdemon-EPA-EFE-ANTONIO-BAT-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T17:08:15.000Z",
+      "updatedAt": "2026-12-12T17:08:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/pucdemon-pozvao-na-nezavisnost-posle-povratka-u-spaniju/",
+          "publishedAt": "2026-12-12T17:08:15.000Z"
+        }
+      ],
+      "score": 2.1941,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aadb368d03c17148",
+      "title": "Bela kuća najavila sastanak Trampa i Si Đinpinga na kraju samita G20 u Majamiju",
+      "snippet": "Predsednik Sjedinjenih Američkih Država (SAD) Donald Tramp ugostiće predsednika Kine Si Đinpinga na večeri u utorak, na kraju samita Grupe 20 (G20) u Majamiju, najavio je danas zvaničnik Bele kuće.",
+      "url": "https://www.danas.rs/svet/bela-kuca-najavila-sastanak-trampa-i-si-djinpinga-na-kraju-samita-g20-u-majamiju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F01%2F0501foto-EPA-MICHAEL-REYNOLDS-e1754654830933-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:54:01.000Z",
+      "updatedAt": "2026-12-12T16:54:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/ursula-fon-der-lajen-kosta-si-djinping/",
+          "publishedAt": "2026-12-11T09:05:59.000Z"
+        }
+      ],
+      "score": 1.9212,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6bebbb126f831834",
+      "title": "Turska vratila na dužnost kurdske gradonačelnike Mardina i Siirta",
+      "snippet": "Tursko Ministarstvo unutrašnjih poslova vratilo je na funkcije gradonačelnika Mardina Ahmeta Türka i gradonačelnicu Siirta Sofyu Alağaş, koji su smijenjeni zbog optužbi za terorizam, nakon čega su tim gradovima upravljali državni povjerenici.",
+      "url": "https://www.klix.ba/vijesti/svijet/turska-vratila-na-duznost-kurdske-gradonacelnike-mardina-i-siirta/261212094",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261212094.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:16:00.000Z",
+      "updatedAt": "2026-12-12T16:16:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/turska-vratila-na-duznost-kurdske-gradonacelnike-mardina-i-siirta/261212094",
+          "publishedAt": "2026-12-12T16:16:00.000Z"
+        }
+      ],
+      "score": 1.2575,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_74b6c595948d887a",
+      "title": "Pala vlada u Belgiji, kralj Filip prihvatio ostavku premijera",
+      "snippet": "Belgijski kralj Filip prihvatio je danas ostavku premijera Barta de Vevera, posle neuspeha koalicije od pet stranaka da se dogovore o budžetu za narednu godinu.",
+      "url": "https://www.danas.rs/svet/pala-vlada-u-belgiji-kralj-filip-prihvatio-ostavku-premijera/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F10%2F13342563-1-e1761297658373-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:34:35.000Z",
+      "updatedAt": "2026-12-12T16:34:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/pala-vlada-u-belgiji-kralj-filip-prihvatio-ostavku-premijera/",
+          "publishedAt": "2026-12-12T16:34:35.000Z"
+        }
+      ],
+      "score": 1.6303,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_959251e89dbc551a",
+      "title": "Bombardovana ukrajinska termoelektrana-toplana neće raditi cele zime, stanovništvo bez grejanja",
+      "snippet": "Termoelektrana u Hersonu, koja je u petak teško oštećena ruskim bombardovanjem, neće moći da radi ove zime, izjavio je regionalni guverner Oleksander Prokudin.",
+      "url": "https://www.danas.rs/svet/bombardovana-ukrajinska-termoelektrana-toplana-nece-raditi-cele-zime-stanovnistvo-bez-grejanja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F08%2Fshutterstock-rospoint-e1730973040455-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T16:19:16.000Z",
+      "updatedAt": "2026-12-12T16:19:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/bombardovana-ukrajinska-termoelektrana-toplana-nece-raditi-cele-zime-stanovnistvo-bez-grejanja/",
+          "publishedAt": "2026-12-12T16:19:16.000Z"
+        }
+      ],
+      "score": 1.4491,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_53b08082b356bfc9",
+      "title": "Igor Dodik: Nova Vlada RS biće izabrana u utorak, usaglašena sva imena ministara, iz SNSD devet",
+      "snippet": "Mandatar za sastav nove Vlade Republike Srpske (RS) Igor Dodik izjavio je danas u Banjaluci da su usaglašena sva imena ministara u budućoj entitetskoj",
+      "url": "https://nova.rs/vesti/svet/igor-dodik-nova-vlada-rs-bice-izabrana-u-utorak-usaglasena-sva-imena-ministara-iz-snsd-devet/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F23%2F1795436064_igor_dodik_01.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T15:49:01.000Z",
+      "updatedAt": "2026-12-12T15:49:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/igor-dodik-nova-vlada-rs-bice-izabrana-u-utorak-usaglasena-sva-imena-ministara-iz-snsd-devet/",
+          "publishedAt": "2026-12-12T15:49:01.000Z"
+        }
+      ],
+      "score": 1.1762,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ac6c093097755282",
+      "title": "Oglasili se i Moskva i Kijev povodom tragedije u Bariču: Rusija ponudila pomoć, Ukrajina izrazila solidarnost sa Srbijom",
+      "snippet": "Ruski i ukrajinski zvaničnici oglasili su se povodom tragedije u fabrici „Prva iskra – Namenska“ u Bariču, izrazivši saučešće porodicama poginulih i s",
+      "url": "https://nova.rs/vesti/svet/oglasili-se-i-moskva-i-kijev-povodom-tragedije-u-baricu-rusija-ponudila-pomoc-ukrajina-izrazila-solidarnost-sa-srbijom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F12%2F1797076121_baric_eksplozija_kuce_4.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T15:27:08.000Z",
+      "updatedAt": "2026-12-12T15:27:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/oglasili-se-i-moskva-i-kijev-povodom-tragedije-u-baricu-rusija-ponudila-pomoc-ukrajina-izrazila-solidarnost-sa-srbijom/",
+          "publishedAt": "2026-12-12T15:27:08.000Z"
+        }
+      ],
+      "score": 1.028,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9426f70c37d3a103",
+      "title": "Es dnevnik: Šta je sve pošlo po zlu",
+      "snippet": "Platforma u kojoj se beleže ocene i izostanci za više od 700.000 đaka u Srbiji nije dostupna nedelju dana, a kod roditelja i nastavnika raste zabrinutost zbog zaštite podataka.",
+      "url": "https://www.bbc.com/serbian/articles/c51k9yd2pynmo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Ff5f4%2Flive%2F7edd07c0-f566-11f1-9834-4106e3e29939.png&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T06:30:04.000Z",
+      "updatedAt": "2026-12-12T06:30:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c51k9yd2pynmo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-12T06:30:04.000Z"
+        }
+      ],
+      "score": 0.2085,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4984537ffdc4265f",
+      "title": "NATO izrazio saučešće: Stojimo u solidarnosti sa narodom Srbije",
+      "snippet": "Zamenik pomoćnika generalnog sekretara NATO za partnerstva Kevin Hamilton poručio je danas da je Alijansa uz Srbiju u trenutku tragedije i velikog gu",
+      "url": "https://nova.rs/vesti/svet/nato-izrazio-saucesce-stojimo-u-solidarnosti-sa-narodom-srbije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F12%2F1797076148_baric_eksplozija_fabrika_prva_iskra_baric_namenska_5.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T15:18:34.000Z",
+      "updatedAt": "2026-12-12T15:18:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/nato-izrazio-saucesce-stojimo-u-solidarnosti-sa-narodom-srbije/",
+          "publishedAt": "2026-12-12T15:18:34.000Z"
+        }
+      ],
+      "score": 0.9783,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d8a0c06052baac2d",
+      "title": "Oružani napad u džamiji u Sjedinjenim Državama: Stradala jedna osoba, a napadač kasnije podlegao povredama",
+      "snippet": "Pucnjava u džamiji u američkom gradu Milvokiju u petak, u kojoj je poginula jedna osoba, bila je \"ciljani napad\" na muslimansku zajednicu, a izvršio g",
+      "url": "https://nova.rs/vesti/svet/dve-osobe-poginule-u-oruzanom-napadu-u-dzamiji-u-sjedinjenim-drzavama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764204649_h_56665968.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:08:10.000Z",
+      "updatedAt": "2026-12-11T23:08:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/dve-osobe-poginule-u-oruzanom-napadu-u-dzamiji-u-sjedinjenim-drzavama/",
+          "publishedAt": "2026-12-11T23:08:10.000Z"
+        }
+      ],
+      "score": 0.0965,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_523c628fb485d68b",
+      "title": "Tramp: Putin pristao na dva prekida vatre u ratu s Ukrajinom – za Novu godinu i Božić",
+      "snippet": "Predsednik SAD Donald Tramp je izjavio da je Putin u telefonskom razgovoru danas pristao na dva prekida vatre u ratu s Ukrajinom tokom novogodišnjih i božićnih praznika.",
+      "url": "https://www.danas.rs/svet/tramp-putin-pristao-na-dva-prekida-vatre/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F13265438-e1792760485688-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:28:32.000Z",
+      "updatedAt": "2026-12-11T21:28:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/tramp-putin-pristao-na-dva-prekida-vatre/",
+          "publishedAt": "2026-12-11T21:28:32.000Z"
+        }
+      ],
+      "score": 0.0859,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09b26044caeaef06",
+      "title": "Poljska od juna uvodi noćnu zabranu prodaje alkohola i gotovo potpuno zabranjuje njegovo reklamiranje",
+      "snippet": "Predsjednik Poljske Karol Nawrocki potpisao je zakon kojim se od 1. juna 2027. godine u cijeloj zemlji zabranjuje prodaja alkohola za ponijeti od 22:00 do 6:00 sati.",
+      "url": "https://www.klix.ba/vijesti/svijet/poljska-od-juna-uvodi-nocnu-zabranu-prodaje-alkohola-i-gotovo-potpuno-zabranjuje-njegovo-reklamiranje/261211270",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211270.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:44:00.000Z",
+      "updatedAt": "2026-12-11T22:44:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/poljska-od-juna-uvodi-nocnu-zabranu-prodaje-alkohola-i-gotovo-potpuno-zabranjuje-njegovo-reklamiranje/261211270",
+          "publishedAt": "2026-12-11T22:44:00.000Z"
+        }
+      ],
+      "score": 0.0833,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d546c230bf863379",
+      "title": "Još jednom izbegnut pad francuske vlade",
+      "snippet": "Francuska krajnje desničarska stranka Nacionalno okupljanje povukla je danas pretnju da će oboriti vladu premijera Sebastijena Lekornija, nakon što je on pristao da odustane od planova za smanjenje poreskih olakšica za penzionere.",
+      "url": "https://www.danas.rs/svet/izbegnut-pad-francuske-vlade/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14514155-e1797022544271-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:55:57.000Z",
+      "updatedAt": "2026-12-11T20:55:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/izbegnut-pad-francuske-vlade/",
+          "publishedAt": "2026-12-11T20:55:57.000Z"
+        }
+      ],
+      "score": 0.0828,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_841959f94fbd1e34",
+      "title": "Maryland proglasio vanredno stanje zbog cyber napada na državne sisteme",
+      "snippet": "Guverner Marylanda Wes Moore proglasio je u petak vanredno stanje zbog cyber napada koji su protekle sedmice pogodili vladine web portale širom SAD-a.",
+      "url": "https://www.klix.ba/vijesti/svijet/maryland-proglasio-vanredno-stanje-zbog-cyber-napada-na-drzavne-sisteme/261211264",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211264.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:32:00.000Z",
+      "updatedAt": "2026-12-11T22:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/maryland-proglasio-vanredno-stanje-zbog-cyber-napada-na-drzavne-sisteme/261211264",
+          "publishedAt": "2026-12-11T22:32:00.000Z"
+        }
+      ],
+      "score": 0.0822,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3cedba91ebb8ab88",
+      "title": "Vojni vrh Izraela \"odahnuo\" nakon odlaska Katza, novi ministar odbrane poručio: Sada sve ide preko mene",
+      "snippet": "Avigdor Liberman, koji se vratio na čelo izraelskog Ministarstva odbrane, sastao se s Generalštabom Izraelske vojske (IDF) i poručio da sva komunikacija s političkim vrhom mora ići preko njega, objavio je izraelski Kanal 12.",
+      "url": "https://www.klix.ba/vijesti/svijet/vojni-vrh-izraela-odahnuo-nakon-odlaska-katza-novi-ministar-odbrane-porucio-sada-sve-ide-preko-mene/261211265",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211265.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:22:00.000Z",
+      "updatedAt": "2026-12-11T22:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/vojni-vrh-izraela-odahnuo-nakon-odlaska-katza-novi-ministar-odbrane-porucio-sada-sve-ide-preko-mene/261211265",
+          "publishedAt": "2026-12-11T22:22:00.000Z"
+        }
+      ],
+      "score": 0.0812,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d230bbef59b286a3",
+      "title": "Član Kongresa SAD traži da se proveri da li ukidanje sankcija Dodiku bilo po propisima",
+      "snippet": "Član Kongresa SAD iz opozicione Demokratske stranke Bil Kiting zatražio je od Kancelarije za odgovornost vlade SAD (GAO) da ispita da li su propisani kriterijumi i procedure poštovani prilikom ukidanja sankcija lideru vladajuće koalicije u Republici Srpskoj Miloradu Dodiku i s…",
+      "url": "https://www.danas.rs/svet/clan-kongresa-sad-trazi-da-se-proveri-da-li-ukidanje-sankcija-dodiku-bilo-po-propisima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F05%2F13962699-e1778342229246-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:37:10.000Z",
+      "updatedAt": "2026-12-11T20:37:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/clan-kongresa-sad-trazi-da-se-proveri-da-li-ukidanje-sankcija-dodiku-bilo-po-propisima/",
+          "publishedAt": "2026-12-11T20:37:10.000Z"
+        }
+      ],
+      "score": 0.0812,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_048afb987530ff74",
+      "title": "\"Salaam, Mayor Sahab\": Srdačan susret gradonačelnika Londona i New Yorka, razgovarali na hindustanskom",
+      "snippet": "Gradonačelnik Londona Sadiq Khan i gradonačelnik New Yorka Zohran Mamdani sastali su se prvi put uživo, a na snimku njihovog susreta dvojica političara se pozdravljaju i kratko razgovaraju na hindustanskom jeziku.",
+      "url": "https://www.klix.ba/vijesti/svijet/salaam-mayor-sahab-srdacan-susret-gradonacelnika-londona-i-new-yorka-razgovarali-na-hindustanskom/261211275",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211275.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:12:00.000Z",
+      "updatedAt": "2026-12-11T22:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/salaam-mayor-sahab-srdacan-susret-gradonacelnika-londona-i-new-yorka-razgovarali-na-hindustanskom/261211275",
+          "publishedAt": "2026-12-11T22:12:00.000Z"
+        }
+      ],
+      "score": 0.0802,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aafdd9da93e8f435",
+      "title": "Plenković: Hrvatska neće dozvoliti završetak pregovora Crna Gora-EU bez potvrđivanja kopnene granice",
+      "snippet": "Hrvatska neće dati saglasnost za završetak pristupnih pregovora Crne Gore s Evropskom unijom (EU) bez potvrđivanja kopnene granice, utvrđene privremenim režimom pre 24 godine, ponovio je premijer Hrvatske Andrej Plenković.",
+      "url": "https://www.danas.rs/svet/plenkovic-hrvatska-crna-gora-eu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F11766c22ce0616eb7f864cf590d70594-e1797020664258-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:25:08.000Z",
+      "updatedAt": "2026-12-11T20:25:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/plenkovic-hrvatska-crna-gora-eu/",
+          "publishedAt": "2026-12-11T20:25:08.000Z"
+        }
+      ],
+      "score": 0.0801,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_46bcdf58628a20e9",
+      "title": "Tri evropske sile traže da Crna Gora 15 godina bude bez prava veta: Da li ista sudbina čeka i Srbiju?",
+      "snippet": "Crna Gora bi nakon ulaska u Evropsku uniju mogla da ostane bez prava veta u pojedinim oblastima čak 15 godina, ukoliko bude usvojen predlog Francuske,",
+      "url": "https://nova.rs/vesti/svet/tri-evropske-sile-traze-da-crna-gora-15-godina-bude-bez-prava-veta-da-li-ista-sudbina-ceka-i-srbiju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1780651948_f07d513aa0374a938496c3e84358ee64--0--081d271215924d5c9.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:21:21.000Z",
+      "updatedAt": "2026-12-11T20:21:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/tri-evropske-sile-traze-da-crna-gora-15-godina-bude-bez-prava-veta-da-li-ista-sudbina-ceka-i-srbiju/",
+          "publishedAt": "2026-12-11T20:21:21.000Z"
+        }
+      ],
+      "score": 0.0798,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1b2076d51d82ed10",
+      "title": "Povlači se 31,5 miliona Nutribullet blendera u SAD-u: Čaša se pod pritiskom odvaja, više od 330 povrijeđenih",
+      "snippet": "Američka kompanija Capital Brands povlači oko 31,5 miliona Nutribullet blendera serija 600 i 900 jer se čaša s nožem može pod pritiskom silovito odvojiti od aparata i nanijeti opekotine i posjekotine.",
+      "url": "https://www.klix.ba/vijesti/svijet/povlaci-se-315-miliona-nutribullet-blendera-u-sad-u-casa-se-pod-pritiskom-odvaja-vise-od-330-povrijedenih/261211258",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211258.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:01:00.000Z",
+      "updatedAt": "2026-12-11T22:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/povlaci-se-315-miliona-nutribullet-blendera-u-sad-u-casa-se-pod-pritiskom-odvaja-vise-od-330-povrijedenih/261211258",
+          "publishedAt": "2026-12-11T22:01:00.000Z"
+        }
+      ],
+      "score": 0.0792,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5c7503612df0823b",
+      "title": "„Putin potvrdio da nema nikakvih ideja, osim da nastavi rat“: Ruski ekonomski analitičar o obraćanju predsednika Rusije",
+      "snippet": "Vladar Rusije ponaša se kao čovek koji sve češće mora da objašnjava zašto ne traži izlaz iz ćorsokaka u koji je doveo svoje carstvo.",
+      "url": "https://www.danas.rs/svet/sergej-selin-putin-obracanje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14511322-e1796976336421-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T20:00:46.000Z",
+      "updatedAt": "2026-12-11T20:00:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sergej-selin-putin-obracanje/",
+          "publishedAt": "2026-12-11T20:00:46.000Z"
+        }
+      ],
+      "score": 0.0781,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3e012932bfe4b44f",
+      "title": "Pokrenuta istraga protiv Orbana i njegovog sina: Oglasio se Mađar, sumnja se na zloupotrebu položaja",
+      "snippet": "Mađarski premijer Peter Mađar saopštio je danas da je protiv bivšeg premijera te zemlje Viktora Orbana, kao i protiv njegovog sina Gašpara, pokrenuta istraga zbog sumnje na zloupotrebu službenog položaja.",
+      "url": "https://www.blic.rs/vesti/svet/pokrenuta-istraga-protiv-viktora-orbana-i-njegovog-sina/e8z4t06",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fu07k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xYmY3Mjc3MjQ3MGMxYmMxYTE4OGI2M2M3NWFmNDFhYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:20:24.000Z",
+      "updatedAt": "2026-12-11T23:20:24.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/pokrenuta-istraga-protiv-viktora-orbana-i-njegovog-sina/e8z4t06",
+          "publishedAt": "2026-12-11T23:20:24.000Z"
+        }
+      ],
+      "score": 0.0762,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c99d3a18c508cff6",
+      "title": "Tramp podržao ukidanje pomeranja sata dva puta godišnje: \"Snažno se zalažem za više svetlosti poslepodne\"",
+      "snippet": "Američki predsednik Donald Tramp izjasnio se za ukidanje promene vremena dva puta godišnje u Sjedinjenim Američkim Državama i podržao inicijativu da se tokom cele godine zadrži letnje računanje vremena, odnosno da se više dnevne svetlosti koristi u poslepodnevnim i večernjim…",
+      "url": "https://www.blic.rs/vesti/svet/tramp-podrzao-ukidanje-pomeranja-sata-dva-puta-godisnje/453cn47",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FkoVk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ZjcyNGIwNWZiMjFkMzg1NjFkYmM5ZGExZjIxYjIyNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T23:16:00.000Z",
+      "updatedAt": "2026-12-11T23:16:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-podrzao-ukidanje-pomeranja-sata-dva-puta-godisnje/453cn47",
+          "publishedAt": "2026-12-11T23:16:00.000Z"
+        }
+      ],
+      "score": 0.0758,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3ed54a8d8ff16860",
+      "title": "Šta je 'stanje toka' i zašto može da bude ključno za sreću",
+      "snippet": "Pokojni psiholog Mihalj Čiksentmihalji, koji je prvi izneo teoriju toka, nazvao ju je „tajnom sreće“.",
+      "url": "https://www.bbc.com/serbian/articles/cq702yyekzg2o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Ff100%2Flive%2F5cd69b30-ecda-11f1-9dd4-5745227989aa.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T17:23:51.000Z",
+      "updatedAt": "2026-12-11T17:23:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cq702yyekzg2o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T17:23:51.000Z"
+        }
+      ],
+      "score": 0.0741,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_317a32de61ebb50e",
+      "title": "Zelenski i Tramp razgovarali telefonom skoro sat vremena! Putin najavio primirje duž cele linije fronta u Ukrajini",
+      "snippet": "Ukrajinski predsednik Volodimir Zelenski razgovarao je danas telefonom sa američkim predsednikom Donaldom Trampom oko 50 minuta, izjavio je njegov savetnik za komunikacije Dmitro Litvin.",
+      "url": "https://www.blic.rs/vesti/svet/zelenski-i-tramp-razgovarali-telefonom-oko-50-minuta/qy4epp2",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVnkk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zNzNhMWZlNDM0MTQ1NTA4YmZhNTc0MGY3MjM2YzI3ZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:33:35.000Z",
+      "updatedAt": "2026-12-11T21:33:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/zelenski-i-tramp-razgovarali-telefonom-oko-50-minuta/qy4epp2",
+          "publishedAt": "2026-12-11T21:33:35.000Z"
+        }
+      ],
+      "score": 0.0672,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9e61ed0c679df17a",
+      "title": "Kako Balkan pamti Esmu Redžepovu, 'kraljicu romske muzike' i nesuđenu nobelovku",
+      "snippet": "Pevala je na romskom, jeziku koji mnogi na Balkanu ne razumeju, ali njene pesme su danas neizostavne na slavljima širom bivše Jugoslavije.",
+      "url": "https://www.bbc.com/serbian/articles/crpdw378qzvvo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Ffe33%2Flive%2F908b9730-f542-11f1-9603-853cf5de6bc0.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:57:34.000Z",
+      "updatedAt": "2026-12-11T12:57:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/crpdw378qzvvo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T12:57:34.000Z"
+        }
+      ],
+      "score": 0.0587,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b4a4215f190307d9",
+      "title": "Tramp čestitao novom izraelskom premijeru Ajzenkotu, Netanjahu poziva na protest",
+      "snippet": "Donald Tramp pozvao je novog premijera Izraela da poseti Belu kuću, a Netanjahu poziva pristalice na protestno okupljanje u Tel Avivu.",
+      "url": "https://www.bbc.com/serbian/articles/cmkgv4wp225xo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F2d74%2Flive%2Fe8b81da0-f55d-11f1-a67a-55122d942ca0.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T12:28:10.000Z",
+      "updatedAt": "2026-12-11T12:28:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmkgv4wp225xo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T12:28:10.000Z"
+        }
+      ],
+      "score": 0.0573,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8247300ff2820114",
+      "title": "Milorad i Igor Dodik čestitali Ajzenkotu",
+      "snippet": "\"Čestitam Gadiju Ajzenkotu izbor za predsjednika Vlade Države Izrael, uz najbolje želje za uspješan rad\", napisao je na Iksu predsednik SNSD-a, Milorad Dodik.",
+      "url": "https://www.danas.rs/svet/milorad-i-igor-dodik-cestitali-ajzenkotu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2F1-65-e1775647989140-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:57:04.000Z",
+      "updatedAt": "2026-12-11T08:57:04.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6104024/ajzenkot-izabran-za-novog-premijera-izrael.html",
+          "publishedAt": "2026-12-10T21:12:13.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-cestitao-ajzenkotu-i-pozvao-ga-u-belu-kucu/vgwvryz",
+          "publishedAt": "2026-12-11T08:44:33.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/milorad-i-igor-dodik-cestitali-ajzenkotu/",
+          "publishedAt": "2026-12-11T08:57:04.000Z"
+        }
+      ],
+      "score": 0.0537,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c1269956e0b50b6a",
+      "title": "Uginuo Panč, majmunče koje je svet zavoleo",
+      "snippet": "Panč, koga je majka odbacila po rođenju, postao je internet senzacija.",
+      "url": "https://www.bbc.com/serbian/articles/cq99e2dr4vp7o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F16cc%2Flive%2Fc0db1630-f548-11f1-9603-853cf5de6bc0.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T10:00:22.000Z",
+      "updatedAt": "2026-12-11T10:00:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cq99e2dr4vp7o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T10:00:22.000Z"
+        }
+      ],
+      "score": 0.0511,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_eca47b286c2e82ce",
+      "title": "Putin se ponašao opušteno na godišnjoj konferenciji za novinare uprkos gubicima u Ukrajini: BBC urednik",
+      "snippet": "Tokom četvoročasovnog programa bilo je tradicionalnog zveckanja oružjem i malo reči o mirovnim pregovorima o Ukrajini.",
+      "url": "https://www.bbc.com/serbian/articles/crgj3xxn5xq0o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fb59d%2Flive%2Fba00f150-f4e8-11f1-8b27-0d794c29198a.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T07:20:38.000Z",
+      "updatedAt": "2026-12-11T07:20:38.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/crgj3xxn5xq0o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T07:20:38.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/putin-se-ponasao-opusteno-na-godisnjoj-konferenciji-za-novinare-uprkos-gubicima-u-ukrajini-bbc-urednik",
+          "publishedAt": "2026-12-11T09:46:47.905Z"
+        }
+      ],
+      "score": 0.0502,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_55156c91ed1916e4",
+      "title": "Bilion dolara kao fatamorgana - da li će američki saveznici od sada prkositi Trampovom ekonomskom pritisku",
+      "snippet": "Japanska vlada odbila da udovolji zahtevu Trampove administracije da brzo uplati visoke svote investicionog novca za nedovoljno definisane zajedničke projekte u SAD.",
+      "url": "https://www.rts.rs/vesti/svet/6103613/japan-juzna-koreja-sjedinjene-americke-drzave.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:33:21.000Z",
+      "updatedAt": "2026-12-11T08:33:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6103613/japan-juzna-koreja-sjedinjene-americke-drzave.html",
+          "publishedAt": "2026-12-11T08:33:21.000Z"
+        }
+      ],
+      "score": 0.048,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_52d8a16d81e71b3a",
+      "title": "Rusi lansirali krstareće rakete, pogođen Južni most u Kijevu; Putin: Zauzimanje Donbasa neizbežno",
+      "snippet": "Rat u Ukrajini – 1.752. dan. Moskva je potvrdila da je pokrenula masovni napad na transportnu i energetsku infrastrukturu Ukrajine.",
+      "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6103903/rat-ukrajina-kijev-moskva-rusija.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T07:44:30.000Z",
+      "updatedAt": "2026-12-11T07:44:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6103886/vladimir-putin-rusija-obracanje-moskva.html",
+          "publishedAt": "2026-12-10T18:51:01.000Z"
+        }
+      ],
+      "score": 0.0464,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b9ffaeb4f000621",
+      "title": "Netanjahu u svom prvom intervjuu nakon smene govorio o novoj vladi i Iranu",
+      "snippet": "Bivši izraelski premijer Benjamin Netanjahu je u svom prvom intervjuu kao lider opozicije rekao da nije prekasno za napad na Iran i da bi u potpunosti podržao takvu akciju nove vlade Gadija Ajzenkota.",
+      "url": "https://www.danas.rs/svet/netanjahu-u-svom-prvom-intervjuu-nakon-smene-govorio-o-novoj-vladi-i-iranu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F14472144-e1795976782151-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:38:36.000Z",
+      "updatedAt": "2026-12-11T09:38:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/netanjahu-u-svom-prvom-intervjuu-nakon-smene-govorio-o-novoj-vladi-i-iranu/",
+          "publishedAt": "2026-12-11T09:38:36.000Z"
+        }
+      ],
+      "score": 0.0453,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b576890ba5394c78",
+      "title": "Nemačka posle Magdeburga: AfD na vlasti, CDU na raskršću, SPD u potrazi za odgovorom",
+      "snippet": "Za svega 48 sati od izbora Ulriha Zigmunda za premijera Saksonije-Anhalta, nemačka politika suočila se sa posledicama događaja koji prevazilazi granic",
+      "url": "https://nova.rs/vesti/svet/nemacka-posle-magdeburga-afd-na-vlasti-cdu-na-raskrscu-spd-u-potrazi-za-odgovorom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F10%2F1796908274_profimedia-1159089355.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:19:42.000Z",
+      "updatedAt": "2026-12-11T09:19:42.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/nemacka-posle-magdeburga-afd-na-vlasti-cdu-na-raskrscu-spd-u-potrazi-za-odgovorom/",
+          "publishedAt": "2026-12-11T09:19:42.000Z"
+        }
+      ],
+      "score": 0.0447,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b3123cf7d0afed84",
+      "title": "Zašto u nordijskim jezicima nema reči koja znači 'molim'",
+      "snippet": "Činjenica da nemaju posebnu reč ne znači da se ljubaznost i dobri maniri ne cene u Švedskoj, Finskoj, Norveškoj i Danskoj.",
+      "url": "https://www.bbc.com/serbian/articles/crd61l74d1n2o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F528a%2Flive%2Fb46bc550-c9a3-11f1-ad54-aba20166b422.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T06:38:25.000Z",
+      "updatedAt": "2026-12-11T06:38:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/crd61l74d1n2o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T06:38:25.000Z"
+        }
+      ],
+      "score": 0.0443,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

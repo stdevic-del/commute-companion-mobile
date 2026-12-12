@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Vreme",
+  "categorySlug": "vreme",
+  "totalItems": 3,
+  "items": [
+    {
+      "id": "clu_6f336d3cf3372d9c",
+      "title": "Vremenska prognoza 12. decembar 2026.",
+      "snippet": "Ujutru slab mraz. Sneg tokom pre podneva provejavaće na jugozapadu, jugu i jugoistoku Srbije.",
+      "url": "https://www.rts.rs/vesti/vreme/6104351/vremenska-prognoza-12-decembar-2026.html",
+      "imageUrl": null,
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T18:08:15.000Z",
+      "updatedAt": "2026-12-11T18:08:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6102449/vremenska-prognoza-10-decembar-2026.html",
+          "publishedAt": "2026-12-09T18:23:42.000Z"
+        }
+      ],
+      "score": 0.0774,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_47006f72d7dcc769",
+      "title": "Hladni front juri ka Srbiji, sve počinje večeras! Mape otkrivaju gde će padati sneg i kakvo nas vreme čeka za praznike",
+      "snippet": "Srbiju i region je danas zahvatio hladni front koji donosi kišu, pojačan vetar i sneg na planinama, a potom sledi svežiji i pretežno suv vikend sa slabim jutarnjim mrazevima.",
+      "url": "https://www.blic.rs/vremenska-prognoza/vremenska-prognoza-do-bozica-mape-otkrivaju-gde-ce-padati-sneg/rgxwgep",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F-N6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xNDIwNjdjZTVmNTA0OTZlMDMzY2RkZmI5ZmFjNzQ5Yi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T21:31:23.000Z",
+      "updatedAt": "2026-12-11T21:31:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/vremenska-prognoza-do-bozica-mape-otkrivaju-gde-ce-padati-sneg/rgxwgep",
+          "publishedAt": "2026-12-11T21:31:23.000Z"
+        }
+      ],
+      "score": 0.067,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_21fed6280d89ccf3",
+      "title": "U naredna 2 SATA kiša u Beogradu i ovim delovima Srbije: Oglasio se RHMZ, upozoravaju i na POLEDICU",
+      "snippet": "U Srbiji se danas očekuje oblačno vreme, ujutro na severu i zapadu, a zatim i u ostalim krajevima kiša, na planinama i sneg, navodi se u današnjoj prognozi Republičkog hidrometeorološkog zavoda (RHMZ).",
+      "url": "https://www.blic.rs/vremenska-prognoza/oglasio-se-rhmz-kisa-u-beograd-i-ova-dva-dela-srbije-u-naredna-dva-sata/vm53f6h",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVrxk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zYmZlNTE3ZTAxYTczYWZhODQ1MzI4ZWRlYTk5N2UwMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:14:59.000Z",
+      "updatedAt": "2026-12-11T09:14:59.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6103984/vreme-prognoza-11-decembar.html",
+          "publishedAt": "2026-12-11T08:29:07.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/oglasio-se-rhmz-kisa-u-beograd-i-ova-dva-dela-srbije-u-naredna-dva-sata/vm53f6h",
+          "publishedAt": "2026-12-11T09:14:59.000Z"
+        }
+      ],
+      "score": 0.0396,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

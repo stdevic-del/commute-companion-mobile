@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:41:59.931Z",
+  "feedType": "category",
+  "category": "Tehnologija",
+  "categorySlug": "tehnologija",
+  "totalItems": 5,
+  "items": [
+    {
+      "id": "clu_3319b7ae8d30ef5e",
+      "title": "Time to get back into Fortnite",
+      "snippet": "Hi, friends! Welcome to Installer No.",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FInstaller-155.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "theverge",
+      "sourceName": "The Verge",
+      "paywall": "none",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "updatedAt": "2026-12-12T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "theverge",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+          "publishedAt": "2026-12-12T13:00:00.000Z"
+        }
+      ],
+      "score": 0.4613,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2dd6f5f71434466b",
+      "title": "OpenAI predstavio GPT-6.3 Astru: Novi model direktno razumije zvuk i video",
+      "snippet": "OpenAI je predstavio GPT-6.3 Astru, svoj novi glavni model. Kompanija tvrdi da je to prvi model iz serije Astra koji zvuk i video razumije direktno, a ne preko transkripta i pojedinačnih fotografija.",
+      "url": "https://www.klix.ba/scitech/tehnologija/openai-predstavio-gpt-63-astru-novi-model-direktno-razumije-zvuk-i-video/261211262",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261211262.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T22:35:00.000Z",
+      "updatedAt": "2026-12-11T22:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/openai-predstavio-gpt-63-astru-novi-model-direktno-razumije-zvuk-i-video/261211262",
+          "publishedAt": "2026-12-11T22:35:00.000Z"
+        }
+      ],
+      "score": 0.0824,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_72d7c83f1617fdc4",
+      "title": "Glovo Radar 2026: Od azijskih specijaliteta i mače do porudžbina tehnike vrednih više od 2.000 evra",
+      "snippet": "Šta povezuje azijsku uličnu hranu, ramen, maču, proizvode za ličnu negu i potrošačku elektroniku? Sve ove kategorije beleže izuzetan rast porudžbina putem Glovo aplikacije u Srbiji.",
+      "url": "https://bizlife.rs/glovo-radar-2026-od-azijskih-specijaliteta-i-mace-do-porudzbina-tehnike-vrednih-vise-od-2-000-evra/",
+      "imageUrl": null,
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "updatedAt": "2026-12-11T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/glovo-radar-2026-od-azijskih-specijaliteta-i-mace-do-porudzbina-tehnike-vrednih-vise-od-2-000-evra/",
+          "publishedAt": "2026-12-11T13:00:00.000Z"
+        }
+      ],
+      "score": 0.047,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44880abcc87357d5",
+      "title": "Lider ne mora da ima sve odgovore",
+      "snippet": "Veštačka inteligencija menja način na koji radimo, ali i očekivanja koja imamo od ljudi na rukovodećim pozicijama.",
+      "url": "https://bizlife.rs/lider-ne-mora-da-ima-sve-odgovore/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fslika-za-BizLife.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "updatedAt": "2026-12-11T09:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/lider-ne-mora-da-ima-sve-odgovore/",
+          "publishedAt": "2026-12-11T09:00:00.000Z"
+        }
+      ],
+      "score": 0.0391,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8a3cfa0621a8c59d",
+      "title": "Poslodavci i dalje najviše traže ovu veštinu: I ne – nije u pitanju poznavanje AI alata",
+      "snippet": "Veštačka inteligencija menja način na koji radimo, ali to ne znači da su ljudske veštine izgubile na značaju.",
+      "url": "https://bizlife.rs/poslodavci-i-dalje-najvise-traze-ovu-vestinu-i-ne-nije-u-pitanju-poznavanje-ai-alata/",
+      "imageUrl": null,
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-11T08:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/poslodavci-i-dalje-najvise-traze-ovu-vestinu-i-ne-nije-u-pitanju-poznavanje-ai-alata/",
+          "publishedAt": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "score": 0.0375,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}
