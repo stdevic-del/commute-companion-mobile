@@ -1,10 +1,10 @@
 {
  "verzija": 1,
- "generisano": "2026-12-17T01:46:44+00:00",
+ "generisano": "2026-12-17T11:38:19+00:00",
  "izvori": {
   "eds": {
    "ok": true,
-   "broj": 91
+   "broj": 59
   },
   "bvk_kvarovi": {
    "ok": true,
@@ -20,7 +20,7 @@
   },
   "radovi": {
    "ok": true,
-   "broj": 57
+   "broj": 58
   },
   "parking": {
    "ok": true,
@@ -28,369 +28,6 @@
   }
  },
  "eds": [
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "08:00",
-   "do": "16:00",
-   "naselje": "",
-   "ulica": "Dragana Jeftića",
-   "brojevi": "5,9-11,25,33",
-   "ulicaCir": "ДРАГАНА ЈЕФТИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "08:00",
-   "do": "16:00",
-   "naselje": "",
-   "ulica": "Ivana Markovića-irca",
-   "brojevi": "2-6",
-   "ulicaCir": "ИВАНА МАРКОВИЋА-ИРЦА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "08:00",
-   "do": "16:00",
-   "naselje": "",
-   "ulica": "Staro Sajmište",
-   "brojevi": "27-29",
-   "ulicaCir": "СТАРО САЈМИШТЕ",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "08:00",
-   "do": "16:00",
-   "naselje": "",
-   "ulica": "Zemunski Put",
-   "brojevi": "BB,7",
-   "ulicaCir": "ЗЕМУНСКИ ПУТ",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "09:00",
-   "do": "17:00",
-   "naselje": "",
-   "ulica": "Surčinska",
-   "brojevi": "40,90E-90ž,94-94V,9f-9m,17",
-   "ulicaCir": "СУРЧИНСКА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Novi Beograd",
-   "od": "09:00",
-   "do": "17:00",
-   "naselje": "",
-   "ulica": "Valtrovićeva",
-   "brojevi": "8",
-   "ulicaCir": "ВАЛТРОВИЋЕВА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "14:00",
-   "naselje": "Glogonjski Rit",
-   "ulica": "Glogonjski Rit",
-   "brojevi": "BB",
-   "ulicaCir": "Глогоњски рит",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "",
-   "ulica": "Janka Katića",
-   "brojevi": "7-7B,11-13",
-   "ulicaCir": "ЈАНКА КАТИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Jasenovačkih Žrtava",
-   "brojevi": "10-26,30-32,38-46,52,13-25,29-41",
-   "ulicaCir": "ЈАСЕНОВАЧКИХ ЖРТАВА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Mihajla Švrake",
-   "brojevi": "10-12,22-28,32-34,11-21,25",
-   "ulicaCir": "МИХАЈЛА ШВРАКЕ",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Partizanski Blok",
-   "brojevi": "18,57I",
-   "ulicaCir": "ПАРТИЗАНСКИ БЛОК",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Partizanski Blok Ulica 2",
-   "brojevi": "8-14,18-18,22-36,40-42,5-7A,11-23,27,31-35N",
-   "ulicaCir": "ПАРТИЗАНСКИ БЛОК УЛИЦА 2",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Partizanski Blok Ulica 3",
-   "brojevi": "2-10,1A-1M",
-   "ulicaCir": "ПАРТИЗАНСКИ БЛОК УЛИЦА 3",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Sutjeska Blok",
-   "brojevi": "28V,9C",
-   "ulicaCir": "СУТЈЕСКА БЛОК",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Sutjeska Ulica 1",
-   "brojevi": "16,1J-3Ž",
-   "ulicaCir": "СУТЈЕСКА УЛИЦА 1",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Sutjeska Ulica 3",
-   "brojevi": "10B-20B,28-32,7,21",
-   "ulicaCir": "СУТЈЕСКА УЛИЦА 3",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Sutjeska Ulica 7",
-   "brojevi": "2-12E,16-28V",
-   "ulicaCir": "СУТЈЕСКА УЛИЦА 7",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Sutjeska Ulica 7",
-   "brojevi": "9A-13B,17-19D,33,39F",
-   "ulicaCir": "СУТЈЕСКА УЛИЦА 7",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Sutjeska Ulica 8",
-   "brojevi": "25-35V",
-   "ulicaCir": "СУТЈЕСКА УЛИЦА 8",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Palilula",
-   "od": "09:00",
-   "do": "16:00",
-   "naselje": "Krnjača",
-   "ulica": "Zrenjaninski Put",
-   "brojevi": "95",
-   "ulicaCir": "ЗРЕЊАНИНСКИ ПУТ",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Rakovica",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "Resnik",
-   "ulica": "Aleksandra Vojinovića",
-   "brojevi": "86A-100",
-   "ulicaCir": "АЛЕКСАНДРА ВОЈИНОВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Surčin",
-   "od": "08:30",
-   "do": "12:00",
-   "naselje": "Dobanovci",
-   "ulica": "Grobljanska",
-   "brojevi": "64-68,72-84,17-23,27-29",
-   "ulicaCir": "ГРОБЉАНСКА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Voždovac",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Vladimira Mitrovića",
-   "brojevi": "4-8V,3E/7-15,31A-31K",
-   "ulicaCir": "ВЛАДИМИРА МИТРОВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "",
-   "ulica": "Andre Stevanovića",
-   "brojevi": "12",
-   "ulicaCir": "АНДРЕ СТЕВАНОВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "",
-   "ulica": "Dr Čedomira Đurđevića",
-   "brojevi": "42",
-   "ulicaCir": "ДР ЧЕДОМИРА ЂУРЂЕВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "",
-   "ulica": "Dušana Srezojevića",
-   "brojevi": "6-28,32-34",
-   "ulicaCir": "ДУШАНА СРЕЗОЈЕВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "",
-   "ulica": "Gavrila Popovića",
-   "brojevi": "2-4,1-3",
-   "ulicaCir": "ГАВРИЛА ПОПОВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Ivana Božića",
-   "brojevi": "2-8B,1-7V",
-   "ulicaCir": "ИВАНА БОЖИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Mihaila Petrova",
-   "brojevi": "4-8,1-5",
-   "ulicaCir": "МИХАИЛА ПЕТРОВА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Milorada Ruvidića",
-   "brojevi": "6A,32B",
-   "ulicaCir": "МИЛОРАДА РУВИДИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Radoslava Bokšića",
-   "brojevi": "19",
-   "ulicaCir": "РАДОСЛАВА БОКШИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "V.mokri Lug",
-   "ulica": "Veselina Čajkanovića",
-   "brojevi": "40Đ,44-52,56,29-33,39-41B",
-   "ulicaCir": "ВЕСЕЛИНА ЧАЈКАНОВИЋА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-16",
-   "opstina": "Zvezdara",
-   "od": "09:00",
-   "do": "13:00",
-   "naselje": "",
-   "ulica": "Vladimira Mitrovića",
-   "brojevi": "10-30,17,21-33,37D",
-   "ulicaCir": "ВЛАДИМИРА МИТРОВИЋА",
-   "izvor": "Dan_0"
-  },
   {
    "datum": "2026-12-17",
    "opstina": "Vračar",
@@ -400,7 +37,7 @@
    "ulica": "Hadži-melentijeva",
    "brojevi": "30-32,40-48,54,31-33,37A-51",
    "ulicaCir": "ХАЏИ-МЕЛЕНТИЈЕВА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -411,7 +48,7 @@
    "ulica": "Inter Brigada",
    "brojevi": "36-46,50-52,31-45,49-55",
    "ulicaCir": "ИНТЕР БРИГАДА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -422,7 +59,7 @@
    "ulica": "Moravska",
    "brojevi": "2-10,1-7",
    "ulicaCir": "МОРАВСКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -433,7 +70,7 @@
    "ulica": "Batajnički Drum",
    "brojevi": "bb,1-1A",
    "ulicaCir": "БАТАЈНИЧКИ ДРУМ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -444,7 +81,7 @@
    "ulica": "Batajnički Drum 1 Deo",
    "brojevi": "4A-4B,5",
    "ulicaCir": "БАТАЈНИЧКИ ДРУМ 1 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -455,7 +92,7 @@
    "ulica": "Cara Dušana",
    "brojevi": "BB,262-266D,113A,207A",
    "ulicaCir": "ЦАРА ДУШАНА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -466,7 +103,7 @@
    "ulica": "Goveđi Brod",
    "brojevi": "2-2g,8,14,20,3,11,19,23,27-29",
    "ulicaCir": "ГОВЕЂИ БРОД",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -477,7 +114,7 @@
    "ulica": "Pregrevica",
    "brojevi": "160-190C,181-183V/2 ,187-189,193-195,213-213",
    "ulicaCir": "ПРЕГРЕВИЦА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -488,7 +125,7 @@
    "ulica": "Soko Salaš",
    "brojevi": "BB",
    "ulicaCir": "СОКО САЛАШ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -499,7 +136,7 @@
    "ulica": "Koste Nađa",
    "brojevi": "15B",
    "ulicaCir": "КОСТЕ НАЂА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -510,7 +147,7 @@
    "ulica": "Meše Selimovića",
    "brojevi": "12,16,20",
    "ulicaCir": "МЕШЕ СЕЛИМОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -521,7 +158,7 @@
    "ulica": "22 Decembra",
    "brojevi": "2,6-10,14-18,1-13A",
    "ulicaCir": "22 ДЕЦЕМБРА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -532,7 +169,7 @@
    "ulica": "Blagoja Rankovića",
    "brojevi": "BB,2-20,26,30,1-17,21-21A",
    "ulicaCir": "БЛАГОЈА РАНКОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -543,7 +180,7 @@
    "ulica": "Desetog Oktobra",
    "brojevi": "30-78,86,25-55,59-75",
    "ulicaCir": "ДЕСЕТОГ ОКТОБРА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -554,7 +191,7 @@
    "ulica": "Dobrivoja Jovanovića",
    "brojevi": "2-42,50-56,62-70,3-21,25-37,43-99,103-105",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -565,7 +202,7 @@
    "ulica": "Dobrivoja Jovanovića 1. Prilaz",
    "brojevi": "4a-16",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 1. ПРИЛАЗ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -576,7 +213,7 @@
    "ulica": "Dobrivoja Jovanovića 2. Prilaz",
    "brojevi": "4,1-9",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 2. ПРИЛАЗ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -587,7 +224,7 @@
    "ulica": "Dobrivoja Jovanovića 2.deo",
    "brojevi": "2-10,14-16,1-3,7,11-13",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 2.ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -598,7 +235,7 @@
    "ulica": "Dobrivoja Jovanovića 3.deo",
    "brojevi": "10-20,24-36,9-17",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 3.ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -609,7 +246,7 @@
    "ulica": "Dobrivoja Jovanovića 3deo 1 Pr",
    "brojevi": "2-12,1,7-17,21",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 3ДЕО 1 ПР",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -620,7 +257,7 @@
    "ulica": "Dobrivoja Jovanovića 4.deo",
    "brojevi": "2-14,18,1-7,17-17A",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 4.ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -631,7 +268,7 @@
    "ulica": "Dobrivoja Jovanovića 5.deo",
    "brojevi": "12-14,18-24,28,5-5A",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 5.ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -642,7 +279,7 @@
    "ulica": "Dobrivoja Jovanovića 6.deo",
    "brojevi": "1-7A",
    "ulicaCir": "ДОБРИВОЈА ЈОВАНОВИЋА 6.ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -653,7 +290,7 @@
    "ulica": "Gnjionska",
    "brojevi": "2-8A,12-14A,20-20A,3-3B",
    "ulicaCir": "ГЊИОНСКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -664,7 +301,7 @@
    "ulica": "Ivana Blagojevića",
    "brojevi": "2-16,3-29,33-39",
    "ulicaCir": "ИВАНА БЛАГОЈЕВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -675,7 +312,7 @@
    "ulica": "Ivka Milosavljevića",
    "brojevi": "bb,4,8-12,18-20,26-50,54-64,68-82,1-13C,17,21-23,27-29,33-35,39-63,67-69,73-83G,91-97A,103A-105",
    "ulicaCir": "ИВКА МИЛОСАВЉЕВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -686,7 +323,7 @@
    "ulica": "Lipljanska",
    "brojevi": "2-14,1-9,23A,39",
    "ulicaCir": "ЛИПЉАНСКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -697,7 +334,7 @@
    "ulica": "Lipljanska 1 Deo",
    "brojevi": "6-8,1-3",
    "ulicaCir": "ЛИПЉАНСКА 1 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -708,7 +345,7 @@
    "ulica": "Livade",
    "brojevi": "BB",
    "ulicaCir": "ЛИВАДЕ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -719,7 +356,7 @@
    "ulica": "Ljubisava Šarčevića",
    "brojevi": "4-8,16,20-26,32-34,38,42-42B,60,64-68,1-9,13-23,27A-29,33-57",
    "ulicaCir": "ЉУБИСАВА ШАРЧЕВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -730,7 +367,7 @@
    "ulica": "Ljubisava Šarčevića Prvi Deo",
    "brojevi": "2-4,1A-7",
    "ulicaCir": "ЉУБИСАВА ШАРЧЕВИЋА ПРВИ ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -741,7 +378,7 @@
    "ulica": "Ljubomira Zekavice",
    "brojevi": "6",
    "ulicaCir": "ЉУБОМИРА ЗЕКАВИЦЕ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -752,7 +389,7 @@
    "ulica": "M Milenkovića 2 Deo",
    "brojevi": "6,10-12V,16-18,1-5,9-11,15-17,69,73-73",
    "ulicaCir": "М МИЛЕНКОВИЋА 2 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -763,7 +400,7 @@
    "ulica": "M Milenkovića 3 Deo",
    "brojevi": "2,8,3,7,11-13,17",
    "ulicaCir": "М МИЛЕНКОВИЋА 3 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -774,7 +411,7 @@
    "ulica": "M Milenkovića 4 Deo",
    "brojevi": "2-16A,1-3,7-11,15",
    "ulicaCir": "М МИЛЕНКОВИЋА 4 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -785,7 +422,7 @@
    "ulica": "M Milenkovića 5 Deo",
    "brojevi": "5-11",
    "ulicaCir": "М МИЛЕНКОВИЋА 5 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -796,7 +433,7 @@
    "ulica": "M.mil. 6 Deo 1 Prol",
    "brojevi": "BB",
    "ulicaCir": "М.МИЛ. 6 ДЕО 1 ПРОЛ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -807,7 +444,7 @@
    "ulica": "M.mil. 6 Deo 4 Prol",
    "brojevi": "BB,1-1",
    "ulicaCir": "М.МИЛ. 6 ДЕО 4 ПРОЛ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -818,7 +455,7 @@
    "ulica": "M.milenkovića 10 Deo",
    "brojevi": "2-14,20-22",
    "ulicaCir": "М.МИЛЕНКОВИЋА 10 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -829,7 +466,7 @@
    "ulica": "M.milenkovića 6 Deo",
    "brojevi": "2-4,16,1A-3,7-13",
    "ulicaCir": "М.МИЛЕНКОВИЋА 6 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -840,7 +477,7 @@
    "ulica": "M.milenkovića 9 Deo",
    "brojevi": "2-4,1,5-15",
    "ulicaCir": "М.МИЛЕНКОВИЋА 9 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -851,7 +488,7 @@
    "ulica": "Mihaila Gajića-kale",
    "brojevi": "2-16,5-11,15-17",
    "ulicaCir": "МИХАИЛА ГАЈИЋА-КАЛЕ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -862,7 +499,7 @@
    "ulica": "Milovana Milenkovića",
    "brojevi": "bb,bb,2-12,16-20,24-72,80-82,86,1-19,23-25,29-51,57-75,79A-87,93-101",
    "ulicaCir": "МИЛОВАНА МИЛЕНКОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -873,7 +510,7 @@
    "ulica": "Milovana Milenkovića 11 Deo",
    "brojevi": "2",
    "ulicaCir": "МИЛОВАНА МИЛЕНКОВИЋА 11 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -884,7 +521,7 @@
    "ulica": "Milovana Milenkovića 7 Deo",
    "brojevi": "4,16,1-5,9-13",
    "ulicaCir": "МИЛОВАНА МИЛЕНКОВИЋА 7 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -895,7 +532,7 @@
    "ulica": "Radnička",
    "brojevi": "4-20,24A-28A,1-15",
    "ulicaCir": "РАДНИЧКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -906,7 +543,7 @@
    "ulica": "Sedmog Jula",
    "brojevi": "10-30,36-46,54-56,60,9B-17,21-29B,33",
    "ulicaCir": "СЕДМОГ ЈУЛА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -917,7 +554,7 @@
    "ulica": "Sedmog Jula 1 Deo",
    "brojevi": "1-7",
    "ulicaCir": "СЕДМОГ ЈУЛА 1 ДЕО",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -928,7 +565,7 @@
    "ulica": "Živana Ilića",
    "brojevi": "2B-10,3-5A,9",
    "ulicaCir": "ЖИВАНА ИЛИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-17",
@@ -939,7 +576,7 @@
    "ulica": "Živojina Tabakovića",
    "brojevi": "bb,60A-74A,80-90,96-106,110,114-124A,140-142,9A-33,37",
    "ulicaCir": "ЖИВОЈИНА ТАБАКОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-18",
@@ -950,7 +587,7 @@
    "ulica": "Balkanska",
    "brojevi": "52",
    "ulicaCir": "БАЛКАНСКА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -961,7 +598,7 @@
    "ulica": "Nemanjina",
    "brojevi": "3-5",
    "ulicaCir": "НЕМАЊИНА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -972,7 +609,7 @@
    "ulica": "Dvadesetčetvrtog Marta",
    "brojevi": "4-6,10A-12,22G,13,25-29",
    "ulicaCir": "ДВАДЕСЕТЧЕТВРТОГ МАРТА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -983,7 +620,7 @@
    "ulica": "Gavrilovićeva",
    "brojevi": "2-4,10-12,18,1-25",
    "ulicaCir": "ГАВРИЛОВИЋЕВА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -994,7 +631,7 @@
    "ulica": "Jovanovićeva",
    "brojevi": "6,26,5-13,21,25-27,37,41",
    "ulicaCir": "ЈОВАНОВИЋЕВА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -1005,7 +642,7 @@
    "ulica": "Progarska",
    "brojevi": "2-4,12-22,9",
    "ulicaCir": "ПРОГАРСКА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -1016,7 +653,7 @@
    "ulica": "Ćirino Sokače",
    "brojevi": "2-4",
    "ulicaCir": "ЋИРИНО СОКАЧЕ",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-18",
@@ -1027,7 +664,18 @@
    "ulica": "Kralja Radoslava",
    "brojevi": "165",
    "ulicaCir": "КРАЉА РАДОСЛАВА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
+  },
+  {
+   "datum": "2026-12-20",
+   "opstina": "Savski Venac",
+   "od": "10:00",
+   "do": "12:00",
+   "naselje": "",
+   "ulica": "Mihaila Avramovića",
+   "brojevi": "28",
+   "ulicaCir": "МИХАИЛА АВРАМОВИЋА",
+   "izvor": "Dan_3"
   }
  ],
  "direktni": [
@@ -1829,6 +1477,34 @@
    "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/649"
   },
   {
+   "id": "radovi-bgsaobracaj-patrijarha-pavla-17-12-2026-tokom-izvodjenja",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Patrijarha Pavla 17/12/2026 ​ ​ Tokom Izvođenja",
+   "brojevi": "",
+   "timeWindow": "17.12. – 01.06.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2027-06-01",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja tokom radova na izgradnji dela tunelske veze od ul. Karađorđeva do Dunavske padine - Faza 1. (17.12. – 01.06.): Tokom izvođenja pripremnih radova na izgradnji linijskog infrastrukturnog objekta – dela tunelske veze od Karađorđeve ulice do Dunavske padine, kao i radova na zaštiti i izmeštanju instalacija, u periodu od 21....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-bulevar-patrijarha-pavla",
+   "category": "radovi",
+   "opstina": "Rakovica",
+   "ulica": "Bulevar Patrijarha Pavla",
+   "brojevi": "",
+   "timeWindow": "17.12. – 01.06.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2027-06-01",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Bulevaru Patrijarha Pavla (17.12. – 01.06.): ​ ​ Tokom izvođenja radova na faznoj izgradnji i rekonstrukciji saobraćajnice, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., doći će do obustave saobraćaja u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
    "id": "radovi-bgsaobracaj-kneza-stracimira-ispred-br",
    "category": "radovi",
    "opstina": "Beograd",
@@ -2403,20 +2079,6 @@
    "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
   },
   {
-   "id": "radovi-bgsaobracaj-bulevar-patrijarha-pavla",
-   "category": "radovi",
-   "opstina": "Rakovica",
-   "ulica": "Bulevar Patrijarha Pavla",
-   "brojevi": "",
-   "timeWindow": "02.09. – 31.12.",
-   "vaziOd": "2026-09-02",
-   "vaziDo": "2026-12-31",
-   "urgencyLevel": 1,
-   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
-   "rawSummary": "Obustava saobraćaja u ul. Bulevar Patrijarha Pavla (02.09. – 31.12.): Tokom izvođenja radova na faznoj izgradnji i rekonstrukciji saobraćajnice, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., doći će do obustave saobraćaja u ul....",
-   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
-  },
-  {
    "id": "radovi-bgsaobracaj-skerliceva",
    "category": "radovi",
    "opstina": "Barajevo",
@@ -2655,11 +2317,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Baba Višnjina",
-   "brojevi": "211",
-   "timeWindow": "Uživo: 211 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "23",
+   "timeWindow": "Uživo: 23 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Baba Višnjina“ (Baba Višnjina) trenutno ima 211 slobodnih mesta.",
+   "rawSummary": "Garaža „Baba Višnjina“ (Baba Višnjina) trenutno ima 23 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7995,
    "lng": 20.4742
@@ -2669,11 +2331,11 @@
    "category": "garaza",
    "opstina": "Palilula",
    "ulica": "Vojvode Dobrnjca",
-   "brojevi": "60",
-   "timeWindow": "Uživo: 60 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Botanička bašta“ (Vojvode Dobrnjca) trenutno ima 60 slobodnih mesta.",
+   "rawSummary": "Garaža „Botanička bašta“ (Vojvode Dobrnjca) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8152,
    "lng": 20.4754
@@ -2683,11 +2345,11 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Dr Aleksandra Kostića",
-   "brojevi": "35",
-   "timeWindow": "Uživo: 35 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Dr Aleksandra Kostića“ (Dr Aleksandra Kostića) trenutno ima 35 slobodnih mesta.",
+   "rawSummary": "Garaža „Dr Aleksandra Kostića“ (Dr Aleksandra Kostića) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8058,
    "lng": 20.4593
@@ -2697,11 +2359,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Masarikova",
-   "brojevi": "374",
-   "timeWindow": "Uživo: 374 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "17",
+   "timeWindow": "Uživo: 17 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Masarikova“ (Masarikova) trenutno ima 374 slobodnih mesta.",
+   "rawSummary": "Garaža „Masarikova“ (Masarikova) trenutno ima 17 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8053,
    "lng": 20.4631
@@ -2711,11 +2373,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Obilićev venac",
-   "brojevi": "445",
-   "timeWindow": "Uživo: 445 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Obilićev venac“ (Obilićev venac) trenutno ima 445 slobodnih mesta.",
+   "rawSummary": "Garaža „Obilićev venac“ (Obilićev venac) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8162,
    "lng": 20.4563
@@ -2725,11 +2387,11 @@
    "category": "garaza",
    "opstina": "Zemun",
    "ulica": "Gradski park (Hala Pinki)",
-   "brojevi": "105",
-   "timeWindow": "Uživo: 105 slobodnih mesta",
+   "brojevi": "107",
+   "timeWindow": "Uživo: 107 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Pinki“ (Gradski park) trenutno ima 105 slobodnih mesta.",
+   "rawSummary": "Garaža „Pinki“ (Gradski park) trenutno ima 107 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8415,
    "lng": 20.4087
@@ -2739,11 +2401,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar kralja Aleksandra (Pionirski park)",
-   "brojevi": "361",
-   "timeWindow": "Uživo: 361 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Pionirski park“ (Bulevar kralja Aleksandra) trenutno ima 361 slobodnih mesta.",
+   "rawSummary": "Garaža „Pionirski park“ (Bulevar kralja Aleksandra) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8114,
    "lng": 20.4636
@@ -2753,11 +2415,11 @@
    "category": "garaza",
    "opstina": "Zvezdara",
    "ulica": "Kraljice Marije (Vukov spomenik)",
-   "brojevi": "79",
-   "timeWindow": "Uživo: 79 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Vukov spomenik“ (Kraljice Marije) trenutno ima 79 slobodnih mesta.",
+   "rawSummary": "Garaža „Vukov spomenik“ (Kraljice Marije) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8051,
    "lng": 20.4776
@@ -2767,11 +2429,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Kraljice Natalije (Zeleni venac)",
-   "brojevi": "186",
-   "timeWindow": "Uživo: 186 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Zeleni venac“ (Kraljice Natalije) trenutno ima 186 slobodnih mesta.",
+   "rawSummary": "Garaža „Zeleni venac“ (Kraljice Natalije) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.814,
    "lng": 20.4578
@@ -2781,11 +2443,11 @@
    "category": "garaza",
    "opstina": "Čukarica",
    "ulica": "Radnička (Ada Ciganlija)",
-   "brojevi": "973",
-   "timeWindow": "Uživo: 973 slobodnih mesta",
+   "brojevi": "942",
+   "timeWindow": "Uživo: 942 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Ada“ (Radnička) trenutno ima 973 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Ada“ (Radnička) trenutno ima 942 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.789,
    "lng": 20.415
@@ -2795,11 +2457,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Jurija Gagarina (Belvil)",
-   "brojevi": "397",
-   "timeWindow": "Uživo: 397 slobodnih mesta",
+   "brojevi": "198",
+   "timeWindow": "Uživo: 198 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Belvil“ (Jurija Gagarina) trenutno ima 397 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Belvil“ (Jurija Gagarina) trenutno ima 198 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8058,
    "lng": 20.4052
@@ -2809,11 +2471,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Partizanske avijacije",
-   "brojevi": "48",
-   "timeWindow": "Uživo: 48 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "59",
+   "timeWindow": "Uživo: 59 slobodnih mesta",
+   "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Bežanijska kosa“ (Partizanske avijacije) trenutno ima 48 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Bežanijska kosa“ (Partizanske avijacije) trenutno ima 59 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8235,
    "lng": 20.3765
@@ -2837,11 +2499,11 @@
    "category": "garaza",
    "opstina": "Čukarica",
    "ulica": "Šumadijski trg",
-   "brojevi": "60",
-   "timeWindow": "Uživo: 60 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "11",
+   "timeWindow": "Uživo: 11 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Čukarica“ (Šumadijski trg) trenutno ima 60 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Čukarica“ (Šumadijski trg) je skoro popunjeno — preostalo je još 11 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7825,
    "lng": 20.4182
@@ -2851,11 +2513,11 @@
    "category": "garaza",
    "opstina": "Zvezdara",
    "ulica": "Živka Davidovića (Cvetkova pijaca)",
-   "brojevi": "30",
-   "timeWindow": "Uživo: 30 slobodnih mesta",
+   "brojevi": "19",
+   "timeWindow": "Uživo: 19 slobodnih mesta",
    "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Cvetkova pijaca“ (Živka Davidovića) trenutno ima 30 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Cvetkova pijaca“ (Živka Davidovića) trenutno ima 19 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7924,
    "lng": 20.5048
@@ -2865,11 +2527,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar vojvode Bojovića (Donji grad)",
-   "brojevi": "210",
-   "timeWindow": "Uživo: 210 slobodnih mesta",
+   "brojevi": "123",
+   "timeWindow": "Uživo: 123 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Donji grad“ (Bulevar vojvode Bojovića) trenutno ima 210 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Donji grad“ (Bulevar vojvode Bojovića) trenutno ima 123 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8266,
    "lng": 20.4525
@@ -2879,11 +2541,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Mali Kalemegdan",
-   "brojevi": "110",
-   "timeWindow": "Uživo: 110 slobodnih mesta",
+   "brojevi": "54",
+   "timeWindow": "Uživo: 54 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Kalemegdan“ (Mali Kalemegdan) trenutno ima 110 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Kalemegdan“ (Mali Kalemegdan) trenutno ima 54 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8236,
    "lng": 20.4547
@@ -2893,11 +2555,11 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Kamenička",
-   "brojevi": "34",
-   "timeWindow": "Uživo: 34 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Kamenička“ (Kamenička) trenutno ima 34 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Kamenička“ (Kamenička) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8116,
    "lng": 20.4557
@@ -2907,11 +2569,11 @@
    "category": "garaza",
    "opstina": "Voždovac",
    "ulica": "Ljermontova",
-   "brojevi": "66",
-   "timeWindow": "Uživo: 66 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "42",
+   "timeWindow": "Uživo: 42 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Ljermontova“ (Ljermontova) trenutno ima 66 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Ljermontova“ (Ljermontova) trenutno ima 42 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7834,
    "lng": 20.4892
@@ -2921,11 +2583,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Auto-put za Zagreb (Carinski terminal)",
-   "brojevi": "166",
-   "timeWindow": "Uživo: 166 slobodnih mesta",
+   "brojevi": "71",
+   "timeWindow": "Uživo: 71 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Međunarodni carinski terminal“ (Auto-put za Zagreb) trenutno ima 166 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Međunarodni carinski terminal“ (Auto-put za Zagreb) trenutno ima 71 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.826,
    "lng": 20.369
@@ -2935,11 +2597,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Tadeuša Košćuška (25. maj)",
-   "brojevi": "257",
-   "timeWindow": "Uživo: 257 slobodnih mesta",
+   "brojevi": "123",
+   "timeWindow": "Uživo: 123 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Milan Gale Muškatirović“ (Tadeuša Košćuška) trenutno ima 257 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Milan Gale Muškatirović“ (Tadeuša Košćuška) trenutno ima 123 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8295,
    "lng": 20.4585
@@ -2949,11 +2611,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Bulevar Mihajla Pupina (Opština NBG)",
-   "brojevi": "120",
-   "timeWindow": "Uživo: 120 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "3",
+   "timeWindow": "Uživo: 3 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Opština NBGD“ (Bulevar Mihajla Pupina) trenutno ima 120 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Opština NBGD“ (Bulevar Mihajla Pupina) je skoro popunjeno — preostalo je još 3 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8208,
    "lng": 20.4146
@@ -2963,11 +2625,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Makedonska (Politika)",
-   "brojevi": "23",
-   "timeWindow": "Uživo: 23 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Politika“ (Makedonska) trenutno ima 23 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Politika“ (Makedonska) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8155,
    "lng": 20.4638
@@ -2977,11 +2639,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Prote Mateje (Slavija)",
-   "brojevi": "92",
-   "timeWindow": "Uživo: 92 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Slavija“ (Prote Mateje) trenutno ima 92 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Slavija“ (Prote Mateje) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8031,
    "lng": 20.4673
@@ -2991,11 +2653,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar vojvode Bojovića (Vidin kapija)",
-   "brojevi": "67",
-   "timeWindow": "Uživo: 67 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "6",
+   "timeWindow": "Uživo: 6 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Vidin kapija“ (Bulevar vojvode Bojovića) trenutno ima 67 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Vidin kapija“ (Bulevar vojvode Bojovića) je skoro popunjeno — preostalo je još 6 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8262,
    "lng": 20.4558
@@ -3005,11 +2667,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Viška (Kalenić pijaca)",
-   "brojevi": "38",
-   "timeWindow": "Uživo: 38 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Viška“ (Viška) trenutno ima 38 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Viška“ (Viška) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7998,
    "lng": 20.4785
@@ -3019,11 +2681,11 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Crnotravska (VMA)",
-   "brojevi": "542",
-   "timeWindow": "Uživo: 542 slobodnih mesta",
+   "brojevi": "233",
+   "timeWindow": "Uživo: 233 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „VMA“ (Crnotravska) trenutno ima 542 slobodnih mesta.",
+   "rawSummary": "Parkiralište „VMA“ (Crnotravska) trenutno ima 233 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7645,
    "lng": 20.4552
@@ -3047,9 +2709,8 @@
   "Moto-put M12 (prilaz Aerodromu Nikola Tesla)",
   "Muzička Kolonija",
   "Nova 4 sa Pripadajućom Javnom Rasvetom",
-  "Partizanski Blok",
+  "Patrijarha Pavla 17/12/2026 ​ ​ Tokom Izvođenja",
   "Rekonstrukciji Mosta na Železnička Stanici Novi Beograd",
-  "Staro Sajmište",
   "Vasića",
   "više lokacija"
  ]
