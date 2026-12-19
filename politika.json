@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Politika",
+  "categorySlug": "politika",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_bc7eac92c0c3d622",
+      "title": "Barič u makazama Amerike i Rusije – jedni upiru prstom, drugi ne veruju u slučajnost",
+      "snippet": "Američki obaveštajci su ocenili da je ruska vojna obaveštajna služba, Glavna uprava Generalštaba Oružanih snaga Ruske Federacije (GRU) odgovorna za eksplozije u fabrici ”Prva iskra” u Bariču.",
+      "url": "https://www.rts.rs/vesti/politika/6110524/srbija-baric-sad-rusija-eksplozija-spijuni.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F22%2F35%2F800%2F6194159%2Fthumbs%2F14791577%2Fbaric-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:28:05.000Z",
+      "updatedAt": "2026-12-19T21:28:05.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/americki-obavestajci-smatraju-da-je-ruska-obavestajna-sluzba-kriva-za-eksploziju-u/v1f0btw",
+          "publishedAt": "2026-12-19T18:08:35.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/nyt-americki-obavjestajci-sumnjaju-da-iza-eksplozija-u-baricu-stoji-ruska-sluzba-gru/261219137",
+          "publishedAt": "2026-12-19T18:30:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/njujork-tajms-americke-obavestajne-sluzbe-sumnjaju-da-je-gru-sabotirao-fabriku-prva-iskra-u-baricu/",
+          "publishedAt": "2026-12-19T18:51:26.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/njujork-tajms-americki-obavestajci-tvrde-da-ruska-sluzba-stoji-iza-eksplozija-u-baricu/",
+          "publishedAt": "2026-12-19T19:16:21.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6110524/srbija-baric-sad-rusija-eksplozija-spijuni.html",
+          "publishedAt": "2026-12-19T21:28:05.000Z"
+        }
+      ],
+      "score": 4.0893,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_95c801a9e97ba58e",
+      "title": "\"Profesore hvala vam na lekciji, glasali smo za to\": Oglasili se studenti nakon Čupićevog govora o sastanku sa Stevandićem",
+      "snippet": "Nakon što je predsednik Skupštine Srbije Aleksandar Čupić govorio o sastanku sa predsednikom skupštine Republike Srpske Nenadom Stevandićem, reagovali",
+      "url": "https://nova.rs/vesti/politika/profesore-hvala-vam-na-lekciji-glasali-smo-za-to-oglasili-se-studenti-nakon-cupicevog-govora-o-sastanku-sa-stevandicem/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1797599513_aleksandar_cupic_i_nenad_stevandic_181226_foto_marko.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:27:51.000Z",
+      "updatedAt": "2026-12-19T20:43:05.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/stevandic-i-cupic-danas-se-sastaju-u-domu-narodne-skupstine-srbije/261218064",
+          "publishedAt": "2026-12-18T08:11:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/stevandic-posle-sastanka-sa-cupicem-izrazio-zaljenje-zbog-ranijih-napada-na-studentsku-listu/",
+          "publishedAt": "2026-12-18T14:55:48.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/poslanik-studentske-liste-stao-u-odbranu-cupica-posle-zagrljaja-sa-stevandicem/cbbv4xq",
+          "publishedAt": "2026-12-19T16:59:33.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/cupic-od-stevandica-sam-zahtevao-izvinjenje-zbog-ranijih-izjava-on-donekle-priznao-gresku/",
+          "publishedAt": "2026-12-19T18:01:14.000Z"
+        }
+      ],
+      "score": 2.2847,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_51ad358a75f4d925",
+      "title": "Završena sednica Saveta za nacionalnu bezbednost: Donet zaključak o internacionalizaciji istrage o eksploziji u Bariču",
+      "snippet": "Završena je sednica Saveta za nacionalnu bezbednost u Palati Srbija, kojom je predsedavao predsednik Skupštine Srbije i vršilac dužnosti predsednika Republike Aleksandar Čupić.",
+      "url": "https://www.danas.rs/vesti/politika/u-palati-srbija-pocela-sednica-saveta-za-nacionalnu-bezbednost/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F11-3-300x207.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:58:18.000Z",
+      "updatedAt": "2026-12-19T18:06:43.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109969/sutra-sednica-saveta-za-nacionalnu-bezbednost-.html",
+          "publishedAt": "2026-12-18T17:04:29.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/cupic-nakon-sednice-saveta-za-nacionalnu-bezbednost-donet-zakljucak-da-se-istraga-o/86c5k9c",
+          "publishedAt": "2026-12-19T17:18:32.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/cupic-posle-sednice-saveta-donet-zakljucak-da-se-istraga-o-baricu-internacionalizuje/",
+          "publishedAt": "2026-12-19T17:24:43.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/u-palati-srbija-pocela-sednica-saveta-za-nacionalnu-bezbednost/",
+          "publishedAt": "2026-12-19T17:58:18.000Z"
+        }
+      ],
+      "score": 0.8989,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_631973a28f00a2f5",
+      "title": "Vukadinović: Predsednički izbori važni za demokratsku smenu vlasti, izlaznost i dalje neizvesna",
+      "snippet": "Predsednički izbori koji se održavaju 27. decembra pali su u senku tragedije u Bariču i rasprave o izboru novog premijera, ali njihov značaj ne treba potcenjivati, smatra urednik Nove srpske političke misli Đorđe Vukadinović.",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110237/vukadinovic-predsednicki-izbori-vazni-za-demokratsku-smenu-vlasti-izlaznost-i-dalje-neizvesna.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F7%2F43%2F356%2F6191597%2Fthumbs%2F14786099%2Fsve_00_02_09_03_Still154.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:57:47.000Z",
+      "updatedAt": "2026-12-19T19:19:36.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110059/kampanja-za-predsednicke-izbore-18-decembar.html",
+          "publishedAt": "2026-12-18T19:58:20.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/uputstvo-za-predsednicke-izbore/",
+          "publishedAt": "2026-12-19T13:00:36.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/vukadinovic-o-predsednickim-izborima-sns-preusmerio-temu-kakva-ce-biti-izlaznost/tsdp2q3",
+          "publishedAt": "2026-12-19T16:45:43.000Z"
+        }
+      ],
+      "score": 1.2945,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8b49cbf832070ff3",
+      "title": "Željko Hubač o izboru kandidata za mandatara: Očekujem da proces bude gotov 23. decembra. Sredinom januara Vlada u punom kapacitetu",
+      "snippet": "Četvoro kandidata za mandatara buduće Vlade prošlo je u uži izbor, a prema trenutnom broju glasova studentskih plenuma i svih 250 kandidata sa izborne",
+      "url": "https://nova.rs/vesti/politika/zeljko-hubac-o-izboru-kandidata-za-mandatara-ocekujem-da-proces-bude-gotov-23-decembra-sredinom-januara-vlada-u-punom-kapacitetu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1795515779_Skupstina_Srbije_Nastavak_konstitutivne_sednice_Skup.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:20:33.000Z",
+      "updatedAt": "2026-12-19T16:20:33.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/upravo-zavrseno-glasanje-plenuma-i-studentske-liste-ovo-je-cetvorka-u-trci-za/x9y1cbw",
+          "publishedAt": "2026-12-17T23:16:50.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/ovo-su-cetiri-kandidata-koji-su-usli-u-uzi-izbor-za-mandatara/",
+          "publishedAt": "2026-12-18T08:43:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/katarina-stankovic-studentska-lista-izbor-sastava-vlade-bice-kraci-od-izbora-mandatara/",
+          "publishedAt": "2026-12-18T21:30:23.000Z"
+        }
+      ],
+      "score": 0.5468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ce5813ee4233112b",
+      "title": "Karić pozvao građane Vranja da izađu na izbore 27. decembra i podrže Deklaraciju o nacionalnom jedinstvu",
+      "snippet": "Predsednički kandidat Pokreta Snaga Srbije – BK Bogoljub Karić pozvao je građane u Vranju da glasaju na izborima 27. decembra i podrže njegov predlog Deklaracije o miru, pomirenju, nacionalnom jedinstvu i budućnosti Srbije, saopštio je njegov izborni štab.",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110411/karic-pozvao-gradjane-vranja-da-izadju-na-izbore-27-decembra-i-podrze-deklaraciju-o-nacionalnom-jedinstvu.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FBogoljub-Karic-e1796986203250-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:45:53.000Z",
+      "updatedAt": "2026-12-19T16:45:53.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/karic-objavio-deklaraciju-o-miru-pomirenju-nacionalnom-jedinstvu-i-buducnosti-srbije/",
+          "publishedAt": "2026-12-19T14:08:22.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110411/karic-pozvao-gradjane-vranja-da-izadju-na-izbore-27-decembra-i-podrze-deklaraciju-o-nacionalnom-jedinstvu.html",
+          "publishedAt": "2026-12-19T16:45:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/karic-izbori-glasanje",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.6514,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5ab61bd778b46d44",
+      "title": "Danas saznaje: O čemu se pričalo na sastanku predstavnika Studentskog pokreta i Studentske liste u Metropolu?",
+      "snippet": "\"Mandatar je izglasan od strane studenata. Postoji nezadovoljstvo kandidata i dela studenata.",
+      "url": "https://www.danas.rs/vesti/politika/o-cemu-se-pricalo-sastanak-metropol-studentska-lista-mandatar/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F4-12-e1797679266235-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:01:15.000Z",
+      "updatedAt": "2026-12-19T19:01:15.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/detalji-sastanka-studentske-liste-u-metropolu-jovo-bakic-odrzao-ostar-govor/ssrrp4t",
+          "publishedAt": "2026-12-19T13:11:32.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/o-cemu-se-pricalo-sastanak-metropol-studentska-lista-mandatar/",
+          "publishedAt": "2026-12-19T19:01:15.000Z"
+        }
+      ],
+      "score": 0.9756,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cc7e7111017d11ea",
+      "title": "Bajatović: Srbija do kraja grejne sezone neće imati probleme sa gasom, ali dug mora da se plati",
+      "snippet": "Direktor preduzeća \"Srbijagas\" Dušan Bajatović kazao je večeras da Srbija do kraja grejne sezone neće imati problem ni sa jednim kubnim metrom gasa, a",
+      "url": "https://nova.rs/vesti/politika/bajatovic-srbija-do-kraja-grejne-sezone-nece-imati-probleme-sa-gasom-ali-dug-mora-da-se-plati/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F3%2F1793733920_briks_29092025_0004.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:33:50.000Z",
+      "updatedAt": "2026-12-19T18:33:50.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/bajatovic-nakon-sednice-saveta-za-nacionalnu-bezbednost-nikome-necemo-iskljuciti-gas/fvw5zc6",
+          "publishedAt": "2026-12-19T17:44:49.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/bajatovic-srbija-do-kraja-grejne-sezone-nece-imati-probleme-sa-gasom-ali-dug-mora-da-se-plati/",
+          "publishedAt": "2026-12-19T18:33:50.000Z"
+        }
+      ],
+      "score": 0.8493,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6226f4b6f272bbe",
+      "title": "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije",
+      "snippet": "Predsednik Demokratske stranke (DS) Srđan Milivojević ocenio je danas da su rasformiranje Bezbednosno-informativne agencije (BIA) i uspostavljanje nov",
+      "url": "https://nova.rs/vesti/politika/milivojevic-ds-rasformiranje-bia-medju-prioritetima-za-demokratsku-transformaciju-srbije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F6%2F1793972655_DS_kzs005_b.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:31:42.000Z",
+      "updatedAt": "2026-12-19T16:31:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/milivojevic-rasformiranje-bia-i-uspostavljanje-novog-bezbednosnog-sistema-medju-prioritetima-demokratske-transformacije-srbije/",
+          "publishedAt": "2026-12-19T15:21:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/milivojevic-ds-rasformiranje-bia-medju-prioritetima-za-demokratsku-transformaciju-srbije/",
+          "publishedAt": "2026-12-19T16:31:42.000Z"
+        }
+      ],
+      "score": 0.5164,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_187dfdab8703fef3",
+      "title": "U ponedeljak osnivanje partije Crvena linija – Socijaldemokrate Branka Ružića",
+      "snippet": "Osnivačka skupština političke partije \"Crvena linija – Socijaldemokrate\" Branka Ružića najavljena je za ponedeljak, 21. decembar u centru \"Sava\" u Beogradu u 13 časova, saopšteno je danas.",
+      "url": "https://www.danas.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F12-4-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:08:01.000Z",
+      "updatedAt": "2026-12-19T15:08:01.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
+          "publishedAt": "2026-12-19T15:08:01.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.3961,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17e59fb85bdc0335",
+      "title": "Bocan – Harčenko: Zapad koristi tragediju u Bariču da zavadi Srbiju sa Rusijom",
+      "snippet": "Ambasador Rusije u Srbiji Aleksandar Bocan-Harčenko ocenio je da pojedinci, političari i mediji sa Zapada pokušavaju da iskoriste stravičnu tragediju u Bariču da pokvare odnose Rusije i Srbije, besmislenim optužbama da je za eksploziju u fabrici \"Prva iskra\" navodno kriva…",
+      "url": "https://www.danas.rs/vesti/politika/bocan-harcenko-zapad-koristi-tragediju-u-baricu-da-zavadi-srbiju-sa-rusijom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-17-e1796207674545-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:15:41.000Z",
+      "updatedAt": "2026-12-19T08:15:41.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/bocan-harcenko-zapad-hoce-da-zloupotrebi-tragediju-u-baricu-da-srbiju-zavadi-s-rusijom/",
+          "publishedAt": "2026-12-19T08:03:43.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/bocan-harcenko-zapad-koristi-tragediju-u-baricu-da-zavadi-srbiju-sa-rusijom/",
+          "publishedAt": "2026-12-19T08:15:41.000Z"
+        }
+      ],
+      "score": 0.1642,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7ac3f77687b29598",
+      "title": "Vučić sa sinom i bratom u Crkvi Svetog Marka, čestitao slavu Sveti Nikola (Video)",
+      "snippet": "Predsednik Srpske napredne stranke (SNS) i poslanik Aleksandar Vučić obeležio je danas slavu Sveti Nikola i čestitao svima koji je slave.",
+      "url": "https://www.blic.rs/vesti/politika/vucic-sa-sinom-i-bratom-u-crkvi-svetog-marka-cestitao-slavu-sveti-nikola-video/156yxm2",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FTDzk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZWIxOTM1NDI3MzA0YmVkZTRkMzZmNjBlOTRkYzg3Yy5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:08:52.000Z",
+      "updatedAt": "2026-12-19T08:08:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109048/vucic-jednoglasno-izabran-za-predsednika-sns-a-cast-je-biti-na-celu-stranke-po-drugi-put.html",
+          "publishedAt": "2026-12-17T18:46:52.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/dodik-mandic-i-knezevic-cestitali-vucicu-izbor-za-predsednika-sns/1dfg6nj",
+          "publishedAt": "2026-12-18T14:04:58.000Z"
+        }
+      ],
+      "score": 0.1299,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_87d06263bc781151",
+      "title": "Hil: Utvrditi da li je u eksploziji u Bariču bilo spoljnog faktora, NATO rešenje za Srbiju",
+      "snippet": "Nekadašnji američki ambasador u Srbiji i saradnik Atlantskog saveta Kristofer Hil ocenio je da je eksplozija u fabrici \"Prva Iskra\" u Bariču bila šokantan događaj koji je ujedinio srpski narod, ali i da bi prvo trebalo utvrditi uzrok tog događaja i \"da li je tu bio umešan…",
+      "url": "https://www.danas.rs/vesti/politika/hil-utvrditi-da-li-je-u-eksploziji-u-baricu-bilo-spoljnog-faktora-nato-resenje-za-srbiju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F01%2Fhil_prajd_09012024_0004-e1736980295281-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:12:14.000Z",
+      "updatedAt": "2026-12-19T08:12:14.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/kristofer-hil-prvo-utvrditi-da-li-je-bilo-spoljnog-faktora-kod-eksplozije-nato-je-resenje-za-srbiju/",
+          "publishedAt": "2026-12-19T08:05:31.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/hil-utvrditi-da-li-je-u-eksploziji-u-baricu-bilo-spoljnog-faktora-nato-resenje-za-srbiju/",
+          "publishedAt": "2026-12-19T08:12:14.000Z"
+        }
+      ],
+      "score": 0.1633,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d4070fe2ae664244",
+      "title": "Vladika Đerđi zamolio Papu Lava XIV da razmotri priznanje Kosova",
+      "snippet": "Vladika Prizrensko-prištinske eparhije, Dode Đerđi, sastao se sa papom Lavom XIV u Vatikanu i tom prilikom je zamolio poglavara Svete stolice da dones",
+      "url": "https://nova.rs/vesti/politika/vladika-djerdji-zamolio-papu-lava-xiv-da-razmotri-priznanje-kosova/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762944275_1747203983-profimedia-0998254564.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:52:22.000Z",
+      "updatedAt": "2026-12-19T20:52:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/vladika-djerdji-zamolio-papu-lava-xiv-da-razmotri-priznanje-kosova/",
+          "publishedAt": "2026-12-19T20:52:22.000Z"
+        }
+      ],
+      "score": 1.8541,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_86ec8a969843046d",
+      "title": "\"Rusija je počinila najveći hibridni napad ikada usmeren protiv srpskog naroda!\" Kongresmen Vilson o tvrdnjama Njujork tajmsa",
+      "snippet": "Američki kongresmen Džo Vilson izneo je ozbiljne optužbe na račun Rusije, tvrdeći da je Moskva izvela \"najveći hibridni napad ikada usmeren protiv srpskog naroda\".",
+      "url": "https://www.blic.rs/vesti/politika/kongresmen-vilson-o-tvrdnjama-njujork-tajmsa-da-su-ruski-spijuni-odgovorni-za/4e5qw0d",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FzhGk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNGNmNDdmOWRkNDM0NDM2YTg0MjVkZjRjNTE5MTVmNS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:03:23.000Z",
+      "updatedAt": "2026-12-19T20:03:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/kongresmen-vilson-o-tvrdnjama-njujork-tajmsa-da-su-ruski-spijuni-odgovorni-za/4e5qw0d",
+          "publishedAt": "2026-12-19T20:03:23.000Z"
+        }
+      ],
+      "score": 0.9903,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_114f09e468cbc40a",
+      "title": "Ovo je jedan od ključnih uslova EU za Srbiju: Kad se ovaj čvor rasplete, sledi preokret u pregovorima?",
+      "snippet": "Brisel ne odustaje od starih pravila ni posle političkih promena u Srbiji: u nacrtu najnovijeg zaključka Saveta ministara Evropske unije (EU) ponovo se traži aktiviranje dijaloga Beograda i Prištine, dajući do znanja da tu temu nisu smetnuli sa uma.",
+      "url": "https://www.blic.rs/vesti/politika/ovo-je-jedan-od-kljucnih-uslova-eu-za-srbiju/jwx72wm",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fw8Uk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNTdkZjAyNWE1YWJiZDU4YWExNjY2ZGRjOGY2M2U3OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:34:54.000Z",
+      "updatedAt": "2026-12-19T19:34:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/ovo-je-jedan-od-kljucnih-uslova-eu-za-srbiju/jwx72wm",
+          "publishedAt": "2026-12-19T19:34:54.000Z"
+        }
+      ],
+      "score": 0.8256,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5baa522b211db549",
+      "title": "Trivunac čitao spisak poslanika SL i \"zapretio\" da ih \"prate\": Reagovali studenti ETF-a",
+      "snippet": "Studenti u blokadi Elektrotehničkog fakulteta (ETF) reagovali su na istup Ratibora Trivunca, koji je u podkastu „Osmatračnica“ čitao imena poslanika S",
+      "url": "https://nova.rs/vesti/politika/trivunac-citao-spisak-poslanika-sl-i-zapretio-da-ih-prate-reagovali-studenti-etf-a/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1769101377_1733741791-ETF-protest-091224-Foto-Filip-Kraincanic-5-1.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:19:55.000Z",
+      "updatedAt": "2026-12-19T18:19:55.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/trivunac-citao-spisak-poslanika-sl-i-zapretio-da-ih-prate-reagovali-studenti-etf-a/",
+          "publishedAt": "2026-12-19T18:19:55.000Z"
+        }
+      ],
+      "score": 0.7157,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_239728d6d2af55f3",
+      "title": "Movsesijan (PSG) protiv dolaska ruske delegacije u Beograd, traži da se Srbija uskladi sa EU",
+      "snippet": "Potpredsednik Pokreta slobodnih građana (PSG) Aris Movsesijan kritikovao je večeras odluku ministra bez portfelja Nenada Popovića da ugosti ruskog ministra ekonomskog razvoja Maksima Rešetnjikova i delegaciju Rusije.",
+      "url": "https://www.danas.rs/vesti/politika/movsesijan-psg-protiv-dolaska-ruske-delegacije-u-beograd-trazi-da-se-srbija-uskladi-sa-eu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F11%2F10-4-e1767866749348-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:15:39.000Z",
+      "updatedAt": "2026-12-19T17:15:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/movsesijan-psg-protiv-dolaska-ruske-delegacije-u-beograd-trazi-da-se-srbija-uskladi-sa-eu/",
+          "publishedAt": "2026-12-19T17:15:39.000Z"
+        }
+      ],
+      "score": 0.5458,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_478424dcdaeb85ea",
+      "title": "Prednosti i mane instant-runoff glasanja: Sve o modelu kojim se bira mandatar Studentske liste",
+      "snippet": "U javnosti smo poslednjih dana često mogli čuti pominjanje instant-runoff metoda glasanja.",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/model-mandatar-runoff-studentska-lista/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2FSTUD-S-e1795021788434-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:09:03.000Z",
+      "updatedAt": "2026-12-19T17:09:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/model-mandatar-runoff-studentska-lista/",
+          "publishedAt": "2026-12-19T17:09:03.000Z"
+        }
+      ],
+      "score": 0.5322,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ebe020316f07df1a",
+      "title": "Baucal o izboru kandidata za premijera: Biramo Vladu kao tim, a ne čoveka koga će svi da slušaju",
+      "snippet": "Poslanik Studentske liste i predsednik skupštinskog Odbora za evropske integracije Aleksandar Baucal poručio je, povodom reakcija na izbor potencijalnog kandidata za premijera i zagrljaja Aleksandra Čupića i Nenada Stevandića koji je izazvao polemiku u javnosti, da su različita…",
+      "url": "https://www.rts.rs/vesti/politika/6110377/baucal-o-izboru-kandidata-za-premijera-biramo-vladu-kao-tim-a-ne-coveka-koga-ce-svi-da-slusaju.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F14%2F55%2F185%2F6192628%2Fthumbs%2F14788222%2Fabaucal.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:58:46.000Z",
+      "updatedAt": "2026-12-19T13:58:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6110377/baucal-o-izboru-kandidata-za-premijera-biramo-vladu-kao-tim-a-ne-coveka-koga-ce-svi-da-slusaju.html",
+          "publishedAt": "2026-12-19T13:58:46.000Z"
+        }
+      ],
+      "score": 0.328,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4ec11aed21b3bb8a",
+      "title": "Peter Mađar sutra obilazi mađarske vojnike u mirovnim misijama na Kosovu i u BiH",
+      "snippet": "Premijer Mađarske Peter Mađar najavio je danas da će sutra obići mađarske vojnike koji služe u mirovnim misijama na Kosovu i u Bosni i Hercegovini.",
+      "url": "https://www.danas.rs/vesti/politika/peter-madjar-sutra-obilazi-madjarske-vojnike-u-mirovnim-misijama-na-kosovu-i-u-bih/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2F13918614-e1786906806323-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:47:38.000Z",
+      "updatedAt": "2026-12-19T16:47:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/peter-madjar-sutra-obilazi-madjarske-vojnike-u-mirovnim-misijama-na-kosovu-i-u-bih/",
+          "publishedAt": "2026-12-19T16:47:38.000Z"
+        }
+      ],
+      "score": 0.4917,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d4bec7887d5efa96",
+      "title": "Ana Dimitrijević: Sporne odredbe kolektivnog ugovora za prosvetare najlakše je ukloniti amandmanima",
+      "snippet": "Sporne odredbe Posebnog kolektivnog ugovora za zaposlene u prosveti najlakše će biti uklonjene amandmanima, izjavila je danas FoNetu kandidatkinja Studentske liste za poslanicu i predsednica Foruma beogradskih gimnazija Ana Dimitrijević.",
+      "url": "https://www.danas.rs/vesti/politika/ana-dimitrijevic-sporne-odredbe-kolektivnog-ugovora-za-prosvetare-najlakse-je-ukloniti-amandmanima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F02%2F1301foto-Milos-Tesic-ATAImages-300x174.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:23:48.000Z",
+      "updatedAt": "2026-12-19T14:23:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/ana-dimitrijevic-sporne-odredbe-kolektivnog-ugovora-za-prosvetare-najlakse-je-ukloniti-amandmanima/",
+          "publishedAt": "2026-12-19T14:23:48.000Z"
+        }
+      ],
+      "score": 0.3151,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_56f3e83a7fb289b3",
+      "title": "Ako budžet grada Beograda ne bude usvojen u nedelju, Šapić vrlo brzo može da bude smenjen. Ako budžet opstane, rešenje je samo jedno",
+      "snippet": "Kolaps u funkcionisanju prestonice uslovljen, između ostalog, i nezmirivanjem obaveza Grada Beograda prema Beogradskim toplanama, mogao bi dovesti do",
+      "url": "https://nova.rs/vesti/politika/ako-budzet-grada-beograda-ne-bude-usvojen-u-nedelju-sapic-vrlo-brzo-moze-da-bude-smenjen-ako-budzet-opstane-resenje-je-samo-jedno/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F9%2F29%2F1790677409_Beta-c6cgy43evo.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:17:47.000Z",
+      "updatedAt": "2026-12-19T14:17:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/ako-budzet-grada-beograda-ne-bude-usvojen-u-nedelju-sapic-vrlo-brzo-moze-da-bude-smenjen-ako-budzet-opstane-resenje-je-samo-jedno/",
+          "publishedAt": "2026-12-19T14:17:47.000Z"
+        }
+      ],
+      "score": 0.3101,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8159ce159328e3ff",
+      "title": "Dačić: Jedini sam preostali akter koji zna kako se vodi država, neću čekati odobrenje plenuma",
+      "snippet": "Predsednički kandidat Socijalističke partije Srbije (SPS) Ivica Dačić ocenio je da je on jedini preostali politički akter koji zna kako se vodi država, kao i da nije ni kandidat Zapada, ni nove vlasti, zbog čega neće čekati \"odobrenje plenuma\" niti bilo koga drugog, kako bi…",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110359/dacic-jedini-sam-preostali-akter-koji-zna-kako-se-vodi-drzava-necu-cekati-odobrenje-plenuma.html",
+      "imageUrl": null,
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:58:07.000Z",
+      "updatedAt": "2026-12-19T12:58:07.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110359/dacic-jedini-sam-preostali-akter-koji-zna-kako-se-vodi-drzava-necu-cekati-odobrenje-plenuma.html",
+          "publishedAt": "2026-12-19T12:58:07.000Z"
+        }
+      ],
+      "score": 0.2829,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d3b4cf4f7883dfaf",
+      "title": "Protest u Prištini zbog Nacrta građanskog zakonika: Protivnici tvrde da se istopolne zajednice izjednačavaju sa brakom",
+      "snippet": "Nacrt građanskog zakonika devalvira instituciju porodice i tradicionalni brak, poručeno je danas na protestu u Prištini, na kojem su se okupili građani koji se protive nameri kosovske vlade da usvoji propis kojim se, između ostalog, uređuje pravni status istopolnih zajednica.",
+      "url": "https://www.danas.rs/vesti/politika/protest-u-pristini-zbog-nacrta-gradjanskog-zakonika-protivnici-tvrde-da-se-istopolne-zajednice-izjednacavaju-sa-brakom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F03%2F0602foto-EPA-PETRIT-PRENAJ-e1776244565282-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:28:11.000Z",
+      "updatedAt": "2026-12-19T13:28:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/protest-u-pristini-zbog-nacrta-gradjanskog-zakonika-protivnici-tvrde-da-se-istopolne-zajednice-izjednacavaju-sa-brakom/",
+          "publishedAt": "2026-12-19T13:28:11.000Z"
+        }
+      ],
+      "score": 0.2735,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3877401536cafcf6",
+      "title": "Akademik Kosta Čavoški o Studentskoj listi:\"Pokret teži jednoumlju\"",
+      "snippet": "Akademik SANU i dugogodišnji profesor Pravnog fakulteta u Beogradu Kosta Čavoški tvrdi da opasnost od totalitarizma u Srbiji danas dolazi od studentskog pokreta, upozorivši da takav pristup vodi ka jednoumlju.",
+      "url": "https://www.blic.rs/vesti/politika/kosta-cavoski-o-studentskoj-listi-pokret-tezi-jednoumlju/lgy81j6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F3rYk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83ODkzOWVmMDRlNDJjYWExNWZiNmM0ZDMwNjkxOWI5Ni5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:57:17.000Z",
+      "updatedAt": "2026-12-19T12:57:17.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/kosta-cavoski-o-studentskoj-listi-pokret-tezi-jednoumlju/lgy81j6",
+          "publishedAt": "2026-12-19T12:57:17.000Z"
+        }
+      ],
+      "score": 0.1976,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fef1f9bcecd4845f",
+      "title": "Petrović Gašiću: Da li je tačno da vam vojna policija obezbeđuje članove porodice?",
+      "snippet": "Slobodan Petrović, donedavni republički poslanik iz Vranja i odbornik \"Hrabro za Vranje\" u gradskom parlamentu, javno je preko društvenih mreža upitao",
+      "url": "https://nova.rs/vesti/politika/petrovic-gasicu-da-li-je-tacno-da-vam-vojna-policija-obezbedjuje-clanove-porodice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F13%2F1797166748_Beta-jont5jlj4f.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:25:49.000Z",
+      "updatedAt": "2026-12-19T07:25:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/petrovic-gasicu-da-li-je-tacno-da-vam-vojna-policija-obezbedjuje-clanove-porodice/",
+          "publishedAt": "2026-12-19T07:25:49.000Z"
+        }
+      ],
+      "score": 0.1366,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b104145bfebc16c4",
+      "title": "Da ne postanemo ono protiv čega smo ustali",
+      "snippet": "Pobede u Srbiji imaju nezgodnu naviku da brže stare nego što se proslave. Često se od uspeha očekuje da reši dugoročne probleme odjednom.",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/da-ne-postanemo-ono-protiv-cega-smo-ustali/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F5-49-e1793964061346-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:10:50.000Z",
+      "updatedAt": "2026-12-19T07:10:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/da-ne-postanemo-ono-protiv-cega-smo-ustali/",
+          "publishedAt": "2026-12-19T07:10:50.000Z"
+        }
+      ],
+      "score": 0.1336,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_55c33731c63ffe6e",
+      "title": "Lakoća zaborava i neuništivost sistema",
+      "snippet": "Kako smo lako zaboravili novosadsku tragediju. Više je ne pominjemo.",
+      "url": "https://www.danas.rs/kolumna/milan-st-protic/lakoca-zaborava-i-neunistivost-sistema/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F03%2Fviber_image_2024-03-30_11-06-14-391-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T06:30:50.000Z",
+      "updatedAt": "2026-12-19T06:30:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kolumna/milan-st-protic/lakoca-zaborava-i-neunistivost-sistema/",
+          "publishedAt": "2026-12-19T06:30:50.000Z"
+        }
+      ],
+      "score": 0.1259,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdd4dd961f75ef03",
+      "title": "\"Ostalo je još jedino da me ubiju!\" Nestorović za \"Blic\" o aferi sa potpisima za kandidaturu: \"Prvo moja jako čudna bolest, koja se pojavila baš u to vreme, pa sada ovo...\"",
+      "snippet": "Branimir Nestorović, lider pokreta \"Mi snaga naroda\" govorio je o razlozima zbog kojih je odustao od najavljene predsedničke kandidature, tvrdeći da je njegova izborna lista sabotirana i da su iza problema sa predatim potpisima stajali ljudi iz njegovog pokreta.",
+      "url": "https://www.blic.rs/vesti/politika/branimir-nestorovic-o-predsednickim-izborima-prvo-moja-cudna-bolest-pa-ovo-dokaz/0yrljbb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FQmnk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iODI4OWM2MjAxMGRmNTVhOTY5N2Y2ODJhYjAzMmJjMC5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T06:28:00.000Z",
+      "updatedAt": "2026-12-19T06:28:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/branimir-nestorovic-o-predsednickim-izborima-prvo-moja-cudna-bolest-pa-ovo-dokaz/0yrljbb",
+          "publishedAt": "2026-12-19T06:28:00.000Z"
+        }
+      ],
+      "score": 0.0975,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_57f03f31fdff45e2",
+      "title": "Od hemije do politike: Radomir Saičić, predsednički kandidat Studentskog pokreta",
+      "snippet": "Radomir Sačić, profesor i akademik, kandidat je Studentskog pokreta na predsedničkim izborima, zakazanim za 27. decembar.",
+      "url": "https://www.bbc.com/serbian/articles/c3vg2p5nnjqlo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fa5e3%2Flive%2F495529c0-e98b-11f1-9d1c-4dcc8fcde666.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-11-27T12:58:59.000Z",
+      "updatedAt": "2026-12-18T20:36:42.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c3vg2p5nnjqlo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-27T12:58:59.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/bogoljub-karic-pozvao-radomira-saicica-na-predizborni-duel/8061yes",
+          "publishedAt": "2026-12-17T23:09:19.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/studentska-lista-objavila-predizborni-spot-radomira-saicica-za-koji-dan-svi-cemo-ga-zvati-gospodine-predsednice/",
+          "publishedAt": "2026-12-18T20:36:42.000Z"
+        }
+      ],
+      "score": 0.0849,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7c3b8ebf60e730c6",
+      "title": "Studenti FTN kritikovali Čupića: Grljenje sa Stevandićem krajnje neprimereno",
+      "snippet": "Studenti u blokadi Fakulteta tehničkih nauka kritikovali su na društvenoj mreži X predsednika Narodne skupštine Aleksandra Čupića zbog, po njihovom mi",
+      "url": "https://nova.rs/vesti/politika/studenti-ftn-kritikovali-cupica-grljenje-sa-stevandicem-krajnje-neprimereno/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1797599555_aleksandar_cupic_i_nenad_stevandic_181226_foto_marko.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T21:36:40.000Z",
+      "updatedAt": "2026-12-18T21:36:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/zelim-da-izrazim-iskreno-zaljenje-predsednik-skupstine-republike-srpske-nakon-sto-je-predstavnike-studentske-liste-nazivao-srbofobima/",
+          "publishedAt": "2026-12-18T13:54:29.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/studenti-ftn-kritikovali-cupica-zasto/",
+          "publishedAt": "2026-12-18T20:27:26.000Z"
+        }
+      ],
+      "score": 0.0749,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17d59f23820ae34d",
+      "title": "Proleće za Hitlera",
+      "snippet": "Fašistima je baš krenulo ove jeseni",
+      "url": "https://radar.nova.rs/global/nemacka-saksonija-anhalt-afd-cdu-merc/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1160037652-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/global/nemacka-saksonija-anhalt-afd-cdu-merc/",
+          "publishedAt": "2026-12-18T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_594573d4c1ff1919",
+      "title": "Ne slažem se da je bolje čekati dugo da se formira vlada",
+      "snippet": "13. decembar Ako transformaciju društva uradimo kako treba, izraz „duboka država“ bi trebalo da nestane.",
+      "url": "https://radar.nova.rs/misljenja/formiranje-vlade-cekanje-lazar-dzamic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F10%2FPobeda-zove-skup-studenti-Slavija-221026-foto-Filip-Kraincanic-Nova-rs-66-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/misljenja/formiranje-vlade-cekanje-lazar-dzamic/",
+          "publishedAt": "2026-12-18T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d67b25cece0590a9",
+      "title": "SRCE: Da li Telekom finansira novu televiziju \"Alfa\" iza koje stoji Milan Lađević, urednik \"Srpskog telegrafa\"",
+      "snippet": "Stranka Srbija centar zatražila je danas od poslovodstva Telekoma Srbija i generalnog direktora Vladimira Lučića da odgovore da li je tačno da ta drža",
+      "url": "https://nova.rs/vesti/politika/srce-da-li-telekom-finansira-novu-televiziju-alfa-iza-koje-stoji-milan-ladjevic-urednik-srpskog-telegrafa/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764189562_1626864322-DRM_3480.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T21:09:21.000Z",
+      "updatedAt": "2026-12-18T21:09:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/srce-da-li-telekom-finansira-novu-televiziju-alfa-iza-koje-stoji-milan-ladjevic-urednik-srpskog-telegrafa/",
+          "publishedAt": "2026-12-18T21:09:21.000Z"
+        }
+      ],
+      "score": 0.0657,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8fc14a57dd1ba9ad",
+      "title": "Kad će, ko će i kako će",
+      "snippet": "Formiranje vlade",
+      "url": "https://radar.nova.rs/politika/vlada-srbije-enigma-mandatar-sl-sns/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1795440653_Skupstina_Srbije_konsultacije_23112.original-300x200.webp&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/politika/vlada-srbije-enigma-mandatar-sl-sns/",
+          "publishedAt": "2026-12-18T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e83d4be8a7b049c6",
+      "title": "Prvi put imamo vlast koja nikom ne duguje ništa, ni u Srbiji, ni izvan zemlje",
+      "snippet": "Branko Milutinović, direktor Nordeusa i viši potpredsednik američke kompanije Tejk-tu",
+      "url": "https://radar.nova.rs/politika/branko-milutinovic-nordeus-intervju-sns-vlast/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FBranko-Milutinovic-3-copy-225x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/politika/branko-milutinovic-nordeus-intervju-sns-vlast/",
+          "publishedAt": "2026-12-18T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_65380de4c7fa153b",
+      "title": "\"Ja sam od onih koji ne umeju ćutati\": Oglasio se Zoran Đajić, prvi put nakon ostavke na mesto poslanika",
+      "snippet": "Podnošenjem ostavke na članstvo u Studentskom pokretu i vraćanjem mandata narodnog poslanka u XV sazivu Narodne skupštine Republike Srbije ostao sam d",
+      "url": "https://nova.rs/vesti/politika/ja-sam-od-onih-koji-ne-umeju-cutati-oglasio-se-zoran-djajic-prvi-put-nakon-ostavke-na-mesto-poslanika/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F2%2F1796215311_odbor_za_prostorno_planiranje_saobracaj001_b.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:05:24.000Z",
+      "updatedAt": "2026-12-18T19:05:24.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/zoran-djajic-ostavka-ideoloski-minimum/",
+          "publishedAt": "2026-12-17T18:13:31.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/ja-sam-od-onih-koji-ne-umeju-cutati-oglasio-se-zoran-djajic-prvi-put-nakon-ostavke-na-mesto-poslanika/",
+          "publishedAt": "2026-12-18T19:05:24.000Z"
+        }
+      ],
+      "score": 0.0652,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a9b7e6dce042e219",
+      "title": "Čupić: Razgovor sa Stevandićem bio potpuno otvoren, prijateljski, bez zadrške, iskren",
+      "snippet": "Predsednik Skupštine Srbije Aleksandar Čupić danas je, posle sastanka sa predsednikom parlamenta Republike Srpske (RS) Nenadom Stevandićem, izjavio da je saradnja dva parlamenta bila veoma dobra i da žele da je unaprede, kao i da je \"kanal kroz koji će je najviše unapređivati…",
+      "url": "https://www.danas.rs/vesti/politika/cupic-razgovarao-sa-stevandicem/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-271-e1797602341471-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T13:59:34.000Z",
+      "updatedAt": "2026-12-18T14:16:28.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/cupic-posle-sastanka-sa-predsednikom-parlamenta-rs-razgovor-je-bio-potpuno-otvoren-prijateljski-bez-zadrske/",
+          "publishedAt": "2026-12-18T13:47:38.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/cupic-razgovarao-sa-stevandicem/",
+          "publishedAt": "2026-12-18T13:59:34.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109805/cupic-odnosi-sa-republikom-srpskom-ostace-najblizi-moguci-stevandic-saradnja-sa-srbijom-je-aksiom.html",
+          "publishedAt": "2026-12-18T14:06:05.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/cupizc-posle-sastanka-sa-stevandicem-odnosi-srbije-i-rs-bice-najblizi-moguci/q01wr5q",
+          "publishedAt": "2026-12-18T14:16:28.000Z"
+        }
+      ],
+      "score": 0.062,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_13f10cc254969091",
+      "title": "Čupić razgovarao sa apostolskim nuncijem u Srbiji, Santom Gandžemijem",
+      "snippet": "Predsednik Skupštine Srbije Aleksandar Čupić razgovarao je sa apostolskim nuncijem u Srbiji, ambasadorom nadbiskupom Santom Gandžemijem i izrazio zahvalnost Svetoj Stolici na solidarnosti i iskazanom prijateljstvu u teškim trenucima, saopšteno je iz parlamenta.",
+      "url": "https://www.rts.rs/vesti/politika/6109957/cupic-razgovarao-sa-apostolskim-nuncijem-u-srbiji-santom-gandzemijem.html",
+      "imageUrl": null,
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T16:49:28.000Z",
+      "updatedAt": "2026-12-18T16:49:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109957/cupic-razgovarao-sa-apostolskim-nuncijem-u-srbiji-santom-gandzemijem.html",
+          "publishedAt": "2026-12-18T16:49:28.000Z"
+        }
+      ],
+      "score": 0.0582,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

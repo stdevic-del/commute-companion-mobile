@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Region",
+  "categorySlug": "region",
+  "totalItems": 31,
+  "items": [
+    {
+      "id": "clu_58eae3b09398d8d0",
+      "title": "Ispod automobila kandidatkinje Pokreta „Sigurna Srpska“ pronađen uređaj za praćenje",
+      "snippet": "Ispod automobila političarke i bivše novinarke Radio-televizije Republike Srpske (RTRS) Nataše Miljanović Zubac, kandidatkinje Pokreta \"Sigurna Srpska\" na oktobarskim opštim izborima u Bosni i Hercegovini, pronađen je uređaj za praćenje, objavio je danas sarajevski portal Kliks.",
+      "url": "https://www.danas.rs/svet/region/ispod-automobila-kandidatkinje-pokreta-sigurna-srpska/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2F1101foto-snapshot-YouTube-FTV-e1755698939541-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:38:07.000Z",
+      "updatedAt": "2026-12-19T15:38:07.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/ispod-automobila-politicarke-i-novinarke-natase-miljanovic-zubac-pronadjen-uredjaj-za-pracenje/",
+          "publishedAt": "2026-12-19T14:10:53.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/stanivukovic-objavio-fotografiju-uredaja-za-pracenje-pronadenog-kod-miljanovic-zubac-i-trazi-zastitu-za-nju/261219093",
+          "publishedAt": "2026-12-19T14:17:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/ispod-automobila-kandidatkinje-pokreta-sigurna-srpska/",
+          "publishedAt": "2026-12-19T15:38:07.000Z"
+        }
+      ],
+      "score": 0.4768,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e5f594bf42c3255",
+      "title": "Novi protest u Tirani – sukobi sa policijom, demonstranti gađali sedište socijaldemokrata Molotovljevim koktelima",
+      "snippet": "Na novom protestu protiv vlade Edija Rame u Tirani došlo je do sukoba između demonstranata i policije. Okupljeni su bacali kamenje na policiju koja je uzvratila vodenim topovima.",
+      "url": "https://www.rts.rs/vesti/region/6110446/novi-protest-u-tirani--sukobi-sa-policijom-demonstranti-gadjali-sediste-socijaldemokrata-molotovljevim-koktelima.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F18%2F37%2F831%2F6193277%2Fthumbs%2F14789747%2FPROTEST_19__DECEMBRA_mpg_09_49_17_21_Still004.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:50:34.000Z",
+      "updatedAt": "2026-12-19T19:49:16.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6110446/novi-protest-u-tirani--sukobi-sa-policijom-demonstranti-gadjali-sediste-socijaldemokrata-molotovljevim-koktelima.html",
+          "publishedAt": "2026-12-19T17:50:34.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/neredi-u-tirani-demonstranti-bacali-molotovljeve-koktele-na-policiju/",
+          "publishedAt": "2026-12-19T19:49:16.000Z"
+        }
+      ],
+      "score": 1.4181,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0cb31b7c012d4b59",
+      "title": "Specijalna policija pretresla sjedište stranke Andrije Mandića u Podgorici nakon hapšenja ministra",
+      "snippet": "Službenici Specijalnog policijskog odjeljenja u petak navečer pretresali su prostorije Nove srpske demokratije (NSD) u centru Podgorice, nakon što je uhapšen funkcioner te stranke, ministar prostornog planiranja, urbanizma i državne imovine Crne Gore Slaven Radunović.",
+      "url": "https://www.klix.ba/vijesti/regija/specijalna-policija-pretresla-sjediste-stranke-andrije-mandica-u-podgorici-nakon-hapsenja-ministra/261219012",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219012.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T06:59:00.000Z",
+      "updatedAt": "2026-12-19T06:59:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/pretres-sedista-nsd-a-u-podgorici-nakon-hapsenja-slavena-radunovica/s1evzbb",
+          "publishedAt": "2026-12-18T20:40:52.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/specijalna-policija-pretresla-sjediste-stranke-andrije-mandica-u-podgorici-nakon-hapsenja-ministra/261219012",
+          "publishedAt": "2026-12-19T06:59:00.000Z"
+        }
+      ],
+      "score": 0.1312,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f93cc260593c70c0",
+      "title": "Dom zdravlja u Tuzli za godinu pružio 5,5 miliona usluga, ali se gomilaju problemi: Oprema dotrajala, a ljekari odlaze",
+      "snippet": "Dom zdravlja u Tuzli tokom 2025. godine pružio je više od 5,5 miliona zdravstvenih usluga, što je 5,25 posto više nego godinu ranije.",
+      "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-u-tuzli-za-godinu-pruzio-55-miliona-usluga-ali-se-gomilaju-problemi-oprema-dotrajala-a-ljekari-odlaze/261219087",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219087.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:46:00.000Z",
+      "updatedAt": "2026-12-19T20:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-u-tuzli-za-godinu-pruzio-55-miliona-usluga-ali-se-gomilaju-problemi-oprema-dotrajala-a-ljekari-odlaze/261219087",
+          "publishedAt": "2026-12-19T20:46:00.000Z"
+        }
+      ],
+      "score": 1.5607,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6971715d79f0b597",
+      "title": "Uhapšen crnogorski ministar prostornog planiranja Slaven Radunović",
+      "snippet": "Crnogorska policija uhapsila je ministra prostornog planiranja, urbanizma i državne imovine u Vladi Crne Gore Slavena Radunovića. Nije poznato šta se Radunoviću stavlja na teret.",
+      "url": "https://www.rts.rs/vesti/region/6109476/uhapsen-crnogorski-ministar-prostornog-planiranja-slaven-radunovic.html",
+      "imageUrl": null,
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T11:15:22.000Z",
+      "updatedAt": "2026-12-18T11:15:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6109476/uhapsen-crnogorski-ministar-prostornog-planiranja-slaven-radunovic.html",
+          "publishedAt": "2026-12-18T11:15:22.000Z"
+        }
+      ],
+      "score": 0.0454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f2b9dd32cfdf6a6f",
+      "title": "NATO zvaničnik o zatvaranje zgrade Misije BiH: To su interni procesi, cijenimo svoja partnerstva",
+      "snippet": "NATO nije konkretno odgovorio na pitanja Klix.ba o tome šta zatvaranje zgrade \"Manfred Wörner\" u Briselu znači za Misiju BiH, ali je zvaničnik Alijanse poručio da NATO visoko cijeni partnerstva.",
+      "url": "https://www.klix.ba/vijesti/bih/nato-zvanicnik-o-zatvaranje-zgrade-misije-bih-to-su-interni-procesi-cijenimo-svoja-partnerstva/261216038",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261216038.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:37:00.000Z",
+      "updatedAt": "2026-12-19T20:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nato-zvanicnik-o-zatvaranje-zgrade-misije-bih-to-su-interni-procesi-cijenimo-svoja-partnerstva/261216038",
+          "publishedAt": "2026-12-19T20:37:00.000Z"
+        }
+      ],
+      "score": 1.4496,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3c60cd924c1ba256",
+      "title": "Zenica bez raskošnih lampica za praznike, u Studengradu najveće klizalište do sada",
+      "snippet": "Glavne zeničke ulice okićene su novogodišnjim ukrasima, a na Kamberovića polju otvoren je Studengrad s najvećim klizalištem koje je do sada postavljeno u ovom gradu. Na ulicama se već osjeti i dolazak dijaspore.",
+      "url": "https://www.klix.ba/vijesti/bih/zenica-bez-raskosnih-lampica-za-praznike-u-studengradu-najvece-klizaliste-do-sada/261219157",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219157.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:14:00.000Z",
+      "updatedAt": "2026-12-19T20:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zenica-bez-raskosnih-lampica-za-praznike-u-studengradu-najvece-klizaliste-do-sada/261219157",
+          "publishedAt": "2026-12-19T20:14:00.000Z"
+        }
+      ],
+      "score": 1.2185,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e9983d364b4a8cdc",
+      "title": "‘500 evra mesečno’: Kako Sicilija pokušava da zadrži mlade",
+      "snippet": "Sicilija jedan je od siromašnijih regiona Italije i pokušava da zadrži mlade.",
+      "url": "https://www.danas.rs/bbc-news-serbian/500-evra-mesecno-kako-sicilija-pokusava-da-zadrzi-mlade/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F890139e0-fa2c-11f1-89f2-4ff09550d950-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T06:21:03.000Z",
+      "updatedAt": "2026-12-18T06:21:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/500-evra-mesecno-kako-sicilija-pokusava-da-zadrzi-mlade/",
+          "publishedAt": "2026-12-18T06:21:03.000Z"
+        }
+      ],
+      "score": 0.0338,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dda6b735e1fa91e2",
+      "title": "Zbog oštećenja ponovo zatvoren brčanski most koji povezuje BiH i Hrvatsku",
+      "snippet": "Na mostu preko rijeke Save, koji povezuje Brčko i Gunju u Republici Hrvatskoj, uočena su oštećenja na betonskim nosačima, zbog čega je saobraćaj na ovoj dionici obustavljen. Nadležne institucije upoznate su o ovom slučaju i trebale bi poduzeti mjere iz svoje nadležnosti.",
+      "url": "https://www.klix.ba/vijesti/bih/zbog-ostecenja-ponovo-zatvoren-brcanski-most-koji-povezuje-bih-i-hrvatsku/261219156",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219156.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:54:00.000Z",
+      "updatedAt": "2026-12-19T19:54:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zbog-ostecenja-ponovo-zatvoren-brcanski-most-koji-povezuje-bih-i-hrvatsku/261219156",
+          "publishedAt": "2026-12-19T19:54:00.000Z"
+        }
+      ],
+      "score": 1.0633,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_89410a5a98941407",
+      "title": "U Banjoj Luci i Gradačcu danas izmjereno 18 °C, sutra kiša i olujni udari vjetra",
+      "snippet": "U Bosni i Hercegovini danas je bilo umjereno do pretežno oblačno vrijeme, a najtoplije je u 13 sati bilo u Banjoj Luci i Gradačcu, 18 stepeni celzijusa. Sutra se očekuje kiša, uz povremeno jake do olujne udare južnog vjetra.",
+      "url": "https://www.klix.ba/vijesti/bih/u-banjoj-luci-i-gradaccu-danas-izmjereno-18-c-sutra-kisa-i-olujni-udari-vjetra/261219152",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219152.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:48:00.000Z",
+      "updatedAt": "2026-12-19T19:48:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/u-banjoj-luci-i-gradaccu-danas-izmjereno-18-c-sutra-kisa-i-olujni-udari-vjetra/261219152",
+          "publishedAt": "2026-12-19T19:48:00.000Z"
+        }
+      ],
+      "score": 1.0231,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_edabbd4c10fb5b54",
+      "title": "Nastava u srednjim školama u Unsko-sanskom kantonu kreće od ponedjeljka, potpisan kolektivni ugovor",
+      "snippet": "Ministar obrazovanja USK Ervin Bibanović i predsjednik Sindikata srednjeg obrazovanja Samir Fajić potpisali su danas u Bihaću izmjene i dopune Kolektivnog ugovora.",
+      "url": "https://www.klix.ba/vijesti/bih/nastava-u-srednjim-skolama-u-unsko-sanskom-kantonu-krece-od-ponedjeljka-potpisan-kolektivni-ugovor/261219143",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219143.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:10:00.000Z",
+      "updatedAt": "2026-12-19T18:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nastava-u-srednjim-skolama-u-unsko-sanskom-kantonu-krece-od-ponedjeljka-potpisan-kolektivni-ugovor/261219143",
+          "publishedAt": "2026-12-19T18:10:00.000Z"
+        }
+      ],
+      "score": 0.6081,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f8b2f50714e0ccf",
+      "title": "Vinko Puljić: Pitao sam Holbrookea kako je mogao napraviti ovako nakaradnu državu; borili smo se da rat ne bude prikazan kao vjerski",
+      "snippet": "Kardinal Vinko Puljić u podcastu Inkubator ispričao je šta mu je Richard Holbrooke odgovorio nakon stupanja na snagu Dejtonskog mirovnog sporazuma, kako je tokom opsade grada noću ulazio u Sarajevo preko Igmana i šta misli o Međugorju.",
+      "url": "https://www.klix.ba/vijesti/bih/vinko-puljic-pitao-sam-holbrookea-kako-je-mogao-napraviti-ovako-nakaradnu-drzavu-borili-smo-se-da-rat-ne-bude-prikazan-kao-vjerski/261219131",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219131.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:09:00.000Z",
+      "updatedAt": "2026-12-19T17:09:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vinko-puljic-pitao-sam-holbrookea-kako-je-mogao-napraviti-ovako-nakaradnu-drzavu-borili-smo-se-da-rat-ne-bude-prikazan-kao-vjerski/261219131",
+          "publishedAt": "2026-12-19T17:09:00.000Z"
+        }
+      ],
+      "score": 0.4729,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ccccfee2324234ef",
+      "title": "Kolone na ulazu u BiH: Zabilježene gužve na nekoliko graničnih prijelaza",
+      "snippet": "Na više graničnih prijelaza danas su duge kolone na ulazu u Bosnu i Hercegovinu, a najduža je na prijelazu Brod. Na izlazu iz BiH nema većih čekanja, pokazuju snimci kamera BIHAMK-a i AMS RS.",
+      "url": "https://www.klix.ba/vijesti/bih/kolone-na-ulazu-u-bih-zabiljezene-guzve-na-nekoliko-granicnih-prijelaza/261219088",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219088.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:08:00.000Z",
+      "updatedAt": "2026-12-19T14:08:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/kolone-na-ulazu-u-bih-zabiljezene-guzve-na-nekoliko-granicnih-prijelaza/261219088",
+          "publishedAt": "2026-12-19T14:08:00.000Z"
+        }
+      ],
+      "score": 0.2687,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_11fdc0454b7a5304",
+      "title": "Slavko Zovko optužio HDZ da vrši pritisak u izboru delegata: \"Ko nije poslušan, dobije platu od 500 KM\"",
+      "snippet": "Novoizabrani delegat u Domu naroda Parlamenta Federacije Bosne i Hercegovine iz Hrvatske republikanske stranke Slavko Zovko tvrdi da HDZ BiH vrši pritisak na opozicione zastupnike u kantonima kako ne bi podržali opozicione liste za Dom naroda.",
+      "url": "https://www.klix.ba/vijesti/bih/slavko-zovko-optuzio-hdz-da-vrsi-pritisak-u-izboru-delegata-ko-nije-poslusan-dobije-platu-od-500-km/261219089",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219089.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:54:00.000Z",
+      "updatedAt": "2026-12-19T13:54:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/slavko-zovko-optuzio-hdz-da-vrsi-pritisak-u-izboru-delegata-ko-nije-poslusan-dobije-platu-od-500-km/261219089",
+          "publishedAt": "2026-12-19T13:54:00.000Z"
+        }
+      ],
+      "score": 0.2592,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f87672f95b3b396f",
+      "title": "Vlada ZDK odobrila više od 2,8 miliona KM, najviše za poljoprivredu",
+      "snippet": "Vlada Zeničko-dobojskog kantona na 158. sjednici u petak je odobrila više od 2,8 miliona KM za poljoprivredu, lovstvo, boračku populaciju, infrastrukturne projekte, socijalnu pomoć i dobrovoljna vatrogasna društva.",
+      "url": "https://www.klix.ba/vijesti/bih/vlada-zdk-odobrila-vise-od-28-miliona-km-najvise-za-poljoprivredu/261219038",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219038.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:37:00.000Z",
+      "updatedAt": "2026-12-19T13:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vlada-zdk-odobrila-vise-od-28-miliona-km-najvise-za-poljoprivredu/261219038",
+          "publishedAt": "2026-12-19T13:37:00.000Z"
+        }
+      ],
+      "score": 0.2484,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_15e25b035362d114",
+      "title": "NiP pozdravio odluku američkog Senata o 11. julu: To je odgovor onima koji tvrde da je Trojka ojačala Dodika",
+      "snippet": "Stranka Narod i pravda je pozdravila usvajanje prijedloga zakona u američkom Senatu kojim bi 11. juli u SAD-u postao nacionalni dan sjećanja na žrtve genocida u Srebrenici, ocijenivši da je to rezultat rada bh.",
+      "url": "https://www.klix.ba/vijesti/bih/nip-pozdravio-odluku-americkog-senata-o-11-julu-to-je-odgovor-onima-koji-tvrde-da-je-trojka-ojacala-dodika/261219079",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219079.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:35:00.000Z",
+      "updatedAt": "2026-12-19T13:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nip-pozdravio-odluku-americkog-senata-o-11-julu-to-je-odgovor-onima-koji-tvrde-da-je-trojka-ojacala-dodika/261219079",
+          "publishedAt": "2026-12-19T13:35:00.000Z"
+        }
+      ],
+      "score": 0.2472,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_395c90b3a831e06a",
+      "title": "Prešao više od milion kilometara s Dacijom Logan MCV na plin i uštedio čak 50.000 eura na gorivu",
+      "snippet": "Ljubitelji Dacije često ističu da su prve generacije modela Logana i Sandera bile mnogo jednostavnije konstrukcije, ali istovremeno veoma pouzdane i jednostavne za održavanje. Prednost starih MPI motora je i ugradnja plina što potvrđuje ovaj MCV iz Bugarske.",
+      "url": "https://www.klix.ba/auto/presao-vise-od-milion-kilometara-s-dacijom-logan-mcv-na-plin-i-ustedio-cak-50000-eura-na-gorivu/261219080",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219080.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:05:00.000Z",
+      "updatedAt": "2026-12-19T13:05:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/presao-vise-od-milion-kilometara-s-dacijom-logan-mcv-na-plin-i-ustedio-cak-50000-eura-na-gorivu/261219080",
+          "publishedAt": "2026-12-19T13:05:00.000Z"
+        }
+      ],
+      "score": 0.23,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f5f75e92c2c0886e",
+      "title": "Hrvatski ministar demografije Ivan Šipić podnio ostavku na dužnost",
+      "snippet": "Ministar demografije i useljeništva Republike Hrvatske Ivan Šipić iz kvote Domovinskog pokreta izjavio je u subotu u Zagrebu da podnosi ostavku.",
+      "url": "https://www.klix.ba/vijesti/regija/hrvatski-ministar-demografije-ivan-sipic-podnio-ostavku-na-duznost/261219071",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219071.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:04:00.000Z",
+      "updatedAt": "2026-12-19T13:04:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/hrvatski-ministar-demografije-ivan-sipic-podnio-ostavku-na-duznost/261219071",
+          "publishedAt": "2026-12-19T13:04:00.000Z"
+        }
+      ],
+      "score": 0.2294,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ae5effb7af1e3be4",
+      "title": "Oboljeli od Dišenove mišićne distrofije trebali bi početi terapiju naredne sedmice, izdvaja se dva miliona KM",
+      "snippet": "Dječaci oboljeli od Dišenove mišićne distrofije u Federaciji Bosne i Hercegovine lijek givinostat trebali bi početi primati naredne sedmice, saopćilo je Udruženje za Dišenovu mišićnu distrofiju u BiH, koje je objavilo i plan finansiranja terapije do kraja marta.",
+      "url": "https://www.klix.ba/vijesti/bih/oboljeli-od-disenove-misicne-distrofije-trebali-bi-poceti-terapiju-naredne-sedmice-izdvaja-se-dva-miliona-km/261219018",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219018.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:12:00.000Z",
+      "updatedAt": "2026-12-19T07:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vlada-fbih-nalozila-placanje-lijeka-za-disenovu-misicnu-distrofiju/261217293",
+          "publishedAt": "2026-12-17T21:29:00.000Z"
+        }
+      ],
+      "score": 0.1189,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6a6cdb4f887bc15",
+      "title": "Koliko lijeka ostaje u krvi i kad bolest nestaje: Matematika ima odgovor",
+      "snippet": "Matematički modeli mogu pokazati kako se mijenja koncentracija lijeka u organizmu i kada zarazna bolest nestaje iz populacije, naveo je profesor Mehmed Nurkanović na posljednjem ovogodišnjem javnom predavanju na Akademiji nauka i umjetnosti Bosne i Hercegovine (ANUBiH).",
+      "url": "https://www.klix.ba/scitech/nauka/koliko-lijeka-ostaje-u-krvi-i-kad-bolest-nestaje-matematika-ima-odgovor/261218222",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218222.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T22:29:00.000Z",
+      "updatedAt": "2026-12-18T22:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/koliko-lijeka-ostaje-u-krvi-i-kad-bolest-nestaje-matematika-ima-odgovor/261218222",
+          "publishedAt": "2026-12-18T22:29:00.000Z"
+        }
+      ],
+      "score": 0.063,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1903d0756da269d8",
+      "title": "Vukanović o Čupićevom susretu sa Stevandićem: Ovo je poniženje i izdaja, neću glasati za Saičića",
+      "snippet": "Lider Liste za pravdu i red Nebojša Vukanović poručio je da neće izaći na predsjedničke izbore u Srbiji i glasati za kandidata Studentske liste Radomira Saičića jer je razočaran sastankom predsjednika Narodne skupštine Srbije Aleksandra Čupića i predsjednika NSRS-a Nenada…",
+      "url": "https://www.klix.ba/vijesti/bih/vukanovic-o-cupicevom-susretu-sa-stevandicem-ovo-je-ponizenje-i-izdaja-necu-glasati-za-saicica/261218293",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218293.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T21:59:00.000Z",
+      "updatedAt": "2026-12-18T21:59:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vukanovic-o-cupicevom-susretu-sa-stevandicem-ovo-je-ponizenje-i-izdaja-necu-glasati-za-saicica/261218293",
+          "publishedAt": "2026-12-18T21:59:00.000Z"
+        }
+      ],
+      "score": 0.0612,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4dd82dd2076cd2d3",
+      "title": "Igor Dodik predložio Suzanu Gašić i Alena Šeranića za potpredsjednike Vlade RS-a",
+      "snippet": "Predsjednik Vlade Republike Srpske Igor Dodik predložio je ministricu Suzanu Gašić i ministra Alena Šeranića za potpredsjednike Vlade, a o prijedlogu će Narodna skupština RS-a odlučivati u utorak.",
+      "url": "https://www.klix.ba/vijesti/bih/igor-dodik-predlozio-suzanu-gasic-i-alena-seranica-za-potpredsjednike-vlade-rs-a/261218296",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218296.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:52:00.000Z",
+      "updatedAt": "2026-12-18T19:52:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nsrs-u-utorak-o-budzetu-za-2027-i-izboru-potpredsjednika-vlade-rs-a/261218213",
+          "publishedAt": "2026-12-18T15:16:00.000Z"
+        }
+      ],
+      "score": 0.0544,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b39561ebe653f3bb",
+      "title": "Papučica gasa u savremenim automobilima ima još jednu funkciju, veoma malo ljudi zna za nju",
+      "snippet": "Kod električnih automobila papučica gasa ne služi samo za ubrzavanje. Čim vozač podigne nogu s nje, automobil počinje sam usporavati i pri tome vraća energiju u bateriju, a mnogi vozači za to saznaju tek kad prvi put sjednu za volan takvog vozila.",
+      "url": "https://www.klix.ba/auto/elektricni/papucica-gasa-u-savremenim-automobilima-ima-jos-jednu-funkciju-veoma-malo-ljudi-zna-za-nju/261218292",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218292.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:24:00.000Z",
+      "updatedAt": "2026-12-18T19:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/elektricni/papucica-gasa-u-savremenim-automobilima-ima-jos-jednu-funkciju-veoma-malo-ljudi-zna-za-nju/261218292",
+          "publishedAt": "2026-12-18T19:24:00.000Z"
+        }
+      ],
+      "score": 0.053,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_788954f9d7555c17",
+      "title": "Zbog blokade robnih rezervi upitno grijanje institucija u BPK Goražde, u školama nastava redovna do raspusta",
+      "snippet": "Zbog istrage koja je u toku i pečaćenja objekta Direkcije za robne rezerve BPK Goražde, onemogućen je pristup osiguranim zalihama energenata, čime je u jeku grijne sezone dovedeno u pitanje zagrijavanje kantonalnih institucija, ustanova, preduzeća i pojedinih škola.",
+      "url": "https://www.klix.ba/vijesti/bih/zbog-blokade-robnih-rezervi-upitno-grijanje-institucija-u-bpk-gorazde-u-skolama-nastava-redovna-do-raspusta/261218281",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218281.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:17:00.000Z",
+      "updatedAt": "2026-12-18T19:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zbog-blokade-robnih-rezervi-upitno-grijanje-institucija-u-bpk-gorazde-u-skolama-nastava-redovna-do-raspusta/261218281",
+          "publishedAt": "2026-12-18T19:17:00.000Z"
+        }
+      ],
+      "score": 0.0527,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_21eac144db41bc8b",
+      "title": "Glasanje u Srebrenici bez obzira na prebivalište: Izetbegović s majkama Srebrenice o izmjenama Izbornog zakona",
+      "snippet": "Bakir Izetbegović sastao se s delegacijom udruženja koja okupljaju majke Srebrenice. Razgovarali su o njihovom položaju, zdravstvenoj zaštiti i izmjenama izbornog zakonodavstva kojima bi preživjeli mogli glasati u Srebrenici, bez obzira na to gdje danas žive.",
+      "url": "https://www.klix.ba/vijesti/bih/glasanje-u-srebrenici-bez-obzira-na-prebivaliste-izetbegovic-s-majkama-srebrenice-o-izmjenama-izbornog-zakona/261218291",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218291.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:15:00.000Z",
+      "updatedAt": "2026-12-18T19:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/glasanje-u-srebrenici-bez-obzira-na-prebivaliste-izetbegovic-s-majkama-srebrenice-o-izmjenama-izbornog-zakona/261218291",
+          "publishedAt": "2026-12-18T19:15:00.000Z"
+        }
+      ],
+      "score": 0.0526,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_32381022f305c002",
+      "title": "Univerzitet u Tuzli obilježio 50 godina rada: Najavljena dva nova fakulteta, tri instituta i razvoj tehnološkog parka",
+      "snippet": "Univerzitet u Tuzli svečanom akademijom obilježio je pola stoljeća postojanja i rada, tokom kojih je izrastao u jednu od najznačajnijih visokoškolskih i naučnoistraživačkih institucija u Bosni i Hercegovini.",
+      "url": "https://www.klix.ba/vijesti/bih/univerzitet-u-tuzli-obiljezio-50-godina-rada-najavljena-dva-nova-fakulteta-tri-instituta-i-razvoj-tehnoloskog-parka/261218230",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218230.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:45:00.000Z",
+      "updatedAt": "2026-12-18T14:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/univerzitet-u-tuzli-obiljezio-50-godina-rada-najavljena-dva-nova-fakulteta-tri-instituta-i-razvoj-tehnoloskog-parka/261218230",
+          "publishedAt": "2026-12-18T14:45:00.000Z"
+        }
+      ],
+      "score": 0.0422,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ea8b91ab97d851d0",
+      "title": "BMW skinuo kamuflažu s električnog M3 na novom teaseru",
+      "snippet": "BMW je objavio novi teaser električnog M3 interne oznake ZA0, na kojoj model prvi put nema kamuflažnu foliju. Fotografija je namjerno zamućena, ali otkriva nekoliko detalja dizajna.",
+      "url": "https://www.klix.ba/auto/elektricni/bmw-skinuo-kamuflazu-s-elektricnog-m3-na-novom-teaseru/261218074",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218074.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T08:42:00.000Z",
+      "updatedAt": "2026-12-18T08:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/elektricni/bmw-skinuo-kamuflazu-s-elektricnog-m3-na-novom-teaseru/261218074",
+          "publishedAt": "2026-12-18T08:42:00.000Z"
+        }
+      ],
+      "score": 0.0328,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d6c09d0f09d88a9d",
+      "title": "GTA 6 prešao za 21 sat i 38 minuta, rekord oborio za tri sata",
+      "snippet": "Britanski igrač, koji se na stranici speedrun.com vodi kao EBen, završio je glavnu priču igre GTA 6 za 21 sat, 38 minuta i šest sekundi, što je najbolje vrijeme u toj kategoriji. Rezultat su već potvrdili moderatori stranice.",
+      "url": "https://www.klix.ba/scitech/gaming/gta-6-presao-za-21-sat-i-38-minuta-rekord-oborio-za-tri-sata/261218044",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218044.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T08:33:00.000Z",
+      "updatedAt": "2026-12-18T08:33:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/gaming/gta-6-presao-za-21-sat-i-38-minuta-rekord-oborio-za-tri-sata/261218044",
+          "publishedAt": "2026-12-18T08:33:00.000Z"
+        }
+      ],
+      "score": 0.0326,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bfcedadcef6182ac",
+      "title": "Preko Sky aplikacije dogovarali šverc cigareta iz BiH: Sudija pustio petoricu osumnjičenih Hrvata na slobodu",
+      "snippet": "Sudija istrage Županijskog suda u Splitu pustio je na slobodu petoricu hrvatskih državljana koje USKOK sumnjiči da su, po uputama organizatora iz BiH, švercali cigarete u Hrvatsku i na tome zaradili najmanje 415.050 eura (811.767 KM).",
+      "url": "https://www.klix.ba/vijesti/regija/preko-sky-aplikacije-dogovarali-sverc-cigareta-iz-bih-sudija-pustio-petoricu-osumnjicenih-hrvata-na-slobodu/261218061",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218061.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T08:32:00.000Z",
+      "updatedAt": "2026-12-18T08:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/preko-sky-aplikacije-dogovarali-sverc-cigareta-iz-bih-sudija-pustio-petoricu-osumnjicenih-hrvata-na-slobodu/261218061",
+          "publishedAt": "2026-12-18T08:32:00.000Z"
+        }
+      ],
+      "score": 0.0326,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_08cdddcf73d3b49c",
+      "title": "Tri federalne institucije istražit će uzroke presušivanja vodopada Blihe kod Sanskog Mosta",
+      "snippet": "Vlada FBiH na jučerašnjoj sjednici usvojila je zaključke kojima su Agencija za vodno područje rijeke Save, Federalni hidrometeorološki zavod i Federalni zavod za geologiju zaduženi za dodatna istraživanja uzroka promjena hidrološkog režima vodopada Blihe.",
+      "url": "https://www.klix.ba/vijesti/bih/tri-federalne-institucije-istrazit-ce-uzroke-presusivanja-vodopada-blihe-kod-sanskog-mosta/261218066",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218066.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T08:24:00.000Z",
+      "updatedAt": "2026-12-18T08:24:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/tri-federalne-institucije-istrazit-ce-uzroke-presusivanja-vodopada-blihe-kod-sanskog-mosta/261218066",
+          "publishedAt": "2026-12-18T08:24:00.000Z"
+        }
+      ],
+      "score": 0.0324,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bb8b5dd35e6ab20e",
+      "title": "Hrvatske ceste okrivile kineskog izvođača radova za pukotine na Pelješkom mostu",
+      "snippet": "Šef Hrvatskih cesta Ivica Budimir izjavio je da je za pukotine na stubovima Pelješkog mosta odgovoran kineski izvođač radova, za kojeg tvrdi da će i platiti sanaciju vrijednu pet do šest miliona eura (9,78 do 11,73 miliona KM).",
+      "url": "https://www.klix.ba/vijesti/regija/hrvatske-ceste-okrivile-kineskog-izvodaca-radova-za-pukotine-na-peljeskom-mostu/261217302",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261217302.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-17T22:05:00.000Z",
+      "updatedAt": "2026-12-17T22:05:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/hrvatske-ceste-okrivile-kineskog-izvodaca-radova-za-pukotine-na-peljeskom-mostu/261217302",
+          "publishedAt": "2026-12-17T22:05:00.000Z"
+        }
+      ],
+      "score": 0.0229,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

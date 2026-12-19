@@ -1,0 +1,2576 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "global",
+  "category": null,
+  "categorySlug": null,
+  "totalItems": 80,
+  "items": [
+    {
+      "id": "clu_bc7eac92c0c3d622",
+      "title": "Barič u makazama Amerike i Rusije – jedni upiru prstom, drugi ne veruju u slučajnost",
+      "snippet": "Američki obaveštajci su ocenili da je ruska vojna obaveštajna služba, Glavna uprava Generalštaba Oružanih snaga Ruske Federacije (GRU) odgovorna za eksplozije u fabrici ”Prva iskra” u Bariču.",
+      "url": "https://www.rts.rs/vesti/politika/6110524/srbija-baric-sad-rusija-eksplozija-spijuni.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F22%2F35%2F800%2F6194159%2Fthumbs%2F14791577%2Fbaric-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:28:05.000Z",
+      "updatedAt": "2026-12-19T21:28:05.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/americki-obavestajci-smatraju-da-je-ruska-obavestajna-sluzba-kriva-za-eksploziju-u/v1f0btw",
+          "publishedAt": "2026-12-19T18:08:35.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/nyt-americki-obavjestajci-sumnjaju-da-iza-eksplozija-u-baricu-stoji-ruska-sluzba-gru/261219137",
+          "publishedAt": "2026-12-19T18:30:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/njujork-tajms-americke-obavestajne-sluzbe-sumnjaju-da-je-gru-sabotirao-fabriku-prva-iskra-u-baricu/",
+          "publishedAt": "2026-12-19T18:51:26.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/njujork-tajms-americki-obavestajci-tvrde-da-ruska-sluzba-stoji-iza-eksplozija-u-baricu/",
+          "publishedAt": "2026-12-19T19:16:21.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6110524/srbija-baric-sad-rusija-eksplozija-spijuni.html",
+          "publishedAt": "2026-12-19T21:28:05.000Z"
+        }
+      ],
+      "score": 4.0893,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_95c801a9e97ba58e",
+      "title": "\"Profesore hvala vam na lekciji, glasali smo za to\": Oglasili se studenti nakon Čupićevog govora o sastanku sa Stevandićem",
+      "snippet": "Nakon što je predsednik Skupštine Srbije Aleksandar Čupić govorio o sastanku sa predsednikom skupštine Republike Srpske Nenadom Stevandićem, reagovali",
+      "url": "https://nova.rs/vesti/politika/profesore-hvala-vam-na-lekciji-glasali-smo-za-to-oglasili-se-studenti-nakon-cupicevog-govora-o-sastanku-sa-stevandicem/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1797599513_aleksandar_cupic_i_nenad_stevandic_181226_foto_marko.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:27:51.000Z",
+      "updatedAt": "2026-12-19T20:43:05.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/stevandic-i-cupic-danas-se-sastaju-u-domu-narodne-skupstine-srbije/261218064",
+          "publishedAt": "2026-12-18T08:11:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/stevandic-posle-sastanka-sa-cupicem-izrazio-zaljenje-zbog-ranijih-napada-na-studentsku-listu/",
+          "publishedAt": "2026-12-18T14:55:48.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/poslanik-studentske-liste-stao-u-odbranu-cupica-posle-zagrljaja-sa-stevandicem/cbbv4xq",
+          "publishedAt": "2026-12-19T16:59:33.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/cupic-od-stevandica-sam-zahtevao-izvinjenje-zbog-ranijih-izjava-on-donekle-priznao-gresku/",
+          "publishedAt": "2026-12-19T18:01:14.000Z"
+        }
+      ],
+      "score": 2.2847,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f0ee49739bc4d1a9",
+      "title": "EPS: Odluka Vlade o dodeli šest milijardi dinara nema veze sa dugovanjima",
+      "snippet": "Elektroprivreda Srbije saopštila je da odluka Vlade Srbije u tehničkom mandatu o dodeli šest milijardi dinara operatorima prenosnog i distributivnog sistema apsolutno nema nikakve veze sa dugovanjima.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6110370/eps-odluka-vlade-o-dodeli-sest-milijardi-dinara-nema-veze-sa-dugovanjima.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F16%2F20%2F54%2F374%2F6180392%2Fthumbs%2F14788156%2FDSC_4400.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:41:24.000Z",
+      "updatedAt": "2026-12-19T13:41:24.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6109978/vlada-uplata-eds-ems-srbijagas-gubici.html",
+          "publishedAt": "2026-12-18T17:38:19.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/oglasio-se-eps-povodom-odluke-vlade-o-6-milijardi-dinara-to-nema-veze-sa-nasim/5c1skzq",
+          "publishedAt": "2026-12-19T13:04:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/eps-vladin-novac-operatorima-prenosnog-sistema-nema-veze-sa-nasim-dugovanjima/",
+          "publishedAt": "2026-12-19T13:26:54.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/elektroprivreda-srbije-dodela-sest-milijardi-dinara-ems-i-eds-nema-veze-sa-dugovanjima-eps-a/",
+          "publishedAt": "2026-12-19T13:33:40.000Z"
+        }
+      ],
+      "score": 0.4081,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_00f7330ead43fa2a",
+      "title": "Luiđi Manđone osuđen na 35 godina zatvora u slučaju ubistva šefa osiguravajuće kuće",
+      "snippet": "Pre izricanja presude, Tomsonova porodica je govorila o bolu posle ubistva, dok se Manđone izvinio zbog zločina.",
+      "url": "https://www.bbc.com/serbian/articles/cm3wgw966eyjo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F026f%2Flive%2Fb6169770-fb2d-11f1-8cff-032d5705a4e0.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T10:06:29.000Z",
+      "updatedAt": "2026-12-19T10:06:29.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/luidji-mandjone-osudjen-35-godina/",
+          "publishedAt": "2026-12-18T21:48:36.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/luidji-mandjone-osudjen-na-vise-od-35-godina-zatvora-zbog-ubistva-direktora/1sg1y8h",
+          "publishedAt": "2026-12-18T21:50:42.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/luigi-mangione-osuden-na-35-godina-zatvora-zbog-ubistva-direktora-na-manhattanu-nisam-heroj/261218325",
+          "publishedAt": "2026-12-18T21:57:00.000Z"
+        },
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cm3wgw966eyjo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T10:06:29.000Z"
+        }
+      ],
+      "score": 0.2583,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d69fafb9fd36f6ff",
+      "title": "Eksplozije u Bariču: Kako do pomoći za popravljanje kuća",
+      "snippet": "Kako ljudi iz Bariča mogu da dođu do pomoći? Šta uraditi ako je oštećen krov?",
+      "url": "https://www.bbc.com/serbian/articles/cw98777ypnm3o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F7c97%2Flive%2F3c154240-faca-11f1-b462-6bbda1ac84cb.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:21:09.000Z",
+      "updatedAt": "2026-12-19T21:13:47.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cw98777ypnm3o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T14:21:09.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/ap-srbija-trazi-stranu-pomoc-baric/",
+          "publishedAt": "2026-12-19T21:13:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ap-srbija-trazi-medjunarodnu-pomoc-za-istragu-eksplozije-u-baricu-u-trenutku-pojacanih-sumnji-na-ruske-sabotaze-u-evropi/",
+          "publishedAt": "2026-12-19T21:13:47.000Z"
+        }
+      ],
+      "score": 3.0179,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_51ad358a75f4d925",
+      "title": "Završena sednica Saveta za nacionalnu bezbednost: Donet zaključak o internacionalizaciji istrage o eksploziji u Bariču",
+      "snippet": "Završena je sednica Saveta za nacionalnu bezbednost u Palati Srbija, kojom je predsedavao predsednik Skupštine Srbije i vršilac dužnosti predsednika Republike Aleksandar Čupić.",
+      "url": "https://www.danas.rs/vesti/politika/u-palati-srbija-pocela-sednica-saveta-za-nacionalnu-bezbednost/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F11-3-300x207.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:58:18.000Z",
+      "updatedAt": "2026-12-19T18:06:43.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109969/sutra-sednica-saveta-za-nacionalnu-bezbednost-.html",
+          "publishedAt": "2026-12-18T17:04:29.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/cupic-nakon-sednice-saveta-za-nacionalnu-bezbednost-donet-zakljucak-da-se-istraga-o/86c5k9c",
+          "publishedAt": "2026-12-19T17:18:32.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/cupic-posle-sednice-saveta-donet-zakljucak-da-se-istraga-o-baricu-internacionalizuje/",
+          "publishedAt": "2026-12-19T17:24:43.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/u-palati-srbija-pocela-sednica-saveta-za-nacionalnu-bezbednost/",
+          "publishedAt": "2026-12-19T17:58:18.000Z"
+        }
+      ],
+      "score": 0.8989,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5c87a916bf466554",
+      "title": "\"Putevi Srbije\" objavili pravila za kretanje teretnih vozila preko Pančevačkog mosta",
+      "snippet": "Putevi Srbije saopštili su da je utvrđenim režimom kretanja teretnih vozila preko Pančevačkog mosta definisano da vozila čija je najveća dozvoljena masa preko 12 tona ne mogu da idu preko mosta.",
+      "url": "https://www.rts.rs/vesti/servisne-informacije/6109282/putevi-srbije-objavili-pravila-za-kretanje-teretnih-vozila-preko-pancevackog-mosta.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F7%2F29%2F14%2F33%2F299%2F5751500%2Fthumbs%2F14772257%2FPancevacki-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T07:39:26.000Z",
+      "updatedAt": "2026-12-18T23:13:33.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ogranicenje-od-12-tona-na-pancevackom-mostu-posebna-pravila-za-teretni-saobracaj-u-beogradu/",
+          "publishedAt": "2026-12-17T22:59:09.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/zabrana-na-pancevackom-mostu-koji-kamioni-moraju-da-imaju-dozvolu-grada/mp5x188",
+          "publishedAt": "2026-12-17T23:06:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-objasnili-rezim-kretanja-teretnih-vozila-preko-pancevackog-mosta/",
+          "publishedAt": "2026-12-18T06:48:30.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6109282/putevi-srbije-objavili-pravila-za-kretanje-teretnih-vozila-preko-pancevackog-mosta.html",
+          "publishedAt": "2026-12-18T07:39:26.000Z"
+        }
+      ],
+      "score": 0.1071,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_631973a28f00a2f5",
+      "title": "Vukadinović: Predsednički izbori važni za demokratsku smenu vlasti, izlaznost i dalje neizvesna",
+      "snippet": "Predsednički izbori koji se održavaju 27. decembra pali su u senku tragedije u Bariču i rasprave o izboru novog premijera, ali njihov značaj ne treba potcenjivati, smatra urednik Nove srpske političke misli Đorđe Vukadinović.",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110237/vukadinovic-predsednicki-izbori-vazni-za-demokratsku-smenu-vlasti-izlaznost-i-dalje-neizvesna.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F7%2F43%2F356%2F6191597%2Fthumbs%2F14786099%2Fsve_00_02_09_03_Still154.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:57:47.000Z",
+      "updatedAt": "2026-12-19T19:19:36.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110059/kampanja-za-predsednicke-izbore-18-decembar.html",
+          "publishedAt": "2026-12-18T19:58:20.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/uputstvo-za-predsednicke-izbore/",
+          "publishedAt": "2026-12-19T13:00:36.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/vukadinovic-o-predsednickim-izborima-sns-preusmerio-temu-kakva-ce-biti-izlaznost/tsdp2q3",
+          "publishedAt": "2026-12-19T16:45:43.000Z"
+        }
+      ],
+      "score": 1.2945,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6e9d2575fe6ed0ff",
+      "title": "(Foto) Kamenje i zemlja zatrpali trake! Veliki odron na putu Čajetina - Užice: Saobraćaj potpuno obustavljen u mestu Jevremovići",
+      "snippet": "Na deonici puta prema Užicu, u mestu Jevremovići kod Čajetine, došlo je do velikog odrona usled kojeg je saobraćaj na ovoj deonici obustavljen.",
+      "url": "https://www.blic.rs/vesti/drustvo/veliki-odron-na-putu-cajetina-uzice-saobracaj-potpuno-obustavljen-u-mestu-jevremovici/49b7w0z",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FgXyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMjg3ODQxMzA5ZDcxYTg0OWM1YWU5NmNiZjUwYTlkYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:50:11.000Z",
+      "updatedAt": "2026-12-19T19:47:26.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/veliki-odron-na-putu-cajetina-uzice-saobracaj-potpuno-obustavljen-u-mestu-jevremovici/49b7w0z",
+          "publishedAt": "2026-12-19T15:50:11.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6110514/odron-put-uzice-zlatibor-obustava-saobracaja.html",
+          "publishedAt": "2026-12-19T19:47:26.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/odron-na-putu-uzice-zlatibor-obustavljen-saobracaj",
+          "publishedAt": "2026-12-19T21:44:22.559Z"
+        }
+      ],
+      "score": 1.1468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_faa93e80d64196c9",
+      "title": "Rumunija optužila Rusiju za napad na tri broda u Crnom moru",
+      "snippet": "Širom Evrope raste zabrinutost zbog poteza Rusije usmerenih protiv zemalja koje podržavaju Ukrajinu.",
+      "url": "https://www.bbc.com/serbian/articles/cr5y1y7gxp9jo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F0da7%2Flive%2Fb6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:46:25.000Z",
+      "updatedAt": "2026-12-19T18:46:25.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/kosta-fon-der-lajen-i-makron-osudili-ruske-napade-na-brodove-u-crnom-moru-kod-rumunije/",
+          "publishedAt": "2026-12-19T16:15:45.000Z"
+        },
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cr5y1y7gxp9jo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:46:25.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/rumunija-optuzila-rusiju-za-napad-na-tri-broda-u-crnom-moru/9get491",
+          "publishedAt": "2026-12-19T21:44:22.559Z"
+        }
+      ],
+      "score": 1.0844,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ce5813ee4233112b",
+      "title": "Karić pozvao građane Vranja da izađu na izbore 27. decembra i podrže Deklaraciju o nacionalnom jedinstvu",
+      "snippet": "Predsednički kandidat Pokreta Snaga Srbije – BK Bogoljub Karić pozvao je građane u Vranju da glasaju na izborima 27. decembra i podrže njegov predlog Deklaracije o miru, pomirenju, nacionalnom jedinstvu i budućnosti Srbije, saopštio je njegov izborni štab.",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110411/karic-pozvao-gradjane-vranja-da-izadju-na-izbore-27-decembra-i-podrze-deklaraciju-o-nacionalnom-jedinstvu.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FBogoljub-Karic-e1796986203250-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:45:53.000Z",
+      "updatedAt": "2026-12-19T16:45:53.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/karic-objavio-deklaraciju-o-miru-pomirenju-nacionalnom-jedinstvu-i-buducnosti-srbije/",
+          "publishedAt": "2026-12-19T14:08:22.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6110411/karic-pozvao-gradjane-vranja-da-izadju-na-izbore-27-decembra-i-podrze-deklaraciju-o-nacionalnom-jedinstvu.html",
+          "publishedAt": "2026-12-19T16:45:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/karic-izbori-glasanje",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.6514,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6bccd357e1fb7ff",
+      "title": "Srbija od 20. decembra prelazi na privremeno finansiranje: Šta to znači za plate, penzije i socijalna davanja",
+      "snippet": "Budžet za 2027. godinu nije usvojen do zakonskog roka, koji ističe 20. decembra, pa Srbija prelazi na režim privremenog finansiranja, što ne znači da",
+      "url": "https://nova.rs/vesti/politika/srbija-od-20-decembra-prelazi-na-privremeno-finansiranje-sta-to-znaci-za-plate-penzije-i-socijalna-davanja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F12%2F1794493412_Beta-mo5tlfo22t.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:03:32.000Z",
+      "updatedAt": "2026-12-19T17:03:32.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/srbija-ulazi-u-privremeno-finansiranje/7466s4q",
+          "publishedAt": "2026-12-19T08:17:54.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/srbija-prelazi-na-privremeno-finansiranje-plate-penzije-i-socijalna-davanja-nisu-ugrozeni/",
+          "publishedAt": "2026-12-19T16:59:35.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/srbija-od-20-decembra-prelazi-na-privremeno-finansiranje-sta-to-znaci-za-plate-penzije-i-socijalna-davanja/",
+          "publishedAt": "2026-12-19T17:03:32.000Z"
+        }
+      ],
+      "score": 0.637,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_235e90a33cd5713d",
+      "title": "Batut upozorio: Nema povratka u Barič, Malu Moštanicu i Duboko dok se ne obezbedi voda, građanima preporučene maske i rukavice",
+      "snippet": "Institut za javno zdravlje Srbije \"Batut\" saopštio je danas da ne preporučuje povratak stanovnika Bariča, Male Moštanice i Dubokog dok se ne obezbedi",
+      "url": "https://nova.rs/vesti/drustvo/batut-upozorio-nema-povratka-u-baric-malu-mostanicu-i-duboko-dok-se-ne-obezbedi-voda-gradjanima-preporucene-maske-i-rukavice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F16%2F1797425514_Baric_5.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:44:24.000Z",
+      "updatedAt": "2026-12-19T16:44:24.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/institut-batut-objavio-preporuke-za-boravak-u-zoni-eksplozije-u-baricu/",
+          "publishedAt": "2026-12-17T22:06:02.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/vazno-upozorenje-batuta-ne-preporucuje-se-koriscenje-vode-iz-privatnih-bunara-u/zrh3e3m",
+          "publishedAt": "2026-12-18T17:49:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/batut-upozorio-nema-povratka-u-baric-malu-mostanicu-i-duboko-dok-se-ne-obezbedi-voda-gradjanima-preporucene-maske-i-rukavice/",
+          "publishedAt": "2026-12-19T16:44:24.000Z"
+        }
+      ],
+      "score": 0.594,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22770ea9899731bc",
+      "title": "Štab za vanredne situacije: Leva strana Obrenovačkog druma u smeru ka Beogradu i dalje crvena zona",
+      "snippet": "Štab za vanredne situacije Gradske opštine Obrenovac i Grada Beograda saopštio je danas da je leva strana Obrenovačkog druma u smeru ka Beogradu i dalje crvena zona i na tom području strogo su zabranjeni boravak i kretanje, ulazak u objekte i izvođenje bilo kakvih radova.",
+      "url": "https://www.danas.rs/vesti/drustvo/stab-za-vanredne-situacije-leva-strana-obrenovackog-druma-u-smeru-ka-beogradu-i-dalje-crvena-zona/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fcentar_barica_16122026_0016-e1797697271364-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:21:20.000Z",
+      "updatedAt": "2026-12-19T16:21:20.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sutra-nova-sednica-staba-za-vanredne-situacije/",
+          "publishedAt": "2026-12-17T19:18:06.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/raste-broj-zrtava-eksplozije-u-baricu-na-sednici-staba-za-vanredne-situacije/3wjd62t",
+          "publishedAt": "2026-12-18T14:36:25.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/stab-obrenovca-za-vanredne-situacije-leva-strana-barica-i-dalje-je-crvena-bezbednosna-zona-gradjani-ne-smeju-samostalno-da-zapocinju-popravke",
+          "publishedAt": "2026-12-19T02:26:34.780Z"
+        }
+      ],
+      "score": 0.5482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8b49cbf832070ff3",
+      "title": "Željko Hubač o izboru kandidata za mandatara: Očekujem da proces bude gotov 23. decembra. Sredinom januara Vlada u punom kapacitetu",
+      "snippet": "Četvoro kandidata za mandatara buduće Vlade prošlo je u uži izbor, a prema trenutnom broju glasova studentskih plenuma i svih 250 kandidata sa izborne",
+      "url": "https://nova.rs/vesti/politika/zeljko-hubac-o-izboru-kandidata-za-mandatara-ocekujem-da-proces-bude-gotov-23-decembra-sredinom-januara-vlada-u-punom-kapacitetu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1795515779_Skupstina_Srbije_Nastavak_konstitutivne_sednice_Skup.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:20:33.000Z",
+      "updatedAt": "2026-12-19T16:20:33.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/upravo-zavrseno-glasanje-plenuma-i-studentske-liste-ovo-je-cetvorka-u-trci-za/x9y1cbw",
+          "publishedAt": "2026-12-17T23:16:50.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/ovo-su-cetiri-kandidata-koji-su-usli-u-uzi-izbor-za-mandatara/",
+          "publishedAt": "2026-12-18T08:43:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/katarina-stankovic-studentska-lista-izbor-sastava-vlade-bice-kraci-od-izbora-mandatara/",
+          "publishedAt": "2026-12-18T21:30:23.000Z"
+        }
+      ],
+      "score": 0.5468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_58eae3b09398d8d0",
+      "title": "Ispod automobila kandidatkinje Pokreta „Sigurna Srpska“ pronađen uređaj za praćenje",
+      "snippet": "Ispod automobila političarke i bivše novinarke Radio-televizije Republike Srpske (RTRS) Nataše Miljanović Zubac, kandidatkinje Pokreta \"Sigurna Srpska\" na oktobarskim opštim izborima u Bosni i Hercegovini, pronađen je uređaj za praćenje, objavio je danas sarajevski portal Kliks.",
+      "url": "https://www.danas.rs/svet/region/ispod-automobila-kandidatkinje-pokreta-sigurna-srpska/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2F1101foto-snapshot-YouTube-FTV-e1755698939541-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:38:07.000Z",
+      "updatedAt": "2026-12-19T15:38:07.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/ispod-automobila-politicarke-i-novinarke-natase-miljanovic-zubac-pronadjen-uredjaj-za-pracenje/",
+          "publishedAt": "2026-12-19T14:10:53.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/stanivukovic-objavio-fotografiju-uredaja-za-pracenje-pronadenog-kod-miljanovic-zubac-i-trazi-zastitu-za-nju/261219093",
+          "publishedAt": "2026-12-19T14:17:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/ispod-automobila-kandidatkinje-pokreta-sigurna-srpska/",
+          "publishedAt": "2026-12-19T15:38:07.000Z"
+        }
+      ],
+      "score": 0.4768,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d7ed887f91cc764c",
+      "title": "Raskol u Domovinskom pokretu, tvrde da su sprečili puč koji je organizovao Plenković: Oštar napad na ministre koji su ostali u „Pupovčevoj koaliciji“",
+      "snippet": "U ponoć je istekao ultimatum predsednika Domovinskog pokreta Ivana Penave, koji je od ministara i državnih zvaničnika iz redova svojenstranke tražio da napuste vladu Andreja Plenkovića.",
+      "url": "https://www.danas.rs/svet/hrvatska-domovinski-pokret-ministri-andrej-plenkovic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F10%2FIII01foto-youtube-N1-300x174.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:42:16.000Z",
+      "updatedAt": "2026-12-19T13:30:10.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/raskol-u-domovinskom-pokretu-nakon-raskida-koalicije-sa-hdz-om-dvojica-ministara-podnela-ostavku/",
+          "publishedAt": "2026-12-19T12:41:44.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/hrvatska-domovinski-pokret-ministri-andrej-plenkovic/",
+          "publishedAt": "2026-12-19T12:42:16.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/raskol-u-domovinskom-pokretu-sipic-podneo-ostavku-susnjar-ostaje-ministar/1tx41ly",
+          "publishedAt": "2026-12-19T13:30:10.000Z"
+        }
+      ],
+      "score": 0.3358,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59ef41326e9e49f8",
+      "title": "Zašto je otkazana premijera trećeg dela filma 'Dina' u Kini",
+      "snippet": "Bioskopi u više kineskih gradova odustali su od ranije zakazanih projekcija.",
+      "url": "https://www.bbc.com/serbian/articles/c3j4r4q91nzno/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:25:53.000Z",
+      "updatedAt": "2026-12-19T12:25:53.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c3j4r4q91nzno/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T12:25:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/zasto-je-otkazana-premijera-treceg-dela-filma-dina-u-kini",
+          "publishedAt": "2026-12-19T14:27:06.149Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/zasto-je-otkazana-premijera-treceg-dela-filma-dina-u-kini/mpctjv3",
+          "publishedAt": "2026-12-19T14:27:06.149Z"
+        }
+      ],
+      "score": 0.3156,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_42ef8a3f7de83c51",
+      "title": "Patrijarh Porfirije u Maloj Moštanici: Crkva će pomoći stanovnicima Bariča, ne gubimo nadu",
+      "snippet": "Patrijarh srpski Porfirije služio je danas, na praznik Svetog Nikole, liturgiju u Maloj Moštanici i poručio da će Crkva učiniti sve da pomogne stanovnicima Bariča i okolnih naselja i \"vaspostavi sve što je spoljašnje i vidljivo\".",
+      "url": "https://www.danas.rs/vesti/drustvo/porfirije-baric-pomoc-crkva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-127-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:13:54.000Z",
+      "updatedAt": "2026-12-19T13:27:02.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/patrijarh-porfirije-obisao-baric/",
+          "publishedAt": "2026-12-18T19:36:22.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/patrijarh-srpski-porfirije-obisao-baric-i-razgovarao-sa-mestanima/8xmy3rj",
+          "publishedAt": "2026-12-18T22:17:06.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/porfirije-baric-pomoc-crkva/",
+          "publishedAt": "2026-12-19T13:13:54.000Z"
+        }
+      ],
+      "score": 0.3333,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f3dca26c033deac4",
+      "title": "Ukrajina i Moldavija otvorile preostale klastere u pregovorima sa EU",
+      "snippet": "EU je danas otvorila pregovore sa Moldavijom i Ukrajinom u okviru klastera \"zelena agenda i održiva povezanost\" i \"resursi, poljoprivreda i kohezija\".",
+      "url": "https://nova.rs/vesti/svet/ukrajina-i-moldavija-otvorile-preostale-klastere-u-pregovorima-sa-eu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F6%2F15%2F1781555941_shutterstock_2169565109.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:28:30.000Z",
+      "updatedAt": "2026-12-19T04:57:57.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/moldavija-otvorila-preostala-dva-klastera-u-pristupnim-pregovorima-sa-eu/",
+          "publishedAt": "2026-12-18T14:26:52.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/veliki-korak-ukrajine-i-moldavije-ka-eu-kijev-otvorio-svih-6-pregovarackih-klastera/cyzq3kd",
+          "publishedAt": "2026-12-18T14:47:18.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6110141/putin-odobrio-povecanje-ruskih-oruzanih-snaga-ukrajina-i-eu-otvorile-svih-sest-pregovarackih-klastera.html",
+          "publishedAt": "2026-12-19T04:57:57.000Z"
+        }
+      ],
+      "score": 0.1352,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b4b78b531e6111e0",
+      "title": "Samopouzdanje je čudo, a Zvezda ga ima - Džons je dirigent, crveno-beli \"plešu\" i bez Batlera",
+      "snippet": "Košarkaši Crvene zvezde vezali su tri neverovatne pobede u Evroligi, pošto su nakon rušenja Valensije (104:117) i Panatinaikosa (91:103) u gostima, na",
+      "url": "https://nova.rs/sport/evroliga/crvena-zvezda-analiza-pobede-valensija-panatinaikos-besiktas/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F19%2F1797711796_ZVEZDA-BESIKTAS_17.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:13:29.000Z",
+      "updatedAt": "2026-12-19T21:13:29.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/dzered-batler-emotivan-oprostaj-crvena-zvezda/",
+          "publishedAt": "2026-12-18T23:38:07.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/batler-napustio-zvezdu/",
+          "publishedAt": "2026-12-19T07:01:52.000Z"
+        }
+      ],
+      "score": 2.5074,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_065d94a784d89e1c",
+      "title": "Rukometašice Srbije igraju protiv Češke u baražu za Svetsko prvenstvo 2027.",
+      "snippet": "Ženska rukometna reprezentacija Srbije igraće protiv Češke u baražu za Svetsko prvenstvo 2027. godine, odlučeno je danas žrebom u Katovicama.",
+      "url": "https://www.danas.rs/sport/rukometasice-srbije-igraju-protiv-ceske-u-barazu-za-svetsko-prvenstvo-2027/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2Fshutterstock_2562113147-scaled-e1754582659686-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:37:17.000Z",
+      "updatedAt": "2026-12-19T20:37:17.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/srbija-saznala-rivala-u-barazu-za-plasman-na-svetsko-prvenstvo/",
+          "publishedAt": "2026-12-19T17:55:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/rukometasice-srbije-igraju-protiv-ceske-u-barazu-za-svetsko-prvenstvo-2027/",
+          "publishedAt": "2026-12-19T20:37:17.000Z"
+        }
+      ],
+      "score": 1.8161,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e5f594bf42c3255",
+      "title": "Novi protest u Tirani – sukobi sa policijom, demonstranti gađali sedište socijaldemokrata Molotovljevim koktelima",
+      "snippet": "Na novom protestu protiv vlade Edija Rame u Tirani došlo je do sukoba između demonstranata i policije. Okupljeni su bacali kamenje na policiju koja je uzvratila vodenim topovima.",
+      "url": "https://www.rts.rs/vesti/region/6110446/novi-protest-u-tirani--sukobi-sa-policijom-demonstranti-gadjali-sediste-socijaldemokrata-molotovljevim-koktelima.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F18%2F37%2F831%2F6193277%2Fthumbs%2F14789747%2FPROTEST_19__DECEMBRA_mpg_09_49_17_21_Still004.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:50:34.000Z",
+      "updatedAt": "2026-12-19T19:49:16.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6110446/novi-protest-u-tirani--sukobi-sa-policijom-demonstranti-gadjali-sediste-socijaldemokrata-molotovljevim-koktelima.html",
+          "publishedAt": "2026-12-19T17:50:34.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/neredi-u-tirani-demonstranti-bacali-molotovljeve-koktele-na-policiju/",
+          "publishedAt": "2026-12-19T19:49:16.000Z"
+        }
+      ],
+      "score": 1.4181,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1be6d9153cc3deec",
+      "title": "JTOK tražio od francuske policije „Skaj“ poruke Slaviše Kokeze o planiranju napada na Nemanju Vidića",
+      "snippet": "Javno tužilaštvo za organizovani kriminal (JTOK) tražilo je od francuske policije da im dostavi „skaj“ poruke bivšeg predsednika Fudbalskog saveza Srbije Slaviše Kokeze, u kojima se vidi da je on planirao da fizički ugrozi proslavljenog fudbalera Nemanju Vidića, prenosi KRIK.",
+      "url": "https://www.danas.rs/vesti/drustvo/jtok-trazio-od-francuske-policije-skaj-poruke-slavise-kokeze-o-planiranju-napada-na-nemanju-vidica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2F0802foto-FoNet-TV-FoNet-e1778180352152-300x166.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:49:31.000Z",
+      "updatedAt": "2026-12-19T19:49:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/tuzilastvo-srbija-francuska-policija-slavisa-kokeza-skaj-poruke-nemanja-vidic/",
+          "publishedAt": "2026-12-19T18:59:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/jtok-trazio-od-francuske-policije-skaj-poruke-slavise-kokeze-o-planiranju-napada-na-nemanju-vidica/",
+          "publishedAt": "2026-12-19T19:49:31.000Z"
+        }
+      ],
+      "score": 1.2913,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5ab61bd778b46d44",
+      "title": "Danas saznaje: O čemu se pričalo na sastanku predstavnika Studentskog pokreta i Studentske liste u Metropolu?",
+      "snippet": "\"Mandatar je izglasan od strane studenata. Postoji nezadovoljstvo kandidata i dela studenata.",
+      "url": "https://www.danas.rs/vesti/politika/o-cemu-se-pricalo-sastanak-metropol-studentska-lista-mandatar/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F4-12-e1797679266235-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:01:15.000Z",
+      "updatedAt": "2026-12-19T19:01:15.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/detalji-sastanka-studentske-liste-u-metropolu-jovo-bakic-odrzao-ostar-govor/ssrrp4t",
+          "publishedAt": "2026-12-19T13:11:32.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/o-cemu-se-pricalo-sastanak-metropol-studentska-lista-mandatar/",
+          "publishedAt": "2026-12-19T19:01:15.000Z"
+        }
+      ],
+      "score": 0.9756,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1ed6cb0ad2c34904",
+      "title": "Tri kompanije demantovale navode Kreni-Promeni o nabavci ležajeva za EPS: Tvrde da je konkurentska ponuda bila tehnički neprihvatljiva",
+      "snippet": "Kompanije Ljubex International, Rolling World i Fluidotehnic demantovale su danas navode pokreta \"Kreni - Promeni\" kojim se dovode u kontekst potencij",
+      "url": "https://nova.rs/vesti/biznis/tri-kompanije-demantovale-navode-kreni-promeni-o-nabavci-lezajeva-za-eps-tvrde-da-je-konkurentska-ponuda-bila-tehnicki-neprihvatljiva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768859071_1647900443-racuni-52a.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:54:19.000Z",
+      "updatedAt": "2026-12-19T18:54:19.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/kompanije-international-rolling-world-i-fluidotehnic-demantovale-navode-kreni-promeni-o-mogucoj-korupciji-u-nabavci-lezajeva-za-potrebe-proizvodnje-uglja-za-eps/",
+          "publishedAt": "2026-12-19T18:07:10.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/tri-kompanije-demantovale-navode-kreni-promeni-o-nabavci-lezajeva-za-eps-tvrde-da-je-konkurentska-ponuda-bila-tehnicki-neprihvatljiva/",
+          "publishedAt": "2026-12-19T18:54:19.000Z"
+        }
+      ],
+      "score": 0.9408,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6c26dbed8eb790dd",
+      "title": "Vremenska prognoza: U nedelju oblačno, toplije i suvo, temperatura do 21 stepen",
+      "snippet": "Vreme u Srbiji će sutra biti umereno do potpuno oblačno, toplije i pretežno suvo, saopštio je Republički hidrometeorološki zavod (RHMZ).",
+      "url": "https://www.danas.rs/vesti/drustvo/vremenska-prognoza-u-nedelju-oblacno-toplije-i-suvo-temperatura-do-21-stepen/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fshutterstock_2339701695-e1794307579875-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:09:51.000Z",
+      "updatedAt": "2026-12-19T18:48:30.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-18-stepeni/",
+          "publishedAt": "2026-12-18T23:48:01.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6110441/vremenska-prognoza-20-decembar-2026.html",
+          "publishedAt": "2026-12-19T18:48:30.000Z"
+        }
+      ],
+      "score": 0.9132,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_58d430142e650780",
+      "title": "Partizanovo nezasluženo stradanje u Atini i povratak u rov",
+      "snippet": "Košarkaši Partizana doživeli su poraz u 18. kolu Evrolige na gostovanju Olimpijakosu (80:71), u utakmici koja je do poslednjeg minuta imala miris veli",
+      "url": "https://nova.rs/sport/evroliga/partizanovo-nezasluzeno-stradanje-u-atini-i-povratak-u-rov/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F19%2F1797705298_profimedia-1161328111.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:39:48.000Z",
+      "updatedAt": "2026-12-19T18:39:48.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/zvezda-i-partizan-u-vrhu-evrolige-pogledajte-kako-sada-izgleda-tabela/",
+          "publishedAt": "2026-12-17T07:09:54.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/crvena-zvezda-besiktas-prenos-online-uzivo-livestream/",
+          "publishedAt": "2026-12-17T14:03:21.000Z"
+        }
+      ],
+      "score": 0.8743,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9faf467c40ab3a78",
+      "title": "Čupić najavio internacionalizaciju istrage o Bariču, troje dece još uvek u bolnici",
+      "snippet": "Pomoć su ponudile Velika Britanija i Sjedinjene Američke Države, koje su stavile na raspolaganje resurse Federalnog istražnog biroa (FBI), a najavljen je i dolazak Evrodžast istražitelja.",
+      "url": "https://www.bbc.com/serbian/articles/c8p3v37r7k2po/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F93b5%2Flive%2F05aa79e0-fbca-11f1-9370-d5018922a27d.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:17:59.000Z",
+      "updatedAt": "2026-12-19T18:17:59.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c8p3v37r7k2po/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T18:17:59.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/cupic-najavio-internacionalizaciju-istrage-o-baricu-troje-dece-jos-uvek-u-bolnici",
+          "publishedAt": "2026-12-19T21:44:22.559Z"
+        }
+      ],
+      "score": 0.867,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cc7e7111017d11ea",
+      "title": "Bajatović: Srbija do kraja grejne sezone neće imati probleme sa gasom, ali dug mora da se plati",
+      "snippet": "Direktor preduzeća \"Srbijagas\" Dušan Bajatović kazao je večeras da Srbija do kraja grejne sezone neće imati problem ni sa jednim kubnim metrom gasa, a",
+      "url": "https://nova.rs/vesti/politika/bajatovic-srbija-do-kraja-grejne-sezone-nece-imati-probleme-sa-gasom-ali-dug-mora-da-se-plati/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F3%2F1793733920_briks_29092025_0004.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:33:50.000Z",
+      "updatedAt": "2026-12-19T18:33:50.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/bajatovic-nakon-sednice-saveta-za-nacionalnu-bezbednost-nikome-necemo-iskljuciti-gas/fvw5zc6",
+          "publishedAt": "2026-12-19T17:44:49.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/bajatovic-srbija-do-kraja-grejne-sezone-nece-imati-probleme-sa-gasom-ali-dug-mora-da-se-plati/",
+          "publishedAt": "2026-12-19T18:33:50.000Z"
+        }
+      ],
+      "score": 0.8493,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1a44cfab13f8c8af",
+      "title": "Sarajevo: Saobraćajna nesreća kod Importanne centra, sudarili se autobus i putnički automobil",
+      "snippet": "Saobraćajna nesreća u kojoj su učestvovali putnički automobil i autobus dogodila se danas u blizini Importanne centra u Sarajevu.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/sarajevo-saobracajna-nesreca-kod-importanne-centra-sudarili-se-autobus-i-putnicki-automobil/261218232",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218232.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T15:15:00.000Z",
+      "updatedAt": "2026-12-19T18:14:32.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/sarajevo-saobracajna-nesreca-kod-importanne-centra-sudarili-se-autobus-i-putnicki-automobil/261218232",
+          "publishedAt": "2026-12-18T15:15:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/saobracajna-nesreca-u-novom-sadu-sudar-autobusa-i-automobila/041j1vq",
+          "publishedAt": "2026-12-19T18:14:32.000Z"
+        }
+      ],
+      "score": 0.6982,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59012562aa58b629",
+      "title": "Najbolje prijateljice pretvorile pomamu za krastavčićima u posao vredan osam miliona dolara",
+      "snippet": "Dve prijateljice primetile su 2023. godine da jedan neočekivani prehrambeni trend postaje sve popularniji: kiseli krastavčići.",
+      "url": "https://www.bbc.com/serbian/articles/ck7v2v8jglzjo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fdc6e%2Flive%2F0100c3b0-f7b3-11f1-a177-cdd300155b36.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:24:17.000Z",
+      "updatedAt": "2026-12-19T16:24:17.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/ck7v2v8jglzjo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T16:24:17.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/najbolje-prijateljice-pretvorile-pomamu-za-krastavcicima-u-posao-vredan-osam-miliona-dolara",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.5537,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de175d4af399a5bf",
+      "title": "Advokatska komora Beograda izdvaja pet miliona dinara pomoći građanima pogođenim eksplozijom u Bariču",
+      "snippet": "Institut za javno zdravlje Srbije \"Batut\" saopštio je danas da ne preporučuje povratak stanovnika Bariča, Male Moštanice i Dubokog dok se ne obezbedi",
+      "url": "https://nova.rs/vesti/drustvo/advokatska-komora-beograda-izdvaja-pet-miliona-dinara-pomoci-gradjanima-pogodjenim-eksplozijom-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762941691_1732894911-advokatska-komora-1-228987.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:50:53.000Z",
+      "updatedAt": "2026-12-19T16:50:53.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/advokatska-komora-beograda-donira-pet-miliona-dinara-za-gradjane-barica/",
+          "publishedAt": "2026-12-19T16:42:08.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/advokatska-komora-beograda-izdvaja-pet-miliona-dinara-pomoci-gradjanima-pogodjenim-eksplozijom-u-baricu/",
+          "publishedAt": "2026-12-19T16:50:53.000Z"
+        }
+      ],
+      "score": 0.5527,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44c0c0235f5738d5",
+      "title": "Požar u kompleksu odbrambene industrije u Francuskoj, četiri osobe povređene",
+      "snippet": "Četiri osobe lakše su povređene u požaru koji je izbio jutros u industrijskom kompleksu kompanije \"Safran\" u Molshajmu, u francuskom departmanu Donja Rajna, a koji je klasifikovan kao objekat višeg nivoa rizika prema Seveso propisima.",
+      "url": "https://www.rts.rs/vesti/svet/6110417/pozar-u-kompleksu-odbrambene-industrije-u-francuskoj-cetiri-osobe-povredjene.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F17%2F50%2F101%2F6193019%2Fthumbs%2F14789177%2FFrancuska-pozar.png&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:21:52.000Z",
+      "updatedAt": "2026-12-19T16:21:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/u-plamenu-fabrika-odbrambenog-giganata-u-francuskoj-stanovnicima-naredjeno-da-ostanu/07wzyyc",
+          "publishedAt": "2026-12-19T13:52:50.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6110417/pozar-u-kompleksu-odbrambene-industrije-u-francuskoj-cetiri-osobe-povredjene.html",
+          "publishedAt": "2026-12-19T16:21:52.000Z"
+        }
+      ],
+      "score": 0.5492,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6226f4b6f272bbe",
+      "title": "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije",
+      "snippet": "Predsednik Demokratske stranke (DS) Srđan Milivojević ocenio je danas da su rasformiranje Bezbednosno-informativne agencije (BIA) i uspostavljanje nov",
+      "url": "https://nova.rs/vesti/politika/milivojevic-ds-rasformiranje-bia-medju-prioritetima-za-demokratsku-transformaciju-srbije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F6%2F1793972655_DS_kzs005_b.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:31:42.000Z",
+      "updatedAt": "2026-12-19T16:31:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/milivojevic-rasformiranje-bia-i-uspostavljanje-novog-bezbednosnog-sistema-medju-prioritetima-demokratske-transformacije-srbije/",
+          "publishedAt": "2026-12-19T15:21:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/milivojevic-ds-rasformiranje-bia-medju-prioritetima-za-demokratsku-transformaciju-srbije/",
+          "publishedAt": "2026-12-19T16:31:42.000Z"
+        }
+      ],
+      "score": 0.5164,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_88e8868e68c4cf0d",
+      "title": "Evrodžast stiže u Barič",
+      "snippet": "Vrhovno javno tužilaštvo (VJT), zajedno sa Javnim tužilaštvom za organizovani kriminal (JTOK), zatražilo je međunarodnu pomoć u slučaju eksplozije u Prvoj iskri u Bariču i u ponedeljak stiže prva misija sastavljena od tri tužioca i dva eksperta iz sistema za brzu reakciju…",
+      "url": "https://www.danas.rs/vesti/drustvo/evrodzast-stize-u-baric/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F145192541-e1797338669763-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:48:53.000Z",
+      "updatedAt": "2026-12-19T15:48:53.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110365/tuzilac-stamenkovic-evrodzast-se-ukljucuje-u-istragu-u-baricu-pomoc-ponudili-i-britanija-i-fbi.html",
+          "publishedAt": "2026-12-19T13:25:11.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/evrodzast-stize-u-baric/",
+          "publishedAt": "2026-12-19T15:48:53.000Z"
+        }
+      ],
+      "score": 0.4482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4709c4af5eef4d5e",
+      "title": "Trump pred liderom Južne Koreje zaprijetio povlačenjem američke vojske: \"Ako ne bude dogovora, morat ćemo otići\"",
+      "snippet": "Američki predsjednik Donald Trump zaprijetio je u petak, na sastanku s južnokorejskim predsjednikom Lee Jae-myungom, da bi mogao povući američke vojnike s Korejskog poluotoka ako Seul s njegovom administracijom ne postigne dogovor o trgovini i troškovima vojnog prisustva.",
+      "url": "https://www.klix.ba/vijesti/svijet/trump-pred-liderom-juzne-koreje-zaprijetio-povlacenjem-americke-vojske-ako-ne-bude-dogovora-morat-cemo-otici/261218329",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218329.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T22:51:00.000Z",
+      "updatedAt": "2026-12-19T15:53:23.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-pred-liderom-juzne-koreje-zaprijetio-povlacenjem-americke-vojske-ako-ne-bude-dogovora-morat-cemo-otici/261218329",
+          "publishedAt": "2026-12-18T22:51:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-zapretio-povlacenjem-americkih-trupa-iz-juzne-koreje-ako-ne-smanji-trgovinski/y8mx7dz",
+          "publishedAt": "2026-12-19T15:53:23.000Z"
+        }
+      ],
+      "score": 0.4092,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_187dfdab8703fef3",
+      "title": "U ponedeljak osnivanje partije Crvena linija – Socijaldemokrate Branka Ružića",
+      "snippet": "Osnivačka skupština političke partije \"Crvena linija – Socijaldemokrate\" Branka Ružića najavljena je za ponedeljak, 21. decembar u centru \"Sava\" u Beogradu u 13 časova, saopšteno je danas.",
+      "url": "https://www.danas.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F12-4-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:08:01.000Z",
+      "updatedAt": "2026-12-19T15:08:01.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
+          "publishedAt": "2026-12-19T15:08:01.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.3961,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b72a2d21fe32080a",
+      "title": "U Rusiji otimaju ljude i šalju ih na front",
+      "snippet": "Policajci i vojni regruteri na ruskom Dalekom istoku otimaju muškarce i pretnjama, premlaćivanjem i lažnim krivičnim optužbama primoravaju ih da potpi",
+      "url": "https://nova.rs/vesti/svet/u-rusiji-otimaju-ljude-i-salju-ih-na-front/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F13%2F1791882112_Ukrajina_Rusija_rat_1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:05:06.000Z",
+      "updatedAt": "2026-12-19T14:05:06.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/rusija-daleki-istok-prisilna-regrutacija/",
+          "publishedAt": "2026-12-19T14:04:46.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/u-rusiji-otimaju-ljude-i-salju-ih-na-front/",
+          "publishedAt": "2026-12-19T14:05:06.000Z"
+        }
+      ],
+      "score": 0.3333,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_323bea504226573e",
+      "title": "Oko 400 inženjera i studenata prijavilo se za procenu bezbednosti objekata oštećenih u eksplozijama u Bariču",
+      "snippet": "Profesor Građevinskog fakulteta u Beogradu Marko Marinković izjavio je danas da se za 12 sati oko 400 građevinskih inženjera i studenata prijavilo za procenu bezbednosti objekata oštećenih u eksplozijama u fabrici \"Prva iskra\" u Bariču i da bi pregled svih objekata mogao da…",
+      "url": "https://www.danas.rs/vesti/drustvo/oko-400-inzenjera-i-studenata-prijavilo-se-za-procenu-bezbednosti-objekata-ostecenih-u-eksplozijama-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F145192541-e1797338669763-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:01:35.000Z",
+      "updatedAt": "2026-12-19T14:01:35.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/cetiri-stotine-gradjevinskih-inzenjera-prijavilo-se-za-pregled-objekata-u-baricu-za-svaki-ce-dati-preporuku-sta-da-se-radi/",
+          "publishedAt": "2026-12-19T13:50:18.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/oko-400-inzenjera-i-studenata-prijavilo-se-za-procenu-bezbednosti-objekata-ostecenih-u-eksplozijama-u-baricu/",
+          "publishedAt": "2026-12-19T14:01:35.000Z"
+        }
+      ],
+      "score": 0.3303,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_929226ae20cdd31b",
+      "title": "Tužilac da ispita bivše zaposlene u RT Vojvodina",
+      "snippet": "Sindikat \"Nezavisnost\" Radio-televizije Vojvodine (RTV) pozvao je danas nadležno tužilaštvo da ispita postupanje bivšeg rukovodstva RTV u vezi sa pred",
+      "url": "https://nova.rs/vesti/drustvo/tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764258215_Screenshot_9-6.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:57:21.000Z",
+      "updatedAt": "2026-12-19T13:57:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sindikat-nezavisnost-rtv-trazi-od-tuzilastva-da-ispita-predizborno-oglasavanje-sns-a-i-neplacene-racune-javnom-servisu/",
+          "publishedAt": "2026-12-19T13:55:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina/",
+          "publishedAt": "2026-12-19T13:57:21.000Z"
+        }
+      ],
+      "score": 0.3268,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4d966d3cf7815b16",
+      "title": "Diplomata EU o Zelenskom: „Savetujemo mu da ublaži kritike i zadrži diplomatski pristup“",
+      "snippet": "Evropske diplomate savetovale su ukrajinskom predsedniku Volodimiru Zelenskom da ublaži retoriku prema američkom predsedniku Donaldu Trampu, strahujući da bi njegove oštre izjave mogle da ugroze budućnost Ukrajine, objavio je Telegraf.",
+      "url": "https://www.danas.rs/svet/diplomata-eu-o-zelenskom-savetujemo-mu-da-ublazi-kritike-i-zadrzi-diplomatski-pristup/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14457100-e1796628576857-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:08:34.000Z",
+      "updatedAt": "2026-12-19T12:55:14.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/diplomata-eu-o-zelenskom-savetujemo-mu-da-ublazi-kritike-i-zadrzi-diplomatski-pristup/",
+          "publishedAt": "2026-12-18T23:08:34.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/diplomate-eu-savetuju-zelenskom-da-ublazi-kritike-trampa/dvgkrx7",
+          "publishedAt": "2026-12-19T12:55:14.000Z"
+        }
+      ],
+      "score": 0.281,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17e59fb85bdc0335",
+      "title": "Bocan – Harčenko: Zapad koristi tragediju u Bariču da zavadi Srbiju sa Rusijom",
+      "snippet": "Ambasador Rusije u Srbiji Aleksandar Bocan-Harčenko ocenio je da pojedinci, političari i mediji sa Zapada pokušavaju da iskoriste stravičnu tragediju u Bariču da pokvare odnose Rusije i Srbije, besmislenim optužbama da je za eksploziju u fabrici \"Prva iskra\" navodno kriva…",
+      "url": "https://www.danas.rs/vesti/politika/bocan-harcenko-zapad-koristi-tragediju-u-baricu-da-zavadi-srbiju-sa-rusijom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-17-e1796207674545-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:15:41.000Z",
+      "updatedAt": "2026-12-19T08:15:41.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/bocan-harcenko-zapad-hoce-da-zloupotrebi-tragediju-u-baricu-da-srbiju-zavadi-s-rusijom/",
+          "publishedAt": "2026-12-19T08:03:43.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/bocan-harcenko-zapad-koristi-tragediju-u-baricu-da-zavadi-srbiju-sa-rusijom/",
+          "publishedAt": "2026-12-19T08:15:41.000Z"
+        }
+      ],
+      "score": 0.1642,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_64f69f8cfcae062d",
+      "title": "Dve osobe lakše povređene u dve saobraćajne nezgode",
+      "snippet": "Dve osobe su lakše povređene u dve saobraćajne nezgode koje su se protekle noći dogodile u Beogradu, rečeno je Beti u Hitnoj pomoći.",
+      "url": "https://nova.rs/vesti/hronika/dve-osobe-lakse-povredjene-u-dve-saobracajne-nezgode/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768861162_hitna-pomoc-hitna-hitna-pomoc-344188_QFAHnNo.width-1200.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T06:44:05.000Z",
+      "updatedAt": "2026-12-19T06:34:22.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/dve-osobe-lakse-povredjene-u-dve-saobracajne-nezgode/",
+          "publishedAt": "2026-12-18T06:44:05.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/izvestaj-hitne-pomoci-beograd-nekoliko-osoba-povredjeno-u-dve-saobracajne-nesrece/0x92n8b",
+          "publishedAt": "2026-12-19T06:34:22.000Z"
+        }
+      ],
+      "score": 0.1406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_87d06263bc781151",
+      "title": "Hil: Utvrditi da li je u eksploziji u Bariču bilo spoljnog faktora, NATO rešenje za Srbiju",
+      "snippet": "Nekadašnji američki ambasador u Srbiji i saradnik Atlantskog saveta Kristofer Hil ocenio je da je eksplozija u fabrici \"Prva Iskra\" u Bariču bila šokantan događaj koji je ujedinio srpski narod, ali i da bi prvo trebalo utvrditi uzrok tog događaja i \"da li je tu bio umešan…",
+      "url": "https://www.danas.rs/vesti/politika/hil-utvrditi-da-li-je-u-eksploziji-u-baricu-bilo-spoljnog-faktora-nato-resenje-za-srbiju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F01%2Fhil_prajd_09012024_0004-e1736980295281-300x168.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:12:14.000Z",
+      "updatedAt": "2026-12-19T08:12:14.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/kristofer-hil-prvo-utvrditi-da-li-je-bilo-spoljnog-faktora-kod-eksplozije-nato-je-resenje-za-srbiju/",
+          "publishedAt": "2026-12-19T08:05:31.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/hil-utvrditi-da-li-je-u-eksploziji-u-baricu-bilo-spoljnog-faktora-nato-resenje-za-srbiju/",
+          "publishedAt": "2026-12-19T08:12:14.000Z"
+        }
+      ],
+      "score": 0.1633,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b87b5ff9664a1d71",
+      "title": "AMSS: Jak vetar u košavskom području može otežati vožnju",
+      "snippet": "Saobraćaj u Srbiji danas će se obavljati uglavnom po suvim kolovozima i uz dobru vidljivost, saopštio je Auto moto savez Srbije (AMSS).",
+      "url": "https://www.danas.rs/vesti/drustvo/amss-jak-vetar-u-kosavskom-podrucju-moze-otezati-voznju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-Putevi-Srbije-Youtube-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:53:56.000Z",
+      "updatedAt": "2026-12-19T07:53:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/uglavnom-suvi-kolovozi-i-dobra-vidljivost/",
+          "publishedAt": "2026-12-19T07:45:29.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/amss-jak-vetar-u-kosavskom-podrucju-moze-otezati-voznju/",
+          "publishedAt": "2026-12-19T07:53:56.000Z"
+        }
+      ],
+      "score": 0.1586,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0cb31b7c012d4b59",
+      "title": "Specijalna policija pretresla sjedište stranke Andrije Mandića u Podgorici nakon hapšenja ministra",
+      "snippet": "Službenici Specijalnog policijskog odjeljenja u petak navečer pretresali su prostorije Nove srpske demokratije (NSD) u centru Podgorice, nakon što je uhapšen funkcioner te stranke, ministar prostornog planiranja, urbanizma i državne imovine Crne Gore Slaven Radunović.",
+      "url": "https://www.klix.ba/vijesti/regija/specijalna-policija-pretresla-sjediste-stranke-andrije-mandica-u-podgorici-nakon-hapsenja-ministra/261219012",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219012.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T06:59:00.000Z",
+      "updatedAt": "2026-12-19T06:59:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/pretres-sedista-nsd-a-u-podgorici-nakon-hapsenja-slavena-radunovica/s1evzbb",
+          "publishedAt": "2026-12-18T20:40:52.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/specijalna-policija-pretresla-sjediste-stranke-andrije-mandica-u-podgorici-nakon-hapsenja-ministra/261219012",
+          "publishedAt": "2026-12-19T06:59:00.000Z"
+        }
+      ],
+      "score": 0.1312,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4386e5eb003591ae",
+      "title": "Prvi put od 1961.: Savet bezbednosti UN se saglasio o privremenom generalnom sekretaru nakon neuspeha da izabere naslednika Gutereša",
+      "snippet": "Savet bezbednosti Ujedinjenih nacija u petak se saglasio da jedna visoka zvaničnica UN-a privremeno, na kraći period, preuzme rukovođenje ovom međunarodnom organizacijom, saopštili su diplomate Saveta, nakon što prvi put od 1961.",
+      "url": "https://www.danas.rs/svet/ketrin-polard-savet-bezbednosti-un-generalni-sekretar-privremeni/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F9262742-300x172.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:21:20.000Z",
+      "updatedAt": "2026-12-19T07:21:20.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/savet-bezbednosti-un-nije-postigao-dogovor-o-novom-generalnom-sekretaru/zf8ks70",
+          "publishedAt": "2026-12-18T23:03:58.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/ketrin-polard-savet-bezbednosti-un-generalni-sekretar-privremeni/",
+          "publishedAt": "2026-12-19T07:21:20.000Z"
+        }
+      ],
+      "score": 0.1508,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9585e954f31975ff",
+      "title": "Više od 1,8 milijardi dinara za pomoć Bariču: Crveni krst objavio koliko je novca prikupljeno i koliko pomoći je do sada podeljeno",
+      "snippet": "Crveni krst Srbije pokrenuo je sajt posvećen pružanju pomoći stanovnicima Bariča, pogođenim eksplozijama u fabrici \"Prva iskra namenska\", kako bi se omogućio uvid u prikupljena sredstva i dosadašnju raspodelu pomoći.",
+      "url": "https://www.blic.rs/vesti/drustvo/crveni-krst-objavio-koliko-je-novca-prikupljeno-za-baric-i-koliko-je-pomoci-podeljeno/3sstvfd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FLgkk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mYTZlMjM2NWFhYjhhNDliMmVjYjNmMjM0ZTdlZTk3NS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:14:57.000Z",
+      "updatedAt": "2026-12-19T08:12:25.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html",
+          "publishedAt": "2026-12-17T07:07:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/pedja-jovanovic-i-njegov-tim-donirali-milion-dinara-za-ugrozene-u-baricu/0ffnswq",
+          "publishedAt": "2026-12-18T14:01:30.000Z"
+        }
+      ],
+      "score": 0.1307,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7ac3f77687b29598",
+      "title": "Vučić sa sinom i bratom u Crkvi Svetog Marka, čestitao slavu Sveti Nikola (Video)",
+      "snippet": "Predsednik Srpske napredne stranke (SNS) i poslanik Aleksandar Vučić obeležio je danas slavu Sveti Nikola i čestitao svima koji je slave.",
+      "url": "https://www.blic.rs/vesti/politika/vucic-sa-sinom-i-bratom-u-crkvi-svetog-marka-cestitao-slavu-sveti-nikola-video/156yxm2",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FTDzk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZWIxOTM1NDI3MzA0YmVkZTRkMzZmNjBlOTRkYzg3Yy5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:08:52.000Z",
+      "updatedAt": "2026-12-19T08:08:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6109048/vucic-jednoglasno-izabran-za-predsednika-sns-a-cast-je-biti-na-celu-stranke-po-drugi-put.html",
+          "publishedAt": "2026-12-17T18:46:52.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/dodik-mandic-i-knezevic-cestitali-vucicu-izbor-za-predsednika-sns/1dfg6nj",
+          "publishedAt": "2026-12-18T14:04:58.000Z"
+        }
+      ],
+      "score": 0.1299,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_23df177b27d26f5a",
+      "title": "Osmi dan od eksplozije u Bariču – ekipe za procenu štete u ponedeljak na terenu, leva strana Bariča i dalje crvena zona",
+      "snippet": "Broj poginulih u eksploziji u fabrici \"Prva iskra – Namenska\" u Bariču porastao je na 16, a do sada je utvrđen identitet 14 osoba, saopštio je MUP. Iz ruševina je spaseno 48 ljudi, dok je više od 1.700 povređenih.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110155/osmi-dan-od-eksplozije-u-baricu--ekipe-za-procenu-stete-u-ponedeljak-na-terenu-leva-strana-barica-i-dalje-crvena-zona.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F18%2F22%2F57%2F17%2F6191022%2Fthumbs%2F14784503%2FBaric.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:00:22.000Z",
+      "updatedAt": "2026-12-18T23:00:22.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/baric-posle-eksplozije-pocinje-procena-stete-evo-gde-su-cisterne-i-pomoc/kq23qph",
+          "publishedAt": "2026-12-18T20:50:12.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110155/osmi-dan-od-eksplozije-u-baricu--ekipe-za-procenu-stete-u-ponedeljak-na-terenu-leva-strana-barica-i-dalje-crvena-zona.html",
+          "publishedAt": "2026-12-18T23:00:22.000Z"
+        }
+      ],
+      "score": 0.0894,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_089ab977569ff18f",
+      "title": "Armani vezao sedam pobeda u Evroligi, PAO i Željko se oporavili od Zvezde",
+      "snippet": "U petak uveče kompletirano je 18. kolo Evrolige, pošto je odigrano još šest utakmica.",
+      "url": "https://nova.rs/sport/evroliga/armani-vezao-sedam-pobeda-u-evroligi-pao-i-zeljko-se-oporavili-od-zvezde/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F18%2F1797637274_profimedia-1161294662.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:53:33.000Z",
+      "updatedAt": "2026-12-18T23:53:33.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/partizan-navijaci-kazna-evroliga/",
+          "publishedAt": "2026-12-17T14:21:42.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/tabela-evrolige-18-kolo-sezona-2026-27/",
+          "publishedAt": "2026-12-18T21:38:16.000Z"
+        }
+      ],
+      "score": 0.0859,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6238cc8ffbe4e356",
+      "title": "Luka Dončić donirao pomoć za ugrožene građane Bariča, Novak Đoković mu se zahvalio",
+      "snippet": "Košarkaš Los Anđeles Lejkersa Luka Dončić donirao je finansijsku pomoć ugroženima i porodicama nastradalih u tragediji koja se dogodila rano ujutru 12. decembra u Bariču, a srpski teniser Novak Đoković mu se zahvalio na tom humanom potezu.",
+      "url": "https://www.danas.rs/sport/luka-doncic-novak-djokovic-pomoc-donacija-eksplozija-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F13696459-e1796811480508-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T21:56:01.000Z",
+      "updatedAt": "2026-12-18T21:56:01.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/novak-se-oglasio-zbog-donciceve-donacije-za-pomoc-baricu-uputio-mu-je-nekoliko-emotivnih-reci-foto/",
+          "publishedAt": "2026-12-18T18:42:41.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/luka-doncic-novak-djokovic-pomoc-donacija-eksplozija-u-baricu/",
+          "publishedAt": "2026-12-18T21:56:01.000Z"
+        }
+      ],
+      "score": 0.0763,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cdc88edeab86d2ff",
+      "title": "Milijarder i suosnivač Anthropica upozorava: Naspavajte se za Božić jer će 2027. zbog AI-a biti deset puta teža",
+      "snippet": "Jack Clark, suosnivač kompanije Anthropic koja razvija alat umjetne inteligencije (AI) Claude, poručio je ljudima da se tokom blagdana odmore jer će sljedeća godina zbog umjetne inteligencije biti znatno teža od ove.",
+      "url": "https://www.klix.ba/vijesti/svijet/milijarder-i-suosnivac-anthropica-upozorava-naspavajte-se-za-bozic-jer-ce-2027-zbog-ai-a-biti-deset-puta-teza/261218314",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218314.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T21:51:00.000Z",
+      "updatedAt": "2026-12-18T21:51:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/dobro-se-naspavajte-za-bozic-osnivac-anthropica-ocekuje-da-ce-2027-biti-deset-puta-intenzivnija-od-ove-godine/",
+          "publishedAt": "2026-12-18T12:20:00.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/milijarder-i-suosnivac-anthropica-upozorava-naspavajte-se-za-bozic-jer-ce-2027-zbog-ai-a-biti-deset-puta-teza/261218314",
+          "publishedAt": "2026-12-18T21:51:00.000Z"
+        }
+      ],
+      "score": 0.0683,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_855e0fbda89a7535",
+      "title": "Francuska policija zabranila demonstrantima šetnje kroz gradske centre, privedeno više od 600 ljudi",
+      "snippet": "U današnjim protestima širom Francuske, sazvanih zbog visokih troškova života izbili su manji okršaji sa policijom, raspoređenom u velikom broju, zbog odbijanja demonstranata da se drže određenih ruta i lokacija i insistiranja da se pojave i u zabranjenim gradskim centrima.",
+      "url": "https://www.danas.rs/svet/francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F80a7f3122b7abe5555020b05e68cec3d-e1797708868188-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:41:02.000Z",
+      "updatedAt": "2026-12-19T21:41:02.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre/",
+          "publishedAt": "2026-12-19T21:41:02.000Z"
+        }
+      ],
+      "score": 3.0535,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e077c8b7c73e0552",
+      "title": "Liverpul slavio u derbiju i produbio krizu Totenhema - pogledajte tabelu Premijer lige",
+      "snippet": "Fudbaleri Liverpula pobedili su na \"Enfildu\" ekipu Totenhema rezultatom 2:1, u utakmici 16. kola Premijer lige.",
+      "url": "https://nova.rs/sport/fudbal/liverpul-slavio-u-derbiju-i-produbio-krizu-totenhema-pogledajte-tabelu-premijer-lige/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F19%2F1797715808_profimedia-1161510277.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:35:34.000Z",
+      "updatedAt": "2026-12-19T21:35:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/liverpul-slavio-u-derbiju-i-produbio-krizu-totenhema-pogledajte-tabelu-premijer-lige/",
+          "publishedAt": "2026-12-19T21:35:34.000Z"
+        }
+      ],
+      "score": 2.8612,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_722068c21acc46ae",
+      "title": "Juventus odigrao najbolju utakmicu sezone i deklasirao Romu, Alajbegović ušao u finišu",
+      "snippet": "Ekipa Juventusa večeras je još jednom podsjetila da se radi o najtrofejnijem italijanskom klubu, uprkos tome što igra očajnu sezonu.",
+      "url": "https://www.klix.ba/sport/nogomet/juventus-odigrao-najbolju-utakmicu-sezone-i-deklasirao-romu-alajbegovic-usao-u-finisu/261219171",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219171.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:38:00.000Z",
+      "updatedAt": "2026-12-19T21:38:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/juventus-odigrao-najbolju-utakmicu-sezone-i-deklasirao-romu-alajbegovic-usao-u-finisu/261219171",
+          "publishedAt": "2026-12-19T21:38:00.000Z"
+        }
+      ],
+      "score": 2.6171,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_011cf70ed9098407",
+      "title": "Komandant iranske vojske poručio Amerikancima: U novom sukobu vaši vojnici bili bi u većoj opasnosti",
+      "snippet": "Načelnik Generalštaba oružanih snaga Irana general-major Ali Abdolahi upozorio je u poruci američkoj javnosti da bi američki vojnici u slučaju novog sukoba s Iranom bili izloženi još većem riziku nego u prethodnim ratovima, prenosi iranska državna agencija IRNA.",
+      "url": "https://www.klix.ba/vijesti/svijet/komandant-iranske-vojske-porucio-amerikancima-u-novom-sukobu-vasi-vojnici-bili-bi-u-vecoj-opasnosti/261219135",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219135.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:31:00.000Z",
+      "updatedAt": "2026-12-19T21:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/komandant-iranske-vojske-porucio-amerikancima-u-novom-sukobu-vasi-vojnici-bili-bi-u-vecoj-opasnosti/261219135",
+          "publishedAt": "2026-12-19T21:31:00.000Z"
+        }
+      ],
+      "score": 2.4138,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_271c64da0c6c1334",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "snippet": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fresize%3D1200%2C800&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:26:42.000Z",
+      "updatedAt": "2026-12-19T21:26:42.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "techcrunch",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "publishedAt": "2026-12-19T21:26:42.000Z"
+        }
+      ],
+      "score": 2.3016,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dbf080e7f44765d6",
+      "title": "Dvojica dečaka pretukla osmogodišnje dete! Jezivo vršnjačko nasilje u Vrnjačkoj Banji - oborili ga na pod, pa ga brutalano šutirali nogama",
+      "snippet": "U Vrnjačkoj Banji dogodio se težak incident u kojem su, kako se navodi, a i kako se vidi na snimcima sigurnosnih kamera, dvojica starijih dečaka fizički napala osmogodišnje dete.",
+      "url": "https://www.blic.rs/vesti/hronika/brutalno-pretukli-osmogodisnje-dete-jezivo-vrsnjacko-nasilje-u-vrnjackoj-banji/f6jgwbp",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Ffvbk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZmUxZWFhMWI0MmNkMGFiNWNmMDFlNTc4NWNjODQ0MC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:36:45.000Z",
+      "updatedAt": "2026-12-19T21:36:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/brutalno-pretukli-osmogodisnje-dete-jezivo-vrsnjacko-nasilje-u-vrnjackoj-banji/f6jgwbp",
+          "publishedAt": "2026-12-19T21:36:45.000Z"
+        }
+      ],
+      "score": 2.2564,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_df2b35a546d645c5",
+      "title": "Zapalio se brzi voz u Nemačkoj, evakuisano 400 putnika! Dim kuljao iz vagon-restorana: Više osoba povređeno",
+      "snippet": "Sedmoro ljudi je povređeno u požaru koji je danas izbio u brzom vozu kompanije ICE u Bilefeldu, u zapadnoj Nemačkoj, saopštila je nemačka policija.",
+      "url": "https://www.blic.rs/vesti/svet/pozar-u-brzom-vozu-u-nemackoj-sedmoro-povredjenih-evakuisano-400-putnika/eshswns",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FF79k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMThhZDY4ODdiNTRhZGQwZDYwOTg1Zjg2MDJlZDJkYy5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:27:59.000Z",
+      "updatedAt": "2026-12-19T21:27:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/pozar-u-brzom-vozu-u-nemackoj-sedmoro-povredjenih-evakuisano-400-putnika/eshswns",
+          "publishedAt": "2026-12-19T21:27:59.000Z"
+        }
+      ],
+      "score": 2.0424,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7608f5a13fe9ce6",
+      "title": "Godina AI-ja: Agenti hakovali firme, Kina sustiže SAD, afera u Nvidiji",
+      "snippet": "Umjetna inteligencija napravila je u 2026. godini ogromne korake, ali je pokazala i koliko rizika nosi.",
+      "url": "https://www.klix.ba/scitech/tehnologija/godina-ai-ja-agenti-hakovali-firme-kina-sustize-sad-afera-u-nvidiji/261219034",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219034.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:11:00.000Z",
+      "updatedAt": "2026-12-19T21:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/godina-ai-ja-agenti-hakovali-firme-kina-sustize-sad-afera-u-nvidiji/261219034",
+          "publishedAt": "2026-12-19T21:11:00.000Z"
+        }
+      ],
+      "score": 1.9574,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b93215ad9d52db06",
+      "title": "Praznična pjesma u Bayernu: Svi pjevaju Jingle Bells, samo Olise nije bio u elementu",
+      "snippet": "Nogometaši Bayerna snimili su tradicionalnu prazničnu fotografiju tima i tom prilikom zapjevali Jingle Bells.",
+      "url": "https://www.klix.ba/sport/nogomet/praznicna-pjesma-u-bayernu-svi-pjevaju-jingle-bells-samo-olise-nije-bio-u-elementu/261219167",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219167.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:11:00.000Z",
+      "updatedAt": "2026-12-19T21:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/praznicna-pjesma-u-bayernu-svi-pjevaju-jingle-bells-samo-olise-nije-bio-u-elementu/261219167",
+          "publishedAt": "2026-12-19T21:11:00.000Z"
+        }
+      ],
+      "score": 1.9574,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6a8f8a18b6e23594",
+      "title": "Drama u Francuskoj: Vozilo koje pripada Makronovoj pratnji usmrtilo pešaka",
+      "snippet": "Vozilo koje pripada pratnji francuskog predsednika Emanuela Makrona udarilo je muškarca (49), neposredno nakon što je ostavilo francuskog predsednika u njegovoj rezidenciji La Lantern, u Versaju, a pešak je od posledica udarca preminuo, izjavio je danas izvor blizak istrazi tog…",
+      "url": "https://www.blic.rs/vesti/svet/drama-u-francuskoj-vozilo-koje-pripada-makronovoj-pratnji-usmrtilo-pesaka/77s2rdf",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FzdJk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jMTBiZmNmNTE5OWY3MWI3MzQ2MjMwN2FkNzBjYmU2MS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:21:54.000Z",
+      "updatedAt": "2026-12-19T21:21:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/drama-u-francuskoj-vozilo-koje-pripada-makronovoj-pratnji-usmrtilo-pesaka/77s2rdf",
+          "publishedAt": "2026-12-19T21:21:54.000Z"
+        }
+      ],
+      "score": 1.913,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d4070fe2ae664244",
+      "title": "Vladika Đerđi zamolio Papu Lava XIV da razmotri priznanje Kosova",
+      "snippet": "Vladika Prizrensko-prištinske eparhije, Dode Đerđi, sastao se sa papom Lavom XIV u Vatikanu i tom prilikom je zamolio poglavara Svete stolice da dones",
+      "url": "https://nova.rs/vesti/politika/vladika-djerdji-zamolio-papu-lava-xiv-da-razmotri-priznanje-kosova/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762944275_1747203983-profimedia-0998254564.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:52:22.000Z",
+      "updatedAt": "2026-12-19T20:52:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/vladika-djerdji-zamolio-papu-lava-xiv-da-razmotri-priznanje-kosova/",
+          "publishedAt": "2026-12-19T20:52:22.000Z"
+        }
+      ],
+      "score": 1.8541,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7b44b4a3c820f19c",
+      "title": "Za lakši život dva nepokretna sina i njihove majke – kuća u Ivanju stigla do krova, pomoć i dalje neophodna",
+      "snippet": "Sedamdesetopetogodišnja Milica Langović, koja brine o dvojici sinova u invalidskim kolicima na pragu je da surovu planinsku zimu u prijepoljskom selu Donje Babine zameni toplim domom za nju i sinove u Prijepolju.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110435/za-laksi-zivot-dva-nepokretna-sina-i-njihove-majke--kuca-u-ivanju-stigla-do-krova-pomoc-i-dalje-neophodna.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F17%2F1%2F964%2F6193061%2Fthumbs%2F14789285%2FSequence_21_00_01_46_19_Still080.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:32:28.000Z",
+      "updatedAt": "2026-12-19T20:32:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110435/za-laksi-zivot-dva-nepokretna-sina-i-njihove-majke--kuca-u-ivanju-stigla-do-krova-pomoc-i-dalje-neophodna.html",
+          "publishedAt": "2026-12-19T20:32:28.000Z"
+        }
+      ],
+      "score": 1.7482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_30d742af574d4779",
+      "title": "Milioni Amerikanaca kreću u \"Super Saturday\", kupovinu posljednje subote prije Božića",
+      "snippet": "Posljednja subota prije Božića u SAD-u označava jedan od najprometnijih dana praznične kupovine, koji trgovci nazivaju \"Super Saturday\".",
+      "url": "https://www.klix.ba/biznis/ekonomija/milioni-amerikanaca-krecu-u-super-saturday-kupovinu-posljednje-subote-prije-bozica/261219161",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219161.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:53:00.000Z",
+      "updatedAt": "2026-12-19T20:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/ekonomija/milioni-amerikanaca-krecu-u-super-saturday-kupovinu-posljednje-subote-prije-bozica/261219161",
+          "publishedAt": "2026-12-19T20:53:00.000Z"
+        }
+      ],
+      "score": 1.6573,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9480a6214ccdeb55",
+      "title": "\"Pomozi mi, ugušiću se, požuri!\" Potresna ispovest radnika \"Prve iskre\": Nakon eksplozije, Nikola među prvima uleteo u fabriku - \"Prvo što sam zatekao bilo je telo vatrogasca\"",
+      "snippet": "Dok su se Barič i okolna mesta tresli od siline eksplozije u \"Prvoj iskri\" 12. decembra, Nikola Vasić, radnik ove fabrike, nije imao dilemu. Kada je telefonom začuo zapomaganje kolege Vladimira Lazarevića, znao je samo jedno, mora da se vrati po njega.",
+      "url": "https://www.blic.rs/vesti/hronika/ispovest-radnika-prve-iskre-medju-prvima-usao-u-fabriku-nakon-eksplozije/b8ph671",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FhJYk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lNTczZWFmMjk1OTgwY2EyYjVhNTIwOTNjM2M5YjA2NS5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:02:26.000Z",
+      "updatedAt": "2026-12-19T21:02:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/ispovest-radnika-prve-iskre-medju-prvima-usao-u-fabriku-nakon-eksplozije/b8ph671",
+          "publishedAt": "2026-12-19T21:02:26.000Z"
+        }
+      ],
+      "score": 1.5786,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0d0a0879632d8224",
+      "title": "Čudesni Brazilac: Raphinha za 34 sekunde oborio rekord Barcelone u ovom stoljeću",
+      "snippet": "Kapiten Barcelone Raphinha protiv Real Sociedada zabio je već u 34. sekundi i postigao najbrži gol katalonskog kluba na domaćem terenu u La Ligi u 21. stoljeću, a nekoliko minuta kasnije pogodio je i drugi put.",
+      "url": "https://www.klix.ba/sport/nogomet/cudesni-brazilac-raphinha-za-34-sekunde-oborio-rekord-barcelone-u-ovom-stoljecu/261219165",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219165.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:46:00.000Z",
+      "updatedAt": "2026-12-19T20:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/cudesni-brazilac-raphinha-za-34-sekunde-oborio-rekord-barcelone-u-ovom-stoljecu/261219165",
+          "publishedAt": "2026-12-19T20:46:00.000Z"
+        }
+      ],
+      "score": 1.5607,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f93cc260593c70c0",
+      "title": "Dom zdravlja u Tuzli za godinu pružio 5,5 miliona usluga, ali se gomilaju problemi: Oprema dotrajala, a ljekari odlaze",
+      "snippet": "Dom zdravlja u Tuzli tokom 2025. godine pružio je više od 5,5 miliona zdravstvenih usluga, što je 5,25 posto više nego godinu ranije.",
+      "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-u-tuzli-za-godinu-pruzio-55-miliona-usluga-ali-se-gomilaju-problemi-oprema-dotrajala-a-ljekari-odlaze/261219087",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219087.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:46:00.000Z",
+      "updatedAt": "2026-12-19T20:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-u-tuzli-za-godinu-pruzio-55-miliona-usluga-ali-se-gomilaju-problemi-oprema-dotrajala-a-ljekari-odlaze/261219087",
+          "publishedAt": "2026-12-19T20:46:00.000Z"
+        }
+      ],
+      "score": 1.5607,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b047bc31ea658f9",
+      "title": "Ruskinja i Rus iz stana u Beogradu vodili platformu kojom je oprano najmanje 272 miliona evra širom sveta: Otkriveno 12 miliona poruka kripto-mafije, vodili i poslovne knjige",
+      "snippet": "Više inostranih policija razbilo je platformu za pranje novca i kriptovaluta Seva, a deo akcije realizovan je i u Beogradu, hapšenjem dvoje ruskih drž",
+      "url": "https://nova.rs/vesti/hronika/ruskinja-i-rus-iz-stana-u-beogradu-vodili-platformu-kojom-je-oprano-najmanje-272-miliona-evra-sirom-sveta-otkriveno-12-miliona-poruka-kripto-mafije-vodili-i-poslovne-knjige/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764150841_1666971053-Untitled-8ewrerer.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:28:18.000Z",
+      "updatedAt": "2026-12-19T20:28:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ruskinja-i-rus-iz-stana-u-beogradu-vodili-platformu-kojom-je-oprano-najmanje-272-miliona-evra-sirom-sveta-otkriveno-12-miliona-poruka-kripto-mafije-vodili-i-poslovne-knjige/",
+          "publishedAt": "2026-12-19T20:28:18.000Z"
+        }
+      ],
+      "score": 1.5235,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f2b9dd32cfdf6a6f",
+      "title": "NATO zvaničnik o zatvaranje zgrade Misije BiH: To su interni procesi, cijenimo svoja partnerstva",
+      "snippet": "NATO nije konkretno odgovorio na pitanja Klix.ba o tome šta zatvaranje zgrade \"Manfred Wörner\" u Briselu znači za Misiju BiH, ali je zvaničnik Alijanse poručio da NATO visoko cijeni partnerstva.",
+      "url": "https://www.klix.ba/vijesti/bih/nato-zvanicnik-o-zatvaranje-zgrade-misije-bih-to-su-interni-procesi-cijenimo-svoja-partnerstva/261216038",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261216038.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:37:00.000Z",
+      "updatedAt": "2026-12-19T20:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nato-zvanicnik-o-zatvaranje-zgrade-misije-bih-to-su-interni-procesi-cijenimo-svoja-partnerstva/261216038",
+          "publishedAt": "2026-12-19T20:37:00.000Z"
+        }
+      ],
+      "score": 1.4496,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cedfd141c397f980",
+      "title": "Jakirović o Haalandu: Kad ima loptu na glavi, to je uglavnom gol",
+      "snippet": "Trener Hull Cityja Sergej Jakirović nakon poraza od Manchester Cityja (2:1) u 16. kolu Premier lige nije štedio pohvale za Erlinga Haalanda, koji je postigao oba gola za domaćina.",
+      "url": "https://www.klix.ba/sport/nogomet/jakirovic-o-haalandu-kad-ima-loptu-na-glavi-to-je-uglavnom-gol/261219162",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219162.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:30:00.000Z",
+      "updatedAt": "2026-12-19T20:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/jakirovic-o-haalandu-kad-ima-loptu-na-glavi-to-je-uglavnom-gol/261219162",
+          "publishedAt": "2026-12-19T20:30:00.000Z"
+        }
+      ],
+      "score": 1.372,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e9269284c7216b75",
+      "title": "Masovna tuča u robnoj kući! Haos u centru Novog Sada: Policija i hitna pomoć na terenu, ima povređenih (foto)",
+      "snippet": "U kineskoj robnoj kući u Novom Sadu došlo je do fizičkog obračuna u kojem su učestvovali kineski državljani. Prema prvim informacijama, u tuči je povređen jedan državljanin Kine.",
+      "url": "https://www.blic.rs/vesti/hronika/masovna-tuca-u-robnoj-kuci-u-novom-sadu-policija-i-hitna-pomoc-na-terenu-ima/klwyws2",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FC_4k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNzJjNzllNjQxNGYwOTA4OTYwMTZmNDY5MDFhODM2MS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:38:48.000Z",
+      "updatedAt": "2026-12-19T20:38:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/masovna-tuca-u-robnoj-kuci-u-novom-sadu-policija-i-hitna-pomoc-na-terenu-ima/klwyws2",
+          "publishedAt": "2026-12-19T20:38:48.000Z"
+        }
+      ],
+      "score": 1.2869,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d21eab860bacbb71",
+      "title": "UZNEMIRUJUĆE Jeziva povreda na derbiju Serije A, fudbaler Milana na nosilima iznet s terena FOTO/VIDEO",
+      "snippet": "Fudbaleri Milana i Koma remizirali su rezultatom 1:1 u derbiju 16. kola Serije A, ali je njihov duel ostao u senci jezive povrede.",
+      "url": "https://nova.rs/sport/fudbal/uznemirujuce-jeziva-povreda-na-derbiju-serije-a-fudbaler-milana-na-nosilima-iznet-s-terena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F19%2F1797710455_profimedia-1161501215.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:04:23.000Z",
+      "updatedAt": "2026-12-19T20:04:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/uznemirujuce-jeziva-povreda-na-derbiju-serije-a-fudbaler-milana-na-nosilima-iznet-s-terena/",
+          "publishedAt": "2026-12-19T20:04:23.000Z"
+        }
+      ],
+      "score": 1.2819,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7d48899e1ddac427",
+      "title": "Putinova „država blagostanja“: Kako socijalna davanja postaju instrument ratne politike",
+      "snippet": "Sovjetska država blagostanja raspala se tokom tranzicije ka kapitalizmu. Tokom \"mirnodopskog\" perioda svoje vladavine, Putin je izgradio njenu novu, znatno jeftiniju verziju.",
+      "url": "https://www.danas.rs/svet/putin-drzava-blagostanja-ekonomija-sergej-selin/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14487894-1-e1797593283640-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:03:14.000Z",
+      "updatedAt": "2026-12-19T20:03:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/putin-drzava-blagostanja-ekonomija-sergej-selin/",
+          "publishedAt": "2026-12-19T20:03:14.000Z"
+        }
+      ],
+      "score": 1.2719,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2c08f84a2999ba17",
+      "title": "Hiljade Izraelaca na najvećem protestu protiv vlade od dolaska Eisenkota",
+      "snippet": "Hiljade protivnika vlade okupile su se u subotu navečer u Tel Avivu na najvećem protestu otkako je Gadi Eisenkot ranije ovog mjeseca preuzeo funkciju premijera Izraela.",
+      "url": "https://www.klix.ba/vijesti/svijet/hiljade-izraelaca-na-najvecem-protestu-protiv-vlade-od-dolaska-eisenkota/261219158",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219158.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:17:00.000Z",
+      "updatedAt": "2026-12-19T20:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/hiljade-izraelaca-na-najvecem-protestu-protiv-vlade-od-dolaska-eisenkota/261219158",
+          "publishedAt": "2026-12-19T20:17:00.000Z"
+        }
+      ],
+      "score": 1.245,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5e73f2539ce92a4e",
+      "title": "Vanredne mere u Vašingtonu, Tajna služba hitno izmenila bezbednosni protokol! Raste strah od \"prljave bombe\": Na meti američki zvaničnici",
+      "snippet": "Američke bezbednosne službe pojačale su mere zaštite visokih zvaničnika nakon što su obaveštajni izveštaji ukazali na mogućnost da Iran razmatra napade na predstavnike američke administracije hemijskim ili biološkim oružjem, kao i takozvanom prljavom bombom, prenosi danas CNN…",
+      "url": "https://www.blic.rs/vesti/svet/vanredne-mere-u-vasingtonu-bezbednosne-sluzbe-pojacale-mere-zastite-na-meti-americki/xxzyhtf",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FTOek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xZmNjZjMyNmY5NDlmODAxZmI2MmZjMTE2MTlmMDkzNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:33:03.000Z",
+      "updatedAt": "2026-12-19T20:33:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/vanredne-mere-u-vasingtonu-bezbednosne-sluzbe-pojacale-mere-zastite-na-meti-americki/xxzyhtf",
+          "publishedAt": "2026-12-19T20:33:03.000Z"
+        }
+      ],
+      "score": 1.2293,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3c60cd924c1ba256",
+      "title": "Zenica bez raskošnih lampica za praznike, u Studengradu najveće klizalište do sada",
+      "snippet": "Glavne zeničke ulice okićene su novogodišnjim ukrasima, a na Kamberovića polju otvoren je Studengrad s najvećim klizalištem koje je do sada postavljeno u ovom gradu. Na ulicama se već osjeti i dolazak dijaspore.",
+      "url": "https://www.klix.ba/vijesti/bih/zenica-bez-raskosnih-lampica-za-praznike-u-studengradu-najvece-klizaliste-do-sada/261219157",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219157.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:14:00.000Z",
+      "updatedAt": "2026-12-19T20:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/zenica-bez-raskosnih-lampica-za-praznike-u-studengradu-najvece-klizaliste-do-sada/261219157",
+          "publishedAt": "2026-12-19T20:14:00.000Z"
+        }
+      ],
+      "score": 1.2185,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9ccdca776f48fa4a",
+      "title": "Lančani sudar kod Zdravstvenog centra u Sremskoj Mitrovici: Prevrnulo se vatrogasno vozilo, više osoba teško povređeno",
+      "snippet": "Večeras, nešto posle 19 časova, na raskrsnici kod Zdravstvenog centra u Sremskoj Mitrovici dogodio se lančani sudar u kojem su učestvovali vatrogasno",
+      "url": "https://nova.rs/vesti/hronika/lancani-sudar-kod-zdravstvenog-centra-u-sremskoj-mitrovici-prevrnulo-se-vatrogasno-vozilo-vise-osoba-tesko-povredjeno/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F19%2F1797709177_1000007429.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:41:25.000Z",
+      "updatedAt": "2026-12-19T19:41:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/lancani-sudar-kod-zdravstvenog-centra-u-sremskoj-mitrovici-prevrnulo-se-vatrogasno-vozilo-vise-osoba-tesko-povredjeno/",
+          "publishedAt": "2026-12-19T19:41:25.000Z"
+        }
+      ],
+      "score": 1.1045,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

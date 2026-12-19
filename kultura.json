@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Kultura",
+  "categorySlug": "kultura",
+  "totalItems": 32,
+  "items": [
+    {
+      "id": "clu_59ef41326e9e49f8",
+      "title": "Zašto je otkazana premijera trećeg dela filma 'Dina' u Kini",
+      "snippet": "Bioskopi u više kineskih gradova odustali su od ranije zakazanih projekcija.",
+      "url": "https://www.bbc.com/serbian/articles/c3j4r4q91nzno/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:25:53.000Z",
+      "updatedAt": "2026-12-19T12:25:53.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c3j4r4q91nzno/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T12:25:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/zasto-je-otkazana-premijera-treceg-dela-filma-dina-u-kini",
+          "publishedAt": "2026-12-19T14:27:06.149Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/zasto-je-otkazana-premijera-treceg-dela-filma-dina-u-kini/mpctjv3",
+          "publishedAt": "2026-12-19T14:27:06.149Z"
+        }
+      ],
+      "score": 0.3156,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c8bd4852ccb0f4dc",
+      "title": "Netfliksova najveća fantastična serija bliži se kraju: Poznato kada stiže poslednja sezona",
+      "snippet": "Netfliks je i ove godine zadržao status vodećeg svetskog striming servisa prema broju pretplatnika. Nedeljni podaci agencije Nilsen pokazuju da njegovi filmovi i serije redovno privlače više gledalaca od konkurencije.",
+      "url": "https://www.danas.rs/kultura/netfliksova-najveca-fantasticna-serija-kraj/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0840623563-e1797599707135-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:02:53.000Z",
+      "updatedAt": "2026-12-19T19:02:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/netfliksova-najveca-fantasticna-serija-kraj/",
+          "publishedAt": "2026-12-19T19:02:53.000Z"
+        }
+      ],
+      "score": 0.8857,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_20a472d3e0827c8b",
+      "title": "Od nasleđa BIA napraviti „Muzej zločina u ime države“",
+      "snippet": "Neko je rekao da je UDBA jedina ozbiljna institucija koju su Srbi stvorili. Naravno da nije tako.",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/subota-od-nasledja-bia-napraviti-muzej-zlocina-u-ime-drzave/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FVI01-1-e1797542412705-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:10:08.000Z",
+      "updatedAt": "2026-12-19T17:10:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/subota-od-nasledja-bia-napraviti-muzej-zlocina-u-ime-drzave/",
+          "publishedAt": "2026-12-19T17:10:08.000Z"
+        }
+      ],
+      "score": 0.5343,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d4cb6e9ab01ef0e6",
+      "title": "Keti Bejts jedva čekala da napusti \"Titanik\": \"Sedela sam i po 12 sati u tom prokletom korsetu\"",
+      "snippet": "Pomislili biste da je snimanje blokbastera tokom tri nedelje, uz pozamašan honorar na kraju, prilično lak posao. Međutim, Keti Bejts jedva je čekala da se snimanje „Titanika“ završi.",
+      "url": "https://www.blic.rs/kultura/keti-bejts-jedva-cekala-da-napusti-titanik-sedela-sam-i-po-12-sati-u-tom-prokletom/r1xjy48",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F5vwk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mOWQ0NjdhYjNjZTRjMjcwMmI3YTA4ZDEwYzcxZWE4My5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "updatedAt": "2026-12-19T17:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/keti-bejts-jedva-cekala-da-napusti-titanik-sedela-sam-i-po-12-sati-u-tom-prokletom/r1xjy48",
+          "publishedAt": "2026-12-19T17:00:00.000Z"
+        }
+      ],
+      "score": 0.4001,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_465371a515d18fab",
+      "title": "Holivudska zvezda odbila ulogu u jednom od najvećih filmova svih vremena: \"Biće to potpuni promašaj\"",
+      "snippet": "Svi ponekad donosimo odluke zbog kojih kasnije zažalimo, ali retko se dešava da one postanu deo filmske istorije. Upravo to se dogodilo Gariju Kuperu.",
+      "url": "https://www.blic.rs/kultura/holivudska-zvezda-odbila-ulogu-u-jednom-od-najvecih-filmova-svih-vremena-bice-to/8z4lhz0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F5u3k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wNDhjZDFlZDdhMjhkMGVhOTQzOTI4M2Q0YzU0OGJhZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "updatedAt": "2026-12-19T16:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/holivudska-zvezda-odbila-ulogu-u-jednom-od-najvecih-filmova-svih-vremena-bice-to/8z4lhz0",
+          "publishedAt": "2026-12-19T16:00:00.000Z"
+        }
+      ],
+      "score": 0.3251,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_56c980c9eefe43be",
+      "title": "Deni Vilnev reagovao na predlog da popularni komičar bude novi negativac u filmu o Džejmsu Bondu",
+      "snippet": "Reditelj predstojećeg filma o Džejmsu Bondu, u kojem će Roberta Patinsona prvi put gledati kao agenta 007, smatra da bi kreator serije \"The Rehearsal\" Nejtan Filder, bio zastrašujući protivnik čuvenog tajnog agenta.",
+      "url": "https://www.danas.rs/kultura/negativac-u-filmu-o-dzejmsu-bondu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fprofimedia-1153693631-e1796039673819-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:00:28.000Z",
+      "updatedAt": "2026-12-19T17:00:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/negativac-u-filmu-o-dzejmsu-bondu/",
+          "publishedAt": "2026-12-19T17:00:28.000Z"
+        }
+      ],
+      "score": 0.5153,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_77a941cdfb7591cd",
+      "title": "Slovenačka policija „posetila“ kontroverzni britanski bend pred nastup u Ljubljani",
+      "snippet": "Članovi londonskog sastava Bob Vylan doživeli su neprijatnost uoči sinoćnjeg premijernog nastupa u Sloveniji, kada su im policajci pokucali na vrata hotelskih soba u Ljubljani.",
+      "url": "https://www.danas.rs/kultura/slovenacka-policija-posetila-kontroverzni-britanski-bend-pred-nastup-u-ljubljani/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1128062980-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:07:27.000Z",
+      "updatedAt": "2026-12-19T15:07:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/slovenacka-policija-posetila-kontroverzni-britanski-bend-pred-nastup-u-ljubljani/",
+          "publishedAt": "2026-12-19T15:07:27.000Z"
+        }
+      ],
+      "score": 0.3559,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9176238fee991517",
+      "title": "FELJTON ONLAJN Portreti i susreti (6): Kao let ptice u letnje popodne",
+      "snippet": "Nema sumnje da će o Goranu Petroviću (1961 – 2024) sadržajnije, tačnije, više i kompetentnije biti pisano u ovdašnjim književnim časopisima, kada o njegovom literarnom i uredničkom angažmanu budu pisala njegova sabraća književnici, kada o njemu budu svedočile njegove posestrime…",
+      "url": "https://www.blic.rs/kultura/knjizevni-genije-goran-petrovic-njegova-dela-zivot-i-uticaj/1pn05q0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FPHWk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZWI1MzU4MmU0OTZhODZiYjMzNDc1ZmJjYTEzYWRiMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "updatedAt": "2026-12-19T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/secanja-na-gorana-stefanovskog-drama-zivot-i-tajna-balkanskog-duha/pv0kh3l",
+          "publishedAt": "2026-12-18T15:00:00.000Z"
+        }
+      ],
+      "score": 0.2303,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ce34b36a05b1b66c",
+      "title": "Odlaže se premijera serije „Hajduk u Beogradu“ na RTS-u: Poznato kada će biti prikazana",
+      "snippet": "Premijerno prikazivanje nove domaće mini-serije \"Hajduk u Beogradu\" na RTS pomereno je za subotu, 2. januar, usled programskih izmena izazvanih tragedijom u Bariču.",
+      "url": "https://www.danas.rs/kultura/odlaze-se-premijera-serije-hajduk-u-beogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FHajduk-u-Beogradu-kadar-iz-filma-2-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:00:46.000Z",
+      "updatedAt": "2026-12-19T13:00:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/odlaze-se-premijera-serije-hajduk-u-beogradu/",
+          "publishedAt": "2026-12-19T13:00:46.000Z"
+        }
+      ],
+      "score": 0.2562,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b4628681d3333b85",
+      "title": "Nikol Kidman propustila priliku da radi sa jednim od omiljenih reditelja: \"Porodica mi je bila prioritet\"",
+      "snippet": "Australijska glumica Nikol Kidman tokom karijere sarađivala je sa nekim od najpoznatijih svetskih reditelja, među kojima su Stenli Kjubrik, Lars fon Trir i Baz Lurman, ali joj se jedna velika želja nikada nije ostvarila.",
+      "url": "https://www.blic.rs/kultura/nikol-kidman-propustila-priliku-da-radi-sa-jednim-od-omiljenih-reditelja-porodica-mi/7t6hn48",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FY5yk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZjNhNGQxYTNlOTgzODg1ZmM5ZWU3MDA1ZWY0NGY2Mi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "updatedAt": "2026-12-19T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/nikol-kidman-propustila-priliku-da-radi-sa-jednim-od-omiljenih-reditelja-porodica-mi/7t6hn48",
+          "publishedAt": "2026-12-19T13:00:00.000Z"
+        }
+      ],
+      "score": 0.1989,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4f67e6705dcbf984",
+      "title": "Novo otkriće kod Ohrida: Arheolozi pronašli zlatnu pogrebnu masku ratnika staru 2.500 godina (VIDEO)",
+      "snippet": "Arheolozi su u blizini sela Korošišta u Severnoj Makedoniji pronašli predmet od zlatne folije za koji se pretpostavlja da je pogrebna maska.",
+      "url": "https://www.blic.rs/kultura/novo-otkrice-kod-ohrida-arheolozi-pronasli-zlatnu-pogrebnu-masku-ratnika-staru-2500/m14wdmx",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FAd4k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NDU2NjA5YzJhNWIzNDg1NjIxYTRkODM0YmZiNDlkZC5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:33:48.000Z",
+      "updatedAt": "2026-12-19T12:33:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/novo-otkrice-kod-ohrida-arheolozi-pronasli-zlatnu-pogrebnu-masku-ratnika-staru-2500/m14wdmx",
+          "publishedAt": "2026-12-19T12:33:48.000Z"
+        }
+      ],
+      "score": 0.1873,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_99ce69f60641bd43",
+      "title": "Sa Špancima nema greške: Pogledali smo Netflixov triler koji ne izlazi iz trendinga",
+      "snippet": "Priznanje da je ubio dvoje, možda i troje ljudi, uvodi gledaoce u priču o Ezekijelu Luhanu (Eduard Fernandez), misterioznom čoveku koji je u središtu novog Netflixovog trilera „Proxies“ (En nombre de otro), reditelja Oriola Paula.",
+      "url": "https://bizlife.rs/sa-spancima-nema-greske-pogledali-smo-netflixov-triler-koji-ne-izlazi-iz-trendinga/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FProxies-Netflix-YT-Scrn-1-1024x510.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "updatedAt": "2026-12-19T11:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/sa-spancima-nema-greske-pogledali-smo-netflixov-triler-koji-ne-izlazi-iz-trendinga/",
+          "publishedAt": "2026-12-19T11:00:00.000Z"
+        }
+      ],
+      "score": 0.1759,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b6205c455c2ba02c",
+      "title": "Baka Mozes: Slikarka koja je u 76. godini započela karijeru i osvojila svet",
+      "snippet": "Američka slikarka naivne umetnosti Ana Meri Robertson Mozes, poznata kao baka Mozes (Grandma Moses), dokazala je da nikada nije kasno da se započne nešto novo. Rođena je 1860.",
+      "url": "https://www.danas.rs/kultura/baka-mozes-slikarka/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0467555680-e1797513497412-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:00:23.000Z",
+      "updatedAt": "2026-12-19T07:00:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/baka-mozes-slikarka/",
+          "publishedAt": "2026-12-19T07:00:23.000Z"
+        }
+      ],
+      "score": 0.1315,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2565cf162c4b3b0d",
+      "title": "Prva filmska uloga Paćina 1969. godine trajala samo 30 sekundi: \"Bio sam očajan i depresivan\" (VIDEO)",
+      "snippet": "Gotovo je nezamislivo da je glumac kalibra Ala Paćina nekada bio gotovo nepoznat, nesiguran mladić koji je prvi put došao na filmski set nemajući predstavu šta ga čeka.",
+      "url": "https://www.blic.rs/kultura/prva-filmska-uloga-pacina-trajala-samo-30-sekundi-bio-sam-ocajan-i-depresivan/12n5b5f",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FoDmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yYTg3NjcwZGFkMDExNWQ0YzQ4MTUxYzQwMzdlOWEyMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "updatedAt": "2026-12-19T08:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/prva-filmska-uloga-pacina-trajala-samo-30-sekundi-bio-sam-ocajan-i-depresivan/12n5b5f",
+          "publishedAt": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "score": 0.1121,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4e0f1589f68645d2",
+      "title": "Naše imanje je u teškom korovu",
+      "snippet": "Andrej Aćin, reditelj i kompozitor",
+      "url": "https://radar.nova.rs/kultura-radar/andrej-acin-intervju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FAndrej-Acin-%25C2%25A9JelenaVemic-5410-215x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/andrej-acin-intervju/",
+          "publishedAt": "2026-12-18T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_75e7de8290b3ba63",
+      "title": "Tri nove serije na Netfliksu za one kojima je dosta božićnih filmova",
+      "snippet": "Ako vam je već dosta božićnih filmova i romantičnih komedija, Netfliks je u ponudu dodao tri nove serije koje donose nešto drugačiji sadržaj. Ljubitelji napetih kriminalističkih priča, distopijskih trilera i porodičnih drama mogli bi da pronađu nešto za sebe.",
+      "url": "https://www.danas.rs/kultura/tri-nove-serije-na-netfliksu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Funaccustomed-earth-e1797516075227-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T20:02:25.000Z",
+      "updatedAt": "2026-12-18T20:02:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/tri-nove-serije-na-netfliksu/",
+          "publishedAt": "2026-12-18T20:02:25.000Z"
+        }
+      ],
+      "score": 0.0617,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c9391f0c0ccbce31",
+      "title": "Humanost koja okuplja i inspiriše: „Baštu sljezove boje” gledali i učenici beogradskih škola",
+      "snippet": "Pozorište je mnogo više od prostora u kojem se susreću glumci i publika. To je mesto na kojem se rađaju emocije, dele važne poruke i podstiče zajedništvo.",
+      "url": "https://www.danas.rs/kultura/humanost-koja-okuplja-i-inspirise-bastu-sljezove-boje-gledali-i-ucenici-beogradskih-skola/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FELE07847-1-scaled-e1797595106657-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:00:32.000Z",
+      "updatedAt": "2026-12-18T19:00:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/humanost-koja-okuplja-i-inspirise-bastu-sljezove-boje-gledali-i-ucenici-beogradskih-skola/",
+          "publishedAt": "2026-12-18T19:00:32.000Z"
+        }
+      ],
+      "score": 0.0584,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_78e5e17a75ee821b",
+      "title": "Gotovo u potpunosti dešifrovan babilonski ep o razaranju svijeta: Protumačeno oko 120 dosad nepoznatih stihova",
+      "snippet": "Naučnici iz Minhena i Bagdada otkrili su oko 120 dosad nepoznatih stihova babilonskog Epa o Erri, pa je sada čitljivo oko 90 posto ovog djela o razaranju Babilonije, jednog od najvažnijih u mezopotamskoj književnosti.",
+      "url": "https://www.klix.ba/scitech/nauka/gotovo-u-potpunosti-desifrovan-babilonski-ep-o-razaranju-svijeta-protumaceno-oko-120-dosad-nepoznatih-stihova/261218265",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218265.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:21:00.000Z",
+      "updatedAt": "2026-12-18T19:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/gotovo-u-potpunosti-desifrovan-babilonski-ep-o-razaranju-svijeta-protumaceno-oko-120-dosad-nepoznatih-stihova/261218265",
+          "publishedAt": "2026-12-18T19:21:00.000Z"
+        }
+      ],
+      "score": 0.0529,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cf263a0741f53690",
+      "title": "Generacija Z vraća CD-ove u modu: Zašto se mladi okreću formatu kojem su mnogi predviđali nestanak",
+      "snippet": "Odrasli su uz Spotify i Apple Music, sa milionima pesama nadohvat ruke, a sada sve češće zalaze u prodavnice muzike i kupuju CD-ove.",
+      "url": "https://www.danas.rs/kultura/generacija-z-vraca-cd-ove-u-modu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fshutterstock_2507360955-e1797587433199-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T15:00:04.000Z",
+      "updatedAt": "2026-12-18T15:00:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/generacija-z-vraca-cd-ove-u-modu/",
+          "publishedAt": "2026-12-18T15:00:04.000Z"
+        }
+      ],
+      "score": 0.048,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cbf65a75c84a2851",
+      "title": "Markus Šlajncer: Voleo bih kada bi više muškaraca podiglo glas u odbranu žena",
+      "snippet": "Bio sam odlučan u nameri da snimim \"Roze\". Danas smo u mnogim oblastima daleko odmakli, a u drugim se i dalje suočavamo sa sistemskim nepravdama, popu",
+      "url": "https://nova.rs/kultura/markus-slajncer-voleo-bih-kad-bi-vise-muskaraca-diglo-glas-u-odbranu-zena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F17%2F1797504288_Markus_Schleinzer_RAFAELA_PROELL.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "updatedAt": "2026-12-18T15:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/markus-slajncer-voleo-bih-kad-bi-vise-muskaraca-diglo-glas-u-odbranu-zena/",
+          "publishedAt": "2026-12-18T15:00:00.000Z"
+        }
+      ],
+      "score": 0.048,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f9b94f90d7dd6980",
+      "title": "Još tri nagrađivana filma na drugom Beograd film festivalu",
+      "snippet": "Na drugom Beograd film festivalu, pored \"Otadžbine\", biće prikazana i tri nagrađivana britanska ostvarenja, saopštili su organizatori.",
+      "url": "https://nova.rs/kultura/jos-tri-nagradjivana-filma-na-drugom-beograd-film-festivalu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F18%2F1797595766_Elsinore_glavna_press_foto_foto_BFF_promo.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:33:36.000Z",
+      "updatedAt": "2026-12-18T14:33:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/jos-tri-nagradjivana-filma-na-drugom-beograd-film-festivalu/",
+          "publishedAt": "2026-12-18T14:33:36.000Z"
+        }
+      ],
+      "score": 0.0471,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a452efd83cb09bee",
+      "title": "Animirani film „Mačke u muzeju 2″ stiže u bioskope 14. januara",
+      "snippet": "Najmlađe gledaoce od 14. januara u bioskopima očekuje nova sinhronizovana avantura „Mačke u muzeju 2“. Zvanični trejler je dostupan, a publiku očekuje spoj zabave, avanture i zanimljivih detalja iz staroegipatske kulture.",
+      "url": "https://www.danas.rs/kultura/macke-u-muzeju-2-u-bioskopu-14-januara/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FENGLISH_2K_5.1.00_47_29_04.Still010-e1797601595537-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:00:35.000Z",
+      "updatedAt": "2026-12-18T14:00:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/macke-u-muzeju-2-u-bioskopu-14-januara/",
+          "publishedAt": "2026-12-18T14:00:35.000Z"
+        }
+      ],
+      "score": 0.0459,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fb18b105c4098679",
+      "title": "Dostojanstven oproštaj od fascinantnog sveta: Kritika filma \"Dune: Part Three\"",
+      "snippet": "Pre više od pola decenije, reditelj Deni Vilnev je podario svetskoj publici dugoočekivanu adaptaciju jednog od najpoznatijih dela naučnofantastične kn",
+      "url": "https://nova.rs/kultura/kritika-filma-dune-part-three/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F18%2F1797594456_images_2.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:15:57.000Z",
+      "updatedAt": "2026-12-18T14:15:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/kritika-filma-dune-part-three/",
+          "publishedAt": "2026-12-18T14:15:57.000Z"
+        }
+      ],
+      "score": 0.0465,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e5a58145d6fb30a",
+      "title": "\"Pazi šta čitaš!\": Festival humanistike, kulture i umetnosti u Muzeju PTT",
+      "snippet": "Deveti festival humanistike, kulture i umetnosti FesK „Pazi šta čitaš! počinje 22. decembra u Muzeju PTT, saopštili su organizatori iz izdavačke kuće",
+      "url": "https://nova.rs/kultura/festival-humanistike-kulture-i-umetnosti-u-muzeju-ptt/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F8%2F7%2F1786107741_shutterstock_2590919497.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T13:59:23.000Z",
+      "updatedAt": "2026-12-18T13:59:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/festival-humanistike-kulture-i-umetnosti-u-muzeju-ptt/",
+          "publishedAt": "2026-12-18T13:59:23.000Z"
+        }
+      ],
+      "score": 0.0459,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4880bb169a57cfb2",
+      "title": "Škola u Umci za decu sa smetnjama u razvoju: 'Drugi dom' čeka obnovu",
+      "snippet": "'Najvažnije je da su deca dobro', kaže direktorka škole za osnovno i srednje obrazovanje sa domom „Sveti Sava\" u Umci, za BBC na srpskom. Ustanova je teško oštećena u seriji eksplozija u obližnjem Bariču.",
+      "url": "https://www.bbc.com/serbian/articles/ck62pp07qlzdo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F26d9%2Flive%2Fb71b56f0-fa61-11f1-83aa-1be806eb3ef7.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T09:24:09.000Z",
+      "updatedAt": "2026-12-18T09:24:09.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/ck62pp07qlzdo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T09:24:09.000Z"
+        }
+      ],
+      "score": 0.0421,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3fe25434cf8cab45",
+      "title": "Francuski kandidat za Oskara stigao u bioskope širom Srbije",
+      "snippet": "Publika od juče ima priliku da u bioskopima širom Srbije pogleda film „Minotaur“, nagrađivano ostvarenje koje je izabrano za francuskog kandidata za Oskara za 2027.",
+      "url": "https://bizlife.rs/francuski-kandidat-za-oskara-stigao-u-bioskope-sirom-srbije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FMINOTAURE-1-copyright-Anna-Matveeva-scaled-e1797586741742.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "updatedAt": "2026-12-18T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/francuski-kandidat-za-oskara-stigao-u-bioskope-sirom-srbije/",
+          "publishedAt": "2026-12-18T14:00:00.000Z"
+        }
+      ],
+      "score": 0.0408,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ef9223881044a6cd",
+      "title": "TikTok otkriva šta će obeležiti 2027: Ljudi više ne žele samo da gledaju sadržaj, već da budu deo priče",
+      "snippet": "Od povratka hobija i nostalgije, preko serijala koje publika prati kao televizijske emisije, do AI sadržaja koji mora da ima ljudski pečat – TikTok je u svom izveštaju za 2027.",
+      "url": "https://bizlife.rs/tiktok-otkriva-sta-ce-obeleziti-2027-ljudi-vise-ne-zele-samo-da-gledaju-sadrzaj-vec-da-budu-deo-price/",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "updatedAt": "2026-12-18T11:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/tiktok-otkriva-sta-ce-obeleziti-2027-ljudi-vise-ne-zele-samo-da-gledaju-sadrzaj-vec-da-budu-deo-price/",
+          "publishedAt": "2026-12-18T11:00:00.000Z"
+        }
+      ],
+      "score": 0.0359,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b8bd29c8654d8238",
+      "title": "Godinama vežbala američki akcenat zbog uspeha u Holivudu, a onda doživela bolan preokret: \"Prestani, potrebna si nam takva kakva jesi\"",
+      "snippet": "Oskarovka Lupita Njongo (43) ostvarila je zapažene uloge u brojnim hvaljenim filmovima, ali je svoju profesionalnu glumačku karijeru započela još sa 14 godina u Keniji, gde je odrasla.",
+      "url": "https://www.blic.rs/kultura/godinama-vezbala-americki-akcenat-a-onda-dozivela-bolan-preokret-potrebna-si-nam/1j29lc5",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Faluk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81ZjUwYzUxYmQ0ZDk0ZmUzMzVkOTAyMmZkMzJhOWJlMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "updatedAt": "2026-12-18T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/godinama-vezbala-americki-akcenat-a-onda-dozivela-bolan-preokret-potrebna-si-nam/1j29lc5",
+          "publishedAt": "2026-12-18T14:00:00.000Z"
+        }
+      ],
+      "score": 0.0357,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d3964078cb09be8c",
+      "title": "Najbolje i najgore serije 2026. godine prema izboru kritičara sajta Entertainment Weekly",
+      "snippet": "Od uzbudljivih trilera i emotivnih drama do neobičnih horor komedija i novih ostvarenja smeštenih u dobro poznate televizijske svetove, 2026. godina donela je brojne serije koje su oduševile publiku i kritičare, ali i nekoliko velikih razočaranja.",
+      "url": "https://www.danas.rs/kultura/najbolje-i-najgore-serije-2026-ew/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1110372371-e1797430296404-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T07:03:04.000Z",
+      "updatedAt": "2026-12-18T07:03:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/najbolje-i-najgore-serije-2026-ew/",
+          "publishedAt": "2026-12-18T07:03:04.000Z"
+        }
+      ],
+      "score": 0.0347,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e06dedda7fb49b62",
+      "title": "Glumica se radovala poljupcu sa Tomom Kruzom na setu, a onda je usledilo neprijatno iznenađenje pred 900 ljudi: Razlog je neverovatan",
+      "snippet": "Tokom snimanja filmova uobičajeno je da dođe trenutak kada se dvoje glavnih junaka, nakon brojnih opasnih avantura, nađu u mirnom trenutku i shvate da su se zaljubili. Usledi strastveni poljubac koji zaokružuje njihovu romansu.",
+      "url": "https://www.blic.rs/kultura/glumica-se-radovala-poljupcu-sa-tomom-kruzom-na-setu-a-onda-je-usledilo-neprijatno/1kyqb07",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVYrk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mOTFjNzRhOTIyZjgyMGQ3NWE5NDllMDMyMmViMDkzZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-18T08:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/glumica-se-radovala-poljupcu-sa-tomom-kruzom-na-setu-a-onda-je-usledilo-neprijatno/1kyqb07",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "score": 0.0279,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5e8605de5cca5484",
+      "title": "\"Počela je serija detonacija i tada je sve krenulo\" Jezivo svedočenje brata Milančeta Radosavljevića o eksploziji u Bariču: \"Video sam da će deca da mi izginu\"",
+      "snippet": "Sin Milančeta Radosavljevića zadobio je teške povrede tokom eksplozije fabrike \"Prva iskra\" u Bariču, a u jezivom događaju je povređen i njegov brat Višeslav Čučuković. On je u iskrenom i potresnom intervjuu za \"Blic\" govorio o detaljima te kobne večeri.",
+      "url": "https://www.blic.rs/sudbine/svedocenje-o-eksploziji-fabrike-u-baricu-video-sam-da-ce-deca-da-mi-izginu/kz3w16k",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FZSek9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wNGQ3NGY3OGE5ZTNjNTA3MTM4ZGY3OGFmMzZiMTUwMC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "updatedAt": "2026-12-18T07:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/brat-milanceta-radosavljevica-otkrio-jezive-detalje-eksplozije-u-baricu/vf8fep4",
+          "publishedAt": "2026-12-17T19:31:42.000Z"
+        }
+      ],
+      "score": 0.0269,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bfac7cbfbbb15e18",
+      "title": "Nepritajeni eros",
+      "snippet": "Izložba posvećena praškim godinama Vlaha Bukovca",
+      "url": "https://radar.nova.rs/kultura-radar/reportaza-vlaho-bukovac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-0989433563-231x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-17T23:03:00.000Z",
+      "updatedAt": "2026-12-17T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/reportaza-vlaho-bukovac/",
+          "publishedAt": "2026-12-17T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0265,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Tehnologija",
+  "categorySlug": "tehnologija",
+  "totalItems": 8,
+  "items": [
+    {
+      "id": "clu_271c64da0c6c1334",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "snippet": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fresize%3D1200%2C800&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:26:42.000Z",
+      "updatedAt": "2026-12-19T21:26:42.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "techcrunch",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "publishedAt": "2026-12-19T21:26:42.000Z"
+        }
+      ],
+      "score": 2.3016,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7608f5a13fe9ce6",
+      "title": "Godina AI-ja: Agenti hakovali firme, Kina sustiže SAD, afera u Nvidiji",
+      "snippet": "Umjetna inteligencija napravila je u 2026. godini ogromne korake, ali je pokazala i koliko rizika nosi.",
+      "url": "https://www.klix.ba/scitech/tehnologija/godina-ai-ja-agenti-hakovali-firme-kina-sustize-sad-afera-u-nvidiji/261219034",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219034.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T21:11:00.000Z",
+      "updatedAt": "2026-12-19T21:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/godina-ai-ja-agenti-hakovali-firme-kina-sustize-sad-afera-u-nvidiji/261219034",
+          "publishedAt": "2026-12-19T21:11:00.000Z"
+        }
+      ],
+      "score": 1.9574,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_71a92cff23fb73f8",
+      "title": "Our favorite Installer things of 2026",
+      "snippet": "Hi, friends! Welcome to Installer No.",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FInstaller-156.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "theverge",
+      "sourceName": "The Verge",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "updatedAt": "2026-12-19T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "theverge",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "publishedAt": "2026-12-19T13:00:00.000Z"
+        }
+      ],
+      "score": 0.2273,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7aa9aabd20ce14fd",
+      "title": "Zašto je Nvidia važna za AI industriju, Wall Street i američku ekonomiju: U centru su spora SAD-a i Kine",
+      "snippet": "Nvidia je izrasla u jednu od najvažnijih američkih kompanija jer njeni čipovi pokreću razvoj vještačke inteligencije i snažno utječu na berzu.",
+      "url": "https://www.klix.ba/scitech/tehnologija/zasto-je-nvidia-vazna-za-ai-industriju-wall-street-i-americku-ekonomiju-u-centru-su-spora-sad-a-i-kine/261219003",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219003.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:20:00.000Z",
+      "updatedAt": "2026-12-19T07:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/zasto-je-nvidia-vazna-za-ai-industriju-wall-street-i-americku-ekonomiju-u-centru-su-spora-sad-a-i-kine/261219003",
+          "publishedAt": "2026-12-19T07:20:00.000Z"
+        }
+      ],
+      "score": 0.1204,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_04d333d2bcee13c5",
+      "title": "Budućnost poljoprivrede u očuvanju zemljišta i prilagođavanju klimatskim promenama",
+      "snippet": "Udruženje \"Poljoprivrednici nove generacije\" dodelilo je godišnje nagrade najuspešnijim mladim poljoprivrednicima. Kažu da budućnost poljoprivrede zavisi od očuvanja plodnosti zemljišta, prilagođavanja klimatskim promenama i korišćenja savremenih tehnologija.",
+      "url": "https://www.rts.rs/vesti/srbija-danas/6109528/buducnost-poljoprivrede-u-ocuvanju-zemljista-i-prilagodjavanju-klimatskim-promenama.html",
+      "imageUrl": null,
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:50:00.000Z",
+      "updatedAt": "2026-12-18T14:50:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/srbija-danas/6109528/buducnost-poljoprivrede-u-ocuvanju-zemljista-i-prilagodjavanju-klimatskim-promenama.html",
+          "publishedAt": "2026-12-18T14:50:00.000Z"
+        }
+      ],
+      "score": 0.053,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a2c4ab8a7157de11",
+      "title": "Umjetni mišići iz 3D printera omogućavaju robotima da se kreću i savijaju kao živa bića",
+      "snippet": "Naučnici s Univerziteta Northwestern u SAD-u razvili su umjetne mišiće od prozirnih silikonskih vlakana ispunjenih tekućinom, koja se pod naponom istežu, skupljaju i savijaju. Vlakna se izrađuju 3D printanjem u jednom koraku.",
+      "url": "https://www.klix.ba/scitech/tehnologija/umjetni-misici-iz-3d-printera-omogucavaju-robotima-da-se-krecu-i-savijaju-kao-ziva-bica/261218234",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261218234.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:58:00.000Z",
+      "updatedAt": "2026-12-18T14:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/umjetni-misici-iz-3d-printera-omogucavaju-robotima-da-se-krecu-i-savijaju-kao-ziva-bica/261218234",
+          "publishedAt": "2026-12-18T14:58:00.000Z"
+        }
+      ],
+      "score": 0.0426,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8cdebbcd67cc9cd5",
+      "title": "Ako imate ove računare, više na njima nećete moći da pokrenete nove verzije Windows 11",
+      "snippet": "Microsoft je zvanično najavio važne promene u vezi sa podrškom za BIOS u operativnom sistemu Windows. Od 2027. godine deo korisnika izgubiće mogućnost pokretanja novih verzija ovog sistema na svojim računarima, kao i instalacije budućih nadogradnji.",
+      "url": "https://www.blic.rs/it/ako-imate-ove-racunare-vise-na-njima-necete-moci-da-pokrenete-nove-verzije-windows-11/n3wbhj9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F1lRk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kOTZlYzExZmIwM2YyMjk0NDVhZDUyMDNkZjc4MGVlMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T14:00:35.000Z",
+      "updatedAt": "2026-12-18T14:00:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/it/ako-imate-ove-racunare-vise-na-njima-necete-moci-da-pokrenete-nove-verzije-windows-11/n3wbhj9",
+          "publishedAt": "2026-12-18T14:00:35.000Z"
+        }
+      ],
+      "score": 0.0357,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dc9462b5b0a5b116",
+      "title": "EUmeter predstavljen u Briselu: Novi tehnološki pristup ubrzavanju evropskih integracija",
+      "snippet": "Primena veštačke inteligencije u usklađivanju zakonodavstva, kontinuirano merenje reformskog napretka i potencijal za primenu u drugim zemljama kandidatima predstavljaju ključne prednosti platforme EUmeter Na Samitu o proširenju Evropske unije u Briselu predstavljena je…",
+      "url": "https://bizlife.rs/eumeter-predstavljen-u-briselu-novi-tehnoloski-pristup-ubrzavanju-evropskih-integracija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FGradual-integration-panel-1024x768.jpeg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T10:30:00.000Z",
+      "updatedAt": "2026-12-18T10:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/eumeter-predstavljen-u-briselu-novi-tehnoloski-pristup-ubrzavanju-evropskih-integracija/",
+          "publishedAt": "2026-12-18T10:30:00.000Z"
+        }
+      ],
+      "score": 0.0352,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

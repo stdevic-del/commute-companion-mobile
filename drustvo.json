@@ -1,0 +1,1170 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Društvo",
+  "categorySlug": "drustvo",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_5c87a916bf466554",
+      "title": "\"Putevi Srbije\" objavili pravila za kretanje teretnih vozila preko Pančevačkog mosta",
+      "snippet": "Putevi Srbije saopštili su da je utvrđenim režimom kretanja teretnih vozila preko Pančevačkog mosta definisano da vozila čija je najveća dozvoljena masa preko 12 tona ne mogu da idu preko mosta.",
+      "url": "https://www.rts.rs/vesti/servisne-informacije/6109282/putevi-srbije-objavili-pravila-za-kretanje-teretnih-vozila-preko-pancevackog-mosta.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F7%2F29%2F14%2F33%2F299%2F5751500%2Fthumbs%2F14772257%2FPancevacki-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T07:39:26.000Z",
+      "updatedAt": "2026-12-18T23:13:33.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ogranicenje-od-12-tona-na-pancevackom-mostu-posebna-pravila-za-teretni-saobracaj-u-beogradu/",
+          "publishedAt": "2026-12-17T22:59:09.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/zabrana-na-pancevackom-mostu-koji-kamioni-moraju-da-imaju-dozvolu-grada/mp5x188",
+          "publishedAt": "2026-12-17T23:06:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-objasnili-rezim-kretanja-teretnih-vozila-preko-pancevackog-mosta/",
+          "publishedAt": "2026-12-18T06:48:30.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6109282/putevi-srbije-objavili-pravila-za-kretanje-teretnih-vozila-preko-pancevackog-mosta.html",
+          "publishedAt": "2026-12-18T07:39:26.000Z"
+        }
+      ],
+      "score": 0.1071,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6e9d2575fe6ed0ff",
+      "title": "(Foto) Kamenje i zemlja zatrpali trake! Veliki odron na putu Čajetina - Užice: Saobraćaj potpuno obustavljen u mestu Jevremovići",
+      "snippet": "Na deonici puta prema Užicu, u mestu Jevremovići kod Čajetine, došlo je do velikog odrona usled kojeg je saobraćaj na ovoj deonici obustavljen.",
+      "url": "https://www.blic.rs/vesti/drustvo/veliki-odron-na-putu-cajetina-uzice-saobracaj-potpuno-obustavljen-u-mestu-jevremovici/49b7w0z",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FgXyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMjg3ODQxMzA5ZDcxYTg0OWM1YWU5NmNiZjUwYTlkYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:50:11.000Z",
+      "updatedAt": "2026-12-19T19:47:26.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/veliki-odron-na-putu-cajetina-uzice-saobracaj-potpuno-obustavljen-u-mestu-jevremovici/49b7w0z",
+          "publishedAt": "2026-12-19T15:50:11.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6110514/odron-put-uzice-zlatibor-obustava-saobracaja.html",
+          "publishedAt": "2026-12-19T19:47:26.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/odron-na-putu-uzice-zlatibor-obustavljen-saobracaj",
+          "publishedAt": "2026-12-19T21:44:22.559Z"
+        }
+      ],
+      "score": 1.1468,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_235e90a33cd5713d",
+      "title": "Batut upozorio: Nema povratka u Barič, Malu Moštanicu i Duboko dok se ne obezbedi voda, građanima preporučene maske i rukavice",
+      "snippet": "Institut za javno zdravlje Srbije \"Batut\" saopštio je danas da ne preporučuje povratak stanovnika Bariča, Male Moštanice i Dubokog dok se ne obezbedi",
+      "url": "https://nova.rs/vesti/drustvo/batut-upozorio-nema-povratka-u-baric-malu-mostanicu-i-duboko-dok-se-ne-obezbedi-voda-gradjanima-preporucene-maske-i-rukavice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F16%2F1797425514_Baric_5.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:44:24.000Z",
+      "updatedAt": "2026-12-19T16:44:24.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/institut-batut-objavio-preporuke-za-boravak-u-zoni-eksplozije-u-baricu/",
+          "publishedAt": "2026-12-17T22:06:02.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/vazno-upozorenje-batuta-ne-preporucuje-se-koriscenje-vode-iz-privatnih-bunara-u/zrh3e3m",
+          "publishedAt": "2026-12-18T17:49:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/batut-upozorio-nema-povratka-u-baric-malu-mostanicu-i-duboko-dok-se-ne-obezbedi-voda-gradjanima-preporucene-maske-i-rukavice/",
+          "publishedAt": "2026-12-19T16:44:24.000Z"
+        }
+      ],
+      "score": 0.594,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22770ea9899731bc",
+      "title": "Štab za vanredne situacije: Leva strana Obrenovačkog druma u smeru ka Beogradu i dalje crvena zona",
+      "snippet": "Štab za vanredne situacije Gradske opštine Obrenovac i Grada Beograda saopštio je danas da je leva strana Obrenovačkog druma u smeru ka Beogradu i dalje crvena zona i na tom području strogo su zabranjeni boravak i kretanje, ulazak u objekte i izvođenje bilo kakvih radova.",
+      "url": "https://www.danas.rs/vesti/drustvo/stab-za-vanredne-situacije-leva-strana-obrenovackog-druma-u-smeru-ka-beogradu-i-dalje-crvena-zona/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fcentar_barica_16122026_0016-e1797697271364-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:21:20.000Z",
+      "updatedAt": "2026-12-19T16:21:20.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sutra-nova-sednica-staba-za-vanredne-situacije/",
+          "publishedAt": "2026-12-17T19:18:06.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/raste-broj-zrtava-eksplozije-u-baricu-na-sednici-staba-za-vanredne-situacije/3wjd62t",
+          "publishedAt": "2026-12-18T14:36:25.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/stab-obrenovca-za-vanredne-situacije-leva-strana-barica-i-dalje-je-crvena-bezbednosna-zona-gradjani-ne-smeju-samostalno-da-zapocinju-popravke",
+          "publishedAt": "2026-12-19T02:26:34.780Z"
+        }
+      ],
+      "score": 0.5482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_42ef8a3f7de83c51",
+      "title": "Patrijarh Porfirije u Maloj Moštanici: Crkva će pomoći stanovnicima Bariča, ne gubimo nadu",
+      "snippet": "Patrijarh srpski Porfirije služio je danas, na praznik Svetog Nikole, liturgiju u Maloj Moštanici i poručio da će Crkva učiniti sve da pomogne stanovnicima Bariča i okolnih naselja i \"vaspostavi sve što je spoljašnje i vidljivo\".",
+      "url": "https://www.danas.rs/vesti/drustvo/porfirije-baric-pomoc-crkva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1-127-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:13:54.000Z",
+      "updatedAt": "2026-12-19T13:27:02.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/patrijarh-porfirije-obisao-baric/",
+          "publishedAt": "2026-12-18T19:36:22.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/patrijarh-srpski-porfirije-obisao-baric-i-razgovarao-sa-mestanima/8xmy3rj",
+          "publishedAt": "2026-12-18T22:17:06.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/porfirije-baric-pomoc-crkva/",
+          "publishedAt": "2026-12-19T13:13:54.000Z"
+        }
+      ],
+      "score": 0.3333,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de175d4af399a5bf",
+      "title": "Advokatska komora Beograda izdvaja pet miliona dinara pomoći građanima pogođenim eksplozijom u Bariču",
+      "snippet": "Institut za javno zdravlje Srbije \"Batut\" saopštio je danas da ne preporučuje povratak stanovnika Bariča, Male Moštanice i Dubokog dok se ne obezbedi",
+      "url": "https://nova.rs/vesti/drustvo/advokatska-komora-beograda-izdvaja-pet-miliona-dinara-pomoci-gradjanima-pogodjenim-eksplozijom-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762941691_1732894911-advokatska-komora-1-228987.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:50:53.000Z",
+      "updatedAt": "2026-12-19T16:50:53.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/advokatska-komora-beograda-donira-pet-miliona-dinara-za-gradjane-barica/",
+          "publishedAt": "2026-12-19T16:42:08.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/advokatska-komora-beograda-izdvaja-pet-miliona-dinara-pomoci-gradjanima-pogodjenim-eksplozijom-u-baricu/",
+          "publishedAt": "2026-12-19T16:50:53.000Z"
+        }
+      ],
+      "score": 0.5527,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1be6d9153cc3deec",
+      "title": "JTOK tražio od francuske policije „Skaj“ poruke Slaviše Kokeze o planiranju napada na Nemanju Vidića",
+      "snippet": "Javno tužilaštvo za organizovani kriminal (JTOK) tražilo je od francuske policije da im dostavi „skaj“ poruke bivšeg predsednika Fudbalskog saveza Srbije Slaviše Kokeze, u kojima se vidi da je on planirao da fizički ugrozi proslavljenog fudbalera Nemanju Vidića, prenosi KRIK.",
+      "url": "https://www.danas.rs/vesti/drustvo/jtok-trazio-od-francuske-policije-skaj-poruke-slavise-kokeze-o-planiranju-napada-na-nemanju-vidica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2F0802foto-FoNet-TV-FoNet-e1778180352152-300x166.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:49:31.000Z",
+      "updatedAt": "2026-12-19T19:49:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/tuzilastvo-srbija-francuska-policija-slavisa-kokeza-skaj-poruke-nemanja-vidic/",
+          "publishedAt": "2026-12-19T18:59:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/jtok-trazio-od-francuske-policije-skaj-poruke-slavise-kokeze-o-planiranju-napada-na-nemanju-vidica/",
+          "publishedAt": "2026-12-19T19:49:31.000Z"
+        }
+      ],
+      "score": 1.2913,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6c26dbed8eb790dd",
+      "title": "Vremenska prognoza: U nedelju oblačno, toplije i suvo, temperatura do 21 stepen",
+      "snippet": "Vreme u Srbiji će sutra biti umereno do potpuno oblačno, toplije i pretežno suvo, saopštio je Republički hidrometeorološki zavod (RHMZ).",
+      "url": "https://www.danas.rs/vesti/drustvo/vremenska-prognoza-u-nedelju-oblacno-toplije-i-suvo-temperatura-do-21-stepen/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fshutterstock_2339701695-e1794307579875-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:09:51.000Z",
+      "updatedAt": "2026-12-19T18:48:30.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-18-stepeni/",
+          "publishedAt": "2026-12-18T23:48:01.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6110441/vremenska-prognoza-20-decembar-2026.html",
+          "publishedAt": "2026-12-19T18:48:30.000Z"
+        }
+      ],
+      "score": 0.9132,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_929226ae20cdd31b",
+      "title": "Tužilac da ispita bivše zaposlene u RT Vojvodina",
+      "snippet": "Sindikat \"Nezavisnost\" Radio-televizije Vojvodine (RTV) pozvao je danas nadležno tužilaštvo da ispita postupanje bivšeg rukovodstva RTV u vezi sa pred",
+      "url": "https://nova.rs/vesti/drustvo/tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764258215_Screenshot_9-6.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:57:21.000Z",
+      "updatedAt": "2026-12-19T13:57:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sindikat-nezavisnost-rtv-trazi-od-tuzilastva-da-ispita-predizborno-oglasavanje-sns-a-i-neplacene-racune-javnom-servisu/",
+          "publishedAt": "2026-12-19T13:55:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina/",
+          "publishedAt": "2026-12-19T13:57:21.000Z"
+        }
+      ],
+      "score": 0.3268,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_88e8868e68c4cf0d",
+      "title": "Evrodžast stiže u Barič",
+      "snippet": "Vrhovno javno tužilaštvo (VJT), zajedno sa Javnim tužilaštvom za organizovani kriminal (JTOK), zatražilo je međunarodnu pomoć u slučaju eksplozije u Prvoj iskri u Bariču i u ponedeljak stiže prva misija sastavljena od tri tužioca i dva eksperta iz sistema za brzu reakciju…",
+      "url": "https://www.danas.rs/vesti/drustvo/evrodzast-stize-u-baric/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F145192541-e1797338669763-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:48:53.000Z",
+      "updatedAt": "2026-12-19T15:48:53.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110365/tuzilac-stamenkovic-evrodzast-se-ukljucuje-u-istragu-u-baricu-pomoc-ponudili-i-britanija-i-fbi.html",
+          "publishedAt": "2026-12-19T13:25:11.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/evrodzast-stize-u-baric/",
+          "publishedAt": "2026-12-19T15:48:53.000Z"
+        }
+      ],
+      "score": 0.4482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_323bea504226573e",
+      "title": "Oko 400 inženjera i studenata prijavilo se za procenu bezbednosti objekata oštećenih u eksplozijama u Bariču",
+      "snippet": "Profesor Građevinskog fakulteta u Beogradu Marko Marinković izjavio je danas da se za 12 sati oko 400 građevinskih inženjera i studenata prijavilo za procenu bezbednosti objekata oštećenih u eksplozijama u fabrici \"Prva iskra\" u Bariču i da bi pregled svih objekata mogao da…",
+      "url": "https://www.danas.rs/vesti/drustvo/oko-400-inzenjera-i-studenata-prijavilo-se-za-procenu-bezbednosti-objekata-ostecenih-u-eksplozijama-u-baricu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F145192541-e1797338669763-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:01:35.000Z",
+      "updatedAt": "2026-12-19T14:01:35.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/cetiri-stotine-gradjevinskih-inzenjera-prijavilo-se-za-pregled-objekata-u-baricu-za-svaki-ce-dati-preporuku-sta-da-se-radi/",
+          "publishedAt": "2026-12-19T13:50:18.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/oko-400-inzenjera-i-studenata-prijavilo-se-za-procenu-bezbednosti-objekata-ostecenih-u-eksplozijama-u-baricu/",
+          "publishedAt": "2026-12-19T14:01:35.000Z"
+        }
+      ],
+      "score": 0.3303,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9585e954f31975ff",
+      "title": "Više od 1,8 milijardi dinara za pomoć Bariču: Crveni krst objavio koliko je novca prikupljeno i koliko pomoći je do sada podeljeno",
+      "snippet": "Crveni krst Srbije pokrenuo je sajt posvećen pružanju pomoći stanovnicima Bariča, pogođenim eksplozijama u fabrici \"Prva iskra namenska\", kako bi se omogućio uvid u prikupljena sredstva i dosadašnju raspodelu pomoći.",
+      "url": "https://www.blic.rs/vesti/drustvo/crveni-krst-objavio-koliko-je-novca-prikupljeno-za-baric-i-koliko-je-pomoci-podeljeno/3sstvfd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FLgkk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mYTZlMjM2NWFhYjhhNDliMmVjYjNmMjM0ZTdlZTk3NS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T19:14:57.000Z",
+      "updatedAt": "2026-12-19T08:12:25.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6108414/na-racun-crvenog-krsta-za-baric-uplaceno-oko-milijardu-i-415-miliona-dinara-rekordan-odziv-gradjana-leskovca-za-davanje-krvi.html",
+          "publishedAt": "2026-12-17T07:07:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/pedja-jovanovic-i-njegov-tim-donirali-milion-dinara-za-ugrozene-u-baricu/0ffnswq",
+          "publishedAt": "2026-12-18T14:01:30.000Z"
+        }
+      ],
+      "score": 0.1307,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b87b5ff9664a1d71",
+      "title": "AMSS: Jak vetar u košavskom području može otežati vožnju",
+      "snippet": "Saobraćaj u Srbiji danas će se obavljati uglavnom po suvim kolovozima i uz dobru vidljivost, saopštio je Auto moto savez Srbije (AMSS).",
+      "url": "https://www.danas.rs/vesti/drustvo/amss-jak-vetar-u-kosavskom-podrucju-moze-otezati-voznju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-Putevi-Srbije-Youtube-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:53:56.000Z",
+      "updatedAt": "2026-12-19T07:53:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/uglavnom-suvi-kolovozi-i-dobra-vidljivost/",
+          "publishedAt": "2026-12-19T07:45:29.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/amss-jak-vetar-u-kosavskom-podrucju-moze-otezati-voznju/",
+          "publishedAt": "2026-12-19T07:53:56.000Z"
+        }
+      ],
+      "score": 0.1586,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_23df177b27d26f5a",
+      "title": "Osmi dan od eksplozije u Bariču – ekipe za procenu štete u ponedeljak na terenu, leva strana Bariča i dalje crvena zona",
+      "snippet": "Broj poginulih u eksploziji u fabrici \"Prva iskra – Namenska\" u Bariču porastao je na 16, a do sada je utvrđen identitet 14 osoba, saopštio je MUP. Iz ruševina je spaseno 48 ljudi, dok je više od 1.700 povređenih.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110155/osmi-dan-od-eksplozije-u-baricu--ekipe-za-procenu-stete-u-ponedeljak-na-terenu-leva-strana-barica-i-dalje-crvena-zona.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F18%2F22%2F57%2F17%2F6191022%2Fthumbs%2F14784503%2FBaric.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T23:00:22.000Z",
+      "updatedAt": "2026-12-18T23:00:22.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/baric-posle-eksplozije-pocinje-procena-stete-evo-gde-su-cisterne-i-pomoc/kq23qph",
+          "publishedAt": "2026-12-18T20:50:12.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110155/osmi-dan-od-eksplozije-u-baricu--ekipe-za-procenu-stete-u-ponedeljak-na-terenu-leva-strana-barica-i-dalje-crvena-zona.html",
+          "publishedAt": "2026-12-18T23:00:22.000Z"
+        }
+      ],
+      "score": 0.0894,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7b44b4a3c820f19c",
+      "title": "Za lakši život dva nepokretna sina i njihove majke – kuća u Ivanju stigla do krova, pomoć i dalje neophodna",
+      "snippet": "Sedamdesetopetogodišnja Milica Langović, koja brine o dvojici sinova u invalidskim kolicima na pragu je da surovu planinsku zimu u prijepoljskom selu Donje Babine zameni toplim domom za nju i sinove u Prijepolju.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110435/za-laksi-zivot-dva-nepokretna-sina-i-njihove-majke--kuca-u-ivanju-stigla-do-krova-pomoc-i-dalje-neophodna.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F19%2F17%2F1%2F964%2F6193061%2Fthumbs%2F14789285%2FSequence_21_00_01_46_19_Still080.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:32:28.000Z",
+      "updatedAt": "2026-12-19T20:32:28.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110435/za-laksi-zivot-dva-nepokretna-sina-i-njihove-majke--kuca-u-ivanju-stigla-do-krova-pomoc-i-dalje-neophodna.html",
+          "publishedAt": "2026-12-19T20:32:28.000Z"
+        }
+      ],
+      "score": 1.7482,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cefd73e43acbcd64",
+      "title": "(Foto) Glavnjača - sinonim za surovo mučenje: Ovo mesto u centru Beograda krije najmračnije tajne - bio je to sam pakao na zemlji",
+      "snippet": "Danas se na Studentskom trgu nalazi zgrada u kojoj studenti slušaju predavanja. Teško je zamisliti da je na istom mestu nekada stajala jedna od najzloglasnijih građevina u istoriji Beograda po nazivu \"Glavnjača\".",
+      "url": "https://www.blic.rs/vesti/beograd/glavnjaca-sinonim-za-surovo-mucenje-mesto-u-centru-beograda-krije-najmracnije-tajne/h6ggk0f",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FWcOk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MjUxMGUzYTJiMDEwNzhhNjdlMTIxOTE5MGU0YzhjYS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:17:07.000Z",
+      "updatedAt": "2026-12-19T20:17:07.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/glavnjaca-sinonim-za-surovo-mucenje-mesto-u-centru-beograda-krije-najmracnije-tajne/h6ggk0f",
+          "publishedAt": "2026-12-19T20:17:07.000Z"
+        }
+      ],
+      "score": 1.0903,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37248652a848354c",
+      "title": "Šta povezuje Svetog Nikolu, Srbiju i Italiju: Osim moštiju sveca, ovde se nalazi i jedinstvena ikona - nit koja traje sedam vekova (foto)",
+      "snippet": "Danas je Nikoljdan, jedna od najzastupljenijih krsnih slava u srpskom narodu, a ikona Svetog Nikole koju je darovao srpski kralj Stefan Dečanski, već oko 700 godina se čuva u Italiji, na mestu gde počivaju njegove mošti.",
+      "url": "https://www.blic.rs/vesti/drustvo/sta-povezuje-svetog-nikolu-srbiju-i-italiju-jedinstvena-ikona-srpskog-kralja-u-bariju/snhw1s6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FIEfk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMWY4ZTM5MTE3OWFjYjNmODZiYjlhNWIxZGQ0Y2NlNS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:11:46.000Z",
+      "updatedAt": "2026-12-19T20:11:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/sta-povezuje-svetog-nikolu-srbiju-i-italiju-jedinstvena-ikona-srpskog-kralja-u-bariju/snhw1s6",
+          "publishedAt": "2026-12-19T20:11:46.000Z"
+        }
+      ],
+      "score": 1.0494,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_69a503780a9f7f12",
+      "title": "Francuska škola u Beogradu pred gašenjem: Posle 40 godina Dipos iseljava đake i nastavnike, roditelji sumnjaju da je objekat obećan nekome",
+      "snippet": "Učenici i nastavnici Francuske škole u Beogradu mogli bi od 1. januara da ostanu bez prostorija na Senjaku u kojima drže nastavu, a koje decenijama iz",
+      "url": "https://nova.rs/vesti/drustvo/francuska-skola-u-beogradu-pred-gasenjem-posle-40-godina-dipos-iseljava-djake-i-nastavnike-roditelji-sumnjaju-da-je-objekat-obecan-nekome/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F17%2F1797513116_dipos-37843_qHy8mwS.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:04:54.000Z",
+      "updatedAt": "2026-12-19T19:04:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/francuska-skola-u-beogradu-pred-gasenjem-posle-40-godina-dipos-iseljava-djake-i-nastavnike-roditelji-sumnjaju-da-je-objekat-obecan-nekome/",
+          "publishedAt": "2026-12-19T19:04:54.000Z"
+        }
+      ],
+      "score": 0.8953,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8de1afebe3e6cd1e",
+      "title": "\"Ovo je greška\" Baka Prase se hitno oglasio nakon što je povređena žena iz Bariča otkrila da nije istina da ju je smestio u stan",
+      "snippet": "Jutjuber Baka Prase, iliti Bogdan Ilić, hitno se oglasio nakon što je Milena Zafirović iz Bariča otkrila da joj on nije pomogao oko stana, kako je isticao javno. Baka Prase tvrdi da je posredi greška.",
+      "url": "https://www.blic.rs/sudbine/baka-prase-se-oglasio-nakon-sto-je-zena-iz-barica-rekla-da-je-nije-smestio-u-stan/wr6egtg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FULlk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85OWEyZWM1YjA0ZjIwNWNkZmE0MjJkZmQzNTg0OTA2Mi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T20:10:00.000Z",
+      "updatedAt": "2026-12-19T20:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/milena-zafirovic-iz-barica-tvrdi-da-ju-je-baka-prase-obmanuo-za-stan/8z8ddd6",
+          "publishedAt": "2026-12-19T17:01:27.000Z"
+        }
+      ],
+      "score": 1.0365,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6e20058f9fda8959",
+      "title": "Kardiolog upozorava na listu namirnica: Jedemo ih svakog dana, a tiho uništavaju srce i podižu pritisak",
+      "snippet": "Povišen krvni pritisak, poznat i kao hipertenzija, pogađa sve veći broj ljudi i može dovesti do ozbiljnih, pa i fatalnih posledica poput srčanog i moždanog udara, dok se u Srbiji poslednjih godina beleži sve veći broj mladih sa ovim problemom.",
+      "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/visok-pritisak-koji-su-simptomi-i-kako-da-prepoznate-rizik/qjrkde9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FdSlk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMTNkNWFiNjZlNjZlOGIzYzUyMjI0Yjc5ZTBmNGZjMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T19:00:00.000Z",
+      "updatedAt": "2026-12-19T19:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/visok-pritisak-koji-su-simptomi-i-kako-da-prepoznate-rizik/qjrkde9",
+          "publishedAt": "2026-12-19T19:00:00.000Z"
+        }
+      ],
+      "score": 0.6784,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_974c2d8b78d35a03",
+      "title": "Davor Pavlović i Elma Bešić bh. ličnosti godine u Velikoj Britaniji",
+      "snippet": "Profesor patofiziologije srca Davor Pavlović proglašen je bosanskohercegovačkom ličnošću godine u Ujedinjenom Kraljevstvu, a Elma Bešić, studentica hemije na Univerzitetu u Oxfordu, mladom bosanskohercegovačkom ličnošću godine.",
+      "url": "https://www.klix.ba/vijesti/dijaspora/davor-pavlovic-i-elma-besic-bh-licnosti-godine-u-velikoj-britaniji/261219145",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261219145.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:18:00.000Z",
+      "updatedAt": "2026-12-19T18:18:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/dijaspora/davor-pavlovic-i-elma-besic-bh-licnosti-godine-u-velikoj-britaniji/261219145",
+          "publishedAt": "2026-12-19T18:18:00.000Z"
+        }
+      ],
+      "score": 0.6306,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_708b8aa1d580bc74",
+      "title": "(Video) \"Nemoj nikad zbog popa Nikole da zamrziš Svetog Nikolu\": Teolog Nebojša Lazić o veri, iskušenjima i traženju pomoći od Boga: \"Najviše kukaju oni koji imaju sve, a fali im sitnica\"",
+      "snippet": "Nakon što je Srbija dočekala pojas Presvete Bogorodice, u našu zemlju iz manastira Vatoped na Svetoj Gori stiže još jedna velika svetinja - deo Časnog krsta.",
+      "url": "https://www.blic.rs/vesti/drustvo/teolog-nebojsa-lazic-o-veri-iskusenjima-i-trazenju-pomoci-od-boga/knmwsmj",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FC28k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xODJhOGNlZDZmMzg2NjkxMDA4M2NhODBjZWNmMzBlNy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:17:29.000Z",
+      "updatedAt": "2026-12-19T18:17:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/teolog-nebojsa-lazic-o-veri-iskusenjima-i-trazenju-pomoci-od-boga/knmwsmj",
+          "publishedAt": "2026-12-19T18:17:29.000Z"
+        }
+      ],
+      "score": 0.5504,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0d7f9a8aa31f2e2b",
+      "title": "Prvo oglašavanje Milančeta Radosavljevića nakon tragedije u Bariču, pevač žrtva prevare: \"Nikada nisam tražio pomoć\", uputio apel dok mu se sinu bore za život",
+      "snippet": "Nakon velike tragedije koja je pogodila Barič i okolinu, na društvenim mrežama pojavili su se profili koji zloupotrebljavaju ime Milančeta Radosavljevića i obraćaju se građanima tražeći novčanu pomoć.",
+      "url": "https://www.blic.rs/sudbine/prvo-oglasavanje-milanceta-radosavljevica-nakon-tragedije-u-baricu/flgzj8p",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FpSYk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MmMxN2MxNGQ3N2Y2NTE4YzFlNTllODMxMDJkMTExYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:10:55.000Z",
+      "updatedAt": "2026-12-19T18:10:55.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/prvo-oglasavanje-milanceta-radosavljevica-nakon-tragedije-u-baricu/flgzj8p",
+          "publishedAt": "2026-12-19T18:10:55.000Z"
+        }
+      ],
+      "score": 0.5343,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9c93a49afc0c74bc",
+      "title": "SNS dužan RTV-u 12 miliona dinara za predizborne spotove, a troškove nije ni prijavio Agenciji: Sindikat RTV poziva tužilaštvo da reaguje",
+      "snippet": "Srpska napredna stranka (SNS) u konačnom izveštaju Agenciji za sprečavanje korupcije nije prijavila troškove oglašavanja na Radio-televiziji Vojvodine (RTV) tokom kampanje za parlamentarne izbore 2026.",
+      "url": "https://www.danas.rs/vesti/drustvo/sns-duzan-rtv-u-12-miliona-troskove-nije-prijavio-agenciji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F01%2F326770612_1698134790583651_1818319719377524294_n-e1674568418672-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T15:04:14.000Z",
+      "updatedAt": "2026-12-19T15:04:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sns-duzan-rtv-u-12-miliona-troskove-nije-prijavio-agenciji/",
+          "publishedAt": "2026-12-19T15:04:14.000Z"
+        }
+      ],
+      "score": 0.3526,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0d8f31a6b85f5723",
+      "title": "Hadži Marina Ugrinović umrla u 41. godini",
+      "snippet": "U 41. godini života preminula je Hadži Marina Ugrinović (devojačko Lazić) iz Smederevske Palanke - kompozitorka, violinistkinja, vokalna umetnica i crkveni pojac.",
+      "url": "https://www.blic.rs/sudbine/hadzi-marina-ugrinovic-umrla-u-41-godini/wftgw8f",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F7uCk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iNTA5Y2FjY2RmYWY3NmIzZDQ1NDA4Yzg2MGQyNWEzOS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T17:14:00.000Z",
+      "updatedAt": "2026-12-19T17:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/hadzi-marina-ugrinovic-umrla-u-41-godini/wftgw8f",
+          "publishedAt": "2026-12-19T17:14:00.000Z"
+        }
+      ],
+      "score": 0.4218,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6608fa10a2e9cdfe",
+      "title": "Snažno nevreme pogodilo Budvu! Građanima i turistima izdato hitno upozorenje: Najavljeni olujni udari vetra (video)",
+      "snippet": "Nevreme praćeno obilnom kišom i jakim vetrom, danas je pogodilo Budvu, a za područje Jadranske obale na snazi je narandžasti meteoalarm zbog padavina od najmanje 40 litara po kvadratnom metru za 12 sati i udara vetra jačih od 50 kilometara na sat.",
+      "url": "https://www.blic.rs/vesti/drustvo/snazno-nevreme-pogodilo-budvu-gradjanima-i-turistima-izdato-hitno-upozorenje/0t232qh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Ft-nk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MmI2ZmUwMmQzMDY1NWY1MzJjYmUyMjZkNmU1OWM5ZS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:24:08.000Z",
+      "updatedAt": "2026-12-19T16:24:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/snazno-nevreme-pogodilo-budvu-gradjanima-i-turistima-izdato-hitno-upozorenje/0t232qh",
+          "publishedAt": "2026-12-19T16:24:08.000Z"
+        }
+      ],
+      "score": 0.3522,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_00ed5eaef0dda3bf",
+      "title": "„Roditelji imaju pravo“ podneli inicijative za razrešenje direktora u 12 škola",
+      "snippet": "Neformalna grupa \"Roditelji imaju pravo\" saopštila je danas da je za 12 škola podnela inicijative za utvrđivanje uslova za razrešenje direktora, a za još osam zatražila ciljanu proveru.",
+      "url": "https://www.danas.rs/vesti/drustvo/roditelji-imaju-pravo-podneli-inicijative-za-razresenje-direktora-u-12-skola/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F01%2F1-217-e1772004907619-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:51:03.000Z",
+      "updatedAt": "2026-12-19T13:51:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/roditelji-imaju-pravo-podneli-inicijative-za-razresenje-direktora-u-12-skola/",
+          "publishedAt": "2026-12-19T13:51:03.000Z"
+        }
+      ],
+      "score": 0.2894,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b914d18f6bc554e4",
+      "title": "Studenti ETF-a u blokadi: Kritika Studentske liste deo je procesa demokratizacije",
+      "snippet": "Studenti Elektrotehničkog fakulteta (ETF) u blokadi objavili su danas da je kritika pojedinih poteza Studentske liste sasvim normalna i deo procesa demokratizacije, što ne znači da se ne veruje u njene rezultate.",
+      "url": "https://www.danas.rs/vesti/drustvo/studenti-etf-a-u-blokadi-kritika-studentske-liste-deo-je-procesa-demokratizacije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1-136-e1795023091480-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T13:41:51.000Z",
+      "updatedAt": "2026-12-19T13:41:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/studenti-etf-a-u-blokadi-kritika-studentske-liste-deo-je-procesa-demokratizacije/",
+          "publishedAt": "2026-12-19T13:41:51.000Z"
+        }
+      ],
+      "score": 0.2828,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6547465c3744bdb4",
+      "title": "Sveti Nikola obeležen u Prištini, upućen poziv za pomoć porodicama iz Bariča",
+      "snippet": "Pravoslavni vernici, među kojima je bilo i raseljenih Srba iz Prištine, obeležili su Svetog Nikolu u istoimenoj crkvi u tom gradu. Paroh Staniša Arsić pozvao je raseljene da češće dolaze u svoj grad i posećuju hram u kojem su mnogi kršteni, venčani i proslavljali krsnu slavu.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110332/sveti-nikola-obelezen-u-pristini-upucen-poziv-za-pomoc-porodicama-iz-barica.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:27:47.000Z",
+      "updatedAt": "2026-12-19T12:27:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110332/sveti-nikola-obelezen-u-pristini-upucen-poziv-za-pomoc-porodicama-iz-barica.html",
+          "publishedAt": "2026-12-19T12:27:47.000Z"
+        }
+      ],
+      "score": 0.2641,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8102bc2e1f85d971",
+      "title": "Sud naložio Ani Brnabić da plati odštetu Momčilu Trajkoviću zbog povrede časti i ugleda",
+      "snippet": "Prvi osnovni sud u Beogradu doneo je presudu u korist Momčila Trajkovića, predsednika Srpskog nacionalnog foruma iz Gračanice, po tužbi protiv Ane Brnabić, bivše predsednice Narodne skupštine Srbije.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110293/sud-nalozio-ani-brnabic-da-plati-odstetu-momcilu-trajkovicu-zbog-povrede-casti-i-ugleda.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:27:41.000Z",
+      "updatedAt": "2026-12-19T12:27:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110293/sud-nalozio-ani-brnabic-da-plati-odstetu-momcilu-trajkovicu-zbog-povrede-casti-i-ugleda.html",
+          "publishedAt": "2026-12-19T12:27:41.000Z"
+        }
+      ],
+      "score": 0.264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dd431fc84daeee6a",
+      "title": "RTV se oglasio povodom teksta BIRN-a: „Otvoreni smo za suočavanje sa svim pitanjima“",
+      "snippet": "Povodom teksta BIRN-a o troškovima predizborne kampanje i emitovanju političkih spotova Srpske napredne stranke na programu Radio-televizije Vojvodine, želimo da istaknemo da je u RTV-u u toku proces detaljnog sagledavanja i utvrđivanja svih okolnosti i postupanja u vezi sa…",
+      "url": "https://www.danas.rs/vesti/drustvo/rtv-se-oglasio-povodom-teksta-birn-a-otvoreni-smo-za-suocavanje-sa-svim-pitanjima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F03%2Frtv-e1680634157127-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:52:22.000Z",
+      "updatedAt": "2026-12-19T12:52:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/rtv-se-oglasio-povodom-teksta-birn-a-otvoreni-smo-za-suocavanje-sa-svim-pitanjima/",
+          "publishedAt": "2026-12-19T12:52:22.000Z"
+        }
+      ],
+      "score": 0.2512,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_68ca9efe823824ed",
+      "title": "Porfirije: Zar ne vidimo koliko je zla u našem narodu? Koliko je mržnje?",
+      "snippet": "Patrijarh srpski Porfirije služio je danas, na praznik Svetog Nikole, liturgiju u Maloj Moštanici i poručio da će Crkva učiniti sve da pomogne stanovn",
+      "url": "https://nova.rs/vesti/drustvo/porfirije-zar-ne-vidimo-koliko-je-zla-u-nasem-narodu-koliko-je-mrznje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F6%2F8%2F1780907112_spasovdanska_litija_21052026_0015.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:52:09.000Z",
+      "updatedAt": "2026-12-19T12:52:09.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/porfirije-zar-ne-vidimo-koliko-je-zla-u-nasem-narodu-koliko-je-mrznje/",
+          "publishedAt": "2026-12-19T12:52:09.000Z"
+        }
+      ],
+      "score": 0.2511,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cccc9d4729d12e12",
+      "title": "Ponovo u funkciji eBeba, Portal lokalnih poreskih administracija, Vizni informacioni sistem i eTurista",
+      "snippet": "Kancelarija za informacione tehnologije i elektronsku upravu saopštila je da su, nakon bezbednosnih provera i primene dodatnih mera zaštite, ponovo dostupne četiri elektronske usluge i informaciona sistema čiji je rad bio privremeno ograničen zbog globalne kampanje sajber napada.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110290/ponovo-u-funkciji-ebeba-portal-lokalnih-poreskih-administracija-vizni-informacioni-sistem-i-eturista.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T10:46:20.000Z",
+      "updatedAt": "2026-12-19T10:46:20.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110290/ponovo-u-funkciji-ebeba-portal-lokalnih-poreskih-administracija-vizni-informacioni-sistem-i-eturista.html",
+          "publishedAt": "2026-12-19T10:46:20.000Z"
+        }
+      ],
+      "score": 0.2142,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bfc73ec517b1be19",
+      "title": "\"Srbijavoz\" objavio novi red vožnje: Počinje od utorka, 22. decembra, evo svih detalja",
+      "snippet": "Izmene reda vožnje na pojedinim linijama u železničkom saobraćaju u Srbiji stupaju na snagu u utorak, 22. decembra nakon predloga i zahteva korisnika za izmenama, objavio je \"Srbijavoz\".",
+      "url": "https://www.blic.rs/vesti/drustvo/srbijavoz-objavio-novi-red-voznje-pocinje-od-utorka-22-decembra/327x9tk",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FnWYk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YzBkOWE4N2Q1YzM1OGU1NjA0NjdlNzRkNTE2OGQ5My5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:56:50.000Z",
+      "updatedAt": "2026-12-19T12:56:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/srbijavoz-objavio-novi-red-voznje-pocinje-od-utorka-22-decembra/327x9tk",
+          "publishedAt": "2026-12-19T12:56:50.000Z"
+        }
+      ],
+      "score": 0.1974,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_68a2ade156db8bcb",
+      "title": "POTRESNA ISPOVEST BAKE VERE IZ BARIČA Izgubila kuću, sa mužem sad živi u šupi i teško su bolesni: \"Pokušali su da nas opljačkaju\" (VIDEO)",
+      "snippet": "Ekipa \"Blic\" televizije, novinari Aleksandra Aleksov i Danijel Rakočević, nalazi se u Bariču gde obilaze i pomažu ugroženim porodicama nakon stravične tragedije koja je zadesila ovo mesto.",
+      "url": "https://www.blic.rs/sudbine/potresna-ispovest-bake-vere-iz-barica-izgubila-kucu-sad-zivi-u-supi/xq70veq",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fbivk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wMmU0Zjk0ZTNjMGE5ZmEyM2JhY2M3NzI1MGY5ZmJiYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T12:46:50.000Z",
+      "updatedAt": "2026-12-19T12:46:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/potresna-ispovest-bake-vere-iz-barica-izgubila-kucu-sad-zivi-u-supi/xq70veq",
+          "publishedAt": "2026-12-19T12:46:50.000Z"
+        }
+      ],
+      "score": 0.1929,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_91ae25406e371ef8",
+      "title": "Četvoro dece ostalo bez majke nakon tragedije u Bariču – SOS Dečja sela nude dom i podršku porodicama",
+      "snippet": "SOS Dečja sela ponudila su smeštaj i psihološku podršku za četvoro dece koje je nakon tragedije u Bariču ostalo bez majke. Ta organizacija stavila je na raspolaganje pet potpuno opremljenih kuća u Kraljevu, u kojima ugrožene porodice sa decom mogu besplatno da borave šest meseci.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110248/cetvoro-dece-ostalo-bez-majke-nakon-tragedije-u-baricu--sos-decja-sela-nude-dom-i-podrsku-porodicama.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T09:19:30.000Z",
+      "updatedAt": "2026-12-19T09:19:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110248/cetvoro-dece-ostalo-bez-majke-nakon-tragedije-u-baricu--sos-decja-sela-nude-dom-i-podrsku-porodicama.html",
+          "publishedAt": "2026-12-19T09:19:30.000Z"
+        }
+      ],
+      "score": 0.1827,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_19abbbaa7643cfb6",
+      "title": "Ko su gosti Utiska nedelje?",
+      "snippet": "Nova emisija \"Utisak nedelje\" emituje se na televiziji N1 u nedelju, 20. decembra, u 20.30 časova.",
+      "url": "https://www.danas.rs/vesti/drustvo/utisak-nedelje-gosti-20-decembar-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2020%2F03%2FBeta-6iifrleycz-scaled-e1797667407525-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T08:08:25.000Z",
+      "updatedAt": "2026-12-19T08:08:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/utisak-nedelje-gosti-20-decembar-2026/",
+          "publishedAt": "2026-12-19T08:08:25.000Z"
+        }
+      ],
+      "score": 0.1461,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7dfb050da9f35c62",
+      "title": "Nikoljdan van svojih domova – kako porodice iz Bariča obeležavaju krsnu slavu",
+      "snippet": "Nikoljdan, jedna od najčešćih krsnih slava u Srbiji, za mnoge porodice iz Bariča ove godine protiče u drugačijim okolnostima. Umesto u svojim domovima, slavu obeležavaju u privremenom smeštaju, kod rođaka i prijatelja.",
+      "url": "https://www.rts.rs/vesti/drustvo/6110233/nikoljdan-van-svojih-domova--kako-porodice-iz-barica-obelezavaju-krsnu-slavu.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T06:43:55.000Z",
+      "updatedAt": "2026-12-19T06:43:55.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6110233/nikoljdan-van-svojih-domova--kako-porodice-iz-barica-obelezavaju-krsnu-slavu.html",
+          "publishedAt": "2026-12-19T06:43:55.000Z"
+        }
+      ],
+      "score": 0.1426,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f8d13ac3bba4ee2b",
+      "title": "RTS prekinuo prenos Šapićevog obraćanja: „Nije posao gradonačelnika da čita Kodeks novinarima“",
+      "snippet": "Radio-televizija Srbije prekinula je direktan prenos konferencije za medije gradonačelnika Beograda Aleksandra Šapića, nakon što je on odbio da odgovo",
+      "url": "https://nova.rs/vesti/drustvo/rts-prekinuo-prenos-sapicevog-obracanja-nije-posao-gradonacelnika-da-cita-kodeks-novinarima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F18%2F1797608908_Screenshot_1_hXuJBhq.width-1200.png&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:34:36.000Z",
+      "updatedAt": "2026-12-19T07:34:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/rts-prekinuo-prenos-sapicevog-obracanja-nije-posao-gradonacelnika-da-cita-kodeks-novinarima/",
+          "publishedAt": "2026-12-19T07:34:36.000Z"
+        }
+      ],
+      "score": 0.1385,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44e588dd5ad1e7d8",
+      "title": "Sedmi dan od tragedije u Bariču – na terenu ostaju dežurni spasioci, stižu ekipe za procenu štete",
+      "snippet": "Spasioci se polako povlače sa mesta nesreće u Bariču, na terenu su ostali dežurna ekipa i jedan tim, za slučaj naknadnog obrušavanja kuća. Sednica Republičkog štaba za vanredne situacije zakazana je za 11 časova.",
+      "url": "https://www.rts.rs/vesti/drustvo/6109172/sedmi-dan-od-tragedije-u-baricu--na-terenu-ostaju-dezurni-spasioci-stizu-ekipe-za-procenu-stete.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F17%2F20%2F17%2F907%2F6185579%2Fthumbs%2F14770055%2Fbaric-ttt.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-17T23:01:09.000Z",
+      "updatedAt": "2026-12-19T05:11:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6109172/sedmi-dan-od-tragedije-u-baricu--na-terenu-ostaju-dezurni-spasioci-stizu-ekipe-za-procenu-stete.html",
+          "publishedAt": "2026-12-17T23:01:09.000Z"
+        }
+      ],
+      "score": 0.1252,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

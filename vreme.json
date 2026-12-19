@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:44:22.559Z",
+  "feedType": "category",
+  "category": "Vreme",
+  "categorySlug": "vreme",
+  "totalItems": 8,
+  "items": [
+    {
+      "id": "clu_59012562aa58b629",
+      "title": "Najbolje prijateljice pretvorile pomamu za krastavčićima u posao vredan osam miliona dolara",
+      "snippet": "Dve prijateljice primetile su 2023. godine da jedan neočekivani prehrambeni trend postaje sve popularniji: kiseli krastavčići.",
+      "url": "https://www.bbc.com/serbian/articles/ck7v2v8jglzjo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fdc6e%2Flive%2F0100c3b0-f7b3-11f1-a177-cdd300155b36.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T16:24:17.000Z",
+      "updatedAt": "2026-12-19T16:24:17.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/ck7v2v8jglzjo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T16:24:17.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/najbolje-prijateljice-pretvorile-pomamu-za-krastavcicima-u-posao-vredan-osam-miliona-dolara",
+          "publishedAt": "2026-12-19T18:40:55.414Z"
+        }
+      ],
+      "score": 0.5537,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_504dec0adeb684d9",
+      "title": "\"Sada je već gotovo izvesno...\": Čubrilo gleda u meteorološke mape, za jedan praznik je gotovo siguran da neće biti snega, a evo šta prognozira sve do 10. januara",
+      "snippet": "\"Ovaj vikend je neobično topao za ovo doba godina, a od večeras će biti i veoma vetrovito, a od ponedeljka se očekuje zahlađenje. Sredinom i u drugom delu nedelje biće malo hladnije uz slabe padavine ponegde, ali bez snega u nizijama.",
+      "url": "https://www.blic.rs/vremenska-prognoza/mape-bez-snega-za-katolicki-bozic-vremenska-prognoza-do-10-januara/ndkgqlw",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FeBck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lMzEyMThjYjI0MDJkNTI0MGY2OTc5Mjg1NTYwMmMzMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T18:54:37.000Z",
+      "updatedAt": "2026-12-19T18:54:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/mape-bez-snega-za-katolicki-bozic-vremenska-prognoza-do-10-januara/ndkgqlw",
+          "publishedAt": "2026-12-19T18:54:37.000Z"
+        }
+      ],
+      "score": 0.6596,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_687877a19db50259",
+      "title": "Ako sada krećete na slavu, ponesite kišobran, u vožnji veliki oprez - OLUJNI VETAR ZANOSI VOZILA: RHMZ upalio alarm za ovaj deo Srbije",
+      "snippet": "Danas na jugu Banata, kao i u planinskim predelima južne Srbije duvaće umeren i jak južni i jugoistočni vetar, navodi RHMZ u meteorološkoj najavi za danas. U pojedinim delovima zemlje očekuj se vetar olujne jačine, što je više do 60 kilometara na čas.",
+      "url": "https://www.blic.rs/vremenska-prognoza/rhmz-upozorava-na-olujni-vetar/hds0x1l",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F6IPk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83N2IxMTExZDQwNTkwMDU3MGRjZDlmM2ZlNWNiZjg3NC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T14:02:55.000Z",
+      "updatedAt": "2026-12-19T14:02:55.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/rhmz-upozorava-na-olujni-vetar/hds0x1l",
+          "publishedAt": "2026-12-19T14:02:55.000Z"
+        }
+      ],
+      "score": 0.232,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_80a1d7f5ed6a0a92",
+      "title": "Proleće u decembru, kada se vraća zima",
+      "snippet": "U većem delu Srbije narednih dana biće znatno toplije od proseka za ovo doba godine, uz povremenu kišu i jak jugoistočni vetar. Od utorka temperatura u padu, a krajem sedmice na planinama moguć slab sneg.",
+      "url": "https://www.rts.rs/vesti/vreme/6110164/vremenska-prognoza-19-decembar-2026.html",
+      "imageUrl": null,
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T04:58:25.000Z",
+      "updatedAt": "2026-12-19T04:58:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6110164/vremenska-prognoza-19-decembar-2026.html",
+          "publishedAt": "2026-12-19T04:58:25.000Z"
+        }
+      ],
+      "score": 0.123,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_13dc62f4750de557",
+      "title": "Ujutro slab mraz, ponegde magla, tokom dana sunčano",
+      "snippet": "U Srbiji će danas ujutro ponegde biti slab mraz, u Bačkoj, Sremu, Negotinskoj Krajini, kao i po kotlinama i duž rečnih dolina jugozapadne i južne Srbije niska oblačnost ili magla, koja se ponegde može zadržati i tokom prepodneva, a u toku dana pretežno sunčano uz malu do…",
+      "url": "https://www.danas.rs/vesti/drustvo/ujutro-slab-mraz-ponegde-magla-tokom-dana-suncano/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F12%2F2-46-300x218.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-17T23:56:14.000Z",
+      "updatedAt": "2026-12-18T18:05:55.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6107668/vremenska-prognoza-17-decembar-2026.html",
+          "publishedAt": "2026-12-16T18:11:54.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ujutro-slab-mraz-ponegde-magla-tokom-dana-suncano/",
+          "publishedAt": "2026-12-17T23:56:14.000Z"
+        }
+      ],
+      "score": 0.062,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b8fea0cf509d2351",
+      "title": "Pred nama je ekstremno topao vikend, a tačno OVE NOĆI SLEDI OBRT! Naš poznati meteorolog otkriva i da li ćemo imati sneg za praznike",
+      "snippet": "Nakon hladnog početka decembra, Srbiju očekuje nekoliko dana natprosečno toplog vremena, pa će temperature u pojedinim krajevima dostizati čak 21 stepen.",
+      "url": "https://www.blic.rs/vremenska-prognoza/nas-poznati-meteorolog-otkriva-da-li-cemo-imati-sneg-za-praznike/chrc8nr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FzHyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85YzliMmE0ZGU5NWE5N2IzYzAzNmU3MmQ5NGFiMDhlNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T07:53:59.000Z",
+      "updatedAt": "2026-12-19T07:53:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/nas-poznati-meteorolog-otkriva-da-li-cemo-imati-sneg-za-praznike/chrc8nr",
+          "publishedAt": "2026-12-19T07:53:59.000Z"
+        }
+      ],
+      "score": 0.111,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_20b13e09a3e80d46",
+      "title": "Detaljna prognoza za vikend, ali i kraj decembra: Evo i da li će biti SNEGA ZA NOVU GODINU I BOŽIĆ",
+      "snippet": "Posle hladnijih dana, pred nama je vikend koji obeležava snažno južno strujanje, priliv znatno toplijeg vazduha i naglo jačanje tople košave u Srbiji. Prema prognozama, danas i sutra biće veoma toplo, u nedelju čak 21 stepen.",
+      "url": "https://www.blic.rs/vremenska-prognoza/detaljna-prognoza-za-vikend-i-kraj-decembra-da-li-ce-biti-snega-za-novu-godinu-i/wfmerm1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FoHYk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yOWEyMzU5MzJmZTFlNjkzMDhlZTk2MTM5ZGQ1ZjI2ZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-19T05:29:00.000Z",
+      "updatedAt": "2026-12-19T05:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/detaljna-prognoza-za-vikend-i-kraj-decembra-da-li-ce-biti-snega-za-novu-godinu-i/wfmerm1",
+          "publishedAt": "2026-12-19T05:29:00.000Z"
+        }
+      ],
+      "score": 0.0897,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4dd2cba6625e75c0",
+      "title": "TEMPERATURA SKAČE NA 21 STEPEN, A ONDA DRASTIČNO ZAHLAĐENJE! Spremite se za vremenski obrt kakav se ne pamti: Tačno ovog datuma stižu ledeni dani i sneg",
+      "snippet": "Posle hladnijeg perioda, pred Srbijom je vikend sa toplom košavom i osetnijim otopljenjem, do čak 21 stepen, ali već od sredine sledeće nedelje stiže novi preokret koji bi u delove zemlje mogao da donese kišu, susnežicu i sneg.",
+      "url": "https://www.blic.rs/vremenska-prognoza/kada-stizu-zahladjenje-i-sneg-u-srbiju-u-decembru/wm28w2b",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F89tk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hOTM4NGU2N2ZmNGUwNjljMzZlYjBjNjNjMzIwNmY5Mi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-18T18:24:52.000Z",
+      "updatedAt": "2026-12-18T18:24:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/kada-stizu-zahladjenje-i-sneg-u-srbiju-u-decembru/wm28w2b",
+          "publishedAt": "2026-12-18T18:24:52.000Z"
+        }
+      ],
+      "score": 0.0441,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}
