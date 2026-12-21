@@ -199,24 +199,45 @@ export class StoryClusterer {
     this.signalThreshold = options.signalThreshold ?? DEFAULT_SIGNAL_MATCH_THRESHOLD;
   }
 
+  private buildClusterState(cluster: ClusterRow): ActiveClusterState | null {
+    const members = this.db.getClusterMembers(cluster.id);
+    if (members.length === 0) return null;
+
+    const lead =
+      members.find((m) => m.article.id === cluster.lead_article_id) ?? pickLeadArticle(members);
+    const memberStems = new Map<string, Set<string>>();
+    for (const m of members) {
+      memberStems.set(m.article.id, getDocumentStems(m.article.title_norm, m.article.snippet));
+    }
+    return { cluster, members, lead, memberStems };
+  }
+
   private loadActiveClusterStates(now: Date): ActiveClusterState[] {
     const activeRows = this.db.getActiveClusters(this.windowHours, now);
     const states: ActiveClusterState[] = [];
 
     for (const cluster of activeRows) {
-      const members = this.db.getClusterMembers(cluster.id);
-      if (members.length === 0) continue;
-
-      const lead =
-        members.find((m) => m.article.id === cluster.lead_article_id) ?? pickLeadArticle(members);
-      const memberStems = new Map<string, Set<string>>();
-      for (const m of members) {
-        memberStems.set(m.article.id, getDocumentStems(m.article.title_norm, m.article.snippet));
-      }
-      states.push({ cluster, members, lead, memberStems });
+      const state = this.buildClusterState(cluster);
+      if (state) states.push(state);
     }
 
     return states;
+  }
+
+  private allocateUniqueClusterId(articleId: string): string {
+    const baseId = `clu_${sha1Hex(articleId).slice(0, 16)}`;
+    if (!this.db.getClusterById(baseId)) {
+      return baseId;
+    }
+
+    for (let attempt = 2; attempt <= 1000; attempt += 1) {
+      const candidate = `clu_${sha1Hex(`${articleId}#${attempt}`).slice(0, 16)}`;
+      if (!this.db.getClusterById(candidate)) {
+        return candidate;
+      }
+    }
+
+    return `clu_${sha1Hex(`${articleId}#${Date.now()}#${Math.random()}`).slice(0, 16)}`;
   }
 
   private matchesCluster(
@@ -304,6 +325,7 @@ export class StoryClusterer {
       signalsMatched: 0,
     };
 
+    const activeCutoffIso = new Date(now.getTime() - this.windowHours * 3600 * 1_000).toISOString();
     const states = this.loadActiveClusterStates(now);
     const unclustered = this.db.getUnclusteredArticles(this.windowHours, now);
 
@@ -330,7 +352,35 @@ export class StoryClusterer {
         this.recalculateCluster(bestState);
         stats.joinedExisting += 1;
       } else {
-        const clusterId = `clu_${sha1Hex(incoming.article.id).slice(0, 16)}`;
+        const baseClusterId = `clu_${sha1Hex(incoming.article.id).slice(0, 16)}`;
+        const existingCluster = this.db.getClusterById(baseClusterId);
+        const alreadyInActiveStates =
+          existingCluster !== null && states.some((s) => s.cluster.id === existingCluster.id);
+
+        // Ako je stariji članak bio obrisan u pruneOldData (>72h), ali je njegov klaster preživeo
+        // zbog novijeg člana (izvan 36h aktivnog prozora), ponovo ga poveži ako i dalje pripada istoj priči.
+        if (existingCluster && !alreadyInActiveStates) {
+          const existingState = this.buildClusterState(existingCluster);
+          if (existingState && this.matchesCluster(incoming, incomingStems, existingState) > 0) {
+            this.db.assignArticleToCluster(incoming.article.id, existingCluster.id);
+            incoming.article.cluster_id = existingCluster.id;
+            existingState.members.push(incoming);
+            existingState.memberStems.set(incoming.article.id, incomingStems);
+            this.recalculateCluster(existingState);
+            if (
+              existingState.cluster.updated_at >= activeCutoffIso ||
+              existingState.cluster.first_seen_at >= activeCutoffIso
+            ) {
+              states.push(existingState);
+            }
+            stats.joinedExisting += 1;
+            continue;
+          }
+        }
+
+        const clusterId = existingCluster
+          ? this.allocateUniqueClusterId(incoming.article.id)
+          : baseClusterId;
         const newCluster: ClusterRow = {
           id: clusterId,
           lead_article_id: incoming.article.id,

@@ -141,12 +141,22 @@ export class ArticleDeduplicator {
   ): DedupDecision {
     const nowIso = now.toISOString();
 
-    // Nivo 1a: Tačna provera po kanonskom URL-u
+    // Nivo 1a: Tačna provera po kanonskom URL-u (glavni članci i već potisnuti duplikati)
     const byUrl = this.db.findArticleByCanonicalUrl(incoming.canonical_url);
     if (byUrl) {
       // Ako je postojeći članak bio bez slike ili uvoda, a sada ga imamo — tiho dopuni
       this.db.fillMissingArticleMetadata(byUrl.id, incoming.image_url, incoming.snippet);
       return { action: 'skip_exact_url', existingId: byUrl.id };
+    }
+
+    const byDuplicateUrl = this.db.findArticleDuplicateByUrl(incoming.canonical_url);
+    if (byDuplicateUrl) {
+      this.db.fillMissingArticleMetadata(
+        byDuplicateUrl.article_id,
+        incoming.image_url,
+        incoming.snippet
+      );
+      return { action: 'skip_exact_url', existingId: byDuplicateUrl.article_id };
     }
 
     // Nivo 1b: Tačna provera po hash-u normalizovanog naslova
