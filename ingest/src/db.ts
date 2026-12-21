@@ -582,6 +582,27 @@ export class NewsDatabase {
     }));
   }
 
+  public findArticleDuplicateByUrl(canonicalUrl: string): ArticleDuplicateRow | null {
+    const row = this.db
+      .prepare(`
+        SELECT article_id, duplicate_source_id, duplicate_url, reason, similarity, seen_at
+        FROM article_duplicates
+        WHERE duplicate_url = ?
+        LIMIT 1
+      `)
+      .get(canonicalUrl) as Record<string, unknown> | undefined;
+
+    if (!row) return null;
+    return {
+      article_id: String(row.article_id),
+      duplicate_source_id: String(row.duplicate_source_id),
+      duplicate_url: String(row.duplicate_url),
+      reason: String(row.reason) as DuplicateReason,
+      similarity: Number(row.similarity),
+      seen_at: String(row.seen_at),
+    };
+  }
+
   /**
    * Atomski zamenjuje slabiji/mlađi duplikat jačim/starijim člankom:
    * - novi članak nasleđuje `cluster_id`, postojeću sliku/uvod ako fali i sve prethodne duplikate
@@ -727,6 +748,14 @@ export class NewsDatabase {
       .all(cutoffIso, cutoffIso) as Array<Record<string, unknown>>;
 
     return rows.map((r) => this.mapClusterRow(r));
+  }
+
+  public getClusterById(clusterId: string): ClusterRow | null {
+    const row = this.db
+      .prepare('SELECT * FROM clusters WHERE id = ?')
+      .get(clusterId) as Record<string, unknown> | undefined;
+
+    return row ? this.mapClusterRow(row) : null;
   }
 
   public getClusterMembers(clusterId: string): ArticleWithWeight[] {
