@@ -1,10 +1,10 @@
 {
  "verzija": 1,
- "generisano": "2026-12-25T01:17:12+00:00",
+ "generisano": "2026-12-25T12:08:16+00:00",
  "izvori": {
   "eds": {
    "ok": true,
-   "broj": 41
+   "broj": 123
   },
   "bvk_kvarovi": {
    "ok": true,
@@ -16,11 +16,11 @@
   },
   "gsp": {
    "ok": true,
-   "broj": 22
+   "broj": 24
   },
   "radovi": {
    "ok": true,
-   "broj": 14
+   "broj": 51
   },
   "parking": {
    "ok": true,
@@ -28,94 +28,6 @@
   }
  },
  "eds": [
-  {
-   "datum": "2026-12-24",
-   "opstina": "Palilula",
-   "od": "11:00",
-   "do": "14:00",
-   "naselje": "Bg-krnjača",
-   "ulica": "Pančevački Put",
-   "brojevi": "148A-150,121-127A,131-137",
-   "ulicaCir": "ПАНЧЕВАЧКИ ПУТ",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Bul Kralj.aleksandra",
-   "brojevi": "92,98-122",
-   "ulicaCir": "БУЛ КРАЉ.АЛЕКСАНДРА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Golsvordijeva",
-   "brojevi": "29,33-33,37",
-   "ulicaCir": "ГОЛСВОРДИЈЕВА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Hadži-đerina",
-   "brojevi": "10-14,22-22,11-21,29-33",
-   "ulicaCir": "ХАЏИ-ЂЕРИНА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Mlatišumina",
-   "brojevi": "6A",
-   "ulicaCir": "МЛАТИШУМИНА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Molerova",
-   "brojevi": "86-88",
-   "ulicaCir": "МОЛЕРОВА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "08:30",
-   "do": "14:00",
-   "naselje": "",
-   "ulica": "Trnska",
-   "brojevi": "32,21",
-   "ulicaCir": "ТРНСКА",
-   "izvor": "Dan_0"
-  },
-  {
-   "datum": "2026-12-24",
-   "opstina": "Vračar",
-   "od": "09:00",
-   "do": "15:00",
-   "naselje": "",
-   "ulica": "Krunska",
-   "brojevi": "61-63F/8",
-   "ulicaCir": "КРУНСКА",
-   "izvor": "Dan_0"
-  },
   {
    "datum": "2026-12-25",
    "opstina": "Voždovac",
@@ -125,7 +37,7 @@
    "ulica": "Braće Milić",
    "brojevi": "5",
    "ulicaCir": "БРАЋЕ МИЛИЋ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -136,7 +48,7 @@
    "ulica": "Mileševska",
    "brojevi": "BB",
    "ulicaCir": "МИЛЕШЕВСКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -147,7 +59,7 @@
    "ulica": "Tomaša Ježa",
    "brojevi": "2-6,14",
    "ulicaCir": "ТОМАША ЈЕЖА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -158,7 +70,7 @@
    "ulica": "Bekerelova",
    "brojevi": "2-16A,20-24,28,1A-1G,5-17",
    "ulicaCir": "БЕКЕРЕЛОВА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -169,7 +81,7 @@
    "ulica": "Bul Kralj.aleksandra",
    "brojevi": "636-638A,642-642,650-656B,543-561A",
    "ulicaCir": "БУЛ КРАЉ.АЛЕКСАНДРА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -180,7 +92,7 @@
    "ulica": "Dvadesetsedmog Marta",
    "brojevi": "24-38,17B-19",
    "ulicaCir": "ДВАДЕСЕТСЕДМОГ МАРТА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -191,7 +103,7 @@
    "ulica": "Narodnog Fronta",
    "brojevi": "108A-122,134A-136,55-81E",
    "ulicaCir": "НАРОДНОГ ФРОНТА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -202,7 +114,7 @@
    "ulica": "Nikole Grulovića",
    "brojevi": "72-92,100,53,69A-79",
    "ulicaCir": "НИКОЛЕ ГРУЛОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -213,7 +125,7 @@
    "ulica": "Partizanska",
    "brojevi": "14-54,19-31,35-37,41-55,61-63",
    "ulicaCir": "ПАРТИЗАНСКА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -224,7 +136,7 @@
    "ulica": "Pirandelova",
    "brojevi": "24-24A,2A-20A,26-34,38,44-54,1-3B,7-17",
    "ulicaCir": "ПИРАНДЕЛОВА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -235,7 +147,7 @@
    "ulica": "Rade Kondića",
    "brojevi": "8A-10Ž,24,1,5A-5B",
    "ulicaCir": "РАДЕ КОНДИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -246,7 +158,7 @@
    "ulica": "Smederevski Put",
    "brojevi": "2-4F,1-3A",
    "ulicaCir": "СМЕДЕРЕВСКИ ПУТ",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -257,7 +169,7 @@
    "ulica": "Spomenka Gostića",
    "brojevi": "2-24",
    "ulicaCir": "СПОМЕНКА ГОСТИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -268,7 +180,7 @@
    "ulica": "Vladike Nikolaja Velimirovića",
    "brojevi": "2-16,28-30,34-44,1-3,13-17,31-33",
    "ulicaCir": "ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-25",
@@ -279,7 +191,7 @@
    "ulica": "Žikina",
    "brojevi": "2-24B,1-23",
    "ulicaCir": "ЖИКИНА",
-   "izvor": "Dan_1"
+   "izvor": "Dan_0"
   },
   {
    "datum": "2026-12-26",
@@ -290,7 +202,7 @@
    "ulica": "Braće Dolovac",
    "brojevi": "2-8,12-14,1,9",
    "ulicaCir": "БРАЋЕ ДОЛОВАЦ",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -301,7 +213,7 @@
    "ulica": "Braće Gavrajić",
    "brojevi": "46-48,52-74,78-80,84-86,90-100,104-108,114,120,126,134,142-150,154-162,166-196,200-206,210-224,37-41,47-71,75,79-81,85-99",
    "ulicaCir": "БРАЋЕ ГАВРАЈИЋ",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -312,7 +224,7 @@
    "ulica": "Braće Radić",
    "brojevi": "2-42,1-5,9,13-25",
    "ulicaCir": "БРАЋЕ РАДИЋ",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -323,7 +235,7 @@
    "ulica": "Dvanaestog Avgusta",
    "brojevi": "2-22,26-74,78-114A,118-132,1-1,5-79,85-117,123-125",
    "ulicaCir": "ДВАНАЕСТОГ АВГУСТА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -334,7 +246,7 @@
    "ulica": "Mala Amerika",
    "brojevi": "2-14,84-88,92,1-19,29,43,75",
    "ulicaCir": "МАЛА АМЕРИКА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -345,7 +257,7 @@
    "ulica": "Momira Pucarevića",
    "brojevi": "2-18,1-29",
    "ulicaCir": "МОМИРА ПУЦАРЕВИЋА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -356,7 +268,7 @@
    "ulica": "Novosadska",
    "brojevi": "2-12,18-20,21",
    "ulicaCir": "НОВОСАДСКА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -367,7 +279,7 @@
    "ulica": "Osamnaestog Maja",
    "brojevi": "2-10,1-9,13-25",
    "ulicaCir": "ОСАМНАЕСТОГ МАЈА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -378,7 +290,7 @@
    "ulica": "Partizanskih Baza",
    "brojevi": "2-4,8-16,24,28,1,11-17,21,27-33",
    "ulicaCir": "ПАРТИЗАНСКИХ БАЗА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -389,7 +301,7 @@
    "ulica": "Pere Kojadinovića",
    "brojevi": "4,8-16,20-22,32-34,1-3,7-21,29,33,41-43",
    "ulicaCir": "ПЕРЕ КОЈАДИНОВИЋА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -400,7 +312,7 @@
    "ulica": "Rašina Bara",
    "brojevi": "2-16,20-36,3-13,17-47",
    "ulicaCir": "РАШИНА БАРА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -411,7 +323,7 @@
    "ulica": "Vlade Obradovića-kamenog",
    "brojevi": "4,10-10,14,20-34,40-48,56-56,60-98D,102-120A,124-144,148-168,172-176,180-184,188,232,1,5-7,11-19,23-63,67-69,73,79-81,85,89-91,97,101-103,145",
    "ulicaCir": "ВЛАДЕ ОБРАДОВИЋА-КАМЕНОГ",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -422,7 +334,7 @@
    "ulica": "Špringerova",
    "brojevi": "2-2B,14-26,1-25,29-31",
    "ulicaCir": "ШПРИНГЕРОВА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -433,7 +345,7 @@
    "ulica": "Štrkova",
    "brojevi": "2,10",
    "ulicaCir": "ШТРКОВА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -444,7 +356,7 @@
    "ulica": "Žrtava Fašizma",
    "brojevi": "2-28,1-5,9-33A,43",
    "ulicaCir": "ЖРТАВА ФАШИЗМА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -455,7 +367,7 @@
    "ulica": "Jove Ilića",
    "brojevi": "102",
    "ulicaCir": "ЈОВЕ ИЛИЋА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -466,7 +378,7 @@
    "ulica": "Koste Jovanovića",
    "brojevi": "82,87",
    "ulicaCir": "КОСТЕ ЈОВАНОВИЋА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
   },
   {
    "datum": "2026-12-26",
@@ -477,7 +389,997 @@
    "ulica": "Prilučka",
    "brojevi": "4",
    "ulicaCir": "ПРИЛУЧКА",
-   "izvor": "Dan_2"
+   "izvor": "Dan_1"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Savski Venac",
+   "od": "09:00",
+   "do": "15:00",
+   "naselje": "",
+   "ulica": "Užička",
+   "brojevi": "41B",
+   "ulicaCir": "УЖИЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Bečmenskih Ilegalaca",
+   "brojevi": "2-8,12-22,32,3-21",
+   "ulicaCir": "БЕЧМЕНСКИХ ИЛЕГАЛАЦА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Bore Jovanovića",
+   "brojevi": "2-6,10-12,16,5,105,16-18,59,81,91-97",
+   "ulicaCir": "БОРЕ ЈОВАНОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Branka Pešića",
+   "brojevi": "2-24,30-38,1-7,13,19-23,27,31-31Đ",
+   "ulicaCir": "БРАНКА ПЕШИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Branka Ćopića",
+   "brojevi": "2-4,8,14,1-13",
+   "ulicaCir": "БРАНКА ЋОПИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Braće Ljubinković",
+   "brojevi": "2-8,12-48,52-64,68-74,78-82,86-110,146,150-152,162,1-17,21-75,85-105,109-111,115-117A",
+   "ulicaCir": "БРАЋЕ ЉУБИНКОВИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Braće Ćosić",
+   "brojevi": "2,1-3",
+   "ulicaCir": "БРАЋЕ ЋОСИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Brestovačka",
+   "brojevi": "18",
+   "ulicaCir": "БРЕСТОВАЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Dečanska",
+   "brojevi": "2,8-28,1-3,7-23",
+   "ulicaCir": "ДЕЧАНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Dobanovačka",
+   "brojevi": "2-30,34-66,96,100-102,124,3-25,33-37,43,51-61,87,93,97-99",
+   "ulicaCir": "ДОБАНОВАЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Dušana Antonijevića",
+   "brojevi": "6-8a,16-22,1-3,9-13,17-21,27",
+   "ulicaCir": "ДУШАНА АНТОНИЈЕВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Dušana Sremčevića",
+   "brojevi": "2-4,1-5",
+   "ulicaCir": "ДУШАНА СРЕМЧЕВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Dušana Stojanovića",
+   "brojevi": "2-10,14-34,38-40,62,1-7A,15-17,21,31,35",
+   "ulicaCir": "ДУШАНА СТОЈАНОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Dušana Vukasovića",
+   "brojevi": "2-76,80-96,100,104-106,112,1-13,17-81,93",
+   "ulicaCir": "ДУШАНА ВУКАСОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Dvadesetčetvrtog Marta",
+   "brojevi": "4-6,10A-12,22G,13,25-29",
+   "ulicaCir": "ДВАДЕСЕТЧЕТВРТОГ МАРТА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Gaje Jovanovića",
+   "brojevi": "2V-6,1-3",
+   "ulicaCir": "ГАЈЕ ЈОВАНОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Gavrilovićeva",
+   "brojevi": "2-4,10-12,18,1-25",
+   "ulicaCir": "ГАВРИЛОВИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Glavna",
+   "brojevi": "BB,2-20,24-48,52-88,92,96,100-118,122-124,128-134,142,152,156,252-258,262,268,272,278-280,300,348,352,378,384,400-402,406,412,416-418,436,448,1-5,9-61,65-115,121-131,135-137,141,159-161A",
+   "ulicaCir": "ГЛАВНА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Heroja Pinkija",
+   "brojevi": "2-4,8-30,34,38,140,1-47,51,153-155,165",
+   "ulicaCir": "ХЕРОЈА ПИНКИЈА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Ive Andrića",
+   "brojevi": "BB,8-8a,12-16,20-22,26,32,48b-48lj,5-17",
+   "ulicaCir": "ИВЕ АНДРИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Javorska",
+   "brojevi": "bb,4,24-26,32-34,7,19",
+   "ulicaCir": "ЈАВОРСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Jedanaestog Oktobra",
+   "brojevi": "BB,2-56,60-150,160-210,220-232,238-244,258,262-266,1-17,21-121,125-149,153-177,183-191,195-205,209,213-219,223-225,229-231,237-239,247,285",
+   "ulicaCir": "ЈЕДАНАЕСТОГ ОКТОБРА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Jovanovićeva",
+   "brojevi": "6,26,5-13,21,25-27,37,41",
+   "ulicaCir": "ЈОВАНОВИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Krčedinska",
+   "brojevi": "4A-6,10,14-22,28-40,46-46,9-11,19",
+   "ulicaCir": "КРЧЕДИНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Lazara Popovića",
+   "brojevi": "6-8,14,18,3-7,11,15-17,27",
+   "ulicaCir": "ЛАЗАРА ПОПОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Loznička",
+   "brojevi": "8-10",
+   "ulicaCir": "ЛОЗНИЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Ključ",
+   "ulica": "Majke Angeline",
+   "brojevi": "2C,12",
+   "ulicaCir": "МАЈКЕ АНГЕЛИНЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Maksin Sokak",
+   "brojevi": "2-22,1-11",
+   "ulicaCir": "МАКСИН СОКАК",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Miroslava Čobanovića Uče",
+   "brojevi": "4,8,12,31Đ",
+   "ulicaCir": "МИРОСЛАВА ЧОБАНОВИЋА УЧЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Nade Bubnić",
+   "brojevi": "2,8,16,22,26-38,1,5-13,19-23",
+   "ulicaCir": "НАДЕ БУБНИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Nikole Tesle",
+   "brojevi": "2-20,5,9-15,19-23",
+   "ulicaCir": "НИКОЛЕ ТЕСЛЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Nove Nikolića",
+   "brojevi": "4,1-11",
+   "ulicaCir": "НОВЕ НИКОЛИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Omladinskih Brigada",
+   "brojevi": "2-4,8,12,30,82,86-90,5-7,13,17,23,27A,41,47-47D,55B-57E,67-69",
+   "ulicaCir": "ОМЛАДИНСКИХ БРИГАДА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Osmog Marta",
+   "brojevi": "2-12,16-22",
+   "ulicaCir": "ОСМОГ МАРТА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Paje Jovanovića",
+   "brojevi": "2-6,10,7,13",
+   "ulicaCir": "ПАЈЕ ЈОВАНОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Partizanska",
+   "brojevi": "2-12,16-22",
+   "ulicaCir": "ПАРТИЗАНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Petra Dobrena",
+   "brojevi": "62,188,452,151-153,181",
+   "ulicaCir": "ПЕТРА ДОБРЕНА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Petra Kočića",
+   "brojevi": "6,1-3,7,11",
+   "ulicaCir": "ПЕТРА КОЧИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Poljska",
+   "brojevi": "2-4,12-14,18,26,40-46,54-60",
+   "ulicaCir": "ПОЉСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Surčin",
+   "ulica": "Potok",
+   "brojevi": "3-5",
+   "ulicaCir": "ПОТОК",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Progarska",
+   "brojevi": "2-4,12-22,9",
+   "ulicaCir": "ПРОГАРСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Radeta Jotića",
+   "brojevi": "10-12,22,36,44,48-54,66,1,5-7,11-15,19-23A,31-33,37-43,47",
+   "ulicaCir": "Радета Јотића",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Ranka Radišića",
+   "brojevi": "2-6,10-12,1-11",
+   "ulicaCir": "Ранка Радишића",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Save Kovačevića",
+   "brojevi": "2-14,18-20,26-34,38-94,102A-104,108-110,116-116A,142,11-17B,21-51,57-59,65-71,81",
+   "ulicaCir": "САВЕ КОВАЧЕВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Surčin",
+   "ulica": "Sedam Samuraja",
+   "brojevi": "4-6",
+   "ulicaCir": "СЕДАМ САМУРАЈА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Surčin",
+   "ulica": "Sremskih Bećara",
+   "brojevi": "2,3,7-11",
+   "ulicaCir": "СРЕМСКИХ БЕЋАРА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Stevana Radišića",
+   "brojevi": "2-4,14,18,32,54,58,62,66-68,72,80,92,98-100,118,122-126,130,1-25a,29,33-39,45-53,57,85,103-105",
+   "ulicaCir": "СТЕВАНА РАДИШИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Stevana Raičkovića",
+   "brojevi": "2-16",
+   "ulicaCir": "СТЕВАНА РАИЧКОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Tolinačka",
+   "brojevi": "14,18-36,1-7,11-25,29-53,57",
+   "ulicaCir": "ТОЛИНАЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Surčin",
+   "ulica": "Tristana i Izolde",
+   "brojevi": "1-5,9",
+   "ulicaCir": "ТРИСТАНА И ИЗОЛДЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Vaska Pope",
+   "brojevi": "1",
+   "ulicaCir": "ВАСКА ПОПЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Višnjička",
+   "brojevi": "4,8-10",
+   "ulicaCir": "ВИШЊИЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Vlade Nedeljkovića",
+   "brojevi": "2-4,20",
+   "ulicaCir": "ВЛАДЕ НЕДЕЉКОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Jakovo",
+   "ulica": "Vožda Karađorđa",
+   "brojevi": "bb",
+   "ulicaCir": "ВОЖДА КАРАЂОРЂА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Vuka Isakovića",
+   "brojevi": "4,8-10,16,20,24-26,36,42",
+   "ulicaCir": "ВУКА ИСАКОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Vuka Karadžića",
+   "brojevi": "2-18,1-9,13-13A",
+   "ulicaCir": "ВУКА КАРАЏИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Zmaj Ognjenog Vuka",
+   "brojevi": "2-6,10,16,20-28,1,7-23,27-29,33",
+   "ulicaCir": "ЗМАЈ ОГЊЕНОГ ВУКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Petrovčić",
+   "ulica": "Ćirino Sokače",
+   "brojevi": "2-4",
+   "ulicaCir": "ЋИРИНО СОКАЧЕ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Surčin",
+   "od": "08:30",
+   "do": "14:30",
+   "naselje": "Bečmen",
+   "ulica": "Đure Jakšića",
+   "brojevi": "6,12b,20,26,32A,88-90,106A,114-120,126,1-15,19-23,27đ,31-35A,39A,45,85-87,109,113-117",
+   "ulicaCir": "ЂУРЕ ЈАКШИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Voždovac",
+   "od": "08:30",
+   "do": "14:00",
+   "naselje": "Ripanj",
+   "ulica": "Palanački Potok",
+   "brojevi": "26,32,36,40-48,80,17,21-23,27-33,37A-39,47",
+   "ulicaCir": "ПАЛАНАЧКИ ПОТОК",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Voždovac",
+   "od": "08:30",
+   "do": "14:00",
+   "naselje": "Ripanj",
+   "ulica": "Timočki Put",
+   "brojevi": "70-82,86-90,94,98-104A,21,25-25A,29-37,87",
+   "ulicaCir": "ТИМОЧКИ ПУТ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Ace Tričkovića",
+   "brojevi": "2-10,1-3",
+   "ulicaCir": "АЦЕ ТРИЧКОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Beogradska",
+   "brojevi": "108-110,114-138,142-146,152-192,196-198,111-119,125-159,163-197",
+   "ulicaCir": "БЕОГРАДСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "15:00",
+   "naselje": "Sremčica",
+   "ulica": "Doljanska",
+   "brojevi": "110-114,124V,97-105,109",
+   "ulicaCir": "ДОЉАНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Doljanska",
+   "brojevi": "6A-26,13-29",
+   "ulicaCir": "ДОЉАНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Gnjionska",
+   "brojevi": "2,6",
+   "ulicaCir": "ГЊИОНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Hanska",
+   "brojevi": "2-2B,12,16-18,1-1V,15-19,23,27-29",
+   "ulicaCir": "ХАНСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Jeličićev Venac",
+   "brojevi": "2A-10,32-38,1-11,31-33",
+   "ulicaCir": "ЈЕЛИЧИЋЕВ ВЕНАЦ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Jeličićeva",
+   "brojevi": "2-2A,10,1A-5",
+   "ulicaCir": "ЈЕЛИЧИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Kiridžijska",
+   "brojevi": "4,1-3",
+   "ulicaCir": "КИРИЏИЈСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Longinova",
+   "brojevi": "2-10,16,1-19",
+   "ulicaCir": "ЛОНГИНОВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Lukićeva",
+   "brojevi": "4-14A,20-46,50-64,72,1-27,31-45,49-67B,77A-85",
+   "ulicaCir": "ЛУКИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Milke i Toše Rusa",
+   "brojevi": "2-4,8,5-13",
+   "ulicaCir": "МИЛКЕ И ТОШЕ РУСА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Petra Nikšića",
+   "brojevi": "2-12,1-9",
+   "ulicaCir": "ПЕТРА НИКШИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Porodice Ilić",
+   "brojevi": "2-20,1-5,9-11",
+   "ulicaCir": "ПОРОДИЦЕ ИЛИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Porodice Mihailović",
+   "brojevi": "2-2A,6-8,12-24,1-5,9-9A,13-15,19",
+   "ulicaCir": "ПОРОДИЦЕ МИХАИЛОВИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Porodice Pantelić",
+   "brojevi": "4-6,1-9,13",
+   "ulicaCir": "ПОРОДИЦЕ ПАНТЕЛИЋ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Ranka Marinkovića",
+   "brojevi": "2,10,5-7,11-15",
+   "ulicaCir": "РАНКА МАРИНКОВИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Sarićeva",
+   "brojevi": "5-5",
+   "ulicaCir": "САРИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Siluanova",
+   "brojevi": "2-14,3-7,11-17",
+   "ulicaCir": "СИЛУАНОВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Siniše Nemanjića",
+   "brojevi": "2-4,8-10,1A,5-9",
+   "ulicaCir": "СИНИШЕ НЕМАЊИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Todorovićeva",
+   "brojevi": "2-4,1-9A",
+   "ulicaCir": "ТОДОРОВИЋЕВА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Trebeška",
+   "brojevi": "2-14,1-3,9A-13",
+   "ulicaCir": "ТРЕБЕШКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Učitelja Živka",
+   "brojevi": "12A-12B",
+   "ulicaCir": "УЧИТЕЉА ЖИВКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "",
+   "ulica": "Zorana Matića",
+   "brojevi": "4,10-18,3B-5",
+   "ulicaCir": "ЗОРАНА МАТИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Čitačka",
+   "brojevi": "2-22B,26-28,32-34,38-40A,44-60,1-25,29-39",
+   "ulicaCir": "ЧИТАЧКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Školska",
+   "brojevi": "2A-18,5-23,29-33A",
+   "ulicaCir": "ШКОЛСКА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Školski Venac",
+   "brojevi": "2-4,10-12A,18-20,1,15-21,25",
+   "ulicaCir": "ШКОЛСКИ ВЕНАЦ",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Živana Tanića",
+   "brojevi": "6",
+   "ulicaCir": "ЖИВАНА ТАНИЋА",
+   "izvor": "Dan_3"
+  },
+  {
+   "datum": "2026-12-28",
+   "opstina": "Čukarica",
+   "od": "09:00",
+   "do": "17:00",
+   "naselje": "Sremčica",
+   "ulica": "Živanićeva",
+   "brojevi": "2-16,1-9B,15",
+   "ulicaCir": "ЖИВАНИЋЕВА",
+   "izvor": "Dan_3"
   }
  ],
  "direktni": [
@@ -818,12 +1720,40 @@
    "url": "https://www.bvk.rs/planirani-radovi/"
   },
   {
+   "id": "gsp-aktuelne-1177",
+   "category": "prevoz",
+   "opstina": "Novi Beograd",
+   "ulica": "Bulevar Mihajla Pupina",
+   "brojevi": "",
+   "timeWindow": "26.12. – 27.12.",
+   "transitLines": [
+    "17",
+    "73",
+    "81",
+    "82",
+    "83",
+    "85",
+    "88",
+    "610",
+    "611",
+    "81L",
+    "706N",
+    "707N"
+   ],
+   "vaziOd": "2026-12-26",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za javni prevoz (aktuelne izmene)",
+   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Bulevar Mihajla Pupina – Faza 4 Linije: 17, 73, 81, 82, 83, 85, 88, 610, 611, 81L, 706N, 707N.",
+   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1177"
+  },
+  {
    "id": "gsp-aktuelne-1174",
    "category": "prevoz",
    "opstina": "Novi Beograd",
    "ulica": "Bulevar Mihajla Pupina",
    "brojevi": "",
-   "timeWindow": "22.12. – 27.12.",
+   "timeWindow": "22.12. – 25.12.",
    "transitLines": [
     "17",
     "73",
@@ -842,11 +1772,29 @@
     "711"
    ],
    "vaziOd": "2026-12-22",
-   "vaziDo": "2026-12-27",
+   "vaziDo": "2026-12-25",
    "urgencyLevel": 2,
    "sourceName": "Sekretarijat za javni prevoz (aktuelne izmene)",
    "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Bulevar Mihajla Pupina – Faza 3 Linije: 17, 73, 81, 82, 83, 85, 88, 610, 611, 81L, 706N, 707N, 16, 613, 711.",
    "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1174"
+  },
+  {
+   "id": "gsp-aktuelne-1176",
+   "category": "prevoz",
+   "opstina": "Beograd",
+   "ulica": "više lokacija",
+   "brojevi": "",
+   "timeWindow": "27.12. – 27.12.",
+   "transitLines": [
+    "60",
+    "9A"
+   ],
+   "vaziOd": "2026-12-27",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za javni prevoz (aktuelne izmene)",
+   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom održavanja manifestacije „Ušće Novogodišnja humanitarna trka za Barič 2026\" Linije: 60, 9A.",
+   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1176"
   },
   {
    "id": "gsp-aktuelne-962",
@@ -1302,6 +2250,636 @@
    "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/649"
   },
   {
+   "id": "radovi-bgsaobracaj-vojvodjanska",
+   "category": "radovi",
+   "opstina": "Novi Beograd",
+   "ulica": "Vojvođanska",
+   "brojevi": "",
+   "timeWindow": "25.12. – 17.05.",
+   "vaziOd": "2026-12-25",
+   "vaziDo": "2027-05-17",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja tokom radova na izgradnji dela tunelske veze od ul. Karađorđeva do Dunavske padine - Faza 1. (25.12. – 17.05.): Tokom izvođenja pripremnih radova na izgradnji linijskog infrastrukturnog objekta – dela tunelske veze od Karađorđeve ulice do Dunavske padine, kao i radova na zaštiti i izmeštanju instalacija, u periodu od 21....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-surcinska",
+   "category": "radovi",
+   "opstina": "Novi Beograd",
+   "ulica": "Surčinska",
+   "brojevi": "",
+   "timeWindow": "25.12. – 17.05.",
+   "vaziOd": "2026-12-25",
+   "vaziDo": "2027-05-17",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Radovi u Surčinskoj i Vojvođanskoj (25.12. – 17.05.): Tokom radova na asfaltiranju i uređenju ulica i opštinskih puteva na teritoriji grada Beograda, koje izvodi JP \"Putevi Beograda\", biće izmenjen režim saobraćaja u ul. Vojvođanskoj, od ul. Aerodrom Beograd do ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-lepe-stamenkovic",
+   "category": "radovi",
+   "opstina": "Palilula",
+   "ulica": "Lepe Stamenković",
+   "brojevi": "",
+   "timeWindow": "od 23.12.",
+   "vaziOd": "",
+   "vaziDo": "",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Lepe Stamenković (od 23.12.): Tokom izvođenja radova na rekonstrukciji u zaštitnom pojasu distributivne vodovodne mreže, koje izvodi JKP „Beogradski vodovod i kanalizacija“, doći će do zauzeća i raskopavanja kolovoza u ul. Lepe Stamenković u zoni...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-nikse-gradija",
+   "category": "radovi",
+   "opstina": "Zvezdara",
+   "ulica": "Nikše Gradija",
+   "brojevi": "",
+   "timeWindow": "22.12. – 27.12.",
+   "vaziOd": "2026-12-22",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Nikše Gradija (22.12. – 27.12.): Tokom izvođenja radova na izgradnji jednostrano uzidanog stambenog objekta, doći će do zauzeća kolovoza i obustave saobraćaja u ul. Nikše Gradija u zoni br. 14 , na teritoriji gradske opštine Zvezdara, u vremenskom...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-bulevar-mihajla-pupina",
+   "category": "radovi",
+   "opstina": "Novi Beograd",
+   "ulica": "Bulevar Mihajla Pupina",
+   "brojevi": "",
+   "timeWindow": "22.12. – 27.12.",
+   "vaziOd": "2026-12-22",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Radovi u Bulevaru Mihajla Pupina (22.12. – 27.12.): Tokom izvođenja radova na redovnom održavanju ulica i opštinskih puteva, koje izvodi JKP \"Beograd put\", doći će do izmene režima saobraćaja i zauzeća kolovoza (desne kolovozne trake) u Bulevaru Mihajla Pupina , od...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-brace-smiljanic",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Braće Smiljanić",
+   "brojevi": "",
+   "timeWindow": "21.12. – 30.12.",
+   "vaziOd": "2026-12-21",
+   "vaziDo": "2026-12-30",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Braće Smiljanić (21.12. – 30.12.): ​ Tokom izvođenja radova na izgradnji prve faze uređenja u okviru kompleksa groblja, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., doći će do obustave saobraćaja i...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-dusana-vlajica",
+   "category": "radovi",
+   "opstina": "Čukarica",
+   "ulica": "Dušana Vlajića",
+   "brojevi": "",
+   "timeWindow": "21.12. – 31.12.",
+   "vaziOd": "2026-12-21",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Dušana Vlajića (21.12. – 31.12.): Tokom izvođenja radova na redovnom održavanju, koje izvodi JKP „Beograd put“, doći će do izmene režima saobraćaja u levoj kolovznoj traci u ul. Dušana Vlajića , od Vodovodske do ul. Braće Škerović, u vremenskom...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-valjevska",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Valjevska",
+   "brojevi": "",
+   "timeWindow": "21.12. – 25.12.",
+   "vaziOd": "2026-12-21",
+   "vaziDo": "2026-12-25",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u Valjevskoj (21.12. – 25.12.): Tokom izvođenja radova u zaštitnom pojasu, koje izvodi Grad Beograd, za potrebe JKP „Beogradske elektrane”, doći će do izmene režima saobraćaja, zauzeća i raskopavanja kolovoza u ul. Valjevskoj , faza 1, na...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-bolnica-bezanijska-kosa",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Bolnica Bežanijska Kosa",
+   "brojevi": "",
+   "timeWindow": "17.12. – 01.06.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2027-06-01",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Bolnica Bežanijska kosa (stari naziv Dr Žorža Matea) (17.12. – 01.06.): Tokom izvođenja radova na redovnom održavanju ulica i opštinskih puteva, koje izvodi JKP „Beograd put“, biće obustavljen saobraćaj u ul. Bolnica Bežanijska kosa (stari naziv Dr Žorža Matea), od ul. Marije Bursać do...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-bulevar-patrijarha-pavla",
+   "category": "radovi",
+   "opstina": "Rakovica",
+   "ulica": "Bulevar Patrijarha Pavla",
+   "brojevi": "",
+   "timeWindow": "17.12. – 01.06.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2027-06-01",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Bulevaru Patrijarha Pavla (17.12. – 01.06.): ​ ​ Tokom izvođenja radova na faznoj izgradnji i rekonstrukciji saobraćajnice, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., doći će do obustave saobraćaja u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-rekonstrukciji-mosta-na-zeleznicka-stanici-novi-beograd",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Rekonstrukciji Mosta na Železnička Stanici Novi Beograd",
+   "brojevi": "",
+   "timeWindow": "16.12. – 01.03.",
+   "vaziOd": "2026-12-16",
+   "vaziDo": "2027-03-01",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Radovi na rekonstrukciji mosta na železničkoj stanici Novi Beograd (16.12. – 01.03.): Tokom izvođenja radova na rekonstrukciji mosta na železničkoj stanici Novi Beograd, koje izvodi Republika Srbija, Ministarstvo građevinarstva, saobraćaja i infrastrukture iz Beograda, doći će do obustave saobraćaja,...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-grahovska",
+   "category": "radovi",
+   "opstina": "Vračar",
+   "ulica": "Grahovska",
+   "brojevi": "",
+   "timeWindow": "14.12. – 28.12.",
+   "vaziOd": "2026-12-14",
+   "vaziDo": "2026-12-28",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Grahovskoj (14.12. – 28.12.): ​ Tokom izvođenja radova na izgradnji dvostrano uzidanog stambenog objekta na KP 3476 KO Vračar, doći će do obustave saobraćaja, zauzeća kolovoza u ul. Grahovskoj u zoni kućnog br. 23 , na teritoriji gradske opštine...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vojvode-djurovica",
+   "category": "radovi",
+   "opstina": "Voždovac",
+   "ulica": "Vojvode Đurovića",
+   "brojevi": "",
+   "timeWindow": "14.12. – 28.12.",
+   "vaziOd": "2026-12-14",
+   "vaziDo": "2026-12-28",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vojvode Đurovića (14.12. – 28.12.): Tokom izvođenja radova na rekonstrukciji vodovodne mreže, koje izvodi JKP „Beogradski vodovod i kanalizacija“, doći će do obustave saobraćaja, zauzeća i raskopavanja kolovoza u ul. Vojvode Đurovića, od ul. Danijelove...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-velizara-stankovica",
+   "category": "radovi",
+   "opstina": "Rakovica",
+   "ulica": "Velizara Stankovića",
+   "brojevi": "",
+   "timeWindow": "17.12. – 27.12.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Velizara Stankovića (17.12. – 27.12.): Tokom izvođenja radova na hitnom preseljenju proizvodnog pogona, doće će do zauzeća trotoara i kolovza, u ul. Velizara Stankovića ispred k. br. 63, dana 13.12.2026. godine Obustava saobraćaja u Novogradskoj...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-novogradska",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Novogradska",
+   "brojevi": "",
+   "timeWindow": "17.12. – 27.12.",
+   "vaziOd": "2026-12-17",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Novogradskoj (17.12. – 27.12.): Tokom radova n a izgradnji distributivne toplovodne mreže u okviru regulacije postojećih saobraćajnica, koje izvodi Grad Beograd, za potrebe JKP „Beogradske elektrane”, doći će do obustave saobraćaja, zauzeća i...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vida-latkovica",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Vida Latkovića",
+   "brojevi": "",
+   "timeWindow": "20.01. – 29.01.",
+   "vaziOd": "2027-01-20",
+   "vaziDo": "2027-01-29",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Vida Latkovića (20.01. – 29.01.): Tokom izgradnje telekomunikacione optičke mreže za potrebe pripreme sledeće generacije širokopojasne veze za škole u ruralnim oblastima u belim zonama, koje izvodi Ministarstvo informisanja i telekomunikacija,...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-ugljese-bogunovica",
+   "category": "radovi",
+   "opstina": "Voždovac",
+   "ulica": "Uglješe Bogunovića",
+   "brojevi": "",
+   "timeWindow": "18.12. – 19.01.",
+   "vaziOd": "2026-12-18",
+   "vaziDo": "2027-01-19",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Uglješe Bogunovića (18.12. – 19.01.): Tokom izgradnje telekomunikacione optičke mreže za potrebe pripreme sledeće generacije širokopojasne veze za škole u ruralnim oblastima u belim zonama, koje izvodi Ministarstvo informisanja i telekomunikacija, biće...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vasica",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Vasića",
+   "brojevi": "",
+   "timeWindow": "30.01. – 13.02.",
+   "vaziOd": "2027-01-30",
+   "vaziDo": "2027-02-13",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Vasića (Orašac) (30.01. – 13.02.): Tokom izgradnje telekomunikacione optičke mreže za potrebe pripreme sledeće generacije širokopojasne veze za škole u ruralnim oblastima u belim zonama, koje izvodi Ministarstvo informisanja i telekomunikacija, biće...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-sumatovacka",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Šumatovačka",
+   "brojevi": "",
+   "timeWindow": "03.12. – 27.12.",
+   "vaziOd": "2026-12-03",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Šumatovačkoj (03.12. – 27.12.): ​ ​ Tokom izvođenja radova na obezbeđenju temeljne jame, doći će do zauzeća kolovoza i obustave saobraćaja u ul. Šumatovačkoj , na teritoriji opštine Vračar, u vremenskom periodu od 1. 12. 2026. godine do 9. 2. 2027....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vladimira-tomanovica",
+   "category": "radovi",
+   "opstina": "Zvezdara",
+   "ulica": "Vladimira Tomanovića",
+   "brojevi": "",
+   "timeWindow": "03.12. – 27.12.",
+   "vaziOd": "2026-12-03",
+   "vaziDo": "2026-12-27",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vladimira Tomanovića (03.12. – 27.12.): Tokom izvođenja radova na izgradnji opšte kanalizacije, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., biće obustavljen saobraćaj, zauzet i raskopan kolovoza u ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-karadjordjeva",
+   "category": "radovi",
+   "opstina": "Savski Venac",
+   "ulica": "Karađorđeva",
+   "brojevi": "",
+   "timeWindow": "01.12. – 21.02.",
+   "vaziOd": "2026-12-01",
+   "vaziDo": "2027-02-21",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Karađorđevoj (01.12. – 21.02.): Tokom radova na građevinskoj parceli, na teritoriji Gradske opštine Savski venac, biće izmenjen režim saobraćaja, zauzeti i raskopani delovi kolovoza, tramvajskih baštica i trotoara u ul. Karađorđevoj , od kružne...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vladimira-popovica",
+   "category": "radovi",
+   "opstina": "Savski venac",
+   "ulica": "Vladimira Popovića",
+   "brojevi": "",
+   "timeWindow": "18.11. – 31.12.",
+   "vaziOd": "2026-11-18",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vladimira Popovića (18.11. – 31.12.): Tokom izvođenja radova na izgradnji dela ulice Vladimira Popovića, koje izvodi Direkcija za građevinsko zemljište i izgradnju Beograda J.P., doći će do obustave saobraćaja i zauzeća kolovoza na raskrsnici ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vlajkoviceva",
+   "category": "radovi",
+   "opstina": "Stari grad",
+   "ulica": "Vlajkovićeva",
+   "brojevi": "",
+   "timeWindow": "14.11. – 01.05.",
+   "vaziOd": "2026-11-14",
+   "vaziDo": "2027-05-01",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Vlajkovićevoj i Kosovskoj (14.11. – 01.05.): Tokom radova na izgradnji podzemne javne garaže, koje izvodi „CSI PARKING INVESTMENT DOO“, biće izmenjen režim saobraćaja, zauzet trotoar u ul. Vlajkovićevoj , od Trga Nikole Pašića do ul. Kosovske, ispred K. P....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-jurija-gagarina",
+   "category": "radovi",
+   "opstina": "Novi Beograd",
+   "ulica": "Jurija Gagarina",
+   "brojevi": "",
+   "timeWindow": "17.11. – 31.12.",
+   "vaziOd": "2026-11-17",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Radovi u ul. Jurija Gagarina (17.11. – 31.12.): ​ Tokom izvođenja radova na izgradnji sekundarne fekalne kanalizacije u regulaciji postojeće saobraćajnice, koje izvodi Grad Beograd - Direkcija za građevinsko zemljište i izgradnju Beograda J.P., doći će do izmene...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-ivankovacka",
+   "category": "radovi",
+   "opstina": "Vračar",
+   "ulica": "Ivankovačka",
+   "brojevi": "",
+   "timeWindow": "13.11. – 18.06.",
+   "vaziOd": "2026-11-13",
+   "vaziDo": "2027-06-18",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Ivankovačkoj (13.11. – 18.06.): Tokom radova na izgradnji dvostrano uzidanog stambeno-poslovnog objekta, doći će do obustave saobraćaja, zauzeća kolovoza i ukidanja tri parking mesta u ul. Ivankovačkoj, svakog utorka i petka, u periodu od...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-milorada-gavrilovica",
+   "category": "radovi",
+   "opstina": "Stari Grad",
+   "ulica": "Milorada Gavrilovića",
+   "brojevi": "",
+   "timeWindow": "10.11. – 29.12.",
+   "vaziOd": "2026-11-10",
+   "vaziDo": "2026-12-29",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaj u ul. Milorada Gavrilovića, Stari grad (10.11. – 29.12.): Tokom radova na izgradnji dvostrano uzidanog stambeno-poslovnog objekta, koje izvodi „MG10“ d.o.o. biće zauzet kolovoz i pet parking mesta u ul. Milorada Gavrilovića u zoni kućnog br. 10, u periodu od 11.11.2026....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-velimira-bate-zivojinovica",
+   "category": "radovi",
+   "opstina": "Vračar",
+   "ulica": "Velimira Bate Živojinovića",
+   "brojevi": "",
+   "timeWindow": "10.11. – 29.12.",
+   "vaziOd": "2026-11-10",
+   "vaziDo": "2026-12-29",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Velimira Bate Živojinovića, Vračar (10.11. – 29.12.): Tokom betoniranja i snabdevanja gradilišta, radi izvođenja radova na izgradnji dvostrano uzidanog stambeno-poslovnog objekta, koje izvodi „Eumax“ d.o.o. i Milan Ćirić, biće zauzet deo kolovoza i trotoara u ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-cara-dusana",
+   "category": "radovi",
+   "opstina": "Grocka",
+   "ulica": "Cara Dušana",
+   "brojevi": "",
+   "timeWindow": "31.10. – 30.01.",
+   "vaziOd": "2026-10-31",
+   "vaziDo": "2027-01-30",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u ul. Cara Dušana (31.10. – 30.01.): Tokom betoniranja i snabdevanja gradilišta, radi izvođenja radova na izgradnji dvostrano uzidanog stambeno-poslovnog objekta, doći će do izmene režima saobraćaja, zauzeća dela kolovoza (desne saobraćajne trake u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vojvode-supljikca",
+   "category": "radovi",
+   "opstina": "Vračar",
+   "ulica": "Vojvode Šupljikca",
+   "brojevi": "",
+   "timeWindow": "01.11. – 31.12.",
+   "vaziOd": "2026-11-01",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vojvode Šupljikca (01.11. – 31.12.): Tokom montaže krana, radi izvođenja radova na izgradnji dvostrano uzidanog stambeno-poslovnog objekta, koje izvodi „EUROPIAN ENGINEERING\" d.o.o., doći će do obustave saobraćaja, zauzeća kolovoza i parking mesta u ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-banatska",
+   "category": "radovi",
+   "opstina": "Zemun",
+   "ulica": "Banatska",
+   "brojevi": "",
+   "timeWindow": "01.11. – 31.12.",
+   "vaziOd": "2026-11-01",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Banatskoj (01.11. – 31.12.): Tokom izvođenja radova na izgradnji sekundarne fekalne kanalizacione mreže, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P. i „Elektrodistribucija Srbije“ d.o.o.,...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-brane-cosica",
+   "category": "radovi",
+   "opstina": "Voždovac",
+   "ulica": "Brane Ćosića",
+   "brojevi": "",
+   "timeWindow": "15.10. – 20.11.",
+   "vaziOd": "2026-10-15",
+   "vaziDo": "2027-11-20",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Brane Ćosića (15.10. – 20.11.): Tokom radova na izgradnji sekundarne vodovodne mreže u postojećoj regulaciji ulice, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., iz Beograda, biće obustavljen...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vojvode-skopljanca",
+   "category": "radovi",
+   "opstina": "Voždovac",
+   "ulica": "Vojvode Skopljanca",
+   "brojevi": "",
+   "timeWindow": "03.10. – 30.04.",
+   "vaziOd": "2026-10-03",
+   "vaziDo": "2027-04-30",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vojvode Skopljanca (03.10. – 30.04.): Tokom izvođenja radova na rekonstrukciji vodovodne mreže u zaštitnom pojasu,vkoje izvodi JKP \"Beogradski vodovod i kanalizacija\", doći će do obustave saobraćaja u ul. Vojvode Skopljanca , od ul. LJube Nedića do ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-doljanska",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Doljanska",
+   "brojevi": "",
+   "timeWindow": "03.10. – 30.04.",
+   "vaziOd": "2026-10-03",
+   "vaziDo": "2027-04-30",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Doljanska (03.10. – 30.04.): Tokom izvođenja radova na rekonstrukciji drumskog mosta preko kanala u naselju Grabovac na opštinskom putu OP 529, GO Obrenovac, koje izvodi JP \"Putevi Beograda\", doći će do obustave saobraćaja i zauzeća kolovoza u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-trebinjska",
+   "category": "radovi",
+   "opstina": "Grocka",
+   "ulica": "Trebinjska",
+   "brojevi": "",
+   "timeWindow": "30.09. – 30.09.",
+   "vaziOd": "2026-09-30",
+   "vaziDo": "2027-09-30",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Trebinjskoj (30.09. – 30.09.): Tokom izgradnje slobodnostojećeg stambenog objekta, biće obustavljen saobraćaj, zauzet kolovoz i četiri parking mesta u ul. Trebinjskoj u zoni broja 3-5 (ispred KP 309 i 310 obe KO Voždovac), na teritoriji Gradske...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-diljska",
+   "category": "radovi",
+   "opstina": "Palilula",
+   "ulica": "Diljska",
+   "brojevi": "",
+   "timeWindow": "09.09. – 30.12.",
+   "vaziOd": "2026-09-09",
+   "vaziDo": "2026-12-30",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Diljskoj (09.09. – 30.12.): Usled demontaže krana korišćenog za izgradnju dela kompleksa ″BIG FASHION PARK″, biće obustavljen saobraćaj, zauzeti kolovoz i jedan trotoar u ul. Diljskoj (ugao sa ul. Uralskom), ispred katastarske parcele broj 6242...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-kraljevacka",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Kraljevačka",
+   "brojevi": "",
+   "timeWindow": "09.09. – 30.12.",
+   "vaziOd": "2026-09-09",
+   "vaziDo": "2026-12-30",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Kraljevačkoj (09.09. – 30.12.): Tokom izvođenja radova na izgradnji stambeno-poslovnog objekta na KP 48088 KO Voždovac, koje izvodi „WORBAX“ d.o.o., doći će do obustave saobraćaja, zauzeća kolovoza i parking mesta u ul. Kraljevačkoj u zoni KP 48088...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-bulevar-vojvode-misica",
+   "category": "radovi",
+   "opstina": "Čukarica",
+   "ulica": "Bulevar Vojvode Mišića",
+   "brojevi": "",
+   "timeWindow": "02.09. – 31.12.",
+   "vaziOd": "2026-09-02",
+   "vaziDo": "2026-12-31",
+   "urgencyLevel": 2,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Izmena režima saobraćaja u Bulevaru vojvode Mišića (02.09. – 31.12.): Tokom izvođenja radova na faznoj izgradnji i rekonstrukciji saobraćajnice, koje izvodi Grad Beograd, za potrebe Direkcije za građevinsko zemljište i izgradnju Beograda J.P., „Elektrodistribucija Srbije“ d.o.o.,...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-skerliceva",
+   "category": "radovi",
+   "opstina": "Barajevo",
+   "ulica": "Skerlićeva",
+   "brojevi": "",
+   "timeWindow": "25.08. – 01.08.",
+   "vaziOd": "2026-08-25",
+   "vaziDo": "2027-08-01",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Skerlićevoj (25.08. – 01.08.): Tokom građevinskih radova, koje izvodi Grad Beograd, ul. Dragoslava Jovanovića br. 2, za potrebe „JKP Parking servis“, na izgradnji javne podzemne garaže „Skerlićeva“ i uklapanje uređenja platoa iza Narodne...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-studentski-trg",
+   "category": "radovi",
+   "opstina": "Stari grad",
+   "ulica": "Studentski Trg",
+   "brojevi": "",
+   "timeWindow": "04.08. – 29.12.",
+   "vaziOd": "2026-08-04",
+   "vaziDo": "2026-12-29",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Studentski trg, Zmaja od Noćaja, Cara Uroša i Cincar Janka (04.08. – 29.12.): Tokom snimanja promotivnog saobraćaja biće povremeno obustavljen saobraćaj (3-5 min) u ul. Studentski trg , od ul. Braće Jugovića do ul. Simine, na teritoriji Gradske opštine Stari grad, dana 03.08.2026. godine u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-vojvode-bojovica",
+   "category": "radovi",
+   "opstina": "Grocka",
+   "ulica": "Vojvode Bojovića",
+   "brojevi": "",
+   "timeWindow": "04.08. – 29.12.",
+   "vaziOd": "2026-08-04",
+   "vaziDo": "2026-12-29",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Vojvode Bojovića (04.08. – 29.12.): Tokom izvođenja radova na izgradnji slobodnostojećeg stambenog objekta, koje izvodi „Alter Ego Construction Development“ d.o.o., doći će do obustave saobraćaja, zauzeća kolovoza u ul. Vojvode Bojovića ispred br. 13 ,...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-zemunski-put",
+   "category": "radovi",
+   "opstina": "Novi Beograd",
+   "ulica": "Zemunski Put",
+   "brojevi": "",
+   "timeWindow": "09.06. – 02.09.",
+   "vaziOd": "2026-06-09",
+   "vaziDo": "2027-09-02",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Zemunski put (09.06. – 02.09.): Tokom izvođenja radova, koje izvodi Direkcija za građevinsko zemljište i izgradnju Beograda, doći će do obustave saobraćaja u ul. Zemunski put , od raskrsnice sa Ulicom Vladimira Popovića do raskrsnce sa Ulicom...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-juzni-bulevar",
+   "category": "radovi",
+   "opstina": "Voždovac",
+   "ulica": "Južni Bulevar",
+   "brojevi": "",
+   "timeWindow": "30.05. – 15.07.",
+   "vaziOd": "2027-05-30",
+   "vaziDo": "2027-07-15",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u ul. Južni bulevar (30.05. – 15.07.): Tokom izvođenja radova na izgradnji sportskog kompleksa na Vračaru, koje izvodi Sekretarijat za investicije, biće zauzet trotoar u ul. Južni bulevar , od ul. Vardarske do ul. Bojanske, na teritoriji opštine Vračar, u...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-dolinska",
+   "category": "radovi",
+   "opstina": "Mladenovac",
+   "ulica": "Dolinska",
+   "brojevi": "",
+   "timeWindow": "19.03. – 31.01.",
+   "vaziOd": "2026-03-19",
+   "vaziDo": "2027-01-31",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustava saobraćaja u Dolinskoj (19.03. – 31.01.): Tokom radova na redovnom održavanju, koje izvodi JKP \"Beograd put\", biće obustavljen saobraćaj u ul. Dolinskoj, od Potočke do Ladnog brda, u periodu od 19.03. do 31.01.2027. godine. Izmena režima saobraćaja u ul....",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-bgsaobracaj-nova-4-sa-pripadajucom-javnom-rasvetom",
+   "category": "radovi",
+   "opstina": "Beograd",
+   "ulica": "Nova 4 sa Pripadajućom Javnom Rasvetom",
+   "brojevi": "",
+   "timeWindow": "09.03. – 12.12.",
+   "vaziOd": "2025-03-09",
+   "vaziDo": "2027-12-12",
+   "urgencyLevel": 1,
+   "sourceName": "Sekretarijat za saobraćaj Grada Beograda",
+   "rawSummary": "Obustavljen saobraćaj u ul. Trg Zorana Đinđića (09.03. – 12.12.): Tokom izvođenja radova na izgradnji saobraćajnog priključka pristupne saobraćajnice ul. Nova 4 sa pripadajućom javnom rasvetom, vodovodnom i kanalizacionom infrastrukturom na petlju Surčin 1 u cilju povezivanja na...",
+   "url": "https://bgsaobracaj.rs/sekretarijat/sektor-za-puteve/16/odeljenje-za-privremeni-rezim-saobraca%D1%98a"
+  },
+  {
+   "id": "radovi-putevi-srbije-obilaznica-oko-beograda",
+   "category": "radovi",
+   "opstina": "Čukarica",
+   "ulica": "Obilaznica oko Beograda (Ostružnički most)",
+   "brojevi": "",
+   "timeWindow": "do 15.1.2",
+   "urgencyLevel": 2,
+   "lat": 44.749,
+   "lng": 20.314,
+   "sourceName": "JP Putevi Srbije (Stanje na putevima)",
+   "rawSummary": "25.12.2026. Radovi na državnom putu I A reda broj 1, petlja Surčin jug – petlja Ostružnica, Obilaznica oko Beograda, buduća petlja EKSPO Od 26.12. do 15.1.2027. godine, ukoliko vremenski uslovi to dozvole, bitće...",
+   "url": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima"
+  },
+  {
    "id": "radovi-putevi-srbije-moto-put-m12",
    "category": "radovi",
    "opstina": "Surčin",
@@ -1313,20 +2891,6 @@
    "lng": 20.3065,
    "sourceName": "JP Putevi Srbije (Stanje na putevima)",
    "rawSummary": "24.12.2026. Radovi na državnom putu I M reda broj 11, petlja Zmaj - petlja Aerodrom 25.12.2026. godine, 10 do 14 časova izvodiće se radovi na redovnom održavanju (sanacija oštećene zaštitne odbojne ograde na spoljnoj...",
-   "url": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima"
-  },
-  {
-   "id": "radovi-putevi-srbije-obilaznica-oko-beograda",
-   "category": "radovi",
-   "opstina": "Čukarica",
-   "ulica": "Obilaznica oko Beograda (Ostružnički most)",
-   "brojevi": "",
-   "timeWindow": "aktuelni radovi",
-   "urgencyLevel": 2,
-   "lat": 44.749,
-   "lng": 20.314,
-   "sourceName": "JP Putevi Srbije (Stanje na putevima)",
-   "rawSummary": "16.12.2026.Radovi na državnom putu I A reda broj 1, Obilaznica oko Beograda, petlja Surčin jug – petlja Ostružnica , buduća petlja EKSPO Od 17.12.2026. godine biće izmenjen režim saobraćaja zbog radova na državnom...",
    "url": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima"
   },
   {
@@ -1342,76 +2906,6 @@
    "sourceName": "JP Putevi Srbije (Stanje na putevima)",
    "rawSummary": "14.12.2026.Radovi na državnom putu I B reda broj 47, petlja Krnjača – Beograd (Bogoslovija), Pančevački most Za period od utorka, 15.12.2026. godine, do četvrtka, 31.12.2026. godine, planirani su radovi na državnom...",
    "url": "https://www.putevi-srbije.rs/index.php/sr/stanje-na-drzavnim-putevima"
-  },
-  {
-   "id": "radovi-kolovoz-1174",
-   "category": "radovi",
-   "opstina": "Novi Beograd",
-   "ulica": "Bulevar Mihajla Pupina",
-   "brojevi": "",
-   "timeWindow": "22.12. – 27.12.",
-   "vaziOd": "2026-12-22",
-   "vaziDo": "2026-12-27",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Bulevar Mihajla Pupina – Faza 3 (izmena režima saobraćaja na kolovozu, 22.12. – 27.12.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1174"
-  },
-  {
-   "id": "radovi-kolovoz-962",
-   "category": "radovi",
-   "opstina": "Zemun",
-   "ulica": "Banatska",
-   "brojevi": "",
-   "timeWindow": "07.05. – 31.12.",
-   "vaziOd": "2026-05-07",
-   "vaziDo": "2026-12-31",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Banatska (izmena režima saobraćaja na kolovozu, 07.05. – 31.12.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/962"
-  },
-  {
-   "id": "radovi-kolovoz-1156",
-   "category": "radovi",
-   "opstina": "Novi Beograd",
-   "ulica": "Jurija Gagarina",
-   "brojevi": "",
-   "timeWindow": "17.11. – 31.12.",
-   "vaziOd": "2026-11-17",
-   "vaziDo": "2026-12-31",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Jurija Gagarina (izmena režima saobraćaja na kolovozu, 17.11. – 31.12.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1156"
-  },
-  {
-   "id": "radovi-kolovoz-1175",
-   "category": "radovi",
-   "opstina": "Novi Beograd",
-   "ulica": "Surčinska",
-   "brojevi": "",
-   "timeWindow": "25.12. – 17.05.",
-   "vaziOd": "2026-12-25",
-   "vaziDo": "2027-05-17",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o radovima u ulicama Surčinska i Vojvođanska (izmena režima saobraćaja na kolovozu, 25.12. – 17.05.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1175"
-  },
-  {
-   "id": "radovi-kolovoz-1159",
-   "category": "radovi",
-   "opstina": "Savski Venac",
-   "ulica": "Karađorđeva",
-   "brojevi": "",
-   "timeWindow": "30.11. – 21.02.",
-   "vaziOd": "2026-11-30",
-   "vaziDo": "2027-02-21",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija tokom izvođenja radova u ulici Karađorđeva - Faza 3 (izmena režima saobraćaja na kolovozu, 30.11. – 21.02.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1159"
   },
   {
    "id": "radovi-kolovoz-1119",
@@ -1456,34 +2950,6 @@
    "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1094"
   },
   {
-   "id": "radovi-kolovoz-1090",
-   "category": "radovi",
-   "opstina": "Novi Beograd",
-   "ulica": "Vojvođanska",
-   "brojevi": "",
-   "timeWindow": "01.09. – 31.12.",
-   "vaziOd": "2026-09-01",
-   "vaziDo": "2026-12-31",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja radova u ulici Vojvođanska (izmena režima saobraćaja na kolovozu, 01.09. – 31.12.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1090"
-  },
-  {
-   "id": "radovi-kolovoz-996",
-   "category": "radovi",
-   "opstina": "Novi Beograd",
-   "ulica": "Zemunski Put",
-   "brojevi": "",
-   "timeWindow": "09.06. – 02.09.",
-   "vaziOd": "2026-06-09",
-   "vaziDo": "2027-09-02",
-   "urgencyLevel": 2,
-   "sourceName": "Sekretarijat za saobraćaj / Beoinfo (Radovi)",
-   "rawSummary": "Informacija o promeni režima rada linija javnog prevoza tokom izvođenja nove faze radova u zoni ulice Zemunski put (izmena režima saobraćaja na kolovozu, 09.06. – 02.09.).",
-   "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/996"
-  },
-  {
    "id": "radovi-kolovoz-649",
    "category": "radovi",
    "opstina": "Savski Venac",
@@ -1526,11 +2992,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Baba Višnjina",
-   "brojevi": "213",
-   "timeWindow": "Uživo: 213 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "41",
+   "timeWindow": "Uživo: 41 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Baba Višnjina“ (Baba Višnjina) trenutno ima 213 slobodnih mesta.",
+   "rawSummary": "Garaža „Baba Višnjina“ (Baba Višnjina) trenutno ima 41 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7995,
    "lng": 20.4742
@@ -1540,11 +3006,11 @@
    "category": "garaza",
    "opstina": "Palilula",
    "ulica": "Vojvode Dobrnjca",
-   "brojevi": "55",
-   "timeWindow": "Uživo: 55 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "1",
+   "timeWindow": "Uživo: 1 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Botanička bašta“ (Vojvode Dobrnjca) trenutno ima 55 slobodnih mesta.",
+   "rawSummary": "Garaža „Botanička bašta“ (Vojvode Dobrnjca) je skoro popunjena — preostalo je još 1 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8152,
    "lng": 20.4754
@@ -1554,11 +3020,11 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Dr Aleksandra Kostića",
-   "brojevi": "31",
-   "timeWindow": "Uživo: 31 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "2",
+   "timeWindow": "Uživo: 2 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Dr Aleksandra Kostića“ (Dr Aleksandra Kostića) trenutno ima 31 slobodnih mesta.",
+   "rawSummary": "Garaža „Dr Aleksandra Kostića“ (Dr Aleksandra Kostića) je skoro popunjena — preostalo je još 2 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8058,
    "lng": 20.4593
@@ -1568,11 +3034,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Masarikova",
-   "brojevi": "393",
-   "timeWindow": "Uživo: 393 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "41",
+   "timeWindow": "Uživo: 41 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Masarikova“ (Masarikova) trenutno ima 393 slobodnih mesta.",
+   "rawSummary": "Garaža „Masarikova“ (Masarikova) trenutno ima 41 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8053,
    "lng": 20.4631
@@ -1582,11 +3048,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Obilićev venac",
-   "brojevi": "416",
-   "timeWindow": "Uživo: 416 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "1",
+   "timeWindow": "Uživo: 1 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Obilićev venac“ (Obilićev venac) trenutno ima 416 slobodnih mesta.",
+   "rawSummary": "Garaža „Obilićev venac“ (Obilićev venac) je skoro popunjena — preostalo je još 1 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8162,
    "lng": 20.4563
@@ -1596,11 +3062,11 @@
    "category": "garaza",
    "opstina": "Zemun",
    "ulica": "Gradski park (Hala Pinki)",
-   "brojevi": "98",
-   "timeWindow": "Uživo: 98 slobodnih mesta",
+   "brojevi": "96",
+   "timeWindow": "Uživo: 96 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Pinki“ (Gradski park) trenutno ima 98 slobodnih mesta.",
+   "rawSummary": "Garaža „Pinki“ (Gradski park) trenutno ima 96 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8415,
    "lng": 20.4087
@@ -1610,11 +3076,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar kralja Aleksandra (Pionirski park)",
-   "brojevi": "357",
-   "timeWindow": "Uživo: 357 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Pionirski park“ (Bulevar kralja Aleksandra) trenutno ima 357 slobodnih mesta.",
+   "rawSummary": "Garaža „Pionirski park“ (Bulevar kralja Aleksandra) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8114,
    "lng": 20.4636
@@ -1624,11 +3090,11 @@
    "category": "garaza",
    "opstina": "Zvezdara",
    "ulica": "Kraljice Marije (Vukov spomenik)",
-   "brojevi": "63",
-   "timeWindow": "Uživo: 63 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Vukov spomenik“ (Kraljice Marije) trenutno ima 63 slobodnih mesta.",
+   "rawSummary": "Garaža „Vukov spomenik“ (Kraljice Marije) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8051,
    "lng": 20.4776
@@ -1638,11 +3104,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Kraljice Natalije (Zeleni venac)",
-   "brojevi": "191",
-   "timeWindow": "Uživo: 191 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Garaža „Zeleni venac“ (Kraljice Natalije) trenutno ima 191 slobodnih mesta.",
+   "rawSummary": "Garaža „Zeleni venac“ (Kraljice Natalije) je trenutno popunjena — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.814,
    "lng": 20.4578
@@ -1652,11 +3118,11 @@
    "category": "garaza",
    "opstina": "Čukarica",
    "ulica": "Radnička (Ada Ciganlija)",
-   "brojevi": "973",
-   "timeWindow": "Uživo: 973 slobodnih mesta",
+   "brojevi": "933",
+   "timeWindow": "Uživo: 933 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Ada“ (Radnička) trenutno ima 973 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Ada“ (Radnička) trenutno ima 933 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.789,
    "lng": 20.415
@@ -1666,11 +3132,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Jurija Gagarina (Belvil)",
-   "brojevi": "399",
-   "timeWindow": "Uživo: 399 slobodnih mesta",
+   "brojevi": "250",
+   "timeWindow": "Uživo: 250 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Belvil“ (Jurija Gagarina) trenutno ima 399 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Belvil“ (Jurija Gagarina) trenutno ima 250 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8058,
    "lng": 20.4052
@@ -1680,11 +3146,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Partizanske avijacije",
-   "brojevi": "50",
-   "timeWindow": "Uživo: 50 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "66",
+   "timeWindow": "Uživo: 66 slobodnih mesta",
+   "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Bežanijska kosa“ (Partizanske avijacije) trenutno ima 50 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Bežanijska kosa“ (Partizanske avijacije) trenutno ima 66 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8235,
    "lng": 20.3765
@@ -1708,11 +3174,11 @@
    "category": "garaza",
    "opstina": "Čukarica",
    "ulica": "Šumadijski trg",
-   "brojevi": "61",
-   "timeWindow": "Uživo: 61 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "11",
+   "timeWindow": "Uživo: 11 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Čukarica“ (Šumadijski trg) trenutno ima 61 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Čukarica“ (Šumadijski trg) je skoro popunjeno — preostalo je još 11 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7825,
    "lng": 20.4182
@@ -1722,11 +3188,11 @@
    "category": "garaza",
    "opstina": "Zvezdara",
    "ulica": "Živka Davidovića (Cvetkova pijaca)",
-   "brojevi": "32",
-   "timeWindow": "Uživo: 32 slobodnih mesta",
+   "brojevi": "19",
+   "timeWindow": "Uživo: 19 slobodnih mesta",
    "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Cvetkova pijaca“ (Živka Davidovića) trenutno ima 32 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Cvetkova pijaca“ (Živka Davidovića) trenutno ima 19 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7924,
    "lng": 20.5048
@@ -1736,11 +3202,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar vojvode Bojovića (Donji grad)",
-   "brojevi": "159",
-   "timeWindow": "Uživo: 159 slobodnih mesta",
+   "brojevi": "131",
+   "timeWindow": "Uživo: 131 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Donji grad“ (Bulevar vojvode Bojovića) trenutno ima 159 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Donji grad“ (Bulevar vojvode Bojovića) trenutno ima 131 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8266,
    "lng": 20.4525
@@ -1750,11 +3216,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Mali Kalemegdan",
-   "brojevi": "97",
-   "timeWindow": "Uživo: 97 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "49",
+   "timeWindow": "Uživo: 49 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Kalemegdan“ (Mali Kalemegdan) trenutno ima 97 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Kalemegdan“ (Mali Kalemegdan) trenutno ima 49 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8236,
    "lng": 20.4547
@@ -1764,11 +3230,11 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Kamenička",
-   "brojevi": "23",
-   "timeWindow": "Uživo: 23 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Kamenička“ (Kamenička) trenutno ima 23 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Kamenička“ (Kamenička) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8116,
    "lng": 20.4557
@@ -1778,11 +3244,11 @@
    "category": "garaza",
    "opstina": "Voždovac",
    "ulica": "Ljermontova",
-   "brojevi": "66",
-   "timeWindow": "Uživo: 66 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "38",
+   "timeWindow": "Uživo: 38 slobodnih mesta",
+   "urgencyLevel": 2,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Ljermontova“ (Ljermontova) trenutno ima 66 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Ljermontova“ (Ljermontova) trenutno ima 38 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7834,
    "lng": 20.4892
@@ -1792,11 +3258,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Auto-put za Zagreb (Carinski terminal)",
-   "brojevi": "184",
-   "timeWindow": "Uživo: 184 slobodnih mesta",
+   "brojevi": "96",
+   "timeWindow": "Uživo: 96 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Međunarodni carinski terminal“ (Auto-put za Zagreb) trenutno ima 184 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Međunarodni carinski terminal“ (Auto-put za Zagreb) trenutno ima 96 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.826,
    "lng": 20.369
@@ -1806,11 +3272,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Tadeuša Košćuška (25. maj)",
-   "brojevi": "197",
-   "timeWindow": "Uživo: 197 slobodnih mesta",
+   "brojevi": "110",
+   "timeWindow": "Uživo: 110 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Milan Gale Muškatirović“ (Tadeuša Košćuška) trenutno ima 197 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Milan Gale Muškatirović“ (Tadeuša Košćuška) trenutno ima 110 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8295,
    "lng": 20.4585
@@ -1820,11 +3286,11 @@
    "category": "garaza",
    "opstina": "Novi Beograd",
    "ulica": "Bulevar Mihajla Pupina (Opština NBG)",
-   "brojevi": "120",
-   "timeWindow": "Uživo: 120 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "2",
+   "timeWindow": "Uživo: 2 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Opština NBGD“ (Bulevar Mihajla Pupina) trenutno ima 120 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Opština NBGD“ (Bulevar Mihajla Pupina) je skoro popunjeno — preostalo je još 2 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8208,
    "lng": 20.4146
@@ -1834,11 +3300,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Makedonska (Politika)",
-   "brojevi": "21",
-   "timeWindow": "Uživo: 21 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Politika“ (Makedonska) trenutno ima 21 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Politika“ (Makedonska) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8155,
    "lng": 20.4638
@@ -1848,11 +3314,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Prote Mateje (Slavija)",
-   "brojevi": "95",
-   "timeWindow": "Uživo: 95 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Slavija“ (Prote Mateje) trenutno ima 95 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Slavija“ (Prote Mateje) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8031,
    "lng": 20.4673
@@ -1862,11 +3328,11 @@
    "category": "garaza",
    "opstina": "Stari grad",
    "ulica": "Bulevar vojvode Bojovića (Vidin kapija)",
-   "brojevi": "63",
-   "timeWindow": "Uživo: 63 slobodnih mesta",
-   "urgencyLevel": 3,
+   "brojevi": "1",
+   "timeWindow": "Uživo: 1 slobodnih mesta",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Vidin kapija“ (Bulevar vojvode Bojovića) trenutno ima 63 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Vidin kapija“ (Bulevar vojvode Bojovića) je skoro popunjeno — preostalo je još 1 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.8262,
    "lng": 20.4558
@@ -1876,11 +3342,11 @@
    "category": "garaza",
    "opstina": "Vračar",
    "ulica": "Viška (Kalenić pijaca)",
-   "brojevi": "36",
-   "timeWindow": "Uživo: 36 slobodnih mesta",
-   "urgencyLevel": 2,
+   "brojevi": "0",
+   "timeWindow": "Popunjeno (0 mesta)",
+   "urgencyLevel": 1,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „Viška“ (Viška) trenutno ima 36 slobodnih mesta.",
+   "rawSummary": "Parkiralište „Viška“ (Viška) je trenutno popunjeno — nema slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7998,
    "lng": 20.4785
@@ -1890,20 +3356,25 @@
    "category": "garaza",
    "opstina": "Savski venac",
    "ulica": "Crnotravska (VMA)",
-   "brojevi": "552",
-   "timeWindow": "Uživo: 552 slobodnih mesta",
+   "brojevi": "285",
+   "timeWindow": "Uživo: 285 slobodnih mesta",
    "urgencyLevel": 3,
    "sourceName": "JKP Parking servis Beograd (uživo)",
-   "rawSummary": "Parkiralište „VMA“ (Crnotravska) trenutno ima 552 slobodnih mesta.",
+   "rawSummary": "Parkiralište „VMA“ (Crnotravska) trenutno ima 285 slobodnih mesta.",
    "url": "https://www.parking-servis.co.rs/lat/garaze-i-parkiralista",
    "lat": 44.7645,
    "lng": 20.4552
   }
  ],
  "nepoznate_ulice": [
+  "Bolnica Bežanijska Kosa",
+  "Braće Smiljanić",
   "Dvadesetsedmog Marta",
   "Mitkovom Kladencu",
   "Moto-put M12 (prilaz Aerodromu Nikola Tesla)",
+  "Nova 4 sa Pripadajućom Javnom Rasvetom",
+  "Rekonstrukciji Mosta na Železnička Stanici Novi Beograd",
+  "Vasića",
   "više lokacija"
  ]
 }
