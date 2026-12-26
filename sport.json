@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Sport",
+  "categorySlug": "sport",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_7e017d77ac25d498",
+      "title": "Penjaroja: Jasno je da nismo u dobrom momentu, moramo zajedno da napredujemo",
+      "snippet": "Trener košarkaša Partizana Đoan Penjaroja izjavio je da smatra da je Kluž zasluženo pobedio njegovu ekipu u utakmici ABA lige.",
+      "url": "https://www.danas.rs/sport/djoan-penjaroja-kluz-partizan-aba-liga/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F14348555-e1791495216915-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:30:34.000Z",
+      "updatedAt": "2026-12-26T18:30:34.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/jasno-je-da-nismo-u-dobrom-momentu-penjaroja-kritican-prema-ekipi-nakon-poraza-u-kluzu/",
+          "publishedAt": "2026-12-26T18:13:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/djoan-penjaroja-kluz-partizan-aba-liga/",
+          "publishedAt": "2026-12-26T18:30:34.000Z"
+        }
+      ],
+      "score": 2.9822,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_85720b8344e8f91a",
+      "title": "Crno-beli ostali kratkih rukava u konfuznoj završnici: Partizan porazom završio godinu u ABA ligi",
+      "snippet": "Košarkaši Kluža pobedili su kao domaćini ekipu Partizana u meču 13. kola Grupe B ABA lige rezultatom 78:75 (16:15, 22:22, 24:17, 16:21).",
+      "url": "https://www.danas.rs/sport/kluz-partizan-aba-liga/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fpartizan-cluj-4236205-e1798303794996-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:07:55.000Z",
+      "updatedAt": "2026-12-26T17:07:55.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/uzivo-kluz-partizan-prenos-livestream-aba-liga-danas/",
+          "publishedAt": "2026-12-26T17:06:44.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/kluz-partizan-aba-liga/",
+          "publishedAt": "2026-12-26T17:07:55.000Z"
+        }
+      ],
+      "score": 1.4532,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_521facea0819e659",
+      "title": "Pogačar proglašen za najboljeg sportistu Evrope",
+      "snippet": "Slovenački biciklista Tadej Pogačar krunisao je još jednu nezaboravnu godinu titulom najboljeg sportiste Evrope u tradicionalnom izboru evropskih novi",
+      "url": "https://nova.rs/sport/sport-ostalo/pogacar-proglasen-za-najboljeg-sportistu-evrope/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F7%2F27%2F1785160288_profimedia-1119026372.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:40:00.000Z",
+      "updatedAt": "2026-12-26T13:40:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/ostali-sportovi/tadej-pogacar-je-najbolji-sportista-evrope-u-izboru-novinara/261226067",
+          "publishedAt": "2026-12-26T12:14:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/pogacar-proglasen-za-najboljeg-sportistu-evrope/",
+          "publishedAt": "2026-12-26T13:40:00.000Z"
+        }
+      ],
+      "score": 0.5305,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8bb632a24e2c5ebf",
+      "title": "Dragiša Binić najavio kandidaturu za predsednika FSS-a, spreman da izađe na crtu Vidiću",
+      "snippet": "Dok se čeka izbor novog rukovodstva Fudbalskog saveza Srbije, uz nadzor predstavnika UEFA i FIFA koji pripremaju teren da čitav proces prođe po propis",
+      "url": "https://nova.rs/sport/fudbal/dragisa-binic-najavio-kandidaturu-za-predsednika-fss-a-spreman-da-izadje-na-crtu-vidicu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764283293_napredak-zvezda-8995-1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T21:07:29.000Z",
+      "updatedAt": "2026-12-25T21:07:29.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/dragisa-binic-fss-predsednik/",
+          "publishedAt": "2026-12-25T19:27:14.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/dragisa-binic-najavio-kandidaturu-za-predsednika-fss-a-spreman-da-izadje-na-crtu-vidicu/",
+          "publishedAt": "2026-12-25T21:07:29.000Z"
+        }
+      ],
+      "score": 0.0871,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_91719231272ae9a2",
+      "title": "Jakiroviću pozlilo usred utakmice s Liverpoolom: Obavljen pregled, vratio se na klupu",
+      "snippet": "Bosanskohercegovačkom treneru Hull Cityja Sergeju Jakiroviću pozlilo je tokom današnje utakmice Premier lige protiv Liverpoola, zbog čega je morao napustiti klupu. Nakon ljekarskog pregleda u svlačionici vratio se i nastavio voditi ekipu.",
+      "url": "https://www.klix.ba/sport/nogomet/jakirovicu-pozlilo-usred-utakmice-s-liverpoolom-obavljen-pregled-vratio-se-na-klupu/261226150",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226150.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:20:00.000Z",
+      "updatedAt": "2026-12-26T18:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/jakirovicu-pozlilo-usred-utakmice-s-liverpoolom-obavljen-pregled-vratio-se-na-klupu/261226150",
+          "publishedAt": "2026-12-26T18:20:00.000Z"
+        }
+      ],
+      "score": 2.1298,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0a48b10b29ad2371",
+      "title": "Vlade Divac inspirisao poznatog glumca za ulogu u holivudskom filmu",
+      "snippet": "„Džumandži: Otvoreni svet“, četvrti glavni film u Džumandži serijalu, počeo je sa prikazivanjem u bioskopima širom SAD, a legendarni srpski košarkaš Vlade Divac poslužio je kao inspiracija za jednog od likova.",
+      "url": "https://www.danas.rs/sport/vlade-divac-dzek-blek-dzumandzi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F1342859-e1798285233769-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:58:15.000Z",
+      "updatedAt": "2026-12-26T12:58:15.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/to-je-srbin-na-kojeg-cu-se-ugledati-vlade-divac-bio-inspiracija-slavnom-glumcu-za-ulogu-u-holivudskom-blokbasteru/",
+          "publishedAt": "2026-12-26T11:27:01.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/vlade-divac-dzek-blek-dzumandzi/",
+          "publishedAt": "2026-12-26T12:58:15.000Z"
+        }
+      ],
+      "score": 0.4609,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f51d9da33364d4b",
+      "title": "Sat je krenuo da otkucava - šta je potrebno da se napravi nova NBA ekipa od nule",
+      "snippet": "Odlukom Upravnog odbora NBA lige od 22. decembra, Las Vegas je jednoglasno dobio dozvolu za 31. franšizu u istoriji takmičenja i obavezu da do oktobra",
+      "url": "https://nova.rs/sport/kosarka/sat-je-krenuo-da-otkucava-sta-je-potrebno-da-se-napravi-nova-nba-ekipa-od-nule/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798292992_profimedia-1162224824.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:30:00.000Z",
+      "updatedAt": "2026-12-26T18:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sat-je-krenuo-da-otkucava-sta-je-potrebno-da-se-napravi-nova-nba-ekipa-od-nule/",
+          "publishedAt": "2026-12-26T18:30:00.000Z"
+        }
+      ],
+      "score": 2.6671,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a6784b9b332154e0",
+      "title": "Zvezda održala Skupštinu: Drčelić govorio o igračkom kadru i planovima za nastavak sezone",
+      "snippet": "Košarkaški klub Crvena zvezda održao je redovnu Skupštinu na kojoj se razgovaralo o aktuelnoj situaciji u klubu, finansijama i planovima za naredni period.",
+      "url": "https://www.danas.rs/sport/zeljko-drcelic-kk-crvena-zvezda-skupstina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F04%2Fdrcela-300x207.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:48:49.000Z",
+      "updatedAt": "2026-12-26T17:48:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/zeljko-drcelic-kk-crvena-zvezda-skupstina/",
+          "publishedAt": "2026-12-26T17:48:49.000Z"
+        }
+      ],
+      "score": 1.7889,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e5aac2091a4b9eab",
+      "title": "VIDEO Brajton gazi ka Ligi šampiona i nastavlja borbu za titulu, Petrović nije uspeo da spreči poraz Bornmuta",
+      "snippet": "Fudbaleri Totenhema konačno su prekinuli niz od četiri utakmice bez pobede u Premijer ligi, pošto su minimalnim rezultatom 1:0 savladali Bornmut i tak",
+      "url": "https://nova.rs/sport/fudbal/video-brajton-gazi-ka-ligi-sampiona-i-nastavlja-borbu-za-titulu-petrovic-nije-uspeo-da-spreci-poraz-bornmuta/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798306090_profimedia-1162451391.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:45:40.000Z",
+      "updatedAt": "2026-12-26T17:45:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/video-brajton-gazi-ka-ligi-sampiona-i-nastavlja-borbu-za-titulu-petrovic-nije-uspeo-da-spreci-poraz-bornmuta/",
+          "publishedAt": "2026-12-26T17:45:40.000Z"
+        }
+      ],
+      "score": 1.7419,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5b4f7e6973abaa95",
+      "title": "Isak istakao kandidaturu za najveći promašaj ikada, pogledajte odakle nije uspio postići gol",
+      "snippet": "Napadač Liverpoola Alexander Isak u 7. minuti gostovanja kod Hulla, ekipe bh. trenera Sergeja Jakirovića, iz neposredne blizine nije uspio postići gol.",
+      "url": "https://www.klix.ba/sport/nogomet/isak-istakao-kandidaturu-za-najveci-promasaj-ikada-pogledajte-odakle-nije-uspio-postici-gol/261226147",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226147.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "updatedAt": "2026-12-26T17:51:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/isak-istakao-kandidaturu-za-najveci-promasaj-ikada-pogledajte-odakle-nije-uspio-postici-gol/261226147",
+          "publishedAt": "2026-12-26T17:51:00.000Z"
+        }
+      ],
+      "score": 1.6201,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_115b23b465f6a2c6",
+      "title": "Večiti prebacili očekivanja - Partizan srušio sve prognoze: Ko je iznenadio, a ko podbacio i kakve su šanse svih timova do kraja sezone?",
+      "snippet": "Na polovini regularnog dela Evrolige 2026/27 (nakon 19. kola), srpski večiti rivali prkose predsezonskim prognozama. Crvena zvezda je šesta i superkom",
+      "url": "https://nova.rs/sport/evroliga/veciti-prebacili-ocekivanja-partizan-srusio-sve-prognoze-ko-je-iznenadio-a-ko-podbacio-i-kakve-su-sanse-svih-timova-do-kraja-sezone/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F15%2F1794745953_PARTIZAN-ZVEZDA_147.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:32:29.000Z",
+      "updatedAt": "2026-12-26T17:32:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/veciti-prebacili-ocekivanja-partizan-srusio-sve-prognoze-ko-je-iznenadio-a-ko-podbacio-i-kakve-su-sanse-svih-timova-do-kraja-sezone/",
+          "publishedAt": "2026-12-26T17:32:29.000Z"
+        }
+      ],
+      "score": 1.5661,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5c2b49b3ab8c698d",
+      "title": "Željezničar savladao Velež, \"miriše\" na sarajevski derbi u finalu Hasetovog klasika",
+      "snippet": "Nogometaši Željezničara savladali su Velež 3:2 u drugom kolu grupe B na 34. Hasetovom klasiku u Maloj dvorani Skenderije. Plavi nakon dvije utakmice imaju maksimalnih šest bodova i na korak su do finala.",
+      "url": "https://www.klix.ba/sport/nogomet/zeljeznicar-savladao-velez-mirise-na-sarajevski-derbi-u-finalu-hasetovog-klasika/261226145",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226145.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:47:00.000Z",
+      "updatedAt": "2026-12-26T17:47:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/zeljeznicar-preokretom-uz-velike-tenzije-savladao-vratnik-42-i-pobjedom-otvorio-hasetov-klasik/261226078",
+          "publishedAt": "2026-12-26T12:52:00.000Z"
+        }
+      ],
+      "score": 1.5658,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_acec94a8059d90d7",
+      "title": "Kerim Alajbegović poklonio potpisan dres Juventusa sinu Adnana Ćatića",
+      "snippet": "Bh. reprezentativac Kerim Alajbegović darovao je potpisan dres Juventusa Mahiru Ćatiću, sinu bivšeg svjetskog prvaka u boksu Adnana Ćatića.",
+      "url": "https://www.klix.ba/sport/nogomet/kerim-alajbegovic-poklonio-potpisan-dres-juventusa-sinu-adnana-catica/261226146",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226146.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:42:00.000Z",
+      "updatedAt": "2026-12-26T17:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/kerim-alajbegovic-poklonio-potpisan-dres-juventusa-sinu-adnana-catica/261226146",
+          "publishedAt": "2026-12-26T17:42:00.000Z"
+        }
+      ],
+      "score": 1.5021,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_36a8828d6b96ea39",
+      "title": "Supruga visokog funkcionera FIFA ostala bez nakita koji vredi 100.000 dolara, pa tužila hotelski lanac",
+      "snippet": "Supruga jednog od visokih funkcionera Međunarodne fudbalske federacije (FIFA), koja je zaposlena u kompaniji Visa, tužila je hotelski lanac tvrdeći da",
+      "url": "https://nova.rs/sport/fudbal/supruga-visokog-funkcionera-fifa-ostala-bez-nakita-koji-vredi-100000-dolara-pa-tuzila-hotelski-lanac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762946889_h_55995313.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:11:25.000Z",
+      "updatedAt": "2026-12-26T17:11:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/supruga-visokog-funkcionera-fifa-ostala-bez-nakita-koji-vredi-100000-dolara-pa-tuzila-hotelski-lanac/",
+          "publishedAt": "2026-12-26T17:11:25.000Z"
+        }
+      ],
+      "score": 1.3402,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6962910d5578d586",
+      "title": "Bugatti Michaela Schumachera na aukciji, procjena do 8 miliona eura",
+      "snippet": "Bugatti EB110 Super Sport iz 1994. godine, koji je Michael Schumacher kupio nov i posjedovao do 2003, bit će ponuđen na aukciji u Parizu 3. februara 2027.",
+      "url": "https://www.klix.ba/auto/bugatti-michaela-schumachera-na-aukciji-procjena-do-8-miliona-eura/261226137",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226137.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:37:00.000Z",
+      "updatedAt": "2026-12-26T17:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/bugatti-michaela-schumachera-na-aukciji-procjena-do-8-miliona-eura/261226137",
+          "publishedAt": "2026-12-26T17:37:00.000Z"
+        }
+      ],
+      "score": 1.4425,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_23561538fb079f6e",
+      "title": "Autogol za rubriku \"vjerovali ili ne\": Pogledajte jedan od najčudnijih pogodaka ikada u nogometu",
+      "snippet": "Nogometaši Notts Countyja pobijedili su Cambridge United 2:0 u utakmici engleske League One, a do vodstva su došli nakon bizarnog autogola Liama Bennetta.",
+      "url": "https://www.klix.ba/sport/nogomet/autogol-za-rubriku-vjerovali-ili-ne-pogledajte-jedan-od-najcudnijih-pogodaka-ikada-u-nogometu/261226142",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226142.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:30:00.000Z",
+      "updatedAt": "2026-12-26T17:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/autogol-za-rubriku-vjerovali-ili-ne-pogledajte-jedan-od-najcudnijih-pogodaka-ikada-u-nogometu/261226142",
+          "publishedAt": "2026-12-26T17:30:00.000Z"
+        }
+      ],
+      "score": 1.3656,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8e823f108363a818",
+      "title": "Zvezda prvi put u Bratislavi, oglasili se Navaro i Medarević",
+      "snippet": "Košarkaši Crvene zvezde u subotu su otputovali u Bratislavu, gde ih u nedelju očekuje utakmica 13. kola ABA lige protiv najprijatnijeg iznenađenja tak",
+      "url": "https://nova.rs/sport/kosarka/zvezda-prvi-put-u-bratislavi-oglasili-se-navaro-i-medarevic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798302932_aba-czv-fmp-20122026-181.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:46:25.000Z",
+      "updatedAt": "2026-12-26T16:46:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/zvezda-prvi-put-u-bratislavi-oglasili-se-navaro-i-medarevic/",
+          "publishedAt": "2026-12-26T16:46:25.000Z"
+        }
+      ],
+      "score": 1.1351,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b84cb28f526cd771",
+      "title": "Cucurella u arapskoj nošnji nasmijao partnericu na odmoru u Dubaiju",
+      "snippet": "Bek Real Madrida Marc Cucurella božićnu pauzu provodi u Dubaiju, a mrežama se širi snimak na kojem u tradicionalnoj arapskoj nošnji pozira i smije se.",
+      "url": "https://www.klix.ba/sport/nogomet/cucurella-u-arapskoj-nosnji-nasmijao-partnericu-na-odmoru-u-dubaiju/261226131",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226131.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:15:00.000Z",
+      "updatedAt": "2026-12-26T17:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/cucurella-u-arapskoj-nosnji-nasmijao-partnericu-na-odmoru-u-dubaiju/261226131",
+          "publishedAt": "2026-12-26T17:15:00.000Z"
+        }
+      ],
+      "score": 1.2219,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5f802f5f0e9a5150",
+      "title": "Udarni termin Boxing Dayja: Tottenham konačno slavio, Sunderland bježi Unitedu sa dna",
+      "snippet": "Nogometaši Tottenhama savladali su na svom terenu Bournemouth 1:0 u 17. kolu Premier lige, a u nastavku pogledajte šta se sve dešavalo tokom udarnog programa Boxing Dayja u engleskom nogometu (dan nakon Božića).",
+      "url": "https://www.klix.ba/sport/nogomet/udarni-termin-boxing-dayja-tottenham-konacno-slavio-sunderland-bjezi-unitedu-sa-dna/261226132",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226132.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:53:00.000Z",
+      "updatedAt": "2026-12-26T16:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/udarni-termin-boxing-dayja-tottenham-konacno-slavio-sunderland-bjezi-unitedu-sa-dna/261226132",
+          "publishedAt": "2026-12-26T16:53:00.000Z"
+        }
+      ],
+      "score": 1.0523,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_faac4086a2d962c6",
+      "title": "Klub iz Birmingema potvrdio dobru formu: Aston Vila upisala treću uzastopnu pobedu u Premijer ligi",
+      "snippet": "Fudbaleri Aston Vile pobedili su na svom terenu u Birmingemu Lids 2:0, u utakmici 17. kola Premijer lige, i zabeležili treći uzastopni trijumf u engleskom prvenstvu.",
+      "url": "https://www.danas.rs/sport/klub-iz-birmingema-potvrdio-dobru-formu-aston-vila-upisala-trecu-uzastopnu-pobedu-u-premijer-ligi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14537493-e1798302156658-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:14:58.000Z",
+      "updatedAt": "2026-12-26T16:14:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/klub-iz-birmingema-potvrdio-dobru-formu-aston-vila-upisala-trecu-uzastopnu-pobedu-u-premijer-ligi/",
+          "publishedAt": "2026-12-26T16:14:58.000Z"
+        }
+      ],
+      "score": 0.9427,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e3c02c860754491c",
+      "title": "Najljepša priča Premiershipa se nastavlja: Brighton pregazio Fulham i skočio na drugo mjesto",
+      "snippet": "Nogometaši Brightona pobijedili su Fulham 4:0 na Craven Cottageu u utakmici 17. kola Premier lige. Jack Hinshelwood bio je dvostruki strijelac, a po jednom su mrežu pogodili Kostoulas i Ayari.",
+      "url": "https://www.klix.ba/sport/nogomet/najljepsa-prica-premiershipa-se-nastavlja-brighton-pregazio-fulham-i-skocio-na-drugo-mjesto/261226133",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226133.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:53:00.000Z",
+      "updatedAt": "2026-12-26T16:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/najljepsa-prica-premiershipa-se-nastavlja-brighton-pregazio-fulham-i-skocio-na-drugo-mjesto/261226133",
+          "publishedAt": "2026-12-26T16:53:00.000Z"
+        }
+      ],
+      "score": 1.0523,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cd0a32c589850470",
+      "title": "VIDEO Lebron otkrio kako se osećao kada je zaigrao protiv svog sina",
+      "snippet": "Košarkaš Filadelfije Lebron Džejms izjavio je dda je uživao igrajući protiv svog sina Bronija Džejmsa u prethodnom meču Američke profesionalne košarka",
+      "url": "https://nova.rs/sport/kosarka/video-lebron-otkrio-kako-se-osecao-kada-je-zaigrao-protiv-svog-sina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F23%2F1792737350_profimedia-1145812481.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T15:54:11.000Z",
+      "updatedAt": "2026-12-26T15:54:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/video-lebron-otkrio-kako-se-osecao-kada-je-zaigrao-protiv-svog-sina/",
+          "publishedAt": "2026-12-26T15:54:11.000Z"
+        }
+      ],
+      "score": 0.8435,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_032d6031abd3fc84",
+      "title": "Navaro oprezan pred Slovan, otkrio šta je ključ za Zvezdinu pobedu",
+      "snippet": "Košarkaši Crvene zvezde gostuju Slovanu iz Bratislave u meču 13. kola Grupe A prve faze ABA lige.",
+      "url": "https://www.danas.rs/sport/ibon-navaro-slovan-bratislava-crvena-zvezda-aba-liga/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2Fzvezda-virtus-141402-e1795552649928-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T15:20:08.000Z",
+      "updatedAt": "2026-12-26T15:20:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/ibon-navaro-slovan-bratislava-crvena-zvezda-aba-liga/",
+          "publishedAt": "2026-12-26T15:20:08.000Z"
+        }
+      ],
+      "score": 0.7144,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7df842a68a604ac4",
+      "title": "Potres u Realu: Vinisijus spreman da napusti ekipu već ove zime",
+      "snippet": "Brazilski reprezentativac Vinisijus Žunior (26) spreman je da razmotri ponude za odlazak iz Real Madrida već u predstojećem zimskom prelaznom roku, pr",
+      "url": "https://nova.rs/sport/fudbal/potres-u-realu-vinisijus-spreman-da-napusti-ekipu-vec-ove-zime/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F10%2F1791669126_profimedia-1142168136.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T15:20:00.000Z",
+      "updatedAt": "2026-12-26T15:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/potres-u-realu-vinisijus-spreman-da-napusti-ekipu-vec-ove-zime/",
+          "publishedAt": "2026-12-26T15:20:00.000Z"
+        }
+      ],
+      "score": 0.714,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9a7f793619bed8c0",
+      "title": "Sin legende seo na klupu Zvezde, crveno-beli napravili veliku promenu",
+      "snippet": "Uprava odbojkaškog kluba Crvena zvezda ekspresno je pronašla zamenu za Karlosa Švankea, na klupu crveno-belih seda Aleksa Brđović.",
+      "url": "https://nova.rs/sport/sport-ostalo/sin-legende-seo-na-klupu-zvezde-crveno-beli-napravili-veliku-promenu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798293337_srbija-bugarska-501.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:59:12.000Z",
+      "updatedAt": "2026-12-26T13:59:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/sin-legende-seo-na-klupu-zvezde-crveno-beli-napravili-veliku-promenu/",
+          "publishedAt": "2026-12-26T13:59:12.000Z"
+        }
+      ],
+      "score": 0.5117,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1f6ffab096bfc575",
+      "title": "Podatak koji nije viđen 26 godina: Karlik Džons na vrhu Evrolige",
+      "snippet": "Američki košarkaš Karlik Džons osim što je lider u ekipi Partizana, izdvaja se u odnosu na sve igrače u Evroligi po jednom statističkom parametru.",
+      "url": "https://www.danas.rs/sport/karlik-dzons-evroliga-minutaza/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2Fpartizan-zalgiris-898529-e1775856568872-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:36:16.000Z",
+      "updatedAt": "2026-12-26T13:36:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/karlik-dzons-evroliga-minutaza/",
+          "publishedAt": "2026-12-26T13:36:16.000Z"
+        }
+      ],
+      "score": 0.4712,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fb0114285245df08",
+      "title": "Borac potpisao ugovor sa sinom Vuleta Trivunovića, nekadašnjeg reprezentativca BiH",
+      "snippet": "Mladi nogometaš Jovan Trivunović potpisao je višegodišnji ugovor s Borcem, objavio je banjalučki klub. Riječ je o sinu Vuleta Trivunovića, bivšeg reprezentativca Bosne i Hercegovine te nekadašnjeg igrača i trenera Borca.",
+      "url": "https://www.klix.ba/sport/nogomet/borac-potpisao-ugovor-sa-sinom-vuleta-trivunovica-nekadasnjeg-reprezentativca-bih/261226094",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226094.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:57:00.000Z",
+      "updatedAt": "2026-12-26T13:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/borac-potpisao-ugovor-sa-sinom-vuleta-trivunovica-nekadasnjeg-reprezentativca-bih/261226094",
+          "publishedAt": "2026-12-26T13:57:00.000Z"
+        }
+      ],
+      "score": 0.4512,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4a49a4e64f5ecb6c",
+      "title": "Jamal otkrio šta ga najviše muči: \"Imam problem...\"",
+      "snippet": "Lamin Jamal je već sa 19 godina pokorio Evropu i svet, ali van terena ga odaju sitne slabosti koje ga čine sasvim običnim tinejdžerom.",
+      "url": "https://nova.rs/sport/fudbal/jamal-otkrio-sta-ga-najvise-muci-imam-problem/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F13%2F1791911297_profimedia-1142480962.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:15:00.000Z",
+      "updatedAt": "2026-12-26T13:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/jamal-otkrio-sta-ga-najvise-muci-imam-problem/",
+          "publishedAt": "2026-12-26T13:15:00.000Z"
+        }
+      ],
+      "score": 0.4382,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_28b3f87cf494d90d",
+      "title": "\"Znam da me je Željko želeo u Partizanu\": Srbin otkrio zašto je propao njegov dolazak u crno-bele",
+      "snippet": "Krilni košarkaš reprezentacije Srbije Dušan Beslać godinama je bio jedna od glavnih tema kada se spekulisalo o domaćim pojačanjima u srpskoj evroligaš",
+      "url": "https://nova.rs/sport/kosarka/znam-da-me-je-zeljko-zeleo-u-partizanu-srbin-otkrio-zasto-je-propao-njegov-dolazak-u-crno-bele/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763738977_1708971230-srbija-07-1024x684.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:55:33.000Z",
+      "updatedAt": "2026-12-26T12:55:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/znam-da-me-je-zeljko-zeleo-u-partizanu-srbin-otkrio-zasto-je-propao-njegov-dolazak-u-crno-bele/",
+          "publishedAt": "2026-12-26T12:55:33.000Z"
+        }
+      ],
+      "score": 0.4112,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_86a2e597e5c2c56e",
+      "title": "Novi Zmaj Hamza Jaganjac definitivno blizu španske La Lige, ali ga planiraju tek za ljeto",
+      "snippet": "Alaves radi na dovođenju bh. napadača Hamze Jaganjca (22) iz Istre, ali za narednu sezonu, piše španski AS.",
+      "url": "https://www.klix.ba/sport/nogomet/novi-zmaj-hamza-jaganjac-definitivno-blizu-spanske-la-lige-ali-ga-planiraju-tek-za-ljeto/261226074",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226074.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:25:00.000Z",
+      "updatedAt": "2026-12-26T13:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/novi-zmaj-hamza-jaganjac-definitivno-blizu-spanske-la-lige-ali-ga-planiraju-tek-za-ljeto/261226074",
+          "publishedAt": "2026-12-26T13:25:00.000Z"
+        }
+      ],
+      "score": 0.4029,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1fe0091862240952",
+      "title": "Novi problemi za Kostu Nedeljkovića, Srbin baš nema sreće sa povredama",
+      "snippet": "Epizoda Koste Nedeljkovića u Glazgov Rendžersu za sada je daleko od očekivanog, a nakon što se u prethodna dva meča nije našao ni na klupi, britanski",
+      "url": "https://nova.rs/sport/fudbal/novi-problemi-za-kostu-nedeljkovica-srbin-bas-nema-srece-sa-povredama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F14%2F1794644288_Serbia_v_Germany-MD5-34918.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:44:01.000Z",
+      "updatedAt": "2026-12-26T12:44:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/novi-problemi-za-kostu-nedeljkovica-srbin-bas-nema-srece-sa-povredama/",
+          "publishedAt": "2026-12-26T12:44:01.000Z"
+        }
+      ],
+      "score": 0.3965,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_93f9bf8d7f5a57e6",
+      "title": "Muharemović mu dodao loptu, a on potezom šokirao sve na stadionu: Pogledajte nestvaran autogol Bugarina",
+      "snippet": "Veznjak Leedsa Ilia Gruev postigao je nevjerovatan autogol na gostovanju Aston Ville u 17. kolu Premier lige. Pokušao je vratiti loptu golmanu Jamesu Traffordu, ali ju je poslao u vlastitu mrežu za 2:0.",
+      "url": "https://www.klix.ba/sport/nogomet/muharemovic-mu-dodao-loptu-a-on-potezom-sokirao-sve-na-stadionu-pogledajte-nestvaran-autogol-bugarina/261226079",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226079.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:12:00.000Z",
+      "updatedAt": "2026-12-26T13:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/muharemovic-mu-dodao-loptu-a-on-potezom-sokirao-sve-na-stadionu-pogledajte-nestvaran-autogol-bugarina/261226079",
+          "publishedAt": "2026-12-26T13:12:00.000Z"
+        }
+      ],
+      "score": 0.3856,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9de76b3a0a181c72",
+      "title": "Iznenada preminuo čuveni atletičar (28)",
+      "snippet": "Svetsku atletiku potresla je tužna vest - južnoafrički sprinter i nacionalni rekorder na 200 metara Klarens Munjai preminuo je u četvrtak, 24. decembr",
+      "url": "https://nova.rs/sport/sport-ostalo/iznenada-preminuo-cuveni-atleticar-28/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798290050_profimedia-0625849233.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:13:01.000Z",
+      "updatedAt": "2026-12-26T12:13:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/iznenada-preminuo-cuveni-atleticar-28/",
+          "publishedAt": "2026-12-26T12:13:01.000Z"
+        }
+      ],
+      "score": 0.3611,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c41597063cddba18",
+      "title": "Bogdanović o Partizanu, Željku Obradoviću, Durentu i povratku u Evropu: „Šanse su uvek realne“",
+      "snippet": "Srpski košarkaš Bogdan Bogdanović započeo je novo poglavlje NBA karijere u Hjuston Roketsima, gde ga očekuje saradnja sa trenerom Imeom Udokom i brojnim poznatim imenima iz najjače košarkaške lige na svetu.",
+      "url": "https://www.danas.rs/sport/kosarka-bogdan-bogdanovic-nba-durent-partizan-obradovic-zeljko-nba-evroliga/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F12437044-e1798280677642-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:05:23.000Z",
+      "updatedAt": "2026-12-26T12:05:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/kosarka-bogdan-bogdanovic-nba-durent-partizan-obradovic-zeljko-nba-evroliga/",
+          "publishedAt": "2026-12-26T12:05:23.000Z"
+        }
+      ],
+      "score": 0.3532,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b52f44439cf81373",
+      "title": "Čimajev opet pokazao kakva je zvijer: Pogledajte kako se poigrao s rivalom, a onda ga i gurnuo s bine",
+      "snippet": "Hamzat Čimajev savladao je Michaela Pagea s 5:0 u glavnom meču grappling priredbe ALF League 1 u Tbilisiju. U samoj završnici bivši UFC prvak izgurao je Britanca s bine, ali se Page dočekao na noge.",
+      "url": "https://www.klix.ba/sport/borilacki-sportovi/cimajev-opet-pokazao-kakva-je-zvijer-pogledajte-kako-se-poigrao-s-rivalom-a-onda-ga-i-gurnuo-s-bine/261226075",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226075.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:37:00.000Z",
+      "updatedAt": "2026-12-26T12:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/borilacki-sportovi/cimajev-opet-pokazao-kakva-je-zvijer-pogledajte-kako-se-poigrao-s-rivalom-a-onda-ga-i-gurnuo-s-bine/261226075",
+          "publishedAt": "2026-12-26T12:37:00.000Z"
+        }
+      ],
+      "score": 0.3449,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d3ed86c5f74d243d",
+      "title": "Komemoracija Bori Đorđeviću u utorak na stadionu Partizana",
+      "snippet": "Komemoracija povodom smrti nekadašnjeg fudbalera Partizana Borivoje Bore Đorđevića biće održana u utorak na stadionu kluba iz Humske.",
+      "url": "https://www.danas.rs/sport/borivoje-bora-djordjevic-komemoracija-fk-partizan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F06%2F1603foto-STARSPORT-1-300x174.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:29:59.000Z",
+      "updatedAt": "2026-12-26T11:29:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/borivoje-bora-djordjevic-komemoracija-fk-partizan/",
+          "publishedAt": "2026-12-26T11:29:59.000Z"
+        }
+      ],
+      "score": 0.3199,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7011d8f2e4b56a97",
+      "title": "Olimpijakos dovodi bivšeg igrača Zvezde, otkriveno koliko će zarađivati",
+      "snippet": "Redove Olimpijakosa uskoro bi trebalo da pojača iskusni američki bek Džordan Lojd, a prema pisanju grčkih medija dogovor je praktično postignut i čeka",
+      "url": "https://nova.rs/sport/evroliga/olimpijakos-dovodi-bivseg-igraca-zvezde-otkriveno-koliko-ce-zaradjivati/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F26%2F1798284104_profimedia-1161758620.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:22:22.000Z",
+      "updatedAt": "2026-12-26T11:22:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/olimpijakos-dovodi-bivseg-igraca-zvezde-otkriveno-koliko-ce-zaradjivati/",
+          "publishedAt": "2026-12-26T11:22:22.000Z"
+        }
+      ],
+      "score": 0.3134,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8bb0b54b162d117f",
+      "title": "Preminuo Aleksandar Škanata",
+      "snippet": "U Beogradu je u subotu, u 76. godini, posle dužih zdravstvenih komplikacija preminuo Aleksandar Škanata, jedan od najcenjenijih srpskih plivačkih tren",
+      "url": "https://nova.rs/sport/sport-ostalo/preminuo-aleksandar-skanata/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764205459_1621349276-MDJ5009.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:15:14.000Z",
+      "updatedAt": "2026-12-26T11:15:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/preminuo-aleksandar-skanata/",
+          "publishedAt": "2026-12-26T11:15:14.000Z"
+        }
+      ],
+      "score": 0.3076,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_13642530bef2bf49",
+      "title": "Danas je čuveni Boxing Day u Engleskoj: Muharemović prvi izlazi na teren, Jakirović dočekuje Liverpool",
+      "snippet": "Premier liga danas donosi sedam utakmica tradicionalnog Boxing Daya, a u fokusu bh. navijača su dvije.",
+      "url": "https://www.klix.ba/sport/nogomet/danas-je-cuveni-boxing-day-u-engleskoj-muharemovic-prvi-izlazi-na-teren-jakirovic-docekuje-liverpool/261226008",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226008.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:38:00.000Z",
+      "updatedAt": "2026-12-26T06:38:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/danas-je-cuveni-boxing-day-u-engleskoj-muharemovic-prvi-izlazi-na-teren-jakirovic-docekuje-liverpool/261226008",
+          "publishedAt": "2026-12-26T06:38:00.000Z"
+        }
+      ],
+      "score": 0.1508,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de5fd0e6c63a6639",
+      "title": "Topićeva pobeda na katolički Božić, Srbin radio sve i pokazao zbog čega ga vole u Oklahomi VIDEO",
+      "snippet": "Srpski plejmejker Nikola Topić osetio je čari božićnog spektakla u NBA ligi, u jednom od derbija večeri njegova Oklahoma savladala je Minesotu u gosti",
+      "url": "https://nova.rs/sport/kosarka/topiceva-pobeda-na-katolicki-bozic-srbin-radio-sve-i-pokazao-zbog-cega-ga-vole-u-oklahomi-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F16%2F1794813754_profimedia-1152493193.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:47:13.000Z",
+      "updatedAt": "2026-12-26T06:47:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/topiceva-pobeda-na-katolicki-bozic-srbin-radio-sve-i-pokazao-zbog-cega-ga-vole-u-oklahomi-video/",
+          "publishedAt": "2026-12-26T06:47:13.000Z"
+        }
+      ],
+      "score": 0.1725,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

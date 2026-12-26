@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Region",
+  "categorySlug": "region",
+  "totalItems": 38,
+  "items": [
+    {
+      "id": "clu_e9e10ffc89df0ae7",
+      "title": "Novi skandal Milorada Dodika: Predlaže da se iz državne uprave otpuste zaposleni koji do 30 godine ne dobiju dete",
+      "snippet": "Predsednik Saveza nezavisnih socijaldemokrata (SNSD) Milorad Dodik izjavio je da svako ko se ne oženi ili ne uda do 30. godine, i do tada ne dobije po",
+      "url": "https://nova.rs/vesti/svet/novi-skandal-milorada-dodika-predlaze-da-se-iz-drzavne-uprave-otpuste-zaposleni-koji-do-30-godine-ne-dobiju-dete/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F9%2F29%2F1790703612_14327087.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:49:24.000Z",
+      "updatedAt": "2026-12-26T17:46:30.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/dodik-ko-se-ne-ozeni-ne-radi-u-javnoj-upravi/",
+          "publishedAt": "2026-12-26T16:25:41.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/novi-skandal-milorada-dodika-predlaze-da-se-iz-drzavne-uprave-otpuste-zaposleni-koji-do-30-godine-ne-dobiju-dete/",
+          "publishedAt": "2026-12-26T16:49:24.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/mrs-iz-javne-uprave-ko-ne-dobije-dijete-do-30-godine-dodikovo-pravilo-ne-bi-ispunio-prosjecan-mladozenja-u-rs-u/261226105",
+          "publishedAt": "2026-12-26T17:04:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/dodik-svako-ko-se-ne-ozeni-ili-ne-uda-do-30-godine-ne-treba-da-radi-u-javnoj-upravi/vmvt7hy",
+          "publishedAt": "2026-12-26T17:46:30.000Z"
+        }
+      ],
+      "score": 2.3389,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_97d6e2372d1d0873",
+      "title": "Izlile se reke na grčkom ostrvu Evija – poplavljene kuće, saobraćaj u prekidu",
+      "snippet": "Na grčkom ostrvu Evija izlile su se reke, poplavljene kuće, a saobraćaj je u prekidu nakon obilnih kiša.",
+      "url": "https://www.rts.rs/vesti/region/6115423/poplave-evija-grcka.html",
+      "imageUrl": null,
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:27:42.000Z",
+      "updatedAt": "2026-12-26T12:27:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6115423/poplave-evija-grcka.html",
+          "publishedAt": "2026-12-26T12:27:42.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/potop-na-eviji-na-grckom-ostrvu-se-izlile-reke-poplavljene-kuce-saobracaj-u-prekidu/kd75v25",
+          "publishedAt": "2026-12-26T14:00:03.194Z"
+        }
+      ],
+      "score": 0.461,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_272ca239f3ce3090",
+      "title": "Policija istražuje slučaj: Stanovnik Olova nepoznatoj osobi uplatio 1.100 KM za X-bonove",
+      "snippet": "Policija u Olovu istražuje računalnu prijevaru nakon što je jedan stanovnik, na zahtjev nepoznate osobe, uplatio 1.100 KM za dopune X-bonova. Slučaj je naveden u biltenu MUP-a Zeničko-dobojskog kantona.",
+      "url": "https://www.klix.ba/vijesti/bih/policija-istrazuje-slucaj-stanovnik-olova-nepoznatoj-osobi-uplatio-1100-km-za-x-bonove/261226125",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226125.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:25:00.000Z",
+      "updatedAt": "2026-12-26T18:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/policija-istrazuje-slucaj-stanovnik-olova-nepoznatoj-osobi-uplatio-1100-km-za-x-bonove/261226125",
+          "publishedAt": "2026-12-26T18:25:00.000Z"
+        }
+      ],
+      "score": 2.2449,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5360c421c20c1dd2",
+      "title": "Ništa od novog štrajka u srednjim školama USK, nastava se nastavlja: \"Ovo je izraz naše odgovornosti\"",
+      "snippet": "Sindikat srednjeg i visokog obrazovanja, odgoja, nauke i kulture Unsko-sanskog kantona odlučio je obustaviti štrajk i nastaviti redovnu nastavu u srednjim školama, ali upozorava da konačne verzije dokumenata odstupaju od dogovorenih.",
+      "url": "https://www.klix.ba/vijesti/bih/nista-od-novog-strajka-u-srednjim-skolama-usk-nastava-se-nastavlja-ovo-je-izraz-nase-odgovornosti/261226134",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226134.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:02:00.000Z",
+      "updatedAt": "2026-12-26T18:02:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nista-od-novog-strajka-u-srednjim-skolama-usk-nastava-se-nastavlja-ovo-je-izraz-nase-odgovornosti/261226134",
+          "publishedAt": "2026-12-26T18:02:00.000Z"
+        }
+      ],
+      "score": 1.7869,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bfa986b334dab486",
+      "title": "Odlazak Peščanika: Hvala vam, drage Cece",
+      "snippet": "Posle dvadeset sedam godina, sa javne scene regiona odlazi Peščanik. NJegove osnivačice i urednice, Svetlana Vuković i Svetlana Lukić, poznatije kao dve Cece, najavile su da će poslednji tekst biti objavljen 31. decembra 2026.",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/odlazak-pescanika-hvala-vam-drage-cece/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FDizajn-Slavisa-Savic-thumb-1-300x169.webp&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:47:22.000Z",
+      "updatedAt": "2026-12-26T17:47:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/odlazak-pescanika-hvala-vam-drage-cece/",
+          "publishedAt": "2026-12-26T17:47:22.000Z"
+        }
+      ],
+      "score": 1.767,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d1531de57fb67df8",
+      "title": "Zapis o akademiku Branislavu Šoškiću, ocu Dejana Šoškića: Put koji je išao od Gusinja do Harvarda",
+      "snippet": "Profesor dr Branislav Šoškić, akademik, pripadao je generaciji ljudi koji su životom, naučnim radom i društvenim angažmanom ostavili dubok trag u istoriji Crne Gore i nekadašnje Jugoslavije.",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/branislav-soskic-akademik-biografija-dejan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FX04foto-privatna-arhiva-1-e1798143953109-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:56:12.000Z",
+      "updatedAt": "2026-12-26T16:56:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/branislav-soskic-akademik-biografija-dejan/",
+          "publishedAt": "2026-12-26T16:56:12.000Z"
+        }
+      ],
+      "score": 1.2087,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_529fbe9c16b9aeef",
+      "title": "Izbjegnuta tragedija: Ogromna stijena teška nekoliko tona se obrušila na lokalnu cestu Mostar-Raštani-Vojno",
+      "snippet": "Stijena teška više tona u petak navečer obrušila se na lokalnu cestu Mostar - Raštani - Vojno. Povrijeđenih nema, a na opasnost su građani upozoravali još u aprilu 2025.",
+      "url": "https://www.klix.ba/vijesti/bih/izbjegnuta-tragedija-ogromna-stijena-teska-nekoliko-tona-se-obrusila-na-lokalnu-cestu-mostar-rastani-vojno/261226065",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226065.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:57:00.000Z",
+      "updatedAt": "2026-12-26T13:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/izbjegnuta-tragedija-ogromna-stijena-teska-nekoliko-tona-se-obrusila-na-lokalnu-cestu-mostar-rastani-vojno/261226065",
+          "publishedAt": "2026-12-26T13:57:00.000Z"
+        }
+      ],
+      "score": 0.4512,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d73ed5c444dd86ef",
+      "title": "Bećirović nakon sastanaka SDA i SNSD-a: Veoma je opasna teza da se može \"o svemu razgovarati\"",
+      "snippet": "Član Predsjedništva BiH Denis Bećirović poručio je, povodom razgovora SDA, SNSD-a i HDZ-a o formiranju novog Vijeća ministara BiH, da se moraju zaustaviti razgovori koji bi mogli voditi slabljenju i podjeli države, te odbacio prijedlog da se devizne rezerve koriste za otkup…",
+      "url": "https://www.klix.ba/vijesti/bih/becirovic-nakon-sastanaka-sda-i-snsd-a-veoma-je-opasna-teza-da-se-moze-o-svemu-razgovarati/261226093",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226093.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:56:00.000Z",
+      "updatedAt": "2026-12-26T13:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/becirovic-nakon-sastanaka-sda-i-snsd-a-veoma-je-opasna-teza-da-se-moze-o-svemu-razgovarati/261226093",
+          "publishedAt": "2026-12-26T13:56:00.000Z"
+        }
+      ],
+      "score": 0.4495,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_65f667a9c774b5e6",
+      "title": "Litvanija: Crna Gora bi u junu mogla da potpiše Ugovor o pristupanju EU",
+      "snippet": "Potpisivanje Ugovora o pristupanju Crne Gore Evropskoj uniji u junu naredne godine ostvariv je cilj ukoliko sva pregovaračka poglavlja budu zatvorena najkasnije u januaru, ocenili su iz litvanskog Ministarstva spoljnih poslova, navodeći da u toj državi proširenje vide kao…",
+      "url": "https://www.danas.rs/svet/region/litvanija-crna-gora-bi-u-junu-mogla-da-potpise-ugovor-o-pristupanju-eu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F02%2FCrna-Gora-EU-4-Gov.me_-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:37:11.000Z",
+      "updatedAt": "2026-12-26T12:37:11.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/region/litvanija-crna-gora-bi-u-junu-mogla-da-potpise-ugovor-o-pristupanju-eu/",
+          "publishedAt": "2026-12-26T12:37:11.000Z"
+        }
+      ],
+      "score": 0.3882,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a272098d205afbce",
+      "title": "U Konjicu otvorena manifestacija \"Zimski grad\", traje do 31. januara",
+      "snippet": "Programom u kino sali Narodnog univerziteta Konjic, kojim su djeca iz vrtića \"Happy Kids\" obilježila 12 godina njegovog postojanja, otvorena je ovogodišnja manifestacija \"Zimski grad Konjic\".",
+      "url": "https://www.klix.ba/vijesti/bih/u-konjicu-otvorena-manifestacija-zimski-grad-traje-do-31-januara/261226080",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226080.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:14:00.000Z",
+      "updatedAt": "2026-12-26T13:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/u-konjicu-otvorena-manifestacija-zimski-grad-traje-do-31-januara/261226080",
+          "publishedAt": "2026-12-26T13:14:00.000Z"
+        }
+      ],
+      "score": 0.3882,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1f9cfcd171992d9f",
+      "title": "Vijećnici u Vitezu traže hitno osiguranje cijelog kompleksa Vitezita",
+      "snippet": "Općinsko vijeće Vitez zatražilo je na sjednici u srijedu, 23. decembra, hitno uvođenje profesionalnog fizičkog osiguranja u cijelom kompleksu Vitezita. Od nadležnih institucija očekuje i informaciju o poduzetim mjerama u roku od sedam dana.",
+      "url": "https://www.klix.ba/vijesti/bih/vijecnici-u-vitezu-traze-hitno-osiguranje-cijelog-kompleksa-vitezita/261226072",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226072.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:31:00.000Z",
+      "updatedAt": "2026-12-26T12:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vijecnici-u-vitezu-traze-hitno-osiguranje-cijelog-kompleksa-vitezita/261226072",
+          "publishedAt": "2026-12-26T12:31:00.000Z"
+        }
+      ],
+      "score": 0.3386,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8ce5e8582df04fbd",
+      "title": "Slovenija obeležava Dan nezavisnosti, Janša ukazao na značaj nacionalnog jedinstva",
+      "snippet": "Slovenija obeležava Dan nezavisnosti i jedinstva u znak sećanja na dan kada su objavljeni rezultati referenduma iz 1990. godine, na kojem je ubedljiva većina građana glasala za izdvajanje Slovenije iz nekadašnje jugoslovenske federacije.",
+      "url": "https://www.rts.rs/vesti/region/6115394/slovenija-obelezava-dan-nezavisnosti-jansa-ukazao-na-znacaj-nacionalnog-jedinstva.html",
+      "imageUrl": null,
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T10:56:37.000Z",
+      "updatedAt": "2026-12-26T10:56:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6115394/slovenija-obelezava-dan-nezavisnosti-jansa-ukazao-na-znacaj-nacionalnog-jedinstva.html",
+          "publishedAt": "2026-12-26T10:56:37.000Z"
+        }
+      ],
+      "score": 0.3257,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_19b1703cfb53e4e4",
+      "title": "Sabor Islamske zajednice potvrdio Pitića, Hodžića i Kozlića za muftije: Evo ko će voditi uprave Rijaseta",
+      "snippet": "Sabor Islamske zajednice u BiH na današnjoj sjednici u Sarajevu potvrdio je Remziju efendiju Pitića za sarajevskog, Elvira efendiju Hodžića za tuzlanskog i Amela efendiju Kozlića za goraždanskog muftiju. Imenovani su i zamjenik reisul-uleme te pet direktora uprava Rijaseta.",
+      "url": "https://www.klix.ba/vijesti/bih/sabor-islamske-zajednice-potvrdio-pitica-hodzica-i-kozlica-za-muftije-evo-ko-ce-voditi-uprave-rijaseta/261226071",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226071.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:25:00.000Z",
+      "updatedAt": "2026-12-26T12:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sabor-islamske-zajednice-potvrdio-pitica-hodzica-i-kozlica-za-muftije-evo-ko-ce-voditi-uprave-rijaseta/261226071",
+          "publishedAt": "2026-12-26T12:25:00.000Z"
+        }
+      ],
+      "score": 0.3326,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_23e7b82543f4fdbd",
+      "title": "Vremenska prognoza za subotu: Oblaci i slab snijeg na planinama, na jugu sunčano uz buru",
+      "snippet": "U Bosni će danas biti pretežno oblačno, uz slabu kišu ujutro i dio prijepodneva te slab snijeg na planinama, dok se u Hercegovini očekuje pretežno sunčano vrijeme s temperaturom do 13 °C, prognoza je Federalnog hidrometeorološkog zavoda (FHMZ).",
+      "url": "https://www.klix.ba/vijesti/bih/vremenska-prognoza-za-subotu-oblaci-i-slab-snijeg-na-planinama-na-jugu-suncano-uz-buru/261226010",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226010.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:46:00.000Z",
+      "updatedAt": "2026-12-26T06:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/vremenska-prognoza-za-subotu-oblaci-i-slab-snijeg-na-planinama-na-jugu-suncano-uz-buru/261226010",
+          "publishedAt": "2026-12-26T06:46:00.000Z"
+        }
+      ],
+      "score": 0.153,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2dadfb2ae5e60f9e",
+      "title": "Tužilaštvo BiH smatra da postoje uslovi za izručenje Vladimira Mandića Srbiji",
+      "snippet": "U Sudu Bosne i Hercegovine održano je novo ročište povodom predloga državnog Tužilaštva za određivanje ekstradicijskog pritvora uhapšenom Vladimiru Mandiću, kojeg Srbija potražuje zbog sumnje da je počinio krivično delo zloupotrebe položaja.",
+      "url": "https://www.rts.rs/vesti/region/6115112/vladimir-mandic-izrucenje.html",
+      "imageUrl": null,
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T16:33:15.000Z",
+      "updatedAt": "2026-12-25T16:33:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6115112/vladimir-mandic-izrucenje.html",
+          "publishedAt": "2026-12-25T16:33:15.000Z"
+        }
+      ],
+      "score": 0.0668,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a12e51f6f4dffa75",
+      "title": "Policijsko vozilo u potjeri se sudarilo s motociklom u Baru: Preminuo mladić (16), policajac uhapšen",
+      "snippet": "Šesnaestogodišnjak je sinoć preminuo u Kliničkom centru Crne Gore od povreda zadobijenih u sudaru motocikla i policijskog vozila u Baru. Policajcu koji je upravljao vozilom određeno je zadržavanje do 72 sata.",
+      "url": "https://www.klix.ba/vijesti/regija/policijsko-vozilo-u-potjeri-se-sudarilo-s-motociklom-u-baru-preminuo-mladic-16-policajac-uhapsen/261226006",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226006.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:30:00.000Z",
+      "updatedAt": "2026-12-26T06:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/policijsko-vozilo-u-potjeri-se-sudarilo-s-motociklom-u-baru-preminuo-mladic-16-policajac-uhapsen/261226006",
+          "publishedAt": "2026-12-26T06:30:00.000Z"
+        }
+      ],
+      "score": 0.1487,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dc00a130efcbde1e",
+      "title": "Šest odsjeka Univerziteta u Zenici lani nije upisalo nijednog studenta",
+      "snippet": "Upravni odbor Univerziteta u Zenici negativno je ocijenio rad i poslovanje te ustanove za 2025. godinu. Izvještaj tako četvrtu godinu zaredom nije dobio podršku odbora, a neutrošeno je ostalo oko tri miliona KM.",
+      "url": "https://www.klix.ba/vijesti/bih/sest-odsjeka-univerziteta-u-zenici-lani-nije-upisalo-nijednog-studenta/261225268",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225268.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:19:00.000Z",
+      "updatedAt": "2026-12-25T22:19:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sest-odsjeka-univerziteta-u-zenici-lani-nije-upisalo-nijednog-studenta/261225268",
+          "publishedAt": "2026-12-25T22:19:00.000Z"
+        }
+      ],
+      "score": 0.0753,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_744a2bc13db704e5",
+      "title": "Papa se molio za mir u svetu, ponoćna misa u crkvi u Sarajevu",
+      "snippet": "U katoličkoj crkvi u Sarajevu održana tradicionalna božićna misa na koju dolaze i vernici drugih vera.",
+      "url": "https://www.bbc.com/serbian/articles/c6vggx2dl3zwo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F3123%2Flive%2F22ccd9a0-002f-11f2-b949-c130a895385e.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:40:58.000Z",
+      "updatedAt": "2026-12-25T07:40:58.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c6vggx2dl3zwo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T07:40:58.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/papa-se-molio-za-mir-u-svetu-ponocna-misa-u-crkvi-u-sarajevu",
+          "publishedAt": "2026-12-25T08:12:06.514Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/papa-se-molio-za-mir-u-svetu-ponocna-misa-u-crkvi-u-sarajevu/y4gj3tj",
+          "publishedAt": "2026-12-25T08:12:06.514Z"
+        }
+      ],
+      "score": 0.0532,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6edb900a2c16f9f",
+      "title": "Delegacija EU nakon slučaja Miljanović Zubac: Pomno pratimo dešavanja, sigurnost novinara je važna i za evropski put",
+      "snippet": "Iz Delegacije Evropske unije u Bosni i Hercegovini poručili su za Klix.ba da nadležni moraju osigurati brze i djelotvorne istrage prijetnji i napada na novinare. Upozorili su i da se ovaj problem mora riješiti kako bi zemlja napredovala na evropskom putu.",
+      "url": "https://www.klix.ba/vijesti/bih/delegacija-eu-nakon-slucaja-miljanovic-zubac-pomno-pratimo-desavanja-sigurnost-novinara-je-vazna-i-za-evropski-put/261225155",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225155.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:17:00.000Z",
+      "updatedAt": "2026-12-25T22:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/delegacija-eu-nakon-slucaja-miljanovic-zubac-pomno-pratimo-desavanja-sigurnost-novinara-je-vazna-i-za-evropski-put/261225155",
+          "publishedAt": "2026-12-25T22:17:00.000Z"
+        }
+      ],
+      "score": 0.0751,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8372c4dfcb7f0fd5",
+      "title": "Sindikat zdravstvenih radnika najavio nove proteste ako u ponedjeljak ne bude dogovora sa Vladom KS",
+      "snippet": "Oko 5.000 nezadovoljnih zdravstvenih radnika u Kantonu Sarajevo poručilo je da će se vratiti na ulicu ako 28. decembra ne bude dogovora s Vladom KS.",
+      "url": "https://www.klix.ba/vijesti/bih/sindikat-zdravstvenih-radnika-najavio-nove-proteste-ako-u-ponedjeljak-ne-bude-dogovora-sa-vladom-ks/261225266",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225266.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:07:00.000Z",
+      "updatedAt": "2026-12-25T22:07:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sindikat-zdravstvenih-radnika-najavio-nove-proteste-ako-u-ponedjeljak-ne-bude-dogovora-sa-vladom-ks/261225266",
+          "publishedAt": "2026-12-25T22:07:00.000Z"
+        }
+      ],
+      "score": 0.0743,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_90a83d1214a771f1",
+      "title": "CIK mora dostaviti podatke s izbora Koaliciji \"Pod lupom\"",
+      "snippet": "Žalbeno vijeće pri Vijeću ministara BiH poništilo je rješenje kojim je Centralna izborna komisija (CIK) BiH odbila dati Koaliciji \"Pod lupom\" podatke s Općih izbora 2026. CIK ih mora dostaviti u roku od 15 dana, saopćila je Koalicija.",
+      "url": "https://www.klix.ba/vijesti/bih/cik-mora-dostaviti-podatke-s-izbora-koaliciji-pod-lupom/261225264",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225264.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:04:00.000Z",
+      "updatedAt": "2026-12-25T22:04:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/cik-mora-dostaviti-podatke-s-izbora-koaliciji-pod-lupom/261225264",
+          "publishedAt": "2026-12-25T22:04:00.000Z"
+        }
+      ],
+      "score": 0.0741,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_53b3f66bcb1782b4",
+      "title": "Dogs Trust nakon 14 godina završava djelovanje u Bosni i Hercegovini",
+      "snippet": "Fondacija Dogs Trust BiH 31. decembra završava djelovanje u Bosni i Hercegovini, saopćeno je iz te organizacije. Kao razlog su naveli strateške promjene u organizaciji Dogs Trust UK, a rad na dobrobiti životinja od 2027.",
+      "url": "https://www.klix.ba/vijesti/bih/dogs-trust-nakon-14-godina-zavrsava-djelovanje-u-bosni-i-hercegovini/261225263",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225263.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T21:49:00.000Z",
+      "updatedAt": "2026-12-25T21:49:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dogs-trust-nakon-14-godina-zavrsava-djelovanje-u-bosni-i-hercegovini/261225263",
+          "publishedAt": "2026-12-25T21:49:00.000Z"
+        }
+      ],
+      "score": 0.0728,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d3169e720b7c4cd",
+      "title": "Ambasada Turske izrazila saučešće nakon požara na Bentbaši: \"Od početka pratimo stanje naših državljana\"",
+      "snippet": "Ambasada Turske u Bosni i Hercegovini izrazila je saučešće porodicama poginulih u požaru u restoranu \"Bazeni\" na sarajevskoj Bentbaši i poručila da od početka prati stanje turskih državljana pogođenih nesrećom.",
+      "url": "https://www.klix.ba/vijesti/bih/ambasada-turske-izrazila-saucesce-nakon-pozara-na-bentbasi-od-pocetka-pratimo-stanje-nasih-drzavljana/261225250",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225250.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:42:00.000Z",
+      "updatedAt": "2026-12-25T20:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/ambasada-turske-izrazila-saucesce-nakon-pozara-na-bentbasi-od-pocetka-pratimo-stanje-nasih-drzavljana/261225250",
+          "publishedAt": "2026-12-25T20:42:00.000Z"
+        }
+      ],
+      "score": 0.0678,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0c9776b2c6d86c88",
+      "title": "KM Trade sarajevskoj policiji isporučuje i uniforme, posao vrijedan 5,7 miliona KM",
+      "snippet": "Uprava policije MUP-a Kantona Sarajevo dodijelila je firmi KM Trade iz Visokog posao za uniforme i obuću vrijedan 4.884.095 KM bez PDV-a odnosno 5.714.391,15 KM s PDV-om.",
+      "url": "https://www.klix.ba/vijesti/bih/km-trade-sarajevskoj-policiji-isporucuje-i-uniforme-posao-vrijedan-57-miliona-km/261225206",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225206.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:25:00.000Z",
+      "updatedAt": "2026-12-25T20:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/km-trade-sarajevskoj-policiji-isporucuje-i-uniforme-posao-vrijedan-57-miliona-km/261225206",
+          "publishedAt": "2026-12-25T20:25:00.000Z"
+        }
+      ],
+      "score": 0.0666,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b1791626ca984980",
+      "title": "Za pomoć stanovnicima Bariča putem humanitarnih brojeva u BiH prikupljeno 589.289 KM",
+      "snippet": "U humanitarnoj akciji za pomoć stanovnicima Bariča u beogradskoj opštini Obrenovac putem telefonskih brojeva aktivnih u BiH do sada je prikupljeno 589.289 KM.",
+      "url": "https://www.klix.ba/vijesti/humanitarne-akcije/za-pomoc-stanovnicima-barica-putem-humanitarnih-brojeva-u-bih-prikupljeno-589289-km/261225194",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225194.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:41:00.000Z",
+      "updatedAt": "2026-12-25T15:41:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/humanitarne-akcije/za-pomoc-stanovnicima-barica-putem-humanitarnih-brojeva-u-bih-prikupljeno-589289-km/261225194",
+          "publishedAt": "2026-12-25T15:41:00.000Z"
+        }
+      ],
+      "score": 0.0511,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41744fd767ebf020",
+      "title": "Noćas u Sarajevu umjesto tramvaja voze autobusi",
+      "snippet": "Noćni prijevoz (od ponoći do 5 sati ujutro) u Sarajevu u noći s petka na subotu, 25. na 26. decembar, obavljat će se autobusima umjesto tramvajima, saopćili su iz preduzeća GRAS.",
+      "url": "https://www.klix.ba/vijesti/bih/nocas-u-sarajevu-umjesto-tramvaja-voze-autobusi/261225188",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225188.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:15:00.000Z",
+      "updatedAt": "2026-12-25T15:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/nocas-u-sarajevu-umjesto-tramvaja-voze-autobusi/261225188",
+          "publishedAt": "2026-12-25T15:15:00.000Z"
+        }
+      ],
+      "score": 0.0499,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e17e51551855f5db",
+      "title": "Amerikanci zaprijetili raskidom ugovora o nabavci helikoptera MUP-a KS, novac isplaćen kompaniji Shot, ali ne u cijelosti i Bellu",
+      "snippet": "Nabavka helikoptera Subaru Bell 412 za potrebe Ministarstva unutrašnjih poslova Kantona Sarajevo vrijedna 35.497.800 KM ulazi u najkritičniju fazu jer je, kako Klix.ba saznaje, američki proizvođač, kompanija Bell, nagovijestio prekid ugovora ukoliko se ne izmire dugovanja koja…",
+      "url": "https://www.klix.ba/vijesti/bih/amerikanci-zaprijetili-raskidom-ugovora-o-nabavci-helikoptera-mup-a-ks-novac-isplacen-kompaniji-shot-ali-ne-u-cijelosti-i-bellu/261225120",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225120.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:06:00.000Z",
+      "updatedAt": "2026-12-25T15:06:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/amerikanci-zaprijetili-raskidom-ugovora-o-nabavci-helikoptera-mup-a-ks-novac-isplacen-kompaniji-shot-ali-ne-u-cijelosti-i-bellu/261225120",
+          "publishedAt": "2026-12-25T15:06:00.000Z"
+        }
+      ],
+      "score": 0.0496,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_25bae49f2d789105",
+      "title": "Vlada USK donijela odluku o privremenom finansiranju za prvo tromjesečje 2027.",
+      "snippet": "Vlada Unsko-sanskog kantona donijela je danas u Bihaću odluku o privremenom finansiranju Kantona za prvo tromjesečje 2027. godine.",
+      "url": "https://www.klix.ba/vijesti/bih/vlada-usk-donijela-odluku-o-privremenom-finansiranju-za-prvo-tromjesecje-2027/261225179",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225179.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:01:00.000Z",
+      "updatedAt": "2026-12-25T15:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/opcina-usora-u-2027-ulazi-s-odlukom-o-privremenom-finansiranju/261225030",
+          "publishedAt": "2026-12-25T08:07:00.000Z"
+        }
+      ],
+      "score": 0.0493,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_648f5b10a3fec2f4",
+      "title": "Zukorlićev kabinet: Nije tačno da prima tri državne plate, došlo je do greške u prijavi imovine",
+      "snippet": "Ministar u tehničkom mandatu u Vladi Srbije i narodni poslanik Usame Zukorlić ne prima tri državne plate, tvrde iz njegovog kabineta. Navode da se ministarske plate odrekao, a da je podatak o njoj u prijavi imovine i prihoda ostao zbog tehničke greške.",
+      "url": "https://www.klix.ba/vijesti/regija/zukorlicev-kabinet-nije-tacno-da-prima-tri-drzavne-plate-doslo-je-do-greske-u-prijavi-imovine/261225183",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225183.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:01:00.000Z",
+      "updatedAt": "2026-12-25T15:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/zukorlicev-kabinet-nije-tacno-da-prima-tri-drzavne-plate-doslo-je-do-greske-u-prijavi-imovine/261225183",
+          "publishedAt": "2026-12-25T15:01:00.000Z"
+        }
+      ],
+      "score": 0.0493,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d14d906252f444d2",
+      "title": "Meloni objavila video iz Sarajeva: Jela tortu s vojnicima, nastavila tradiciju selfieja, održala i emotivan govor",
+      "snippet": "Premijerka Italije Giorgia Meloni boravila je u četvrtak u posjeti Sarajevu gdje je obišla italijanske vojnike u okviru misije EUFOR-a, a tim povodom objavila je video.",
+      "url": "https://www.klix.ba/vijesti/bih/meloni-objavila-video-iz-sarajeva-jela-tortu-s-vojnicima-nastavila-tradiciju-selfieja-odrzala-i-emotivan-govor/261225023",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225023.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:10:00.000Z",
+      "updatedAt": "2026-12-25T07:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/meloni-objavila-video-iz-sarajeva-jela-tortu-s-vojnicima-nastavila-tradiciju-selfieja-odrzala-i-emotivan-govor/261225023",
+          "publishedAt": "2026-12-25T07:10:00.000Z"
+        }
+      ],
+      "score": 0.0347,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_02c6f781e9ce58f5",
+      "title": "Misa ponoćka u Zenici: Božić je svetkovina povjerenja u Boga",
+      "snippet": "U crkvi svetog Ilije u Zenici sinoć je održana tradicionalna misa ponoćka, na kojoj se okupio veliki broj vjernika kako bi zajedničkom molitvom dočekali Božić, blagdan kojim katolici slave rođenje Isusa Krista.",
+      "url": "https://www.klix.ba/vijesti/bih/misa-ponocka-u-zenici-bozic-je-svetkovina-povjerenja-u-boga/261225025",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225025.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:08:00.000Z",
+      "updatedAt": "2026-12-25T07:08:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/misa-ponocka-u-zenici-bozic-je-svetkovina-povjerenja-u-boga/261225025",
+          "publishedAt": "2026-12-25T07:08:00.000Z"
+        }
+      ],
+      "score": 0.0347,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_10d742349d433e0d",
+      "title": "Tuzla dočekala Božić u molitvi i zajedništvu: Blagdan koji nas poziva da budemo bolji ljudi",
+      "snippet": "Pripadnici katoličke vjeroispovijesti večeras su se okupili u Franjevačkom samostanu Svetih apostola Petra i Pavla u Tuzli, gdje su misom ponoćkom dočekali Božić, jedan od najvećih kršćanskih blagdana.",
+      "url": "https://www.klix.ba/vijesti/bih/tuzla-docekala-bozic-u-molitvi-i-zajednistvu-blagdan-koji-nas-poziva-da-budemo-bolji-ljudi/261224297",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224297.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T23:34:00.000Z",
+      "updatedAt": "2026-12-24T23:34:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/tuzla-docekala-bozic-u-molitvi-i-zajednistvu-blagdan-koji-nas-poziva-da-budemo-bolji-ljudi/261224297",
+          "publishedAt": "2026-12-24T23:34:00.000Z"
+        }
+      ],
+      "score": 0.0263,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44099fcf3d3796e5",
+      "title": "Aliefendić: Neko će s manje od 20 godina staža dobiti najnižu penziju od 451 KM, ustavno ne znači i pravedno",
+      "snippet": "Bivši zastupnik u Parlamentu FBiH Almedin Aliefendić poručio je da poštuje presudu Ustavnog suda FBiH o najnižim penzijama, ali da ona ne znači i pravedno rješenje.",
+      "url": "https://www.klix.ba/vijesti/bih/aliefendic-neko-ce-s-manje-od-20-godina-staza-dobiti-najnizu-penziju-od-451-km-ustavno-ne-znaci-i-pravedno/261224132",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224132.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T22:20:00.000Z",
+      "updatedAt": "2026-12-24T22:20:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/aliefendic-neko-ce-s-manje-od-20-godina-staza-dobiti-najnizu-penziju-od-451-km-ustavno-ne-znaci-i-pravedno/261224132",
+          "publishedAt": "2026-12-24T22:20:00.000Z"
+        }
+      ],
+      "score": 0.0253,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_af50f07e18994593",
+      "title": "Odgađate obaveze? Studentima to češće šteti uspjehu nego stres",
+      "snippet": "Prokrastinaciju, odnosno nepotrebno odgađanje obaveza, kao problem navodi 72,3 posto studenata obuhvaćenih velikom anketom u SAD-u, a gotovo svaki drugi kaže da mu je zbog nje trpio uspjeh na fakultetu, pokazuje studija objavljena u časopisu PLOS One.",
+      "url": "https://www.klix.ba/scitech/nauka/odgadate-obaveze-studentima-to-cesce-steti-uspjehu-nego-stres/261224150",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224150.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T22:10:00.000Z",
+      "updatedAt": "2026-12-24T22:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/odgadate-obaveze-studentima-to-cesce-steti-uspjehu-nego-stres/261224150",
+          "publishedAt": "2026-12-24T22:10:00.000Z"
+        }
+      ],
+      "score": 0.0252,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_33aa35adcb86de4a",
+      "title": "Prije 154 godine otvorena je prva pruga u BiH na relaciji Banja Luka - Dobrljin, neostvarena veza Carigrada i Beča",
+      "snippet": "Prva pruga u Bosni i Hercegovini, od Banje Luke do Dobrljina, puštena je u saobraćaj 24. decembra 1872. godine. Trebala je spojiti Osmansko carstvo i Austro-Ugarsku, ali je na taj spoj čekala skoro deset godina, a jedan putnik ju je opisao kao slijepu ulicu.",
+      "url": "https://www.klix.ba/vijesti/bih/prije-154-godine-otvorena-je-prva-pruga-u-bih-na-relaciji-banja-luka-dobrljin-neostvarena-veza-carigrada-i-beca/261224131",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224131.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T21:55:00.000Z",
+      "updatedAt": "2026-12-24T21:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/prije-154-godine-otvorena-je-prva-pruga-u-bih-na-relaciji-banja-luka-dobrljin-neostvarena-veza-carigrada-i-beca/261224131",
+          "publishedAt": "2026-12-24T21:55:00.000Z"
+        }
+      ],
+      "score": 0.025,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_82ad4e0631caae0c",
+      "title": "Saičić: Najbolje za Srbe u BiH je da Srbija održava dobar odnos s njihovom matičnom zemljom",
+      "snippet": "Kandidat studentskog pokreta za predsjednika Srbije Radomir Saičić smatra da Srbija sunarodnjacima u Bosni i Hercegovini i Crnoj Gori najbolje može pomoći dobrim odnosima s tim državama. Bivšu vlast optužio je da je i u regiji vladala po principu \"zavadi, pa vladaj\".",
+      "url": "https://www.klix.ba/vijesti/regija/saicic-najbolje-za-srbe-u-bih-je-da-srbija-odrzava-dobar-odnos-s-njihovom-maticnom-zemljom/261224289",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224289.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T21:51:00.000Z",
+      "updatedAt": "2026-12-24T21:51:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/saicic-najbolje-za-srbe-u-bih-je-da-srbija-odrzava-dobar-odnos-s-njihovom-maticnom-zemljom/261224289",
+          "publishedAt": "2026-12-24T21:51:00.000Z"
+        }
+      ],
+      "score": 0.0249,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_10e3867996593441",
+      "title": "Forto: Dok Evropa ulaže u razvoj željeznica, u RS-u se najavljuje ukidanje putničkog saobraćaja",
+      "snippet": "Ministar komunikacija i prometa BiH Edin Forto poručio je da nova parlamentarna većina treba otvoriti pitanje pune primjene Zakona o javnom RTV sistemu i Aneksa 9 Dejtonskog sporazuma.",
+      "url": "https://www.klix.ba/vijesti/bih/forto-dok-evropa-ulaze-u-razvoj-zeljeznica-u-rs-u-se-najavljuje-ukidanje-putnickog-saobracaja/261224280",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224280.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T21:06:00.000Z",
+      "updatedAt": "2026-12-24T21:06:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/forto-dok-evropa-ulaze-u-razvoj-zeljeznica-u-rs-u-se-najavljuje-ukidanje-putnickog-saobracaja/261224280",
+          "publishedAt": "2026-12-24T21:06:00.000Z"
+        }
+      ],
+      "score": 0.0243,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_165ccc95b6be7e90",
+      "title": "Božićno bdijenje u Sarajevu: Nadbiskup Vukšić predvodio misu, katedrala ispunjena vjernicima",
+      "snippet": "Vrhbosanski nadbiskup Tomo Vukšić večeras u katedrali Srca Isusova u Sarajevu predvodio je misu božićnog bdijenja, kojom katolički vjernici dočekuju Božić.",
+      "url": "https://www.klix.ba/vijesti/bih/bozicno-bdijenje-u-sarajevu-nadbiskup-vuksic-predvodio-misu-katedrala-ispunjena-vjernicima/261224282",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224282.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T20:57:00.000Z",
+      "updatedAt": "2026-12-24T20:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/bozicno-bdijenje-u-sarajevu-nadbiskup-vuksic-predvodio-misu-katedrala-ispunjena-vjernicima/261224282",
+          "publishedAt": "2026-12-24T20:57:00.000Z"
+        }
+      ],
+      "score": 0.0242,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

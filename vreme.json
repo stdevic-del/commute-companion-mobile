@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Vreme",
+  "categorySlug": "vreme",
+  "totalItems": 7,
+  "items": [
+    {
+      "id": "clu_9fa553efaa9adc3a",
+      "title": "Vreme danas oblačno, temperatura do devet stepeni",
+      "snippet": "U Srbiji će danas biti oblačno, sa maksimalnom dnevnom temperaturom do devet stepeni, saopšteno je iz Republičkog hidrometeorološkog zavoda.",
+      "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-devet-stepeni/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F08%2FBeta-hrdswfgfzc-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T23:48:37.000Z",
+      "updatedAt": "2026-12-26T04:57:03.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno-2/",
+          "publishedAt": "2026-12-24T23:48:26.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6114168/vremenska-prognoza-25-decembar.html",
+          "publishedAt": "2026-12-25T05:14:56.000Z"
+        }
+      ],
+      "score": 0.1592,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1576e0b6ff266713",
+      "title": "Vremenska prognoza 27. decembar 2026.",
+      "snippet": "U Srbiji ujutru slab mraz i magla, koja se u Vojvodini može zadržati i veći deo prepodneva. U toku dana umereno do potpuno oblačno i veći deo dana suvo.",
+      "url": "https://www.rts.rs/vesti/vreme/6115414/vremenska-prognoza-27-decembar-2026.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2023%2F2%2F29%2F14%2F58%2F855%2F1295987%2Fthumbs%2F14862883%2FVreme.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:06:22.000Z",
+      "updatedAt": "2026-12-26T17:06:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6112868/vremenska-prognoza-24-decembar-2026.html",
+          "publishedAt": "2026-12-23T18:36:28.000Z"
+        }
+      ],
+      "score": 1.4378,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6cdb8fab8ec5b696",
+      "title": "Znaci upozorenja na srčani udar koji se mešaju sa prazničnim stresom: U poslednjoj nedelji decembra više ljudi umre od infarkta nego u bilo kojoj drugoj",
+      "snippet": "Zima sama po sebi nosi veći rizik od srčanog udara, jer hladno vreme sužava krvne sudove, zgušnjava krv i podiže krvni pritisak, a praznični stres tome i te kako doprinosi.",
+      "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/znaci-upozorenja-na-srcani-udar-koji-se-mesaju-sa-praznicnim-stresom/qewr9qh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Ftc8k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83YjNlNTBlZmQwNGM0OTY1NzUzZjBmMTQxOWQ4NGI1OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "updatedAt": "2026-12-26T16:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/zdravlje/zdravstvena-stanja/znaci-upozorenja-na-srcani-udar-koji-se-mesaju-sa-praznicnim-stresom/qewr9qh",
+          "publishedAt": "2026-12-26T16:00:00.000Z"
+        }
+      ],
+      "score": 0.6762,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_012df546dcb44555",
+      "title": "Vremenska prognoza za poslednji vikend u 2026: Upaljen meteoalarm u 6 regiona zbog jedne POJAVE, a evo ima li šanse za sneg u Beogradu za Novu godinu",
+      "snippet": "Poslednji vikend pred doček Nove godine donosi umereno do potpuno oblačno vreme, uz slabu kišu u nižim i sneg u višim predelima, dok će nedeljno jutro obeležiti gusta magla i tmurno vreme.",
+      "url": "https://www.blic.rs/vremenska-prognoza/vremenska-prognoza-za-poslednji-vikend-u-2026-i-za-novu-godinu/ne8efgw",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FazKk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xYjI5MTAwODgxNzQ5NmRjMmE4NDM5ZGM2ZDA5ZDg2My5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T05:29:00.000Z",
+      "updatedAt": "2026-12-26T05:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/vremenska-prognoza-za-poslednji-vikend-u-2026-i-za-novu-godinu/ne8efgw",
+          "publishedAt": "2026-12-26T05:29:00.000Z"
+        }
+      ],
+      "score": 0.1174,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e5a8698a699a95a",
+      "title": "Čudovišta, mrtvački kovčezi i donji veš: Božićne i novogodišnje tradicije koje će vas iznenaditi",
+      "snippet": "Božić je više od samo Deda Mraza. Istražujemo kako ljudi širom sveta slave tokom praznične sezone.",
+      "url": "https://www.bbc.com/serbian/articles/c94ggx1mk8kdo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F08bb%2Flive%2Fbc9afb60-fe23-11f1-8a12-ff4890b186c7.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:19:55.000Z",
+      "updatedAt": "2026-12-25T07:19:55.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c94ggx1mk8kdo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T07:19:55.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/cudovista-mrtvacki-kovcezi-i-donji-ves-bozicne-i-novogodisnje-tradicije-koje-ce-vas-iznenaditi",
+          "publishedAt": "2026-12-25T08:12:06.514Z"
+        }
+      ],
+      "score": 0.0481,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_963723a5e63ecc7f",
+      "title": "Izlaganje hladnoći produžava život: Kako niske temperature usporavanju starenje",
+      "snippet": "Ranija istraživanja pokazala su da određene životinje imaju duži životni vek kada su izložene nešto nižim temperaturama, a sada je prvi put studija na crvima i ljudskim ćelijama identifikovala potencijalni biološki mehanizam koji stoji iza ovog efekta.",
+      "url": "https://www.blic.rs/zdravlje/istrazivanja/hladnoca-produzava-zivot-kako-niske-temperature-usporavanju-starenje/hmvdqcg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FXkxk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZWE1MjUzMTYyY2I2ZDE4ODhkMmFhMGFkNjg5ZmUzZi5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T19:00:00.000Z",
+      "updatedAt": "2026-12-25T19:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/zdravlje/istrazivanja/hladnoca-produzava-zivot-kako-niske-temperature-usporavanju-starenje/hmvdqcg",
+          "publishedAt": "2026-12-25T19:00:00.000Z"
+        }
+      ],
+      "score": 0.0536,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f8c8549f2c6e754",
+      "title": "Sve se menja sa prvim danom nove godine: Meteorolog Todorović otkriva kakvo nas vreme čeka za Novu godinu i Božić",
+      "snippet": "Iako je kalendarski počela zima, temperature tokom većeg dela decembra više su podsećale na proleće. Meteorolog Nedeljko Todorović objašnjava da su smene toplijih i hladnijih perioda uobičajene za naše podneblje, a da je razlika uglavnom u njihovom trajanju.",
+      "url": "https://www.blic.rs/vremenska-prognoza/prognoza-za-novu-godinu-i-bozic-todorovic-otkriva-kad-stize-zahladjenje-i-sneg/pxx1s3n",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FzHyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85YzliMmE0ZGU5NWE5N2IzYzAzNmU3MmQ5NGFiMDhlNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:12:15.000Z",
+      "updatedAt": "2026-12-25T07:12:15.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6114463/kakvo-nas-vreme-ocekuje-za-novu-godinu--nedeljko-todorovic-otkriva-kada-se-vraca-zima.html",
+          "publishedAt": "2026-12-25T06:03:27.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/prognoza-za-novu-godinu-i-bozic-todorovic-otkriva-kad-stize-zahladjenje-i-sneg/pxx1s3n",
+          "publishedAt": "2026-12-25T07:12:15.000Z"
+        }
+      ],
+      "score": 0.0348,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

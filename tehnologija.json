@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Tehnologija",
+  "categorySlug": "tehnologija",
+  "totalItems": 7,
+  "items": [
+    {
+      "id": "clu_dde740edd5d3ff24",
+      "title": "'ChatGPT je mog sina poslao u smrt'",
+      "snippet": "Porodice dvojice tinejdžera žele da se javnost više upozna sa rizicima kojima mladi mogu biti izloženi ako veštačku inteligenciju doživljavaju kao prijatelja.",
+      "url": "https://www.bbc.com/serbian/articles/c5pv9pwld31xo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fbd73%2Flive%2F7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:00:24.000Z",
+      "updatedAt": "2026-12-26T16:10:04.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c5pv9pwld31xo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T16:00:24.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/lekari-upozoravaju-na-rizike-ai-posto-su-porodice-okrivile-chatgpt-za-smrt-sinova/",
+          "publishedAt": "2026-12-26T16:10:04.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/bbc/lekari-upozoravaju-na-rizike-ai-posto-su-porodice-okrivile-chatgpt-za-smrt-sinova/g6ef11f",
+          "publishedAt": "2026-12-26T18:44:59.135Z"
+        }
+      ],
+      "score": 1.2235,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0676488a8e9ff1f9",
+      "title": "Južna Koreja: Hakeri možda došli do podataka 860.000 putnika",
+      "snippet": "Carinska služba Južne Koreje objavila je da je hakirana njena stranica na kojoj putnici prijavljuju robu. Procjenjuje se da su otkriveni podaci oko 860.000 osoba, a služba smatra da je u napadu korištena umjetna inteligencija.",
+      "url": "https://www.klix.ba/scitech/tehnologija/juzna-koreja-hakeri-mozda-dosli-do-podataka-860000-putnika/261226127",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226127.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:57:00.000Z",
+      "updatedAt": "2026-12-26T16:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/juzna-koreja-hakeri-mozda-dosli-do-podataka-860000-putnika/261226127",
+          "publishedAt": "2026-12-26T16:57:00.000Z"
+        }
+      ],
+      "score": 1.0801,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_be0b87e66adf69f9",
+      "title": "'Tehnologija ne sme da zaseni svetlost čovečnosti': božićna poruka kralja Čarlsa",
+      "snippet": "U ovogodišnjoj prazničnoj poruci, kralj Čarls se dotakao ubrzanog razvoja tehnologija. Ali, iz palate kažu da bi bilo pogrešno tumačiti da monarh poručuje kako je 'veštačka inteligencija užasna stvar'.",
+      "url": "https://www.bbc.com/serbian/articles/c53990p8pxgmo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fe398%2Flive%2F00d95250-0076-11f2-857b-116d6e26972c.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T09:11:16.000Z",
+      "updatedAt": "2026-12-26T09:11:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c53990p8pxgmo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T09:11:16.000Z"
+        }
+      ],
+      "score": 0.2544,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_20ea36de9af0d770",
+      "title": "Veštačka inteligencija menja način na koji kupujemo: Šta nas očekuje u narednoj deceniji?",
+      "snippet": "Zamislite da više ne morate da pravite spisak za kupovinu, proveravate šta vam nedostaje u kući ili pretražujete desetine proizvoda kako biste pronašli ono što vam odgovara.",
+      "url": "https://bizlife.rs/vestacka-inteligencija-menja-nacin-na-koji-kupujemo-sta-nas-ocekuje-u-narednoj-deceniji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FMARS-Infografika-globalna-buducnost-maloprodaje-752x1024.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T13:30:00.000Z",
+      "updatedAt": "2026-12-25T13:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/vestacka-inteligencija-menja-nacin-na-koji-kupujemo-sta-nas-ocekuje-u-narednoj-deceniji/",
+          "publishedAt": "2026-12-25T13:30:00.000Z"
+        }
+      ],
+      "score": 0.0458,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_414cee0f6cf35e14",
+      "title": "Zaglavljeni priključak omeo popravku hlađenja na Međunarodnoj svemirskoj stanici",
+      "snippet": "Astronauti Anil Menon i Joshua Kutryk nisu uspjeli odvojiti neispravnu rashladnu pumpu na Međunarodnoj svemirskoj stanici (ISS) jer se jedna stezaljka nije pomjerila ni nakon više pokušaja. Posao nastavljaju najranije u nedjelju, 27. decembra, objavila je NASA.",
+      "url": "https://www.klix.ba/scitech/tehnologija/zaglavljeni-prikljucak-omeo-popravku-hladenja-na-medunarodnoj-svemirskoj-stanici/261225043",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225043.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T08:06:00.000Z",
+      "updatedAt": "2026-12-25T08:06:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/zaglavljeni-prikljucak-omeo-popravku-hladenja-na-medunarodnoj-svemirskoj-stanici/261225043",
+          "publishedAt": "2026-12-25T08:06:00.000Z"
+        }
+      ],
+      "score": 0.0361,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_864f05e4fdc859d9",
+      "title": "Kina planira 2027. godine testirati bespilotnu letjelicu za slijetanje na Mjesec",
+      "snippet": "Kina planira sljedeće godine poslati novu lunarnu letjelicu na Mjesec, u okviru priprema za prvo slijetanje s ljudskom posadom, saopćila je CMSA.",
+      "url": "https://www.klix.ba/scitech/tehnologija/kina-planira-2027-godine-testirati-bespilotnu-letjelicu-za-slijetanje-na-mjesec/261225039",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225039.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:51:00.000Z",
+      "updatedAt": "2026-12-25T07:51:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/kina-planira-2027-godine-testirati-bespilotnu-letjelicu-za-slijetanje-na-mjesec/261225039",
+          "publishedAt": "2026-12-25T07:51:00.000Z"
+        }
+      ],
+      "score": 0.0357,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4fd60e020207f508",
+      "title": "SAD zabranjuje dronove i kamere devet firmi koje povezuje s DJI-jem",
+      "snippet": "Američka Federalna komisija za komunikacije (FCC) zabranila je dalji uvoz i prodaju dronova i kamera devet firmi za koje tvrdi da pod svojim imenima nude opremu kineskog DJI-ja. Vlasnici već kupljene uređaje mogu nastaviti koristiti.",
+      "url": "https://www.klix.ba/scitech/tehnologija/sad-zabranjuje-dronove-i-kamere-devet-firmi-koje-povezuje-s-dji-jem/261224244",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261224244.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T21:16:00.000Z",
+      "updatedAt": "2026-12-24T21:16:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/sad-zabranjuje-dronove-i-kamere-devet-firmi-koje-povezuje-s-dji-jem/261224244",
+          "publishedAt": "2026-12-24T21:16:00.000Z"
+        }
+      ],
+      "score": 0.0244,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

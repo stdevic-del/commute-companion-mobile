@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Svet",
+  "categorySlug": "svet",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_1771dd0510de0fd8",
+      "title": "Božićno primirje Ukrajine i Rusije posle snažnog bombardovanja",
+      "snippet": "Ukrajinci se nadaju da će prvo primirje na nacionalnom nivou, još od proleća, doneti izvesno olakšanje na kraju još jedne godine rata.",
+      "url": "https://www.bbc.com/serbian/articles/cmkggljwyp51o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fdf9c%2Flive%2F76a57e50-fee1-11f1-9964-5fae67907ab3.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T08:14:53.000Z",
+      "updatedAt": "2026-12-25T23:06:00.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/pocelo-primirje-izmedju-rusije-i-ukrajine-putin-izdao-hitno-naredjenje-evo-do-kada/9ehthc1",
+          "publishedAt": "2026-12-23T23:07:34.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/primirje-bozic-ukrajina-rusija/",
+          "publishedAt": "2026-12-24T07:39:58.000Z"
+        },
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmkggljwyp51o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T08:14:53.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6113398/bozicno-primirje-na-snazi-tramp-vazan-korak-ka-miru-sad-rade-na-povratku-1400-zarobljenika-tokom-praznika.html",
+          "publishedAt": "2026-12-24T09:19:22.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/isteklo-dvodnevno-bozicno-primirje-izmedju-rusije-i-ukrajine/",
+          "publishedAt": "2026-12-25T21:52:18.000Z"
+        }
+      ],
+      "score": 0.139,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_14e85593cdf51c01",
+      "title": "Svrgnuta premijerka Šeik Hasina najavila povratak u Bangladeš",
+      "snippet": "Bivša premijerka Bangladeša Šeik Hasina planira da se do subote uveče vrati u zemlju iz Indije, gde se nalazi u egzilu od avgusta 2024. godine, izjavio je njen saradnik Abu Obajda Arin.",
+      "url": "https://www.danas.rs/svet/svrgnuta-premijerka-seik-hasina-najavila-povratak-u-banglades/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F13514909-e1798230437295-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:27:50.000Z",
+      "updatedAt": "2026-12-26T13:18:07.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/svrgnuta-premijerka-seik-hasina-najavila-povratak-u-banglades/",
+          "publishedAt": "2026-12-25T20:27:50.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6115405/seik-hasina-vracam-se-u-banglades-stojim-uz-gradjane-smrtna-presuda-me-ne-plasi.html",
+          "publishedAt": "2026-12-26T11:28:13.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/seik-hasina-vracam-se-u-banglades-stojim-uz-gradjane-smrtna-presuda-me-ne-plasi/tny9mfe",
+          "publishedAt": "2026-12-26T13:18:07.000Z"
+        }
+      ],
+      "score": 0.5412,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_84bbd0655ba1736a",
+      "title": "Tramp najavio da će potpisati zakon koji dodatno ograničava pristup Kine naprednim čipovima",
+      "snippet": "Predsednik SAD Donald Tramp najavio je da će potpisati predlog zakona koji će dodatno ograničiti pristup Kine moćnim računarskim čipovima, ali i da će koristiti diskreciono pravo, koje taj akt predviđa, da odluči koje će čipove prodavati.",
+      "url": "https://www.danas.rs/svet/tramp-najavio-da-ce-potpisati-zakon-koji-dodatno-ogranicava-pristup-kine-naprednim-cipovima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F08%2F14243779-e1787984495358-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T19:42:11.000Z",
+      "updatedAt": "2026-12-25T19:42:11.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-najavio-da-ce-potpisati-zakon-koji-ogranicava-kini-pristup-americkim-cipovima/261224294",
+          "publishedAt": "2026-12-24T21:36:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/tramp-najavio-da-ce-potpisati-zakon-koji-dodatno-ogranicava-pristup-kine-naprednim-cipovima/",
+          "publishedAt": "2026-12-25T19:42:11.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/httpsnovarsadminpages649626edit",
+          "publishedAt": "2026-12-25T20:56:04.719Z"
+        }
+      ],
+      "score": 0.0878,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9ef8a4fa9e44d049",
+      "title": "Zelenski želi primirje do 7. januara, Putin kaže da ponudu nije dobio",
+      "snippet": "Ukrajinski predsjednik Volodimir Zelenski predložio je da tri kratka praznična primirja s Rusijom prerastu u jedan neprekidan prekid vatre od Božića do 7. januara. Ruski predsjednik Vladimir Putin kaže da takav prijedlog nije dobio, dok Kremlj tvrdi da ga je primio k znanju.",
+      "url": "https://www.klix.ba/vijesti/svijet/zelenski-zeli-primirje-do-7-januara-putin-kaze-da-ponudu-nije-dobio/261225038",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225038.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T07:58:00.000Z",
+      "updatedAt": "2026-12-26T15:56:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/zelenski-zeli-primirje-do-7-januara-putin-kaze-da-ponudu-nije-dobio/261225038",
+          "publishedAt": "2026-12-25T07:58:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/sve-ce-se-resiti-8-januara-ovaj-datum-bi-mogao-da-preokrene-tok-celog-rata-u-ukrajini/mfb3579",
+          "publishedAt": "2026-12-26T15:56:31.000Z"
+        }
+      ],
+      "score": 0.8537,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59bab36ce2e84db4",
+      "title": "Izolovano pleme prvi put izašlo iz amazonske prašume u Brazilu - šta će biti sa njima",
+      "snippet": "Pojavljivanje jednog od brazilskih plemena koja nisu imala kontakt sa spoljnim svetom pokrenulo je pitanja o vladinoj politici prema njima.",
+      "url": "https://www.bbc.com/serbian/articles/c9vggxmgxr4go/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Ff2d5%2Flive%2F450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:13:23.000Z",
+      "updatedAt": "2026-12-26T11:13:23.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c9vggxmgxr4go/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T11:13:23.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/izolovano-pleme-prvi-put-izaslo-iz-amazonske-prasume-u-brazilu-sta-ce-biti-sa-njima",
+          "publishedAt": "2026-12-26T14:00:03.194Z"
+        }
+      ],
+      "score": 0.3741,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_38dbefc0d197bd79",
+      "title": "EU osudila incident sa raketom u Finskoj, najavljeno jačanje odbrane istočnog krila Unije",
+      "snippet": "Čelnici institucija Evropske unije osudili su danas povredu vazdušnog prostora Finske, koju je, prema dosadašnjim nalazima, izazvala ruska krstareća raketa, i izrazili punu podršku Helsinkiju.",
+      "url": "https://www.danas.rs/svet/eu-osudila-incident-sa-raketom-u-finskoj-najavljeno-jacanje-odbrane-istocnog-krila-unije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2Fshutterstock_2764735469-e1790108507279-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:58:43.000Z",
+      "updatedAt": "2026-12-25T22:58:43.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/nato-finska/",
+          "publishedAt": "2026-12-25T14:15:58.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/rute-o-oborenom-objektu-u-finskoj-opasan-incident/",
+          "publishedAt": "2026-12-25T15:37:47.000Z"
+        }
+      ],
+      "score": 0.0984,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_13c2e943149e4f99",
+      "title": "Pakistan zatvorio predstavništvo Al Džazire u toj zemlji",
+      "snippet": "Pakistan je danas saopštio da katarska TV mreža Al Džazira više ne može da drži predstavništvo u toj zemlji ako ne ispuni regulatorne zahteve, a odluka usledila je posle spora oko izveštavanja o jednom napadu naoružanih ekstremista u kojem je poginulo osam talaca.",
+      "url": "https://www.danas.rs/svet/pakistan-zatvorio-predstavnistvo-al-dzazire-u-toj-zemlji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fshutterstock_2789770073-e1798233247523-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T21:14:18.000Z",
+      "updatedAt": "2026-12-25T21:47:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/pakistan-zatvorio-predstavnistvo-al-dzazire-u-toj-zemlji/",
+          "publishedAt": "2026-12-25T21:14:18.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/pakistan-zatvorio-ured-al-jazeere-u-islamabadu-zbog-izvjestavanja-o-napadu-militanata/261225259",
+          "publishedAt": "2026-12-25T21:47:00.000Z"
+        }
+      ],
+      "score": 0.0909,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d070347a663fb7db",
+      "title": "\"Ponovo provociraju!\" Poljski avioni presreli ruski \"iljušin\" iznad Baltičkog mora: Hitno se oglasio ministar odbrane",
+      "snippet": "Ministar odbrane Poljske Vladislav Kosinjak-Kamiš izjavio je danas da su poljski vojni avioni presreli ruski avion Il-20 u međunarodnom vazdušnom prostoru iznad Baltičkog mora, u blizini poljskih voda.",
+      "url": "https://www.blic.rs/vesti/svet/poljski-avioni-presreli-ruski-avion-iznad-baltickog-mora/x6hnmcl",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FjGxk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hNzAxMjlhNDJjODdhMjY0YTVlMmIxOGMyYjkzM2E1ZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:36:44.000Z",
+      "updatedAt": "2026-12-26T18:36:44.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/poljski-avioni-presreli-ruski-avion-iznad-baltickog-mora/x6hnmcl",
+          "publishedAt": "2026-12-26T18:36:44.000Z"
+        }
+      ],
+      "score": 2.2399,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b5ba0e7bdeb9512",
+      "title": "Finski javni servis: Ruska krstareća raketa letela u pravcu skladišta naoružanja",
+      "snippet": "Ruska krstareća raketa Kh-101 koju je finsko ratno vazduhoplovstvo oborilo 23. decembra letela je u pravcu skladišta naoružanja u Hapajarviju, objavio je danas finski javni servis Ile.",
+      "url": "https://www.danas.rs/svet/finski-javni-servis-ruska-krstareca-raketa-letela-u-pravcu-skladista-naoruzanja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14540104-e1798222684134-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T18:18:36.000Z",
+      "updatedAt": "2026-12-25T19:07:46.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/finski-javni-servis-ruska-krstareca-raketa-letela-u-pravcu-skladista-naoruzanja/",
+          "publishedAt": "2026-12-25T18:18:36.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/oglasila-se-finska-vojska-nakon-incidenta-sa-ruskom-raketom-projektil-je-leteo-prema/cz58qqx",
+          "publishedAt": "2026-12-25T19:07:46.000Z"
+        }
+      ],
+      "score": 0.0771,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9103a015b24a5c65",
+      "title": "Rusija tvrdi da je uništila 172 ukrajinska drona za 12 sati",
+      "snippet": "Ruska protivvazdušna odbrana je danas od 8.00 i 20.00 po lokalnom vremenu presrela i uništila 172 ukrajinska drona, saopštilo je Ministarstvo odbrane Rusije na društvenim mrežama.",
+      "url": "https://www.danas.rs/svet/rusija-tvrdi-da-je-unistila-172-ukrajinska-drona-za-12-sati/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F13992218-e1793361918890-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:15:14.000Z",
+      "updatedAt": "2026-12-26T18:15:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/rusija-tvrdi-da-je-unistila-172-ukrajinska-drona-za-12-sati/",
+          "publishedAt": "2026-12-26T18:15:14.000Z"
+        }
+      ],
+      "score": 2.2825,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ddb913380c4602a0",
+      "title": "Kumovi pali, sinovi preuzeli biznis: Ovo je nova generacija koja \"iz sjene\" vodi meksičke kartele",
+      "snippet": "Hapšenja i ubistva najpoznatijih meksičkih narkobosova nisu zaustavila kartele. Na njihova mjesta dolaze sinovi, pastorci i dugogodišnji saradnici, koji se, kako piše CNN, drže dalje od očiju javnosti i djeluju u manjim ćelijama da bi ih vlasti teže otkrile.",
+      "url": "https://www.klix.ba/vijesti/svijet/kumovi-pali-sinovi-preuzeli-biznis-ovo-je-nova-generacija-koja-iz-sjene-vodi-meksicke-kartele/261226095",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226095.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:19:00.000Z",
+      "updatedAt": "2026-12-26T18:19:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/kumovi-pali-sinovi-preuzeli-biznis-ovo-je-nova-generacija-koja-iz-sjene-vodi-meksicke-kartele/261226095",
+          "publishedAt": "2026-12-26T18:19:00.000Z"
+        }
+      ],
+      "score": 2.1079,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e3ef3e4a72417329",
+      "title": "Demokrate pitaju: Zašto da izvršimo invaziju na zemlju koja ne predstavlja pretnju bezbednosti SAD?",
+      "snippet": "„Zašto da izvršimo invaziju na još jednu zemlju koja ne predstavlja pretnju našoj nacionalnoj bezbednosti“, napisao je senator Ruben Galjego iz Demokratske stranke na društvenoj mreži Iks.",
+      "url": "https://www.danas.rs/svet/kuba-sad-demokrate/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14513544-e1797674595675-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:13:41.000Z",
+      "updatedAt": "2026-12-26T18:13:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/kuba-sad-demokrate/",
+          "publishedAt": "2026-12-26T18:13:41.000Z"
+        }
+      ],
+      "score": 2.2475,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_789f97fadd8fda44",
+      "title": "Bivši predsednik Francuske Oland objavio praznični video koji liči na predizborni spot",
+      "snippet": "Futurističko vozilo, putovanje kroz vreme i bivši predsednik pozvan da spase Francusku - socijalista Fransoa Oland (Francois Hollande), koji još uvek nije zvanično najavio kandidaturu za predsedničke izbore, podelio je praznični video-snimak koji podseća na predizborni spot.",
+      "url": "https://www.danas.rs/svet/fransoa-oland-izbori-francuska-spot/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2017%2F01%2Ffransoa_oland_SERGEI_CHIRIKOV_epa-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:39:30.000Z",
+      "updatedAt": "2026-12-26T17:39:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/fransoa-oland-izbori-francuska-spot/",
+          "publishedAt": "2026-12-26T17:39:30.000Z"
+        }
+      ],
+      "score": 1.6558,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_abbcb84be5cef923",
+      "title": "Kako bi mogao izgledati američki napad na Kubu: \"Udarac u nos\" najizgledniji, ali na stolu su i druge opcije",
+      "snippet": "Ograničen udar koji bi Havanu vratio za pregovarački stol, upad specijalaca, zračna kampanja ili invazija sa 100.000 vojnika - o tim scenarijima govore američki mediji i analitičari dok se čeka odluka Donalda Trumpa.",
+      "url": "https://www.klix.ba/vijesti/svijet/kako-bi-mogao-izgledati-americki-napad-na-kubu-udarac-u-nos-najizgledniji-ali-na-stolu-su-i-druge-opcije/261226135",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226135.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:10:00.000Z",
+      "updatedAt": "2026-12-26T17:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/kako-bi-mogao-izgledati-americki-napad-na-kubu-udarac-u-nos-najizgledniji-ali-na-stolu-su-i-druge-opcije/261226135",
+          "publishedAt": "2026-12-26T17:10:00.000Z"
+        }
+      ],
+      "score": 1.1795,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1d7f228bef377be3",
+      "title": "Sestra prvi put posetila Kristu Pajk koja je preživela pokušaj pogubljenja, otkrila u kom stanju je zatekla: \"Vidim joj strah u očima\"",
+      "snippet": "Ališa Vils, sestra Kriste Pajk (50) koja je u septembru preživela neuspelo pogubljenje u Tenesiju - na koje je osuđena zbog ubistva devetnaestogodišnje školske drugarice Kolin Slemer 1995. godine - iznela je detalje svoje prve posete od tada.",
+      "url": "https://www.blic.rs/vesti/svet/sestra-prvi-put-posetila-kristu-pajk-posle-neuspelog-pogubljenja-otkrila-u-kom-stanju/2jv99el",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FlPak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMjA1YmYxYjg0ZjAwMjlhZDdjOTBiNGYxNTE5ZTY0OC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:49:21.000Z",
+      "updatedAt": "2026-12-26T16:49:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/sestra-prvi-put-posetila-kristu-pajk-posle-neuspelog-pogubljenja-otkrila-u-kom-stanju/2jv99el",
+          "publishedAt": "2026-12-26T16:49:21.000Z"
+        }
+      ],
+      "score": 0.8994,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e9dc3cfcbe39dbf1",
+      "title": "Zelenski upozorio na nove ruske napade uoči Nove godine",
+      "snippet": "Predsednik Ukrajine Volodimir Zelenski osudio je danas najnovije ruske napade izvedene kako pre, tako i nakon isteka božićnog primirja, i upozorio na napade uoči Nove godine.",
+      "url": "https://www.danas.rs/svet/zelenski-upozorio-na-nove-ruske-napade-uoci-nove-godine/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14505963-e1796813027930-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T15:33:37.000Z",
+      "updatedAt": "2026-12-26T15:33:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/zelenski-upozorio-na-nove-ruske-napade-uoci-nove-godine/",
+          "publishedAt": "2026-12-26T15:33:37.000Z"
+        }
+      ],
+      "score": 0.7613,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_04fa570a9b0699c3",
+      "title": "Srušio se vojni helikopter Južnog Sudana, poginulo svih 15 ljudi",
+      "snippet": "Vojni helikopter Južnog Sudana koji je evakuisao ranjene vojnike i civile sa severozapada zemlje, srušio se na Božić, a u nesreći je poginulo svih 15 ljudi koji su bili u letelici, javile su danas vlasti te zemlje.",
+      "url": "https://www.danas.rs/svet/srusio-se-vojni-helikopter-juznog-sudana-poginulo-svih-15-ljudi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2019%2F11%2Fhelikopter-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:59:31.000Z",
+      "updatedAt": "2026-12-26T13:59:31.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/srusio-se-vojni-helikopter-juznog-sudana-poginulo-svih-15-ljudi/",
+          "publishedAt": "2026-12-26T13:59:31.000Z"
+        }
+      ],
+      "score": 0.5123,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7915ea652e0ee016",
+      "title": "Iranski šef diplomatije bez rukavica: Nema ozbiljnih pregovora sa SAD-om, Washington je u očaju",
+      "snippet": "Teheran i Washington trenutno ozbiljno ne pregovaraju o prekidu vatre, izjavio je iranski ministar vanjskih poslova Abbas Araghchi u intervjuu za rusku državnu agenciju TASS, objavljenom u subotu.",
+      "url": "https://www.klix.ba/vijesti/svijet/iranski-sef-diplomatije-bez-rukavica-nema-ozbiljnih-pregovora-sa-sad-om-washington-je-u-ocaju/261226012",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226012.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:26:00.000Z",
+      "updatedAt": "2026-12-26T13:26:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/iranski-sef-diplomatije-bez-rukavica-nema-ozbiljnih-pregovora-sa-sad-om-washington-je-u-ocaju/261226012",
+          "publishedAt": "2026-12-26T13:26:00.000Z"
+        }
+      ],
+      "score": 0.4042,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1b3f0297cfdb76b7",
+      "title": "Hegseth odobrio do 800 sati vojnih letova za deportaciju migranata u Honduras i unutar SAD-a",
+      "snippet": "Američki ministar odbrane Pete Hegseth odobrio je do 800 sati letova vojnim avionima za potrebe Imigracijske i carinske službe (ICE), navodi se u memorandumu od 21. decembra u koji je uvid imao Military Times. Pentagon nije želio potvrditi autentičnost dokumenta.",
+      "url": "https://www.klix.ba/vijesti/svijet/hegseth-odobrio-do-800-sati-vojnih-letova-za-deportaciju-migranata-u-honduras-i-unutar-sad-a/261226022",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226022.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:58:00.000Z",
+      "updatedAt": "2026-12-26T12:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/hegseth-odobrio-do-800-sati-vojnih-letova-za-deportaciju-migranata-u-honduras-i-unutar-sad-a/261226022",
+          "publishedAt": "2026-12-26T12:58:00.000Z"
+        }
+      ],
+      "score": 0.3684,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a959bd9fe2230090",
+      "title": "Izborna 2027 – koliko će se Evropska unija pomeriti udesno",
+      "snippet": "Tokom 2027. u nizu evropskih zemalja biće održani izbori. Krajnje desničarske stranke mogle bi da iz njih izađu kao veliki pobednici.",
+      "url": "https://www.rts.rs/vesti/svet/6115350/izborna-2027--koliko-ce-se-evropska-unija-pomeriti-udesno.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T10:53:39.000Z",
+      "updatedAt": "2026-12-26T10:53:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6115350/izborna-2027--koliko-ce-se-evropska-unija-pomeriti-udesno.html",
+          "publishedAt": "2026-12-26T10:53:39.000Z"
+        }
+      ],
+      "score": 0.3232,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4bb9a8d90475d968",
+      "title": "Haos kod Berlina: Muškarci u bademantilima pucali u terme sa više od 100 ljudi, muškarac teško ranjen",
+      "snippet": "Muškarac (25) iz Berlina teško je ranjen s više hitaca u petak kasno navečer u termama u Bad Saarowu, jugoistočno od njemačke prijestolnice. Nekoliko muškaraca u bademantilima pobjeglo je s mjesta napada, saopćila je policija.",
+      "url": "https://www.klix.ba/vijesti/svijet/haos-kod-berlina-muskarci-u-bademantilima-pucali-u-terme-sa-vise-od-100-ljudi-muskarac-tesko-ranjen/261226062",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226062.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:32:00.000Z",
+      "updatedAt": "2026-12-26T12:32:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/haos-kod-berlina-muskarci-u-bademantilima-pucali-u-terme-sa-vise-od-100-ljudi-muskarac-tesko-ranjen/261226062",
+          "publishedAt": "2026-12-26T12:32:00.000Z"
+        }
+      ],
+      "score": 0.3397,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_17bda864a2dd24a0",
+      "title": "Horor u Napulju: Dečaku (13) amputirana ruka nakon što je uzeo neeksplodiranu petardu",
+      "snippet": "Dečaku starom 13 godina iz Tufina u okrugu Napulja amputirana je ruka nakon što je na gradskom trgu Granjano uzeo neeksplodiranu petardu, prenose danas italijanski mediji.",
+      "url": "https://www.blic.rs/vesti/svet/decaku-13-iz-napulja-amputirana-ruka-nakon-sto-je-uzeo-neeksplodiranu-petardu/k21kjs2",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fq9Bk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wMGMyZjhjYmY0MDM0ZGMwZWJhZjZjY2ZmNzk5MTc2NC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:42:34.000Z",
+      "updatedAt": "2026-12-26T12:42:34.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/decaku-13-iz-napulja-amputirana-ruka-nakon-sto-je-uzeo-neeksplodiranu-petardu/k21kjs2",
+          "publishedAt": "2026-12-26T12:42:34.000Z"
+        }
+      ],
+      "score": 0.307,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bf757c81350b8b23",
+      "title": "Trampov božićni poklon Evropi: Parmezan iz konzerve",
+      "snippet": "Najnovija trgovinska politika Donalda Trampa izazvala je nezadovoljstvo među evropskim proizvođačima sireva.",
+      "url": "https://www.danas.rs/svet/tramp-evropa-trgovinska-politika-sirevi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F5075454-e1798199432581-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:01:35.000Z",
+      "updatedAt": "2026-12-26T11:01:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/tramp-evropa-trgovinska-politika-sirevi/",
+          "publishedAt": "2026-12-26T11:01:35.000Z"
+        }
+      ],
+      "score": 0.2968,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5758efc42880a90c",
+      "title": "Broj povređenih u ruskom napadu na Kijev porastao na 14; Finska sumnja na upad ruskog vojnog aviona u njen vazdušni prostor",
+      "snippet": "Rat u Ukrajini – 1767. dan. Dvodnevno božićno primirje između Rusije i Ukrajine isteklo je sinoć, a obe strane međusobno se optužuju za njegovo kršenje.",
+      "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6115249/broj-povredjenih-u-ruskom-napadu-na-kijev-porastao-na-14-finska-sumnja-na-upad-ruskog-vojnog-aviona-u-njen-vazdusni-prostor.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T10:07:52.000Z",
+      "updatedAt": "2026-12-26T10:07:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6115249/najmanje-11-osoba-povredjeno-u-napadu-na-kijev-finska-sumnjamo-da-je-ruski-vojni-avion-povredio-nas-vazdusni-prostor-.html",
+          "publishedAt": "2026-12-26T05:59:34.000Z"
+        }
+      ],
+      "score": 0.289,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6a96c6876d8850db",
+      "title": "ŠOK DETALJI! Pronađeni zapisi o tajnim Putinovim sinovima, privlači pažnju šta im stoji u dokumentima: Evo šta piše u rubrici \"otac\"",
+      "snippet": "Ponovo su počeli da cure podaci o tajnoj deci ruskog predsednika Vladimira Putina. Prema navodima ruskog istraživačkog portala \"Proekt\", Putin ima dvojicu sinova sa bivšom gimnastičarkom Alinom Kabajevom, a oni zvanično, moglo bi se reći, \"ne postoje\".",
+      "url": "https://www.blic.rs/vesti/svet/pronadjeni-zapisi-o-tajnim-putinovim-sinovima-indikativno-je-sta-im-pise-u/s0glqjh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FRqfk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mODNmMjg3ZjQ4MGZkZTc5ODZlZWRkMTQzZjFkZTFiNy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:05:17.000Z",
+      "updatedAt": "2026-12-26T12:05:17.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/pronadjeni-zapisi-o-tajnim-putinovim-sinovima-indikativno-je-sta-im-pise-u/s0glqjh",
+          "publishedAt": "2026-12-26T12:05:17.000Z"
+        }
+      ],
+      "score": 0.2746,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c4fd024e2579cf6c",
+      "title": "U napadu Boko Harama u Čadu poginulo 56 vojnika, ranjeno 145",
+      "snippet": "Najmanje 56 vojnika Čada je poginulo, a 145 ranjeno u napadu pripadnika ekstremističke grupe Boko Haram, saopštila je vojska te zemlje. Reč je o jednom od najsmrtonosnijih prekograničnih napada te grupe sa sedištem u Nigeriji u poslednje vreme.",
+      "url": "https://www.rts.rs/vesti/svet/6115324/u-napadu-boko-harama-u-cadu-poginulo-56-vojnika-ranjeno-145.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T07:11:53.000Z",
+      "updatedAt": "2026-12-26T07:11:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6115324/u-napadu-boko-harama-u-cadu-poginulo-56-vojnika-ranjeno-145.html",
+          "publishedAt": "2026-12-26T07:11:53.000Z"
+        }
+      ],
+      "score": 0.2005,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d47daea655a15f9",
+      "title": "Američki ratni brod primećen kod Kube, na palubi uočeni i helikopteri",
+      "snippet": "Tokom plovidbe Karibima, putnici na kruzeru uočili su američki ratni brod u blizini kubanske obale, a na njegovoj palubi i helikoptere.",
+      "url": "https://www.rts.rs/vesti/svet/6115322/americki-ratni-brod-primecen-kod-kube-na-palubi-uoceni-i-helikopteri.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T07:04:45.000Z",
+      "updatedAt": "2026-12-26T07:04:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6115322/americki-ratni-brod-primecen-kod-kube-na-palubi-uoceni-i-helikopteri.html",
+          "publishedAt": "2026-12-26T07:04:45.000Z"
+        }
+      ],
+      "score": 0.1978,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8c85b0dd24ae601a",
+      "title": "Od najstarijeg pećinskog crteža do Artemisa Dva: Naučni uspesi u 2026.",
+      "snippet": "Predstavljamo sedam najznačajnijih naučnih dostignuća u 2026. godini.",
+      "url": "https://www.bbc.com/serbian/articles/cxnvvjm6788vo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F5243%2Flive%2F4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:56:51.000Z",
+      "updatedAt": "2026-12-26T06:56:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cxnvvjm6788vo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T06:56:51.000Z"
+        }
+      ],
+      "score": 0.195,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c8f60c5875dd1f11",
+      "title": "Donet najveći budžet u istoriji Japana",
+      "snippet": "U narednoj fiskalnoj godini japanska država planira da poveća potrošnju za čak petinu. Dobar deo tog rasta otpada na armiju.",
+      "url": "https://www.rts.rs/vesti/svet/6115285/donet-najveci-budzet-u-istoriji-japana.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F26%2F7%2F24%2F74%2F6222096%2Fthumbs%2F14860296%2FJapan-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:28:43.000Z",
+      "updatedAt": "2026-12-26T06:28:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6115285/donet-najveci-budzet-u-istoriji-japana.html",
+          "publishedAt": "2026-12-26T06:28:43.000Z"
+        }
+      ],
+      "score": 0.1855,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_42f248816d431e51",
+      "title": "Haos u Austriji: Više od 1.100 ljudi odsječeno od svijeta zbog lavina, zatvorena i poznata skijališta",
+      "snippet": "Općina Prägraten u Istočnom Tirolu, s više od 1.100 stanovnika i brojnim turistima, od petka u podne je cestom odsječena od ostatka Austrije. Prilaz je zatvoren zbog opasnosti od lavina, a otvaranje se ne očekuje ni danas.",
+      "url": "https://www.klix.ba/vijesti/svijet/haos-u-austriji-vise-od-1100-ljudi-odsjeceno-od-svijeta-zbog-lavina-zatvorena-i-poznata-skijalista/261226014",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226014.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:56:00.000Z",
+      "updatedAt": "2026-12-26T06:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/haos-u-austriji-vise-od-1100-ljudi-odsjeceno-od-svijeta-zbog-lavina-zatvorena-i-poznata-skijalista/261226014",
+          "publishedAt": "2026-12-26T06:56:00.000Z"
+        }
+      ],
+      "score": 0.1558,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3b79a84ddb650e62",
+      "title": "Brazil: U požaru u domu za starije poginulo najmanje 14 osoba",
+      "snippet": "Najmanje 14 osoba poginulo je u požaru koji je u petak navečer, na Božić, zahvatio dom za starije u gradu Porto Belo na jugu Brazila. Sve žrtve bile su štićenici doma, a sedam osoba je spašeno, saopćili su vatrogasci.",
+      "url": "https://www.klix.ba/vijesti/svijet/brazil-u-pozaru-u-domu-za-starije-poginulo-najmanje-14-osoba/261226009",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226009.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:49:00.000Z",
+      "updatedAt": "2026-12-26T06:49:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/brazil-u-pozaru-u-domu-za-starije-poginulo-najmanje-14-osoba/261226009",
+          "publishedAt": "2026-12-26T06:49:00.000Z"
+        }
+      ],
+      "score": 0.1538,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_64395fbb1f414eeb",
+      "title": "(VIDEO) \"APOKALIPSA SADA!\" Kolaps na aerodromima širom Evrope zbog EES sistema: U redu se stoji satima, totalni haos na granicama, putnici očajni",
+      "snippet": "Putnici koji su krenuli na praznična putovanja suočavaju se sa iscrpljujućim kašnjenjima zbog novih graničnih kontrola Evropske unije (EU) - sistema ulaska i izlaska (EES), a ljudi u Velikoj Britaniji čekali su i zbog tehničkih kvarova.",
+      "url": "https://www.blic.rs/vesti/svet/video-kolaps-na-aerodromima-sirom-evrope-zbog-ees-sistema-i-praznika/dglpnz3",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fghfk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zZDE0MTVmNzNmMzNmOTE3MTc3OWNjNTIzN2MxNGUxZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:12:00.000Z",
+      "updatedAt": "2026-12-26T06:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/video-kolaps-na-aerodromima-sirom-evrope-zbog-ees-sistema-i-praznika/dglpnz3",
+          "publishedAt": "2026-12-26T06:12:00.000Z"
+        }
+      ],
+      "score": 0.1261,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e3d3b182c45ce19",
+      "title": "Bivši šef Mossada: Nismo stizali praviti dovoljno pejdžera za Hezbolah, naručivali su hiljade komada",
+      "snippet": "Bivši direktor Mossada David Barnea otkrio je kako je izraelska obavještajna služba Hezbolahu podmetnula pejdžere s eksplozivom. Nakon 7. oktobra 2023.",
+      "url": "https://www.klix.ba/vijesti/svijet/bivsi-sef-mossada-nismo-stizali-praviti-dovoljno-pejdzera-za-hezbolah-narucivali-su-hiljade-komada/261226007",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226007.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:35:00.000Z",
+      "updatedAt": "2026-12-26T06:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/bivsi-sef-mossada-nismo-stizali-praviti-dovoljno-pejdzera-za-hezbolah-narucivali-su-hiljade-komada/261226007",
+          "publishedAt": "2026-12-26T06:35:00.000Z"
+        }
+      ],
+      "score": 0.15,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a9de2aa2ab16c537",
+      "title": "Rusija napala Kijev sat nakon isteka božićnog primirja, veći dijelovi glavnog grada ostali bez vode",
+      "snippet": "Rusija je noćas balističkim raketama napala Kijev, oko sat nakon isteka dvodnevnog božićnog primirja. Povrijeđeno je 11 osoba, a lijeva obala i dio desne obale ukrajinske prijestolnice ostali su bez vode, saopćile su gradske vlasti.",
+      "url": "https://www.klix.ba/vijesti/svijet/rusija-napala-kijev-sat-nakon-isteka-bozicnog-primirja-veci-dijelovi-glavnog-grada-ostali-bez-vode/261226004",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226004.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:25:00.000Z",
+      "updatedAt": "2026-12-26T06:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/rusija-napala-kijev-sat-nakon-isteka-bozicnog-primirja-veci-dijelovi-glavnog-grada-ostali-bez-vode/261226004",
+          "publishedAt": "2026-12-26T06:25:00.000Z"
+        }
+      ],
+      "score": 0.1474,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_115e833460892447",
+      "title": "\"NEMA GREJANJA, NEMA STRUJE, NEMA NIČEGA\" Situacija u Gazi tragična, BEBE UMIRU OD SMRZAVANJA: Izrael blokira čak i šipke za šatore",
+      "snippet": "Hladnoća je odnela život dečaka Alija al Bahtitija u gradu Gazi starog svega 12 dana, što je peto dete koje je za nekoliko nedelja preminulo od smrzavanja u ovoj palestinskoj enklavi.",
+      "url": "https://www.blic.rs/vesti/svet/bebe-u-gazi-umiru-od-smrzavanja-nema-grejanja-nema-struje-nema-nicega/r3ejz4d",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FWAwk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84YjJkYWYxOGY4NDRmMjc1Nzk4ZWRiN2JlZDdhNjQwYS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T05:14:00.000Z",
+      "updatedAt": "2026-12-26T05:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/bebe-u-gazi-umiru-od-smrzavanja-nema-grejanja-nema-struje-nema-nicega/r3ejz4d",
+          "publishedAt": "2026-12-26T05:14:00.000Z"
+        }
+      ],
+      "score": 0.1145,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_149ace973c845997",
+      "title": "Sve miriše na rat: Američki avioni i helikopteri sve bliže Kubi, Havana rasporedila snajperiste i raketne bacače",
+      "snippet": "Do 19 američkih vojnih aviona cisterni krenulo je ka Floridi ili se spremalo za let, a brod s helikopterima marinaca viđen je uz sjevernu obalu Kube. Havana je u međuvremenu širom ostrva rasporedila snajperiste i raketne bacače, dok se čeka odluka Donalda Trumpa o vojnoj akciji.",
+      "url": "https://www.klix.ba/vijesti/svijet/sve-mirise-na-rat-americki-avioni-i-helikopteri-sve-blize-kubi-havana-rasporedila-snajperiste-i-raketne-bacace/261226003",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226003.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T06:17:00.000Z",
+      "updatedAt": "2026-12-26T06:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/sve-mirise-na-rat-americki-avioni-i-helikopteri-sve-blize-kubi-havana-rasporedila-snajperiste-i-raketne-bacace/261226003",
+          "publishedAt": "2026-12-26T06:17:00.000Z"
+        }
+      ],
+      "score": 0.1454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_eef1e721e07e585d",
+      "title": "Izraelski policajci se slikali i pozirali pored onesviještene Palestinke tokom racije, fotografija izazvala buru",
+      "snippet": "Dvoje pripadnika izraelske Granične policije nasmijano se fotografisalo pored onesviještene starije Palestinke Siham Tantash tokom racije u njenom domu u okupiranom Istočnom Jerusalemu.",
+      "url": "https://www.klix.ba/vijesti/svijet/izraelski-policajci-se-slikali-i-pozirali-pored-onesvijestene-palestinke-tokom-racije-fotografija-izazvala-buru/261225175",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225175.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:52:00.000Z",
+      "updatedAt": "2026-12-25T22:52:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/izraelski-policajci-se-slikali-i-pozirali-pored-onesvijestene-palestinke-tokom-racije-fotografija-izazvala-buru/261225175",
+          "publishedAt": "2026-12-25T22:52:00.000Z"
+        }
+      ],
+      "score": 0.0781,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_39b4aeced7a8a4c9",
+      "title": "Kralj Čarls III pozvao na saosećanje i nesebičnost u doba vrtoglavog razvoja veštačke inteligencije",
+      "snippet": "Britanski Kralj Čarls Treći je u svom godišnjem božićnom govoru, emitovanom danas, podsetio ljude da su, u svetu u kojem se tehnologija vrtoglavo razvija, upravo saosećanje i nesebičnost ono što ljude razlikuje od mašina.",
+      "url": "https://www.danas.rs/svet/kralj-carls-iii-pozvao-na-saosecanje-i-nesebicnost-u-doba-vrtoglavog-razvoja-vestacke-inteligencije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14450931-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:53:32.000Z",
+      "updatedAt": "2026-12-25T20:53:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/kralj-carls-iii-pozvao-na-saosecanje-i-nesebicnost-u-doba-vrtoglavog-razvoja-vestacke-inteligencije/",
+          "publishedAt": "2026-12-25T20:53:32.000Z"
+        }
+      ],
+      "score": 0.0772,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_31a0fae1972805ea",
+      "title": "Usred rasta napetosti između Washingtona i Havane: Trinidad i Tobago povukao diplomate iz Kube",
+      "snippet": "Vlada Trinidada i Tobaga odlučila je s trenutnim djelovanjem sniziti nivo diplomatskih odnosa s Kubom i povući svoje diplomatsko osoblje iz Havane. Razlog nije navela, a Kuba tvrdi da je riječ o potčinjavanju politici Sjedinjenih Američkih Država.",
+      "url": "https://www.klix.ba/vijesti/svijet/usred-rasta-napetosti-izmedu-washingtona-i-havane-trinidad-i-tobago-povukao-diplomate-iz-kube/261225257",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225257.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:45:00.000Z",
+      "updatedAt": "2026-12-25T22:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/usred-rasta-napetosti-izmedu-washingtona-i-havane-trinidad-i-tobago-povukao-diplomate-iz-kube/261225257",
+          "publishedAt": "2026-12-25T22:45:00.000Z"
+        }
+      ],
+      "score": 0.0775,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dc1277cf24e8c00c",
+      "title": "Ekstremizam na ulicama i stadionima Izraela: Netanyahuove pristalice slavile masovnog ubicu Barucha Goldsteina",
+      "snippet": "Na protestu pristalica bivšeg izraelskog premijera Benjamina Netanyahua u zapadnom Jerusalemu osvanula je zastava s likom Barucha Goldsteina, jevrejskog doseljenika koji je 1994. godine u džamiji u Hebronu ubio 29 palestinskih vjernika.",
+      "url": "https://www.klix.ba/vijesti/svijet/ekstremizam-na-ulicama-i-stadionima-izraela-netanyahuove-pristalice-slavile-masovnog-ubicu-barucha-goldsteina/261225189",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225189.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:35:00.000Z",
+      "updatedAt": "2026-12-25T22:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/ekstremizam-na-ulicama-i-stadionima-izraela-netanyahuove-pristalice-slavile-masovnog-ubicu-barucha-goldsteina/261225189",
+          "publishedAt": "2026-12-25T22:35:00.000Z"
+        }
+      ],
+      "score": 0.0767,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

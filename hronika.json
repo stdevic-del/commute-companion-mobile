@@ -1,0 +1,1218 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:44:59.135Z",
+  "feedType": "category",
+  "category": "Hronika",
+  "categorySlug": "hronika",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_e36461475a42ae73",
+      "title": "Uhapšeni direktor SC Vrnjačka Banja i njegov pomoćnik: Potpisali 62 fiktivna ugovora, pribavili korist od oko 39,5 miliona dinara",
+      "snippet": "Direktoru Sportskog centra Vrnjačka Banja D.R. i njegovom pomoćniku A.B.",
+      "url": "https://nova.rs/vesti/hronika/uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik-zbog-potpisivanja-fiktivnih-ugovora/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768866009_hapsenje-lisice-prestup-Proxima-Studio-1024x684.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:02:59.000Z",
+      "updatedAt": "2026-12-26T17:42:25.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/uhapsen-direktor-sc-vrnjacka-banja/",
+          "publishedAt": "2026-12-26T16:33:20.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik-zbog-potpisivanja-fiktivnih-ugovora/",
+          "publishedAt": "2026-12-26T17:02:59.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik-zbog-potpisivanja-fiktivnih/pr1npbb",
+          "publishedAt": "2026-12-26T17:05:37.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115574/sportski-centar-vrnjacka-banja-hapsenje-pranje-novca.html",
+          "publishedAt": "2026-12-26T17:42:25.000Z"
+        }
+      ],
+      "score": 2.2608,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6e066f5be5b12eea",
+      "title": "Advokat Dragana J. Vučićevića tvrdi da mu je pritvor produžen \"pod čudnim okolnostima\"",
+      "snippet": "Advokat Boris Bogdanović, koji zastupa vlasnika i glavnog urednika Informera Dragana J. Vučićevića ocenio je danas da je sud napravio \"proceduralnu gr",
+      "url": "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F25%2F1795605275_1680508269-DRM_3759.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T10:54:57.000Z",
+      "updatedAt": "2026-12-26T13:37:03.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115066/produzen-pritvor-draganu-j-vucicevicu.html",
+          "publishedAt": "2026-12-25T14:55:20.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/oglasio-se-dragan-j-vucicevic-iz-zatvora-nakon-produzenja-pritvora-napisao-otvoreno/ts9y0nh",
+          "publishedAt": "2026-12-25T17:58:33.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/advokat-dragana-j-vucicevica-tvrdi-da-mu-je-pritvor-produzen-pod-cudnim-okolnostima/",
+          "publishedAt": "2026-12-26T10:54:57.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/advokat-draganu-j-vucicevicu-produzen-pritvor-pod-cudnim-okolnostima",
+          "publishedAt": "2026-12-26T14:00:03.194Z"
+        }
+      ],
+      "score": 0.63,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7854968dbb75d86",
+      "title": "Tužilac Stefanović dao iskaz u TOK-u, advokati zatražili izuzeće vrhovne javne tužiteljke",
+      "snippet": "Advokati Veljko Delibašić i Vuk Tufegdžić zatražili su izuzeće vrhovne javne tužiteljke Zagorke Dolovac iz postupka koji je po njenom obaveznom uputstvu pokrenut u Javnom tužilaštvu za organizovani kriminal protiv glavnog javnog tužioca VJT u Beogradu Nenada Stefanovića.",
+      "url": "https://www.rts.rs/vesti/hronika/6115272/tuzilac-vjt-nenad-stefanovic-saslusan-tok-izuzece-zagorke-dolovac.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F20%2F18%2F4%2F462%2F6195491%2Fthumbs%2F14859756%2Fnenad_stefanovic_vjt.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:09:49.000Z",
+      "updatedAt": "2026-12-25T22:09:49.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/podneta-krivicna-prijava-protiv-ministra-pravde-nenad-vujic-vise-od-godinu-dana-ne-dozvoljava-zaposljavanje-i-popunjavanje-radnih-mesta-u-trecem-ojt/",
+          "publishedAt": "2026-12-25T14:31:21.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/detalji-krivicne-prijave-koju-je-stefanovic-podneo-protiv-dolovac-oglasilo-se-vise/w4ve3w1",
+          "publishedAt": "2026-12-25T19:29:31.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/stefanovic-nova-krivicna-prijava-dolovac-vjt-vrjt/",
+          "publishedAt": "2026-12-25T20:06:00.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115259/vjt-nenad-stefanovic-prijava-zagorka-dolovac.html",
+          "publishedAt": "2026-12-25T20:44:26.000Z"
+        }
+      ],
+      "score": 0.1211,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_39f7715122547e75",
+      "title": "Uhapšen predsednik opštine Dimitrovgrad i 20 njegovih saradnika",
+      "snippet": "Dr Vladica Dimitrov, predsednik opštine Dimitrovgrad i dvadesetak njegovih saradnika, uhapšeno je jutros u velikoj akciji policije.",
+      "url": "https://www.rts.rs/vesti/hronika/6113616/dimitrovgrad-hapsenje-predsednik-opstine-20-saradnika.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F24%2F10%2F1%2F427%2F6214294%2Fthumbs%2F14839684%2FDimitrovgrad_t.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T09:25:46.000Z",
+      "updatedAt": "2026-12-25T21:23:37.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/dimitrovgrad-hapsenje/",
+          "publishedAt": "2026-12-24T09:09:13.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6113616/dimitrovgrad-hapsenje-predsednik-opstine-20-saradnika.html",
+          "publishedAt": "2026-12-24T09:25:46.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/pogledajte-snimak-hapsenja-predsednika-opstine-dimitrovgrad-i-jos-27-osoba/",
+          "publishedAt": "2026-12-24T15:14:19.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/dimitrovgrad-nakon-masovnih-hapsenja-je-l-ostao-neko-da-ugasi-svetlo-u-opstini/cq7vrfg",
+          "publishedAt": "2026-12-25T21:23:37.000Z"
+        }
+      ],
+      "score": 0.1152,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_86582bcb85c6aa82",
+      "title": "Belivuk i Miljković osuđeni na pet godina zatvora",
+      "snippet": "Veljko Belivuk, njegova supruga Bojana Belivuk, Marko Miljković, njegova supruga Tanja Miljković i Snežana Đorđević osuđeni su u postupku koji se protiv njih vodio zbog pranja novca pred Posebnim odeljenjem za organizovani kriminal Všeg suda u Beogradu.",
+      "url": "https://www.danas.rs/vesti/drustvo/belivuk-miljkovic-osudjen-pet-godina-zatvor/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F06%2Fvelja_nevolja_stadion_partiizana_04022021_0006-1-scaled-e1718632538942-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T14:49:30.000Z",
+      "updatedAt": "2026-12-25T19:30:57.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/veljko-belivuk-i-marko-miljkovic-osudjeni-na-po-5-godina-zatvora-zbog-pranja-novca/",
+          "publishedAt": "2026-12-25T14:19:46.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115045/belivuk-i-miljkovic-osudjeni-na-visegodisnje-kazne-zatvora-za-pranje-novca.html",
+          "publishedAt": "2026-12-25T14:29:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/belivuk-miljkovic-osudjen-pet-godina-zatvor/",
+          "publishedAt": "2026-12-25T14:49:30.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/evo-sta-donosi-prva-presuda-belivuku-i-miljkovicu-udar-na-finansijsku-moc-kriminalne/e0gfrkx",
+          "publishedAt": "2026-12-26T00:55:18.569Z"
+        }
+      ],
+      "score": 0.0947,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ac104bd5e45d8471",
+      "title": "Teško ubistvo kod Vlasotinca: Muškarac (73) uhapšen zbog sumnje da je nasmrt izbo suprugu",
+      "snippet": "Pripadnici Ministarstva unutrašnjih poslova u Leskovcu uhapsili su J. J. (73) iz okoline Vlasotinca zbog postojanja osnova sumnje da je izvršio krivič",
+      "url": "https://nova.rs/vesti/hronika/tesko-ubistvo-kod-vlasotinca-muskarac-73-uhapsen-zbog-sumnje-da-je-nasmrt-izbo-suprugu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769617660_1690279777-1690279510555.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T14:59:08.000Z",
+      "updatedAt": "2026-12-26T17:01:50.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114008/hapsenje-ubistvo-vracar.html",
+          "publishedAt": "2026-12-24T14:00:38.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/tesko-ubistvo-kod-vlasotinca-muskarac-73-nakon-svadje-nasmrt-izbo-zenu-72/x2mq26z",
+          "publishedAt": "2026-12-25T14:52:59.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/tesko-ubistvo-kod-vlasotinca-muskarac-73-uhapsen-zbog-sumnje-da-je-nasmrt-izbo-suprugu/",
+          "publishedAt": "2026-12-25T14:59:08.000Z"
+        }
+      ],
+      "score": 1.5336,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9157900105def373",
+      "title": "Uhapšen muškarac (31) zbog polnog uznemiravanja maloletnice (17) u Šapcu! Tužilaštvo traži pritvor: \"Izazvao joj strah i ponizio je\"",
+      "snippet": "Osnovno javno tužilaštvo u Šapcu podnelo je Osnovnom sudu predlog za određivanje pritvora M. V. (31), osumnjičenom za polno uznemiravanje maloletne devojke S.",
+      "url": "https://www.blic.rs/vesti/hronika/uhapsen-muskarac-31-zbog-polnog-uznemiravanja-maloletnice-17-u-sapcu/hc2gr7d",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fy7rk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iOWU0Nzc0Y2YzODJmNTM0ZDRjOTAyNjI2YmNjMzViMC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T13:34:54.000Z",
+      "updatedAt": "2026-12-26T13:34:54.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115397/tuzilastvo-u-sapcu-predlozilo-pritvor-osumnjicenom-za-polno-uznemiravanje-maloletnice.html",
+          "publishedAt": "2026-12-26T11:11:37.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/uhapsen-muskarac-31-zbog-polnog-uznemiravanja-maloletnice-17-u-sapcu/hc2gr7d",
+          "publishedAt": "2026-12-26T13:34:54.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/polno-uznemiravanje-maloletnica",
+          "publishedAt": "2026-12-26T14:00:03.194Z"
+        }
+      ],
+      "score": 0.469,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a5d7d4daf5c0d066",
+      "title": "U vozu Beograd–Bar uhapšen državljanin Srbije: Sumnja se da je krijumčario gotovo 20.000 evra od prodaje narkotika",
+      "snippet": "Uprava policije Crne Gore saopštila je danas da je granična policija u vozu Beograd–Bar uhapsila državljanina Srbije S. J. (26) zbog sumnje da je u Sr",
+      "url": "https://nova.rs/vesti/hronika/u-vozu-beogradbar-uhapsen-drzavljanin-srbije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762941808_shutterstock_1565093227.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:42:36.000Z",
+      "updatedAt": "2026-12-25T20:42:36.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/crnogorska-policija-uhapsila-drzavljanina-srbije-u-vozu-beograd-bar-sumnja-se-da-je-prenosio-20-000-evra-od-prodaje-narkotika/",
+          "publishedAt": "2026-12-25T20:00:25.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/drzavljanin-srbije-uhapsen-zbog-sumnje-na-pranje-novca-u-vozu-pronadjeno-20000-evra/h3wd0ej",
+          "publishedAt": "2026-12-25T20:20:49.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/u-vozu-beogradbar-uhapsen-drzavljanin-srbije/",
+          "publishedAt": "2026-12-25T20:42:36.000Z"
+        }
+      ],
+      "score": 0.0933,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bb78fa38638e1922",
+      "title": "Porodica iz Slovenije u posljednji čas spašena iz požara na \"Bazenima\": Vatra zahvatila i sobu gdje su bila djeca",
+      "snippet": "Porodica iz Slovenije u posljednji trenutak je izbjegla tragediju tokom razornog požara u restoranu \"Bazeni\" na Bentbaši u Sarajevu gdje su poginule tri osobe.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/porodica-iz-slovenije-u-posljednji-cas-spasena-iz-pozara-na-bazenima-vatra-zahvatila-i-sobu-gdje-su-bila-djeca/261226144",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226144.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:44:00.000Z",
+      "updatedAt": "2026-12-26T17:44:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/u-pozaru-u-sarajevskom-restoranu-bazeni-smrtno-stradala-jedna-osoba/261225035",
+          "publishedAt": "2026-12-25T07:39:00.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html",
+          "publishedAt": "2026-12-26T08:35:39.000Z"
+        }
+      ],
+      "score": 1.7179,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ce63d0635130efeb",
+      "title": "Uhapšena trojica mladića u Subotici, osumnjičeni za razbojništvo i napade na građane",
+      "snippet": "Subotička policija uhapsila je 18-godišnjeg S. K. iz Subotice i dvojicu sedamnaestogodišnjaka iz istog grada zbog postojanja osnova sumnje da su izvršili krivična dela ugrožavanja sigurnosti, razbojništva i nasilničkog ponašanja.",
+      "url": "https://www.rts.rs/vesti/hronika/6115408/uhapsena-trojica-mladica-u-subotici-osumnjiceni-za-razbojnistvo-i-napade-na-gradjane.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:41:38.000Z",
+      "updatedAt": "2026-12-26T11:41:38.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115408/uhapsena-trojica-mladica-u-subotici-osumnjiceni-za-razbojnistvo-i-napade-na-gradjane.html",
+          "publishedAt": "2026-12-26T11:41:38.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/hapsenje-razbojnistvo",
+          "publishedAt": "2026-12-26T14:00:03.194Z"
+        }
+      ],
+      "score": 0.4036,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1c462f0837286236",
+      "title": "Politička karijera Miloša Vučevića u senci povezivanja s ljudima iz kriminalnog miljea: Susreti i Skaj poruke u kojima se pominje uhapšeni bivši premijer",
+      "snippet": "Miloš Vučević, bivši premijer Srbije i nekadašnji predsednik Srpske napredne stranke, uhapšen je, sa još osam osoba, u velikoj akciji Višeg javnog tuž",
+      "url": "https://nova.rs/vesti/hronika/politicka-karijera-milosa-vucevica-u-senci-povezivanja-s-ljudima-iz-kriminalnog-miljea-susreti-i-skaj-poruke-u-kojima-se-pominje-uhapseni-bivsi-premijer/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F21%2F1797845681_sns_kzn_19112026_0015.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:05:45.000Z",
+      "updatedAt": "2026-12-26T18:05:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/politicka-karijera-milosa-vucevica-u-senci-povezivanja-s-ljudima-iz-kriminalnog-miljea-susreti-i-skaj-poruke-u-kojima-se-pominje-uhapseni-bivsi-premijer/",
+          "publishedAt": "2026-12-26T18:05:45.000Z"
+        }
+      ],
+      "score": 2.0817,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7426a6d07653227",
+      "title": "(Video) Oštetili Sportski centar za 40 miliona! Evo kako je uhapšen direktor iz Vrnjačke banje, sa njim \"palo\" još šest osoba: MUP otkrio kako je tekla prevara",
+      "snippet": "U nastavku akcije borbe protiv korupcije i finansijskog kriminala, pripadnici Ministarstva unutrašnjih poslova, UKP, Službe za borbu protiv korupcije, u saradnji sa Posebnim odeljenjem za suzbijanje korupcije Višeg javnog tužilaštva u Kraljevu, uhapsili su sedam osoba zbog…",
+      "url": "https://www.blic.rs/vesti/hronika/ostetili-sportski-centar-za-40-miliona-evo-kako-je-uhapsen-direktor-iz-vrnjacke-banje/j5rph11",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FL1bk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jOGE2MDY4MTM2MTY2MzU4MmRhOWFkMWU0MjBlZWM4ZS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T18:17:16.000Z",
+      "updatedAt": "2026-12-26T18:17:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/ostetili-sportski-centar-za-40-miliona-evo-kako-je-uhapsen-direktor-iz-vrnjacke-banje/j5rph11",
+          "publishedAt": "2026-12-26T18:17:16.000Z"
+        }
+      ],
+      "score": 1.8121,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_075066ad3e077413",
+      "title": "Počinjeno teško krivično delo u Pirotu: OJT traži da Više tužilaštvo odlučuje o prevrtanju cisterne",
+      "snippet": "Osnovno javno tužilaštvo u Pirotu posle četvorogodišnje istrage ustanovilo je da je prevrtanjem cisterni na pruzi Niš - Dimitrovgrad, počinjeno mnogo",
+      "url": "https://nova.rs/vesti/hronika/pocinjeno-tesko-krivicno-delo-u-pirotu-ojt-trazi-da-vise-tuzilastvo-odlucuje-o-prevrtanju-cisterne/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762941548_1672667740-IMG_57821-1024x768.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:26:48.000Z",
+      "updatedAt": "2026-12-26T17:26:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/pocinjeno-tesko-krivicno-delo-u-pirotu-ojt-trazi-da-vise-tuzilastvo-odlucuje-o-prevrtanju-cisterne/",
+          "publishedAt": "2026-12-26T17:26:48.000Z"
+        }
+      ],
+      "score": 1.4992,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5743f5f8d8cb3579",
+      "title": "Pripadnici Vojske Srbije oborili dron u crvenoj zoni oko fabrike \"Prva iskra\" Barič? Pretražuje se lokacija",
+      "snippet": "Pripadnici Vojske Srbije angažovani u \"crvenoj zoni\" oko fabrike \"Prva iskra - Namenska\" u Bariču oborili su dron, piše Pink.",
+      "url": "https://www.blic.rs/vesti/hronika/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/1sqlvjr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVrxk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zYmZlNTE3ZTAxYTczYWZhODQ1MzI4ZWRlYTk5N2UwMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T17:19:21.000Z",
+      "updatedAt": "2026-12-26T17:19:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/1sqlvjr",
+          "publishedAt": "2026-12-26T17:19:21.000Z"
+        }
+      ],
+      "score": 1.1033,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5b159f67bb30a77a",
+      "title": "Hronika jednog uništenog slučaja: Kako su policija i tužilaštvo vodili i uništili istragu o nestanku Danke Ilić i vratili nas na prvi dan",
+      "snippet": "Optužnica za ubistvo Danke Ilić (2) iz Bora, srušila se kao kula od karata kada je Viši sud u Negotinu izdvojio priznanja okrivljenih Dejana Dragijevi",
+      "url": "https://nova.rs/vesti/hronika/hronika-jednog-unistenog-slucaja-kako-su-policija-i-tuzilastvo-vodili-i-unistili-istragu-o-nestanku-danke-ilic-i-vratili-nas-na-prvi-dan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F23%2F1798033085_1712237084-1712235956331-danka_copy.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T16:10:00.000Z",
+      "updatedAt": "2026-12-26T16:10:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/hronika-jednog-unistenog-slucaja-kako-su-policija-i-tuzilastvo-vodili-i-unistili-istragu-o-nestanku-danke-ilic-i-vratili-nas-na-prvi-dan/",
+          "publishedAt": "2026-12-26T16:10:00.000Z"
+        }
+      ],
+      "score": 0.9173,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8ea8b8202388e523",
+      "title": "Vučić vs. Vučića",
+      "snippet": "I ovu sedmicu obeležila su brojna hapšenja širom Srbije. Ipak, dosta pažnje javnosti izazvalo je privođenje 28 osoba iz Dimitrovgrada, gde je u pritvoru završilo komplet opštinsko rukovodstvo, na čelu sa predsednikom opštine.",
+      "url": "https://www.danas.rs/dijalog/redakcijski-komentar/vucic-vs-vucica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fkineski-bicis-sns-2-300x225.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:18:35.000Z",
+      "updatedAt": "2026-12-26T12:18:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/redakcijski-komentar/vucic-vs-vucica/",
+          "publishedAt": "2026-12-26T12:18:35.000Z"
+        }
+      ],
+      "score": 0.3671,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d43fb61b288aac4d",
+      "title": "Preminula petogodišnja djevojčica povrijeđena u nesreći kod Živinica",
+      "snippet": "Petogodišnja djevojčica koja je teško povrijeđena u saobraćajnoj nesreći u mjestu Gornja Višća kod Živinica preminula je sinoć u Univerzitetskom kliničkom centru Tuzla. Time je broj žrtava ovog sudara porastao na dvije.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/preminula-petogodisnja-djevojcica-povrijedena-u-nesreci-kod-zivinica/261226076",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261226076.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:43:00.000Z",
+      "updatedAt": "2026-12-26T12:43:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/preminula-petogodisnja-djevojcica-povrijedena-u-nesreci-kod-zivinica/261226076",
+          "publishedAt": "2026-12-26T12:43:00.000Z"
+        }
+      ],
+      "score": 0.3514,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_02a83cffb543c9eb",
+      "title": "Bivši diverzant 63. padobranske brigade za \"Vreme\": Dva odvojena požara u Bariču otvaraju pitanje sabotaže",
+      "snippet": "Kad su posle prvog praska izašli iz hale, radnici fabrike \"Mei Ta\" videli su vatru i dim u pravcu susedne \"Prve iskre\". Prema rekonstrukciji koju je o",
+      "url": "https://nova.rs/vesti/hronika/eksplozije-u-baricu-prva-iskra-zasto-se-sirene-nisu-oglasile/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F23%2F1798038421_baric.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T11:57:40.000Z",
+      "updatedAt": "2026-12-26T11:57:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/eksplozije-u-baricu-prva-iskra-zasto-se-sirene-nisu-oglasile/",
+          "publishedAt": "2026-12-26T11:57:40.000Z"
+        }
+      ],
+      "score": 0.3454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_73f7889b2ecc155a",
+      "title": "(FOTO, VIDEO) Prvi snimci sa mesta požara u Mirijevu! Gorele stvari i klima u stanu, devojka bila zarobljena na terasi!",
+      "snippet": "Jutros je u stanu u Ulici Marka Todorovića u beogradskom naselju Mirijevo izbio požar, a jedna devojka bila je zarobljena na terasi, gde je čekala pomoć. Kako \"Blic\" saznaje, požar je ugašen, a iz stana je spasena jedna osoba koja je zatim predata lekarskoj ekipi Hitne pomoći.",
+      "url": "https://www.blic.rs/vesti/hronika/prve-snimci-sa-mesta-pozara-u-mirijevu-gorele-stvari-i-klima-u-stanu-devojka-bila/3v6ygjr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FDMik9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82Y2E5OWFjNjE1NTc3MjllM2ZkNzAwMDBjNjk2NmYyYy5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T12:03:39.000Z",
+      "updatedAt": "2026-12-26T12:03:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/prve-snimci-sa-mesta-pozara-u-mirijevu-gorele-stvari-i-klima-u-stanu-devojka-bila/3v6ygjr",
+          "publishedAt": "2026-12-26T12:03:39.000Z"
+        }
+      ],
+      "score": 0.2733,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d44960a93a5f743f",
+      "title": "Belivuk i Miljković hladno slušali presudu, a onda je usledio PREOKRET! Otkrivamo šta se dešavalo u sudnici: Ovo je trenutak kad se Velja Nevolja nasmejao, a reakcijom na kraju suđenja su svi ŠOKIRANI!",
+      "snippet": "Hladni i bez vidljivih emocija tokom najvećeg dela ročišta, ali opušteni pre početka i upadljivo raspoloženi na samom izlasku, tako je, prema zapažanjima reportera \"Blica\" iz sudnice, izgledalo ponašanje Veljka Belivuka i Marka Miljkovića tokom izricanja prvostepene presude za…",
+      "url": "https://www.blic.rs/vesti/hronika/belivuk-i-miljkovic-hladno-slusali-presudu-a-onda-je-usledio-preokret/ffjj0kq",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fh-ck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ZjFmMjE2N2UyNTY3MzljMjliNDc3NDQ1NGQxMDUzZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-26T05:57:00.000Z",
+      "updatedAt": "2026-12-26T05:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/belivuk-i-miljkovic-hladno-slusali-presudu-a-onda-je-usledio-preokret/ffjj0kq",
+          "publishedAt": "2026-12-26T05:57:00.000Z"
+        }
+      ],
+      "score": 0.1229,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7b8749d416263544",
+      "title": "Terzić o hapšenjima: Javnost mora da se pripremi na činjenicu da će neki ljudi biti i oslobođeni",
+      "snippet": "Gradonačelnik Beograda Aleksandar Šapić izjavio je, povodom optužbi da Agenciji za sprečavanje korupcije nije prijavio svu svoju imovinu, da nema novi",
+      "url": "https://nova.rs/vesti/hronika/terzic-o-hapsenjima-javnost-mora-da-se-pripremi-na-cinjenicu-da-ce-neki-ljudi-biti-i-oslobodjeni/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769782692_1615376248646.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T21:34:50.000Z",
+      "updatedAt": "2026-12-25T21:34:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/terzic-o-hapsenjima-javnost-mora-da-se-pripremi-na-cinjenicu-da-ce-neki-ljudi-biti-i-oslobodjeni/",
+          "publishedAt": "2026-12-25T21:34:50.000Z"
+        }
+      ],
+      "score": 0.0807,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0ce7015404b16d66",
+      "title": "Zejidu Šabiću tri i po, a Amelu Bečiću godinu zatvora zbog krijumčarenja migranata",
+      "snippet": "Sud BiH osudio je Zejida Šabića na tri i po godine, a Amela Bečića na godinu zatvora zbog učešća u krijumčarenju migranata.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/zejidu-sabicu-tri-i-po-a-amelu-becicu-godinu-zatvora-zbog-krijumcarenja-migranata/261225267",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225267.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:18:00.000Z",
+      "updatedAt": "2026-12-25T22:18:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/zejidu-sabicu-tri-i-po-a-amelu-becicu-godinu-zatvora-zbog-krijumcarenja-migranata/261225267",
+          "publishedAt": "2026-12-25T22:18:00.000Z"
+        }
+      ],
+      "score": 0.0752,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_58e513bed09e5403",
+      "title": "Jorgovanka Tabaković pravosnažno osuđena za mobing radnika NBS",
+      "snippet": "Guvernerka Narodne banke Srbije (NBS) Jorgovanka Tabaković pravosnažno je osuđena presudom Apelacionog suda u Beogradu za mobing radnika te banke Srđana Milovanovića, objavio je portal Nova.",
+      "url": "https://www.rts.rs/vesti/hronika/6114644/jorgovanka-tabakovic-pravosnazno-osudjena-mobing-nbs.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F08%2F2-68-e1758618700180-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T14:59:13.000Z",
+      "updatedAt": "2026-12-25T14:59:13.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/saznajemo-jorgovanka-tabakovic-pravosnazno-osudjena-za-mobing/",
+          "publishedAt": "2026-12-24T19:14:14.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114644/jorgovanka-tabakovic-pravosnazno-osudjena-mobing-nbs.html",
+          "publishedAt": "2026-12-25T14:59:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/jorgovanka-tabakovic-presuda-mobing",
+          "publishedAt": "2026-12-25T15:47:23.411Z"
+        }
+      ],
+      "score": 0.0739,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2af7826400219f29",
+      "title": "Dve nedelje od eksplozija u Bariču, 20 mrtvih, a niko priveden: \"Propisano je koliko eksploziva može da bude, sve preko je suprotno procedurama i za to mora neko da odgovara\"",
+      "snippet": "Gotovo dve nedelje prošle su od eksplozija u fabrici \"Prva iskra\" u Bariču, u kojima je stradalo 20 osoba i povređeno više od 1.800 ljudi, a do danas",
+      "url": "https://nova.rs/vesti/hronika/dve-nedelje-od-tragedije-u-bariu-20-mrtvih-a-niko-priveden-propisano-je-koliko-eksploziva-moe-da-bude-sve-preko-je-suprotno-procedurama-i-za-to-mora-neko-da-odgovara/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F23%2F1798038404_baric_kuce_231226_foto_filip_kraincanic_nova_rs_57.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T20:03:10.000Z",
+      "updatedAt": "2026-12-25T20:03:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/dve-nedelje-od-tragedije-u-bariu-20-mrtvih-a-niko-priveden-propisano-je-koliko-eksploziva-moe-da-bude-sve-preko-je-suprotno-procedurama-i-za-to-mora-neko-da-odgovara/",
+          "publishedAt": "2026-12-25T20:03:10.000Z"
+        }
+      ],
+      "score": 0.0733,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e404c4ed07b2db66",
+      "title": "Tragedija u centru Novog Pazara: Maloletna devojka izgubila život nakon pada sa zgrade",
+      "snippet": "Sedamnaestogodišnja devojka izgubila je život nakon pada sa zgrade u centru Novog Pazara.",
+      "url": "https://www.blic.rs/vesti/hronika/tragedija-u-novom-pazaru-maloletna-devojka-izgubila-zivot-nakon-pada-sa-zgrade/b55hc2q",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FATsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMjQ4MjlmZmJjZjZmNGE1ZTA5NGNkMjRjMzQ1MzJmMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T23:47:04.000Z",
+      "updatedAt": "2026-12-25T23:47:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/tragedija-u-novom-pazaru-maloletna-devojka-izgubila-zivot-nakon-pada-sa-zgrade/b55hc2q",
+          "publishedAt": "2026-12-25T23:47:04.000Z"
+        }
+      ],
+      "score": 0.0729,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9ebb9329221f931e",
+      "title": "Haos u Crnoj Gori: Ministru saobraćaja i predsedniku Opštine Pljevlja određen pritvor do 30 dana",
+      "snippet": "Ministru saobraćaja Crne Gore Radošu Zečeviću, predsedniku Opštine Pljevlja Dariju Vranešu i vlasniku kompanije BTC Zeta Janku Bulatoviću određen je danas pritvor do 30 dana, potvrdili su za podgoričke Vijesti advokati Zečevića i Vraneša.",
+      "url": "https://www.blic.rs/vesti/hronika/zecevicu-vranesu-i-bulatovicu-odredjen-pritvor-do-30-dana/s74hr7e",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FSrqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zOTY3ODIyNThiY2RiNzQ5YmJmMzNlY2ZkY2NjYWQwNS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T23:45:00.000Z",
+      "updatedAt": "2026-12-25T23:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/zecevicu-vranesu-i-bulatovicu-odredjen-pritvor-do-30-dana/s74hr7e",
+          "publishedAt": "2026-12-25T23:45:00.000Z"
+        }
+      ],
+      "score": 0.0727,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_85f5df8fd043c90c",
+      "title": "Tužioci dežuraju na dan izbora, poziv novinarima da im se obrate ukoliko im je ugrožena bezbednost",
+      "snippet": "Asocijacija nezavisnih elektronskih medija pozdravila je odluku javnog tužioca Vrhovnog javnog tužilaštva Branka Stamenkovića da uputi dopis svim tužilaštvima u Srbiji da na dan predsedničkih izbora, 27. decembra, obezbede dežurstva glavnih tužilaca ili tužilaca koji su kontakt…",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115156/anem-bezbednost-novinara-tuzilastva-predsednicki-izbori.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T16:54:43.000Z",
+      "updatedAt": "2026-12-25T16:54:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115156/anem-bezbednost-novinara-tuzilastva-predsednicki-izbori.html",
+          "publishedAt": "2026-12-25T16:54:43.000Z"
+        }
+      ],
+      "score": 0.0681,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ebc3fcc48f0c2c22",
+      "title": "POŠTAR BRUTALNO UBIJEN DOK JE DELO PENZIJE Sretenu napadač pucao s leđa u zgradi u Zemunu: Ubica pobegao sa više od 200.000 dinara i nikada nije pronađen",
+      "snippet": "Ubistvo poštara Sretena Anđelkovića (54) desilo se pre 24 godine - 27. decembra 2002. oko 10.30 časova u Prvomajskoj ulici broj dva, u Zemunu.",
+      "url": "https://www.blic.rs/vesti/hronika/postar-sreten-andjelkovic-ubijen-pre-24-godine-dok-je-delio-penzije-ubica-nikada-nije/lrkl09e",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FErNk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83NmUyMmRjNjllODA4OWRmYjlhZTk5NzhkMWQ5YjVhMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:24:35.000Z",
+      "updatedAt": "2026-12-25T22:24:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/postar-sreten-andjelkovic-ubijen-pre-24-godine-dok-je-delio-penzije-ubica-nikada-nije/lrkl09e",
+          "publishedAt": "2026-12-25T22:24:35.000Z"
+        }
+      ],
+      "score": 0.0663,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4d76c5eda2d3e6db",
+      "title": "Mladić pao sa litice, policajci ga satima izvlačili: Nesreća kod Nikšića",
+      "snippet": "Mladić iz Nikšića M. B., čiji je nestanak juče prijavljen policiji, pronađen je danas živ u rejonu Bogetića, na nepristupačnom terenu u blizini odvodnog kanala Elektroprivrede Crne Gore prema Hidroelektrani Perućica.",
+      "url": "https://www.blic.rs/vesti/hronika/nesreca-kod-niksica-mladic-pao-sa-litice-policajci-ga-satima-izvlacili/7x2yewf",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FE3Ck9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kN2ZjMTczOTBlNmRmMGU5MTdhMzJjZjgyNWU0MDE5OC5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T22:09:47.000Z",
+      "updatedAt": "2026-12-25T22:09:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/nesreca-kod-niksica-mladic-pao-sa-litice-policajci-ga-satima-izvlacili/7x2yewf",
+          "publishedAt": "2026-12-25T22:09:47.000Z"
+        }
+      ],
+      "score": 0.0652,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b05b2ebf2872a1c",
+      "title": "Poznat identitet advokata koji su danas privedeni zbog sumnje da su počinili prevaru",
+      "snippet": "Dvoje advokata iz Beograda čiji su inicijali D.D.J. i V.R. privedeno je danas zbog navodne prevare.",
+      "url": "https://nova.rs/vesti/hronika/poznat-identitet-advokata-koji-su-danas-uhapseni-zbog-navodne-prevare/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764197881_3-1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-24T15:44:12.000Z",
+      "updatedAt": "2026-12-25T15:37:02.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/privedeni-advokat-i-njegova-tetka-u-beogradu-zbog-sumnje-na-prevaru/2wqf5f5",
+          "publishedAt": "2026-12-24T15:39:54.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/poznat-identitet-advokata-koji-su-danas-uhapseni-zbog-navodne-prevare/",
+          "publishedAt": "2026-12-24T15:44:12.000Z"
+        }
+      ],
+      "score": 0.0636,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_66b8f42c82c1add6",
+      "title": "Slučaj ‘Senjak’: Marku Kričku produžen pritvor za još mesec dana",
+      "snippet": "Sumnjiči se zloupotrebu položaja u slučaju 'Senjak' sredinom maja i određen mu je jednomesečni pritvor.",
+      "url": "https://www.danas.rs/bbc-news-serbian/slucaj-senjak-marku-kricku-produzen-pritvor-za-jos-mesec-dana/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F059a0280-d754-11f1-8bf4-5f3ca896096e-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:26:03.000Z",
+      "updatedAt": "2026-12-25T15:26:03.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114990/produzen-pritvor-kricku-sekulovicu-i-otovic-pjanovic.html",
+          "publishedAt": "2026-12-25T13:25:17.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/slucaj-senjak-marku-kricku-produzen-pritvor-za-jos-mesec-dana/",
+          "publishedAt": "2026-12-25T15:26:03.000Z"
+        }
+      ],
+      "score": 0.063,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_70a88055d23a678d",
+      "title": "Veliki požar na području Foče: Vatra s pomoćnih objekata se proširila na stambene",
+      "snippet": "U fočanskom naselju Brod na Drini večeras je izbio požar na pomoćnom objektu, odakle se vatra proširila na stambeni objekat.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/veliki-pozar-na-podrucju-foce-vatra-s-pomocnih-objekata-se-prosirila-na-stambene/261225234",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261225234.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T18:46:00.000Z",
+      "updatedAt": "2026-12-25T18:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/veliki-pozar-na-podrucju-foce-vatra-s-pomocnih-objekata-se-prosirila-na-stambene/261225234",
+          "publishedAt": "2026-12-25T18:46:00.000Z"
+        }
+      ],
+      "score": 0.0604,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_572ed135fe16a1de",
+      "title": "Lažnim dokumentima do nekretnina na Vračaru, Zvezdari i u Starom gradu: Otkriveni novi detalji hapšenja četiri osobe, pod istragom i službenici suda",
+      "snippet": "Prvo osnovno javno tužilaštvo u Beogradu, postupajući po krivičnoj prijavi punomoćnika oštećenog B. M., u saradnji sa RS, MUP, DP, PU za grad Beograd,",
+      "url": "https://nova.rs/vesti/hronika/laznim-dokumentima-do-nekretnina-na-vracaru-zvezdari-i-u-starom-gradu-otkriveni-novi-detalji-hapsenja-cetiri-osobe-pod-istragom-i-sluzbenici-suda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769617619_1689519427-1689518457632.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:39:16.000Z",
+      "updatedAt": "2026-12-25T15:39:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/laznim-dokumentima-do-nekretnina-na-vracaru-zvezdari-i-u-starom-gradu-otkriveni-novi-detalji-hapsenja-cetiri-osobe-pod-istragom-i-sluzbenici-suda/",
+          "publishedAt": "2026-12-25T15:39:16.000Z"
+        }
+      ],
+      "score": 0.0573,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4b28366b1475d456",
+      "title": "Uhapšen privrednik iz Ćićevca, osumnjičen za prevaru od skoro četiri milina dinara",
+      "snippet": "Odgovorno lice firme iz Kruševca uhapšeno je zbog sumnje na prevaru u privrednom poslovanju. Tereti se da je mesecima odlagao naplatu menica obećanjima o plaćanju, dok je robu prodavao na crnom tržištu, saopštio je MUP.",
+      "url": "https://www.rts.rs/vesti/hronika/6114977/cicevac-privrednik-prevara-hapsenje.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T13:19:32.000Z",
+      "updatedAt": "2026-12-25T13:19:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114977/cicevac-privrednik-prevara-hapsenje.html",
+          "publishedAt": "2026-12-25T13:19:32.000Z"
+        }
+      ],
+      "score": 0.0568,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bb2907f04e4456b4",
+      "title": "Birački odbori SNS-a dobili instrukcije da opstruišu izborni dan? Advokat Božo Prelević otkriva za Nova.rs kakva su saznanja do njega došla",
+      "snippet": "Uoči predsedničkih izbora koji se održavaju u nedelju, prema nezvaničnim saznanjima Nova.rs, članovi više biračkih odbora dobili su navodno instrukcij",
+      "url": "https://nova.rs/vesti/hronika/biracki-odbori-sns-a-dobili-instrukcije-da-opstruisu-izborni-dan-advokat-bozo-prelevic-otkriva-za-novars-kakva-su-saznanja-do-njega-dosla/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769787837_Bozo-Prelevic-foto-Vesna-Lalic-Radar_27-copy.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:12:56.000Z",
+      "updatedAt": "2026-12-25T15:12:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/biracki-odbori-sns-a-dobili-instrukcije-da-opstruisu-izborni-dan-advokat-bozo-prelevic-otkriva-za-novars-kakva-su-saznanja-do-njega-dosla/",
+          "publishedAt": "2026-12-25T15:12:56.000Z"
+        }
+      ],
+      "score": 0.0561,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e621af3ec5ac1d10",
+      "title": "Uhapšen muškarac zbog sumnje da je pretio smrću javnom tužiocu u Kraljevu",
+      "snippet": "Policajci u Kraljevu, po nalogu Osnovnog javnog tužilaštva u Kraljevu, uhapsili su S. M. (59) iz Aranđelovca zbog osumnje da je pretio smrću javnom tužiocu.",
+      "url": "https://www.rts.rs/vesti/hronika/6114938/kraljevo-tuzilac-pretnje-hapsenje.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T13:00:38.000Z",
+      "updatedAt": "2026-12-25T13:00:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114938/kraljevo-tuzilac-pretnje-hapsenje.html",
+          "publishedAt": "2026-12-25T13:00:38.000Z"
+        }
+      ],
+      "score": 0.0559,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8ed109028911b299",
+      "title": "Tim učenica leskovačke Tehničke škole \"Rade Metalac\" izrađuju robota za brže i lakše spasavanje preživelih u ruševinama",
+      "snippet": "Podstaknute tragedijama u našoj zemlji, padom nadstrešnice u Novom Sadu, nedavno i nesrećom u Bariču, tim učenica leskovačke Tehničke škole \"Rade Metalac\" izrađuje robota za brže, lakše i bezbednije lociranje i spasavanje preživelih u ruševinama.",
+      "url": "https://www.rts.rs/vesti/srbija-danas/6113954/tim-ucenica-leskovacke-tehnicke-skole-rade-metalac-izradjuju-robota-za-brze-i-lakse-spasavanje-prezivelih-u-rusevinama.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T12:42:46.000Z",
+      "updatedAt": "2026-12-25T12:42:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/srbija-danas/6113954/tim-ucenica-leskovacke-tehnicke-skole-rade-metalac-izradjuju-robota-za-brze-i-lakse-spasavanje-prezivelih-u-rusevinama.html",
+          "publishedAt": "2026-12-25T12:42:46.000Z"
+        }
+      ],
+      "score": 0.0551,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7aeedd408814f304",
+      "title": "NIKOLA ROKVIĆ SKRHAN OD BOLA! Oprostio se od prijatelja koji je jutros stradao u požaru: \"Prijatelju dragi, s Bogom\"",
+      "snippet": "U požaru koji je rano jutros oko dva sata izbio u restoranu i motelu „Bazeni“, život je izgubio vlasnik ovog objekta Fuad Čolpa. Pored njega, u ovoj tragediji stradala su i dva državljanina Turske.",
+      "url": "https://www.blic.rs/sudbine/rokvic-slomljen-od-bola-oprostio-se-od-prijatelja-koji-je-stradao-u-pozaru/s6zxwtv",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F-Wak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMTVmMDEyMzUyNDRhODA5NjViZjMwNWUzNzM0ZWJiNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T19:16:53.000Z",
+      "updatedAt": "2026-12-25T19:16:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/rokvic-slomljen-od-bola-oprostio-se-od-prijatelja-koji-je-stradao-u-pozaru/s6zxwtv",
+          "publishedAt": "2026-12-25T19:16:53.000Z"
+        }
+      ],
+      "score": 0.0545,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fe4ad54c576951e1",
+      "title": "Policija zatekla dečaka (14) sa 2 Molotovljeva koktela! Planirao da ih baci na jedan objekat na Vračaru, sumnja se da ga je na to podstrekivao maloletnik (16)!",
+      "snippet": "Pripadnici Ministarstva unutrašnjih poslova, Direkcije policije, Policijske uprave za grad Beograd, u saradnji sa Višim javnim tužilaštvom u Beogradu, uhapsili su dečaka (14) zbog postojanja osnova sumnje da je izvršio krivično delo izazivanje opšte opasnosti u pokušaju, kao i…",
+      "url": "https://www.blic.rs/vesti/hronika/policija-zatekla-decaka-14-sa-2-molotovljeva-koktela-planirao-da-ih-baci-na-jedan/rzxm865",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FKYGk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NWY0MmU5YjgyNzU3ODMwYjAxYzc1OTAwZmJmMTdlYS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T15:27:51.000Z",
+      "updatedAt": "2026-12-25T15:27:51.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6115087/uhapsena-dvojica-maloletnika-sumnja-se-da-su-hteli-da-bace-molotovljeve-koktele-na-vracaru.html",
+          "publishedAt": "2026-12-25T15:16:59.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/policija-zatekla-decaka-14-sa-2-molotovljeva-koktela-planirao-da-ih-baci-na-jedan/rzxm865",
+          "publishedAt": "2026-12-25T15:27:51.000Z"
+        }
+      ],
+      "score": 0.0505,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a5607a396234d284",
+      "title": "Optužene tri osobe iz akva-parka u Smederevu zbog utapanja petogodišnjeg dečaka",
+      "snippet": "Više javno tužilaštvo u Smederevu tereti direktora, rukovodioca za opšte poslove i spasioca za teško delo protiv opšte sigurnosti zbog propusta koji su, kako se sumnja, doveli do utapanja deteta.",
+      "url": "https://www.rts.rs/vesti/hronika/6114592/smederevo-decak-bazen-utapanje.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-25T10:45:29.000Z",
+      "updatedAt": "2026-12-25T10:45:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6114592/smederevo-decak-bazen-utapanje.html",
+          "publishedAt": "2026-12-25T10:45:29.000Z"
+        }
+      ],
+      "score": 0.0505,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}
