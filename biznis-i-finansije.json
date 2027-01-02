@@ -1,0 +1,1086 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Biznis i Finansije",
+  "categorySlug": "biznis-i-finansije",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_96b2af76b44ddbee",
+      "title": "Finansijski reset posle praznika: Kako da januar ne postane najskuplji mesec?",
+      "snippet": "Praznična kupovina, pokloni, putovanja, restorani i proslave često ostave trag na kućnom budžetu i nakon što se praznična atmosfera završi.",
+      "url": "https://bizlife.rs/finansijski-reset-posle-praznika-kako-da-januar-ne-postane-najskuplji-mesec/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F2148780586.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T10:30:00.000Z",
+      "updatedAt": "2027-01-02T13:11:44.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/finansijski-reset-posle-praznika-kako-da-januar-ne-postane-najskuplji-mesec/",
+          "publishedAt": "2027-01-02T10:30:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/stednja-posle-praznika-6-saveta-kako-pregurati-januar/ll7rd53",
+          "publishedAt": "2027-01-02T13:11:44.000Z"
+        }
+      ],
+      "score": 1.6567,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_843b8e6f22289f71",
+      "title": "Aik banka odgovorila na navode o sajber napadima: Sve digitalne usluge dostupne klijentima",
+      "snippet": "Aik banka demantovala je danas da je zaključala svoje digitalno bankarstvo, navodeći da su usluge elektronskog i mobilnog bankarstva za građane i privredu, kao i mogućnost onlajn otvaranja računa, dostupne i funkcionišu neometano.",
+      "url": "https://www.danas.rs/vesti/ekonomija/aik-banka-odgovorila-na-navode-o-sajber-napadima-sve-digitalne-usluge-dostupne-klijentima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F01%2F1-136-e1769434196949-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:56:24.000Z",
+      "updatedAt": "2027-01-01T21:56:24.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/sajber-napadi-na-banke-u-srbiji/",
+          "publishedAt": "2027-01-01T16:08:57.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/aik-banka-odgovorila-na-navode-o-sajber-napadima-sve-digitalne-usluge-dostupne-klijentima/",
+          "publishedAt": "2027-01-01T21:56:24.000Z"
+        }
+      ],
+      "score": 0.1273,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d726fe14c9f2d273",
+      "title": "U Srbiji od danas veća cena putarina na auto-putevima",
+      "snippet": "Putarine na auto-putevima u Srbiji od danas su veće za oko četiri odsto, određeno je novim cenovnikom Puteva Srbije.Putevi Srbije su, prema zakonu, korigovali cene zbog redovnog godišnjeg usklađivanja naknada za korišćenje javnih dobara.",
+      "url": "https://www.danas.rs/vesti/ekonomija/u-srbiji-od-danas-veca-cena-putarina-na-auto-putevima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F06%2Fshutterstock_1918255733-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:41:45.000Z",
+      "updatedAt": "2027-01-01T14:51:39.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/u-srbiji-od-danas-veca-cena-putarina-na-auto-putevima/",
+          "publishedAt": "2027-01-01T09:41:45.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6119315/vece-cene-putarina-na-auto-putevima-u-srbiji.html",
+          "publishedAt": "2027-01-01T14:51:39.000Z"
+        }
+      ],
+      "score": 0.078,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f69b8f5fa995348c",
+      "title": "Prvi voz na vodonik u Rusiji spreman: Bez štetnih gasova, evo kada kreće",
+      "snippet": "Prvi putnički voz na vodonik trebalo bi da se pojavi u Rusiji ove godine, a planirano je da 2027. dobije sertifikat o usaglašenosti i bude pušten u probni rad, saopštile su danas Ruske železnice.",
+      "url": "https://www.blic.rs/biznis/prvi-voz-na-vodonik-u-rusiji-bez-stetnih-gasova-evo-kada-krece/h28jgg9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Flekk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MjY4NjY1MDdjYjNkMDQ1ZmNmMTQ2N2JhYWNkZDlkZS5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:12:58.000Z",
+      "updatedAt": "2027-01-02T14:12:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/prvi-voz-na-vodonik-u-rusiji-bez-stetnih-gasova-evo-kada-krece/h28jgg9",
+          "publishedAt": "2027-01-02T14:12:58.000Z"
+        }
+      ],
+      "score": 2.3508,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f0d99d6ff609f5d9",
+      "title": "Nasleđena kuća ili stan: Šta morate znati pre prodaje svog dela, advokat objašnjava šta kaže zakon",
+      "snippet": "Kada više naslednika nasledi kuću ili stan, često se postavlja pitanje da li jedan od njih može da proda svoj deo nekretnine ako ostali to ne žele.",
+      "url": "https://www.blic.rs/biznis/nekretnine/nasledjena-kuca-ili-stan-sta-morate-znati-pre-prodaje-svog-dela/lxbrclr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Filvk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80NjNlZDFlOGUzY2FmZGRhNDQ1NTM4MzkwMjM5M2RjNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:58:01.000Z",
+      "updatedAt": "2027-01-02T13:58:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/nekretnine/nasledjena-kuca-ili-stan-sta-morate-znati-pre-prodaje-svog-dela/lxbrclr",
+          "publishedAt": "2027-01-02T13:58:01.000Z"
+        }
+      ],
+      "score": 1.9823,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_dad728d515abcdb2",
+      "title": "Reljanović: U 2027. biće preispitani svi slučajevi partijskog zapošljavanja u javnom sektoru",
+      "snippet": "Predsednik skupštinskog Odbora za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva Mario Reljanović izjavio je da će u 2027.",
+      "url": "https://www.danas.rs/vesti/ekonomija/reljanovic-u-2027-bice-preispitani-svi-slucajevi-partijskog-zaposljavanja-u-javnom-sektoru/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F2-171-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:44:14.000Z",
+      "updatedAt": "2027-01-02T11:44:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/reljanovic-u-2027-bice-preispitani-svi-slucajevi-partijskog-zaposljavanja-u-javnom-sektoru/",
+          "publishedAt": "2027-01-02T11:44:14.000Z"
+        }
+      ],
+      "score": 0.9277,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4c3335d5c8b4afab",
+      "title": "Promene za pecaroše od 2027: Nove cene dozvola i periodi lovostaja",
+      "snippet": "Od 1. januara važe nove cene dozvola za rekreativni ribolov, dok ribolovce tokom narednih meseci očekuje lovostaj za više vrsta riba.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/od-nove-godine-vaze-nove-cene-dozvola-za-pecanje/86778ct",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fa42k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xZjRjMTUyMzI1NDRlYjc2NzYyNjMzYTI1YjY0MmJhNi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:41:25.000Z",
+      "updatedAt": "2027-01-02T13:41:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/od-nove-godine-vaze-nove-cene-dozvola-za-pecanje/86778ct",
+          "publishedAt": "2027-01-02T13:41:25.000Z"
+        }
+      ],
+      "score": 1.674,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c5972c4088705231",
+      "title": "Računica: Koliko vredi sat rada majstora? Ovo je 5 koraka da se odredi zarada",
+      "snippet": "Većina majstora cene radova određuje „napamet“ ili prema konkurenciji, zbog čega uprkos celodnevnom radu na kraju meseca zarada često jedva pokriva troškove. Suština realnog određivanja cene radnog sata svodi se na pet koraka:",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/racunica-koliko-vredi-sat-rada-majstora/g3dwmy6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F1-Zk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jY2UzZjkzYzM2YzI2YzE3N2RhNjE2MDg0OTlhMGI2OS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:29:41.000Z",
+      "updatedAt": "2027-01-02T13:29:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/racunica-koliko-vredi-sat-rada-majstora/g3dwmy6",
+          "publishedAt": "2027-01-02T13:29:41.000Z"
+        }
+      ],
+      "score": 1.5012,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_794ff884f53ede23",
+      "title": "Može li januar da predvidi kakva će biti godina na berzi? Investitori prate neobičan pokazatelj pred 2027.",
+      "snippet": "Početak godine na berzi za deo investitora predstavlja više od prvog preseka tržišnih kretanja. Prema takozvanom „January Barometer“ pokazatelju, smer u kojem se kreće američko tržište akcija tokom januara može da nagovesti kakva će biti čitava godina.",
+      "url": "https://bizlife.rs/moze-li-januar-da-predvidi-kakva-ce-biti-godina-na-berzi-investitori-prate-neobican-pokazatelj-pred-2027/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fyoung-investor-looking-smartphone-surrounded-current-market-screen-gusher-scaled.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "updatedAt": "2027-01-02T10:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/moze-li-januar-da-predvidi-kakva-ce-biti-godina-na-berzi-investitori-prate-neobican-pokazatelj-pred-2027/",
+          "publishedAt": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "score": 0.5076,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f8f5335a98bae503",
+      "title": "Analizirali su 395 miliona automobila i sve je jasno: Ovi modeli gaze 400.000 kilometara bez problema",
+      "snippet": "Koji automobili bez problema prelaze 400.000 kilometara, a koji teško izdrže toliku kilometražu?",
+      "url": "https://www.blic.rs/biznis/vesti/iznenadjenje-za-sve-koji-kritikuju-hibride-cak-tri-hibridna-vozila-usla-u-top-10/qw6y317",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Famsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YTE3ZjQwZDBkZGM5NzExZjUwMDhlZDI2M2VmNTI5MC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:21:15.000Z",
+      "updatedAt": "2027-01-02T13:21:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/iznenadjenje-za-sve-koji-kritikuju-hibride-cak-tri-hibridna-vozila-usla-u-top-10/qw6y317",
+          "publishedAt": "2027-01-02T13:21:15.000Z"
+        }
+      ],
+      "score": 1.3945,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_60cce3b87bca984a",
+      "title": "Skriveni troškovi: Ovo su greške zbog kojih vaša mašina za sudove troši više, naročito zimi",
+      "snippet": "Mašina za sudove mnogima je spas posle ručka ili večere. Umesto da stojimo pored sudopere, samo poređamo tanjire, čaše i pribor, ubacimo tabletu i uključimo uređaj.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/greske-zbog-kojih-masina-za-sudove-trosi-vise-zimi/f5w7ssr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FkiDk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZDYyZTBhMmE5YTQ5Yzc2MjMyMTEzOTYyNzM0ZTMzNy5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:52.000Z",
+      "updatedAt": "2027-01-02T13:00:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/greske-zbog-kojih-masina-za-sudove-trosi-vise-zimi/f5w7ssr",
+          "publishedAt": "2027-01-02T13:00:52.000Z"
+        }
+      ],
+      "score": 1.183,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ddf3a71a21227040",
+      "title": "Šest lekcija o liderstvu iz 2026. koje bi svaki menadžer trebalo da ponese u 2027. godinu",
+      "snippet": "Ako je 2026. godina nešto pokazala, onda je to da ljudska strana poslovanja postaje važnija, a ne manje važna.",
+      "url": "https://bizlife.rs/sest-lekcija-o-liderstvu-iz-2026-koje-bi-svaki-menadzer-trebalo-da-ponese-u-2027-godinu/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T09:00:00.000Z",
+      "updatedAt": "2027-01-02T09:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/sest-lekcija-o-liderstvu-iz-2026-koje-bi-svaki-menadzer-trebalo-da-ponese-u-2027-godinu/",
+          "publishedAt": "2027-01-02T09:00:00.000Z"
+        }
+      ],
+      "score": 0.4068,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_11b66837027a0807",
+      "title": "Upotpunite praznični užitak dnevnog boravka uz kolekciju BEDFORD",
+      "snippet": "Praznici sa sobom nose različite običaje i tradicije – druženje sa porodicom i prijateljima, razmena poklona, stvaranje novih uspomena. Jedna od njih je ukrašavanje dnevnog boravka u novogodišnjem duhu, a da bi osećaj bio potpun, veliku ulogu igra i nameštaj.",
+      "url": "https://bizlife.rs/upotpunite-praznicni-uzitak-dnevnog-boravka-uz-kolekciju-bedford/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F03-bizlife-1450x1050-copy-8-4-1024x742.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T08:45:00.000Z",
+      "updatedAt": "2027-01-02T08:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/upotpunite-praznicni-uzitak-dnevnog-boravka-uz-kolekciju-bedford/",
+          "publishedAt": "2027-01-02T08:45:00.000Z"
+        }
+      ],
+      "score": 0.3867,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_113715a0d68a13c1",
+      "title": "Kako da više zarađujemo, a manje zavisimo od stranog kapitala - tri ključna zadatka nove vlade",
+      "snippet": "Srbiju u novoj godini očekuju ekonomski izazovi, a dosadašnji model rasta, zasnovan na jeftinoj radnoj snazi i subvencijama, gubi bitku.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6113791/boris-korenak-nova-valda-investicije.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:36:25.000Z",
+      "updatedAt": "2027-01-02T04:36:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6113791/boris-korenak-nova-valda-investicije.html",
+          "publishedAt": "2027-01-02T04:36:25.000Z"
+        }
+      ],
+      "score": 0.2506,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a8ca27489e878fb8",
+      "title": "Posle opsesije proteinima, svet je poludeo za vlaknima: Šta je fibermaxxing?",
+      "snippet": "Nakon godina u kojima su proteini dominirali razgovorima o zdravoj ishrani, u centru pažnje našao se jedan dugo potcenjivani sastojak svakodnevnog jelovnika – prehrambena vlakna.",
+      "url": "https://bizlife.rs/posle-opsesije-proteinima-svet-je-poludeo-za-vlaknima-sta-je-fibermaxxing/",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T08:15:00.000Z",
+      "updatedAt": "2027-01-02T08:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/posle-opsesije-proteinima-svet-je-poludeo-za-vlaknima-sta-je-fibermaxxing/",
+          "publishedAt": "2027-01-02T08:15:00.000Z"
+        }
+      ],
+      "score": 0.3512,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fa3975c19513aff1",
+      "title": "Srbija van gasnog embarga EU, ali ne i van rizika",
+      "snippet": "Evropska unija ove godine potpuno zabranjuje uvoz ruskog gasa. Prvu rampu spustila je prvog dana Nove godine za ruski tečni gas, takozvani el-en-dži, a na jesen obustavljaju i isporuke gasovodima.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6119389/ruski-gas-srbija.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:35:59.000Z",
+      "updatedAt": "2027-01-02T04:35:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6119214/bez-ruskog-gasa-za-madjarsku-i-slovacku-od-jeseni--kakva-je-pozicija-srbije.html",
+          "publishedAt": "2027-01-01T14:15:22.000Z"
+        }
+      ],
+      "score": 0.2503,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_291d2a3bc293bf2a",
+      "title": "Velika analiza! Miloš Zdravković za \"Blic Biznis\": Svet ne ostaje bez nafte, ali svakih 10 dolara rasta diže trošak, evo šta Srbija mora da uradi u 2027.",
+      "snippet": "Dok je prosečna cena nafte Brent u 2026. skočila sa 69 na 96 dolara po barelu, a globalna potrošnja pala za više od dva miliona barela dnevno, svetsko energetsko tržište ulazi u duboku preraspodelu ruta, uslova trgovine i profita.",
+      "url": "https://www.blic.rs/biznis/privreda/milos-zdravkovic-za-blic-biznis-o-novoj-energetskoj-mapi-sveta-2027/6zfyecg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Ftghk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80NGU2YTYyYzUzMzAxOTBmYjNhMjUwMDIyYzU5ZjNmZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:42:00.000Z",
+      "updatedAt": "2027-01-02T04:42:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/privreda/milos-zdravkovic-za-blic-biznis-o-novoj-energetskoj-mapi-sveta-2027/6zfyecg",
+          "publishedAt": "2027-01-02T04:42:00.000Z"
+        }
+      ],
+      "score": 0.1775,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c369a3fbe1d334a7",
+      "title": "Poslednji poklon odlazeće vlasti Beogradu na vodi",
+      "snippet": "Država 16 hektara Beogradskog sajma procenila na 7,8 miliona evra, ekonomisti tvrde da je realna vrednost devet puta veća",
+      "url": "https://radar.nova.rs/ekonomija/beograd-na-vodi-beogradski-sajam-bencik/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2025%2F07%2Fsajam-Foto-amir-hamzagic-radar-1-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:03:00.000Z",
+      "updatedAt": "2027-01-01T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/ekonomija/beograd-na-vodi-beogradski-sajam-bencik/",
+          "publishedAt": "2027-01-01T23:03:00.000Z"
+        }
+      ],
+      "score": 0.1258,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e902cfa6c7e980fb",
+      "title": "Proizvodnja električne energije u BiH u oktobru 2026. bila manja za 3,4 posto",
+      "snippet": "Bruto proizvodnja električne energije u BiH u oktobru prošle godine iznosila je 1.190 gigavat-sati, podaci su Agencije za statistiku BiH.",
+      "url": "https://www.klix.ba/biznis/ekonomija/proizvodnja-elektricne-energije-u-bih-u-oktobru-2026-bila-manja-za-34-posto/270101126",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101126.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:45:00.000Z",
+      "updatedAt": "2027-01-01T22:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/ekonomija/proizvodnja-elektricne-energije-u-bih-u-oktobru-2026-bila-manja-za-34-posto/270101126",
+          "publishedAt": "2027-01-01T22:45:00.000Z"
+        }
+      ],
+      "score": 0.1089,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5bccaa71870ac133",
+      "title": "APR: Od danas u Srbiji svi privredni subjekti moraju da primenjuju nove šifre delatnosti",
+      "snippet": "U Srbiji su od danas, kako je objavila Agencija za privredne registre (APR), svi privredni subjekti u obavezi da u svom poslovanju i zvaničnim dokumentima primenjuju isključivo nove šifre i nazive delatnosti u skladu sa Klasifikacijom delatnosti - KD 2025, a prema novoj Uredbi…",
+      "url": "https://www.danas.rs/vesti/ekonomija/apr-od-danas-u-srbiji-svi-privredni-subjekti-moraju-da-primenjuju-nove-sifre-delatnosti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F05%2F346108133_638385384338293_878773996897502507_n-e1684228388790-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:02:22.000Z",
+      "updatedAt": "2027-01-01T21:02:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/apr-od-danas-u-srbiji-svi-privredni-subjekti-moraju-da-primenjuju-nove-sifre-delatnosti/",
+          "publishedAt": "2027-01-01T21:02:22.000Z"
+        }
+      ],
+      "score": 0.1066,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9637d5141ff1e658",
+      "title": "Raspisana nabavka za izradu projektne dokumentacije za dekomisiju reaktora RA u Vinči",
+      "snippet": "Preduzeće \"Nuklearni objekti Srbije\" raspisali su javnu nabavku za izradu projektne dokumentacije za dekomisiju istraživačkog reaktora RA, koji se nalazi u Vinči, objavljeno je na Portalu javnih nabavki.",
+      "url": "https://www.blic.rs/biznis/vesti/raspisana-nabavka-za-izradu-projektne-dokumentacije-za-dekomisiju-reaktora-ra-u-vinci/ctw6mgh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FAFEk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84OGI1OGMwMjBkODZiODE5Y2ZhM2YyNjZkNzk4ZTczZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:47:00.000Z",
+      "updatedAt": "2027-01-01T23:47:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/raspisana-nabavka-za-izradu-projektne-dokumentacije-za-dekomisiju-reaktora-ra-u-vinci/ctw6mgh",
+          "publishedAt": "2027-01-01T23:47:00.000Z"
+        }
+      ],
+      "score": 0.1044,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_af3107eb7d0f5c78",
+      "title": "Nova godina, nova pravila: Minimalna plata u Srbiji od 1. januara prvi put dostigla 600 eura",
+      "snippet": "Minimalna plata u Srbiji od danas u prosjeku iznosi 70.470 dinara, odnosno oko 600 eura ili 1.173 KM. To je 9,2 posto više nego prošle godine.",
+      "url": "https://www.klix.ba/biznis/finansije/nova-godina-nova-pravila-minimalna-plata-u-srbiji-od-1-januara-prvi-put-dostigla-600-eura/270101199",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101199.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:08:00.000Z",
+      "updatedAt": "2027-01-01T22:08:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/finansije/nova-godina-nova-pravila-minimalna-plata-u-srbiji-od-1-januara-prvi-put-dostigla-600-eura/270101199",
+          "publishedAt": "2027-01-01T22:08:00.000Z"
+        }
+      ],
+      "score": 0.1034,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_180eb5433864e832",
+      "title": "Cene energenata glavni izazov u Srbiji; Bodroža: Sve projekcije rasta BDP-a su ohrabrujuće",
+      "snippet": "Za Srbiju je najvažnije da se obezbedi dugoročno rešenje oko NIS-a i stabilno snabdevanje, kaže za RTS Duško Bodroža, viši naučni saradnik Instituta ekonomskih nauka.",
+      "url": "https://www.rts.rs/vesti/ekonomija/6119384/bodroza-finansije-bdp-rast-energetika-.html",
+      "imageUrl": null,
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:12:06.000Z",
+      "updatedAt": "2027-01-01T19:12:06.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6119384/bodroza-finansije-bdp-rast-energetika-.html",
+          "publishedAt": "2027-01-01T19:12:06.000Z"
+        }
+      ],
+      "score": 0.1033,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9548a5d49ca97f3b",
+      "title": "eKapija: U Beograd stiže 25 kineskih električnih autobusa",
+      "snippet": "U Beograd uskoro stiže novi lot električnih autobusa za GSP Beograd, pravo iz - iz Kine.",
+      "url": "https://www.danas.rs/vesti/ekonomija/ekapija-u-beograd-stize-25-kineskih-elektricnih-autobusa/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F05%2F20a6a836c0077233261870b03446d167_3298282171-scaled-e1651491703423-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:29:19.000Z",
+      "updatedAt": "2027-01-01T20:29:19.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/ekapija-u-beograd-stize-25-kineskih-elektricnih-autobusa/",
+          "publishedAt": "2027-01-01T20:29:19.000Z"
+        }
+      ],
+      "score": 0.1022,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_aa32fec0e5ac7903",
+      "title": "AIKbank: Iznete ozbiljne i netačne tvrdnje o poslovanju AikBank, koje nedvosmisleno demantujemo",
+      "snippet": "Portal TeleSrbija, specijalizovan za telekomunikacione informacije, objavio je danas da su mu Narodna banka Srbije (NBS) i Nacionalni CERT potvrdili d",
+      "url": "https://nova.rs/vesti/biznis/demanti-aikbank-iznete-ozbiljne-i-netacne-tvrdnje-o-poslovanju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F4%2F21%2F1776765029_1920x1080-V3.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:02:32.000Z",
+      "updatedAt": "2027-01-01T20:02:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/demanti-aikbank-iznete-ozbiljne-i-netacne-tvrdnje-o-poslovanju/",
+          "publishedAt": "2027-01-01T20:02:32.000Z"
+        }
+      ],
+      "score": 0.0988,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b3b07e1341dfc228",
+      "title": "\"Otpuštanja su neizbežna\": Poznata kompanija posle 167 godina ide u stečaj",
+      "snippet": "Nemački proizvođač stakla i dekorativnih predmeta Glaskoh (Glaskoć), poznat po brendovima Leonardo i Montana, podneo je zahtev za stečaj nakon 167 godina poslovanja, piše danas nemački list Bild.",
+      "url": "https://www.blic.rs/biznis/poznata-nemacka-kompanija-posle-167-godina-ide-u-stecaj/tjtcld3",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FLgEk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yYTU4Yzk1MmI0OWE3OWZiMzc2OGRiNzEyOWJlYWVjMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:32:58.000Z",
+      "updatedAt": "2027-01-01T22:32:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/poznata-nemacka-kompanija-posle-167-godina-ide-u-stecaj/tjtcld3",
+          "publishedAt": "2027-01-01T22:32:58.000Z"
+        }
+      ],
+      "score": 0.0937,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ee8cba98a2db49cc",
+      "title": "Ko je Sonja Talijan, pomoćnica Siniše Malog, kome je firma uhapšenog Vladimira Tošića, plaćala avio-karte za luksuzna putovanja",
+      "snippet": "Sonja Talijan je javna funkcionerka u Srbiji, zaposlena u Ministarstvu finansija, čije se ime našlo u centru medijske pažnje nakon najnovijih otkrića",
+      "url": "https://nova.rs/vesti/biznis/ko-je-sonja-talijan-pomocnica-sinise-malog-kome-je-firma-uhapsenog-vladimira-tosica-placala-avio-karte-za-luksuzna-putovanja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798809147_Sonja_Talijan.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:57:18.000Z",
+      "updatedAt": "2027-01-01T16:57:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/ko-je-sonja-talijan-pomocnica-sinise-malog-kome-je-firma-uhapsenog-vladimira-tosica-placala-avio-karte-za-luksuzna-putovanja/",
+          "publishedAt": "2027-01-01T16:57:18.000Z"
+        }
+      ],
+      "score": 0.0799,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b86bd05ad587cf35",
+      "title": "Isplata penzija u januaru 2027. godine: Dostupne već od danas, oglasila se Poštanska štedionica",
+      "snippet": "Banka Poštanska štedionica obaveštava svoje korisnike da svi korisnici usluge „Penzija unapred“ već danas, 1.januara 2027. godine, mogu da raspolažu svojim penzijama, bez obzira na kategoriju isplatioca i zvanični datum isplate penzije.",
+      "url": "https://www.blic.rs/biznis/isplata-penzija-u-januaru-2027-godine-dostupne-vec-od-danas-oglasila-se-postanska/y5cwyh0",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FCFnk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84YWNmMTc0YTY4NmM1M2EwMTQ2YjRhNTc2Zjc4MjBlZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:42:01.000Z",
+      "updatedAt": "2027-01-01T18:42:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/isplata-penzija-u-januaru-2027-godine-dostupne-vec-od-danas-oglasila-se-postanska/y5cwyh0",
+          "publishedAt": "2027-01-01T18:42:01.000Z"
+        }
+      ],
+      "score": 0.0698,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5509e38f041469c9",
+      "title": "Prosčena penzija skače na 61.100 dinara! PIO fond objavio detaljnu računicu za januarsku isplatu: Evo koliko od sada iznose najniža i najviša penzija u Srbiji",
+      "snippet": "Svi korisnici penzija i novčanih naknada koje isplaćuje Republički fond PIO primiće u prvom delu januara decembarska primanja uvećana za 7,5 odsto.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/pio-fond-objavio-januarsku-isplatu-koliko-od-sada-iznose-najniza-i-najvisa-penzija-u/4endndd",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FOY_k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MDA2OGJkOTliNTI2YzNlOWQ1YmExZDI3YWI4YjhlMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:01:04.000Z",
+      "updatedAt": "2027-01-01T18:01:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/pio-fond-objavio-januarsku-isplatu-koliko-od-sada-iznose-najniza-i-najvisa-penzija-u/4endndd",
+          "publishedAt": "2027-01-01T18:01:04.000Z"
+        }
+      ],
+      "score": 0.0666,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de15fb073eca342b",
+      "title": "U Srbiji od sutra privremeno budžetsko finansiranje",
+      "snippet": "U Srbiji će od sutra biti uvedeno privremeno finansiranje jer u zakonsko roku, do 20. decembra, nije usvojen budžet za 2027. godinu.",
+      "url": "https://www.danas.rs/vesti/drustvo/u-srbiji-od-sutra-privremeno-budzetsko-finansiranje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F0301foto-EPA-KOCA-SULEJMANOVIC-e1798661526659-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T08:34:39.000Z",
+      "updatedAt": "2027-01-01T09:36:29.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/u-srbiji-od-sutra-privremeno-budzetsko-finansiranje/",
+          "publishedAt": "2026-12-31T08:34:39.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6119118/srbija-na-privremenom-finansiranju-primena-uredbe-do-marta.html",
+          "publishedAt": "2027-01-01T09:36:29.000Z"
+        }
+      ],
+      "score": 0.0589,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ad774cb67f5c933a",
+      "title": "Kamene kocke u Beogradu ponovo će se vaditi i preslagati? - Raspisan tender vredan pola milijarde dinara za obnovu kaldrme",
+      "snippet": "Javno preduzeće „Putevi Beograda“ raspisalo je tender vredan procenjenih 500 miliona dinara za popravku postojećih i izradu novih javnih saobraćajnih površina od sitne kamene kocke, granitnih ploča, kaldrme i sličnih materijala.",
+      "url": "https://www.blic.rs/biznis/vesti/beograd-izdvaja-pola-milijarde-dinara-za-slaganje-kamenih-kocki/wj9ynp7",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FSO_k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wNTUyODI2MDMzNWQ2ZTk5ZjliYzA3ZWMzMGMyY2VkYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:46:50.000Z",
+      "updatedAt": "2027-01-01T17:46:50.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/beograd-izdvaja-pola-milijarde-dinara-za-slaganje-kamenih-kocki/wj9ynp7",
+          "publishedAt": "2027-01-01T17:46:50.000Z"
+        }
+      ],
+      "score": 0.0656,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41511fa4e10ea93d",
+      "title": "Napolju minus, u kući skoro 30 stepeni bez grejanja: Dušan otkrio trik za uštedu energije, evo u čemu je tajna i koja ulaganja se najviše isplate",
+      "snippet": "Dok troškovi grejanja tokom zime predstavljaju jedan od najvećih udara na kućni budžet, koncept pasivne solarne kuće pokazuje kako je moguće zagrejati prostor na skoro 30 stepeni i kada je napolju minus – bez uključivanja grejanja.",
+      "url": "https://www.blic.rs/biznis/nekretnine/kako-sunce-zimi-moze-da-zagreje-kucu-bez-grejanja/srs9skb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fyifk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zZTYxNTc5ZmNjNzA5OTdiOTJkZTA4NGUxNWIyMWM3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:41:12.000Z",
+      "updatedAt": "2027-01-01T17:41:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/nekretnine/kako-sunce-zimi-moze-da-zagreje-kucu-bez-grejanja/srs9skb",
+          "publishedAt": "2027-01-01T17:41:12.000Z"
+        }
+      ],
+      "score": 0.0652,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7a9496f1b5565c6b",
+      "title": "PIO fond: Od danas nove osnovice osiguranja",
+      "snippet": "U Srbiji od danas važe nove osnovice osiguranja, koje su za 11,5 odsto više u odnosu na prethodnu godinu i građani mogu da se opredele za jednu od 13 osnovica, nezavisno od stručne spreme koju imaju, objavio je Republički fond za penzijsko i invalidsko osiguranje (PIO).",
+      "url": "https://www.danas.rs/vesti/ekonomija/pio-fond-od-danas-nove-osnovice-osiguranja/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F09%2F20230925_173302-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:02:47.000Z",
+      "updatedAt": "2027-01-01T09:02:47.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/pio-fond-od-danas-nove-osnovice-osiguranja/",
+          "publishedAt": "2027-01-01T09:02:47.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/pio-fond-od-danas-nove-osnovice-osiguranja",
+          "publishedAt": "2027-01-01T11:18:24.665Z"
+        }
+      ],
+      "score": 0.0573,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f5944b51503e6c0b",
+      "title": "Dinar u 2026. oslabio za 0,1 odsto, a olakšice za otplatu kredita dobilo skoro 8.000 partija: Građani u Srbiji povećali dinarsku štednju, ovo su svi rezultati",
+      "snippet": "Očuvanje makroekonomske stabilnosti, visok nivo deviznih rezervi i rekordne zlatne rezerve, kontinuiran rast štednje i održavanje relativne stabilnosti deviznog kursa, neki su od rezultata rada Narodne banke Srbije (NBS) u 2026. godini, objavila je danas centralna banka.",
+      "url": "https://www.blic.rs/biznis/vesti/sta-je-sve-narodna-banka-srbije-ostvarila-u-2026-godini/ycmjf52",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FRHQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iODA2ZWMwMzQ0MDZjZGIyZGM4MGZiNjNjNGQ5NWNmOS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:32:27.000Z",
+      "updatedAt": "2027-01-01T17:32:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/sta-je-sve-narodna-banka-srbije-ostvarila-u-2026-godini/ycmjf52",
+          "publishedAt": "2027-01-01T17:32:27.000Z"
+        }
+      ],
+      "score": 0.0645,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdc78e3daa8005b6",
+      "title": "INTERVJU Pavle Petrović: Nova Vlada da napravi državu koju više niko neće moći da zarobi",
+      "snippet": "U novu godinu Srbija ulazi sa novom Vladom i velikim očekivanjima. Pre svega da se razmontira klijentelistička mreža između države i privrede, a zatim i da se upravljanje državom vrati u institucije.",
+      "url": "https://www.danas.rs/vesti/ekonomija/intervju-pavle-petrovic-nova-vlada-da-napravi-drzavu-koju-vise-niko-nece-moci-da-zarobi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FPavle-Petrovic-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:15:46.000Z",
+      "updatedAt": "2027-01-01T10:15:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/intervju-pavle-petrovic-nova-vlada-da-napravi-drzavu-koju-vise-niko-nece-moci-da-zarobi/",
+          "publishedAt": "2027-01-01T10:15:46.000Z"
+        }
+      ],
+      "score": 0.0547,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37366fab3b089225",
+      "title": "Trump podigao carine na kanadske automobile i autodijelove na 35 posto, Carney najavljuje odgovor",
+      "snippet": "Američki predsjednik Donald Trump podigao je carine na putničke automobile iz Kanade sa 25 na 35 posto, a ista stopa važit će i za ključne autodijelove. Kanadski premijer Mark Carney poručio je da Ottawa neće oklijevati s odgovorom ako mjera stupi na snagu.",
+      "url": "https://www.klix.ba/biznis/ekonomija/trump-podigao-carine-na-kanadske-automobile-i-autodijelove-na-35-posto-carney-najavljuje-odgovor/270101011",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101011.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:13:00.000Z",
+      "updatedAt": "2027-01-01T11:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/biznis/ekonomija/trump-podigao-carine-na-kanadske-automobile-i-autodijelove-na-35-posto-carney-najavljuje-odgovor/270101011",
+          "publishedAt": "2027-01-01T11:13:00.000Z"
+        }
+      ],
+      "score": 0.051,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f6e3a985b36b7de1",
+      "title": "Sony na sudu protiv SAD-a zbog carina koje je Vrhovni sud proglasio nezakonitim",
+      "snippet": "Sony je 28. decembra tužio američku vladu jer tvrdi da mu nije vratila sve što je platio na ime carina koje je Vrhovni sud srušio u februaru. Hoće li od tog novca išta vidjeti kupci PlayStationa, kompanija nije rekla.",
+      "url": "https://www.klix.ba/scitech/gaming/sony-na-sudu-protiv-sad-a-zbog-carina-koje-je-vrhovni-sud-proglasio-nezakonitim/270101028",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101028.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:37:00.000Z",
+      "updatedAt": "2027-01-01T10:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/gaming/sony-na-sudu-protiv-sad-a-zbog-carina-koje-je-vrhovni-sud-proglasio-nezakonitim/270101028",
+          "publishedAt": "2027-01-01T10:37:00.000Z"
+        }
+      ],
+      "score": 0.0495,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6318d0f8217acfa7",
+      "title": "Ovo su bila 3 najtraženija modela polovnjaka u Srbiji: Veličković za \"Blic Biznis\" o cenama i kilometraži - evo sa kojim znanjem se kupuje auto u 2027.",
+      "snippet": "Tržište polovnih automobila nije ostalo imuno na globalne promene, odnosno na rastuću inflaciju, povećanje troškove transporta i sve veću cenu energenata. Mnogi kupci stežu kaiš u mnogim oblastima, pa i pri kupovini vozila.",
+      "url": "https://www.blic.rs/biznis/privreda/srbi-u-oglasima-najvise-gledaju-audi-a-kupuju-golfa-i-astru-ovo-su-cene-polovnih/clen86l",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FKY5k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84OWRmZjE0YzUyNDU1ZmI2YmExMDRlZWJlMWZmOWMxNi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:07:27.000Z",
+      "updatedAt": "2027-01-01T11:07:27.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/privreda/srbi-u-oglasima-najvise-gledaju-audi-a-kupuju-golfa-i-astru-ovo-su-cene-polovnih/clen86l",
+          "publishedAt": "2027-01-01T11:07:27.000Z"
+        }
+      ],
+      "score": 0.0445,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_eba6bc19c8c70ad4",
+      "title": "Promena za prozjumere: Kako se od danas obračunava struja iz solarnih panela",
+      "snippet": "Od danas u Srbiji počinje primena novih pravila obračuna za nove kupce-proizvođače (prozjumere) električne energije, odnosno prelazi se sa neto merenja na neto obračun za nova domaćinstva koja proizvode struju pomoću solarnih panela.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/od-danas-nova-pravila-obracuna-struja-iz-solarnih-panela/5r2pxq9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FIvik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83ODc2ZWM1MDFkOTdjOTEwOGEzNTUwNGYxM2JmOGIyZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:57:18.000Z",
+      "updatedAt": "2027-01-01T10:57:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/od-danas-nova-pravila-obracuna-struja-iz-solarnih-panela/5r2pxq9",
+          "publishedAt": "2027-01-01T10:57:18.000Z"
+        }
+      ],
+      "score": 0.0441,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_25d8e232d65796e7",
+      "title": "Ekspo: Izabran partner za fizičko tehničko obezbeđenje Ekspo lokacija",
+      "snippet": "Kompanija Ekspo Beograd zaključila je okvirni sporazum za pružanje usluga fizičko-tehničkog obezbeđenja i protivpožarne zaštite na svim Ekspo lokacija",
+      "url": "https://nova.rs/vesti/biznis/ekspo-izabran-partner-za-fizicko-tehnicko-obezbedjenje-ekspo-lokacija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1796982115_Surcin_Expo_gradiliste_111226_foto_Filip_Kraincanic.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T18:36:12.000Z",
+      "updatedAt": "2026-12-31T18:36:12.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/ekspo-izabran-partner-za-fizicko-tehnicko-obezbedjenje/",
+          "publishedAt": "2026-12-31T14:38:40.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/ekspo-izabran-partner-za-fizicko-tehnicko-obezbedjenje-ekspo-lokacija/",
+          "publishedAt": "2026-12-31T18:36:12.000Z"
+        }
+      ],
+      "score": 0.0324,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

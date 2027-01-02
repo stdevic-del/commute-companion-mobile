@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Kultura",
+  "categorySlug": "kultura",
+  "totalItems": 22,
+  "items": [
+    {
+      "id": "clu_3ab7ceb0cb211021",
+      "title": "Preminula Dragana Žarevac",
+      "snippet": "Vizuelna umetnica Dragana Žarevac preminula je 1. januara u 68. godini.",
+      "url": "https://nova.rs/kultura/preminula-dragana-zarevac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F2%2F1798897383_DRAGANA_ZAREVAC_kolor_FOTO_Ana_Meletijevic.width-1200.jpg02.jpg02.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:52:30.000Z",
+      "updatedAt": "2027-01-02T13:52:30.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/umrla-dragana-zarevac-u-68-godini-saopstena-tuzna-vest/195gryx",
+          "publishedAt": "2027-01-02T13:26:46.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/umrla-dragana-zarevac/",
+          "publishedAt": "2027-01-02T13:36:28.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/preminula-dragana-zarevac/",
+          "publishedAt": "2027-01-02T13:52:30.000Z"
+        }
+      ],
+      "score": 2.9386,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c13ae9273a44e62d",
+      "title": "INTERVJU Kokan Mladenović: Dužni smo studentima da ne prokockamo i njihovu pobedu",
+      "snippet": "Poželeo bih nam da u Novoj 2027. prestanemo da budemo narod koji neprestano živi u nekim istorijskim vremenima, na nekim istorijskim raskršćima, pred nekim istorijskim odlukama.",
+      "url": "https://www.danas.rs/kultura/intervju-kokan-mladenovic-reditelj-studenti-pobeda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F05%2FKokan-Mladenovic-foto-Vesna-Lalic-Radar-300x168.webp&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:55:38.000Z",
+      "updatedAt": "2027-01-02T13:55:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/intervju-kokan-mladenovic-reditelj-studenti-pobeda/",
+          "publishedAt": "2027-01-02T13:55:38.000Z"
+        }
+      ],
+      "score": 2.4846,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cdddf34d3a3c4d71",
+      "title": "Kakav otac, takav sin: Rasel Krou dobio pojačanje u novom naučnofantastičnom trileru",
+      "snippet": "Tenison Krou pridružuje se glumačkoj ekipi naučnofantastičnog trilera „Bluefly“, u kojem glavnu ulogu tumači njegov otac Rasel Krou. Očekuje se da će film biti dostupan na platformi Amazon Prime Video tokom ove godine.",
+      "url": "https://www.blic.rs/kultura/kakav-otac-takav-sin-rasel-krou-dobio-pojacanje-u-novom-naucnofantasticnom-trileru/jrfzdht",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FN0fk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iYmM1YTVlYzQ1YmI0NTYyMzU1MGFjNjlhZGNjMTc0Ny5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:00:00.000Z",
+      "updatedAt": "2027-01-02T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/kakav-otac-takav-sin-rasel-krou-dobio-pojacanje-u-novom-naucnofantasticnom-trileru/jrfzdht",
+          "publishedAt": "2027-01-02T14:00:00.000Z"
+        }
+      ],
+      "score": 2.0255,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_076876bb00c700d9",
+      "title": "Sejo Sekson: Iz Srbije neki dobri vjetrovi pušu",
+      "snippet": "Davor Sučić, poznatiji kao Sejo Sekson, frontmen grupe Zabranjeno pušenje, gostujući u podkastu „Direktno sa Vildanom“ sarajevskog Oslobođenja, govorio je o nastupima u Srbiji, političkim podelama u regionu, ali i promenama koje mu ulivaju optimizam.",
+      "url": "https://www.danas.rs/kultura/sejo-sekson-o-promenama-u-srbiji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F05%2Fkul10foto-Dik-koncert-e1798880593600-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:26.000Z",
+      "updatedAt": "2027-01-02T13:00:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/sejo-sekson-o-promenama-u-srbiji/",
+          "publishedAt": "2027-01-02T13:00:26.000Z"
+        }
+      ],
+      "score": 1.516,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e7318a686e579f3",
+      "title": "POTRESNA ISPOVEST KASKADERKE Bila je dublerka Mile Jovović, a onda je usledila stravična nesreća na snimanju: 17 dana u komi, prelom kičme, amputacija ruke...",
+      "snippet": "Kaskaderka Olivija Džekson (45) otvoreno je govorila o nesreći na snimanju filma „Pritajeno zlo“, u kojoj je zadobila više od 20 povreda. Više od decenije nakon incidenta, u kojem je izgubila levu ruku i zamalo život, i dalje živi sa „konstantnim ogromnim bolovima“.",
+      "url": "https://www.blic.rs/kultura/bila-je-dublerka-mile-jovovic-a-onda-je-usledila-stravicna-nesreca-na-snimanju-17/cml9lxn",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FMR8k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hOGViMmQzZWI3NmYwYmNmOTQwMjg5Y2NiNmM5ZTlkMS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "updatedAt": "2027-01-02T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/bila-je-dublerka-mile-jovovic-a-onda-je-usledila-stravicna-nesreca-na-snimanju-17/cml9lxn",
+          "publishedAt": "2027-01-02T13:00:00.000Z"
+        }
+      ],
+      "score": 1.1752,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6489dbfa7c81b91",
+      "title": "Zakoračite u svet umetnosti: Kreativni programi u Muzeju afričke umetnosti do kraja januara",
+      "snippet": "Kreativni programi za sve generacije obeležiće ovaj mesec u Muzeju afričke umetnosti.",
+      "url": "https://nova.rs/kultura/kreativni-programi-u-muzeju-africke-umetnosti-do-kraja-januara/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F2%2F1798889726_MAU_Vidi_dodirni_oseti.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:04:21.000Z",
+      "updatedAt": "2027-01-02T12:04:21.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/kreativni-programi-u-muzeju-africke-umetnosti-do-kraja-januara/",
+          "publishedAt": "2027-01-02T12:04:21.000Z"
+        }
+      ],
+      "score": 1.0406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0331d7a5c0d63127",
+      "title": "Šta mačke znaju o nama, a mi ne znamo o sebi?",
+      "snippet": "U japanskoj književnosti mačke često imaju sasvim posebnu ulogu. One su svedoci naših slabosti i neobični saputnici na putu samospoznaje.",
+      "url": "https://bizlife.rs/sta-macke-znaju-o-nama-a-mi-ne-znamo-o-sebi/",
+      "imageUrl": null,
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T09:30:00.000Z",
+      "updatedAt": "2027-01-02T09:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/sta-macke-znaju-o-nama-a-mi-ne-znamo-o-sebi/",
+          "publishedAt": "2027-01-02T09:30:00.000Z"
+        }
+      ],
+      "score": 0.4526,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ea7d9308d4c6d2f1",
+      "title": "Prostori razbijenog vremena",
+      "snippet": "Književna scena 2026.",
+      "url": "https://radar.nova.rs/kultura-radar/najbolje-knjige-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FLaslo-Vegel-Nasamo-sa-Maraijem-Promo-300x300.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:03:00.000Z",
+      "updatedAt": "2027-01-01T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/najbolje-knjige-2026/",
+          "publishedAt": "2027-01-01T23:03:00.000Z"
+        }
+      ],
+      "score": 0.1258,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ee29fdebff7a1315",
+      "title": "Šta gledamo na Netfliksu u januaru 2027: Deset filmova i serija koje ne treba propustiti",
+      "snippet": "Netfliks u januaru 2027. godine donosi niz novih filmova i serija, među kojima se ističu povratak nekoliko velikih hitova, psihološki triler sa Džejmijem Dornanom i kriminalistički film koji je okupio neka od najvećih holivudskih imena.",
+      "url": "https://www.danas.rs/kultura/sta-gledamo-na-netfliksu-u-januaru-2027/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fink-e1798714113435-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:02:20.000Z",
+      "updatedAt": "2027-01-01T19:02:20.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/hbo-max-januar-2027/",
+          "publishedAt": "2026-12-31T15:00:37.000Z"
+        }
+      ],
+      "score": 0.0919,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2b61c51f6f5c99d6",
+      "title": "Varajeti izabrao 10 reditelja na koje treba obratiti pažnju u 2027. godini",
+      "snippet": "Holivud je grad u kojem se trendovi ciklično smenjuju. Žanrovi, formati i modeli distribucije preko noći postaju popularni, a zatim jednako brzo nestaju.",
+      "url": "https://www.danas.rs/kultura/varajeti-reditelji-treba-obratiti-paznju-2027/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2Fprofimedia-1150686846-e1798801845904-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:07:30.000Z",
+      "updatedAt": "2027-01-01T17:07:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/varajeti-reditelji-treba-obratiti-paznju-2027/",
+          "publishedAt": "2027-01-01T17:07:30.000Z"
+        }
+      ],
+      "score": 0.0807,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4b059a0ec74f1461",
+      "title": "Ovo su najbolje knjige u 2026, godini koja je Srbiji donela epidemiju radosti",
+      "snippet": "I da se nije desila promena, osetili bismo da više ništa nije isto.",
+      "url": "https://nova.rs/kultura/osvrt-vladisave-gordic-petkovic-na-najbolje-knjige-u-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F30%2F1798628626_Vladislava-Gordic-Petkovic-Nova-Godina.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:57:39.000Z",
+      "updatedAt": "2027-01-01T16:57:39.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/osvrt-vladisave-gordic-petkovic-na-najbolje-knjige-u-2026/",
+          "publishedAt": "2027-01-01T16:57:39.000Z"
+        }
+      ],
+      "score": 0.0799,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b5581d77f664781",
+      "title": "Tatjana Koraksić: Koraks nije dočekao pobedu studenata što je najviše želeo, ali njegova poslednja karikatura je slika Vučiča u kanti za đubre",
+      "snippet": "Jako mi je žao što moj otac Predrag Koraksić nije dočekao ono što je najviše želeo, pobedu studenata. Ipak, na neki način, Vučića je ispratio svojim poslednjim kalendarom koji je objavio Danas, u kojem je vizionarski anticipirao ovakav rasplet.",
+      "url": "https://www.danas.rs/kultura/tatjana-koraksic-koraks-nije-docekao-pobedu-studenata-sto-je-najvise-zeleo-ali-njegova-poslednja-karikatura-je-slika-vucica-u-kanti-za-djubre/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FTatjana-Koraksic-Foto-privatna-arhiva-300x213.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:24:53.000Z",
+      "updatedAt": "2027-01-01T15:24:53.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/tatjana-koraksic-koraks-nije-docekao-pobedu-studenata-sto-je-najvise-zeleo-ali-njegova-poslednja-karikatura-je-slika-vucica-u-kanti-za-djubre/",
+          "publishedAt": "2027-01-01T15:24:53.000Z"
+        }
+      ],
+      "score": 0.0726,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_866da6c68a614b32",
+      "title": "Zašto je Prisila Prisli odbila da bude Bondova devojka: „Nisam želela da me po tome pamte“",
+      "snippet": "Tokom braka sa Elvisom Prislijem, Prisila Prisli imala je ambicije da se posveti glumačkoj karijeri, ali su uglavnom bile sputavane. „Kralj rokenrola“ bio je staromodnih shvatanja i obeshrabrivao je svoju partnerku da gradi sopstvenu karijeru.",
+      "url": "https://www.danas.rs/kultura/zasto-je-prisila-prisli-odbila-bond-devojku/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2Fprofimedia-0302488736-e1798797852591-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:02:03.000Z",
+      "updatedAt": "2027-01-01T11:02:03.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/elvis-joj-nije-dozvoljavao-da-gradi-karijeru-a-onda-je-odbila-ulogu-o-kojoj-mnoge/k0h5mj0",
+          "publishedAt": "2027-01-01T11:00:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/zasto-je-prisila-prisli-odbila-bond-devojku/",
+          "publishedAt": "2027-01-01T11:02:03.000Z"
+        }
+      ],
+      "score": 0.0632,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5d68629cc0bcf803",
+      "title": "Trideset filmova kojima se radujemo u 2027. godini",
+      "snippet": "Godzila i Kong ponovo se sukobljavaju, OpenAI postaje tema novog filma, a sprema se i povratak jednog od najpoznatijih horor serijala. Gardijan je izdvojio najzanimljivije filmove koji će u narednih šest meseci stići u britanske bioskope.",
+      "url": "https://www.blic.rs/kultura/trideset-filmova-kojima-se-radujemo-u-2027-godini/dbjpf0b",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F8E9k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZjEzY2E2NWMyMGQ0OTgzMzI3Njc4ZTYxMjAzNGQyMC5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "updatedAt": "2027-01-01T17:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/trideset-filmova-kojima-se-radujemo-u-2027-godini/dbjpf0b",
+          "publishedAt": "2027-01-01T17:00:00.000Z"
+        }
+      ],
+      "score": 0.0623,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d24fb231ea781b73",
+      "title": "Šesta knjiga iz edicije „Tajnovite bajke“ Uroša Petrovića – „Ploveće ostrvo“ u prodaji",
+      "snippet": "U prodaji je nova knjiga Uroša Petrovića „Ploveće ostrvo“– šesta iz edicije „Tajnovite bajke“. Ovaj naslov govori o hrabrosti da se suočimo sa nepoznatim.",
+      "url": "https://www.danas.rs/kultura/plovece-ostrvo-urosa-petrovica-u-prodaji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FPlovece-ostrvo-e1798795106849-300x169.png&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:19:08.000Z",
+      "updatedAt": "2027-01-01T09:19:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/plovece-ostrvo-urosa-petrovica-u-prodaji/",
+          "publishedAt": "2027-01-01T09:19:08.000Z"
+        }
+      ],
+      "score": 0.0522,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_11fd843b7fd492f2",
+      "title": "\"Bio je ćutljiv i tih, jednom je viknuo toliko glasno da smo svi ostali u čudu\": Meril Strip o snimanju filma iz 1995. sa slavnim kolegom",
+      "snippet": "Godine 1995. Klint Istvud i Meril Strip prvi i poslednji put pojavili su se zajedno na filmskom platnu.",
+      "url": "https://www.blic.rs/kultura/viknuo-je-toliko-glasno-da-smo-se-gledali-u-cudu-meril-strip-o-snimanju-filma-mostovi/fmzjy54",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVSRk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ODIxOTIwZWFlOTRlMzM3NzQzMWE0YTRmMzJkYTQ5My5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "updatedAt": "2027-01-01T10:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/viknuo-je-toliko-glasno-da-smo-se-gledali-u-cudu-meril-strip-o-snimanju-filma-mostovi/fmzjy54",
+          "publishedAt": "2027-01-01T10:00:00.000Z"
+        }
+      ],
+      "score": 0.042,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1b0aa4cbc46781a4",
+      "title": "Zar mislite da znate ko sam ja",
+      "snippet": "Ekskluzivno: Džulijan Mur, američka glumica",
+      "url": "https://radar.nova.rs/kultura-radar/dzulijen-mur-ekskluzivni-intervju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1099850816-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:03:00.000Z",
+      "updatedAt": "2026-12-31T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/kultura-radar/dzulijen-mur-ekskluzivni-intervju/",
+          "publishedAt": "2026-12-31T23:03:00.000Z"
+        }
+      ],
+      "score": 0.034,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4e665339abd8d20b",
+      "title": "Meštrovićev „Pobednik“, Bane Bumbar i Prle kao simboli Beograda: Pola veka dve najbolje domaće TV serije svih vremena",
+      "snippet": "Kad je NJujork tajms tokom leta objavio rezultate velikog istraživanja 100 najboljih TV serija četvrt stoleća 21. veka, izborom 500 različitih sineasta profesionalaca, na prvom mestu ispred \"Žice\" se neočekivano našao \"Breaking bad\".",
+      "url": "https://www.danas.rs/dijalog/licni-stavovi/mestrovicev-pobednik-bane-bumbar-i-prle-kao-simboli-beograda-pola-veka-dve-najbolje-domace-tv-serije-svih-vremena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fkul15foto-screenshot-arhiva-RTS-e1798637460630-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T19:05:47.000Z",
+      "updatedAt": "2026-12-31T19:05:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/licni-stavovi/mestrovicev-pobednik-bane-bumbar-i-prle-kao-simboli-beograda-pola-veka-dve-najbolje-domace-tv-serije-svih-vremena/",
+          "publishedAt": "2026-12-31T19:05:47.000Z"
+        }
+      ],
+      "score": 0.0296,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3b40e2a427b3b33c",
+      "title": "Glumica filma „Među bogovima“, Ferešte Hoseini za Danas: „Žene u Avganistanu nisu žrtve, one su snažne, hrabre i pune snova“",
+      "snippet": "Glumica Ferešte Hoseini za Danas govori o filmu \"Među bogovima\" Vuka Ršumovića, nagradi u Nišu, migrantskom iskustvu i Beogradu.",
+      "url": "https://www.danas.rs/kultura/fereste-hoseini-za-danas/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F18184f34-787e-456d-a2b4-f89b99c78498-e1798541468817-300x168.jpeg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:22:00.000Z",
+      "updatedAt": "2026-12-31T16:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/fereste-hoseini-za-danas/",
+          "publishedAt": "2026-12-31T16:22:00.000Z"
+        }
+      ],
+      "score": 0.0271,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a919b72e8cc7d19f",
+      "title": "TUŽNI OSVRT NA 2026. Ko nas je sve napustio: Pamtićemo njihove pesme, uloge, filmove, reči i dela",
+      "snippet": "Zvezda kantri muzike, britanska filmska ikona, kraljica bolivudskog pevanja i aktivistkinja za građanska prava koja je utrla put prvom crnom predsedniku SAD – samo su neke od svetskih javnih ličnosti koje su preminule u 2026. godini.",
+      "url": "https://www.blic.rs/kultura/in-memoriam-2026-koje-poznate-licnosti-su-preminule-ove-godine/srkxc5l",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FiTEk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yMThhODUwNmE2NWY1MjEwMDlhMGQ0ZjE1ZDQ5MWE1NS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "updatedAt": "2026-12-31T16:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/in-memoriam-2026-koje-poznate-licnosti-su-preminule-ove-godine/srkxc5l",
+          "publishedAt": "2026-12-31T16:00:00.000Z"
+        }
+      ],
+      "score": 0.0209,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cb8fc2d1ebb866d3",
+      "title": "Ovo su najbolje serije 2026. godine prema izboru časopisa \"Rolingstoun\": Horor odneo prvo mesto",
+      "snippet": "Godina 2026. donela je publici brojne zapažene serije, od novih sezona popularnih naslova do potpuno novih produkcija sa originalnim pričama.",
+      "url": "https://www.blic.rs/kultura/ovo-su-najbolje-serije-2026-godine-prema-izboru-casopisa-rolingstoun-horor-odneo-prvo/0y3v5c1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FIk1k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zZGRlNjEwMGY4OWJmODAxYmQ5MTIwYTY1MjIxZWYwMS5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "updatedAt": "2026-12-31T15:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/ovo-su-najbolje-serije-2026-godine-prema-izboru-casopisa-rolingstoun-horor-odneo-prvo/0y3v5c1",
+          "publishedAt": "2026-12-31T15:00:00.000Z"
+        }
+      ],
+      "score": 0.0202,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_062b951118d0e753",
+      "title": "\"Mene i danas vodi onaj dečak koji se zaljubio u ples\" Ivan Mileusnić o uspehu, a Kjara Čutović od svetskog finala do zlata za 14 dana",
+      "snippet": "Kjara Čutović, Darija Petrović i Sofiia Naroditska obeležile su sezonu u kojoj je Srbija osvojila 61 medalju u latinoameričkim i standardnim plesovima. Značajno priznanje otišlo je i u ruke Ivana Mileusnića i njegove škole plesa.",
+      "url": "https://www.blic.rs/kultura/ivan-mileusnic-o-uspehu-kluba/r2kl37n",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FCjpk9lLaHR0cDovL29jZG4uZXUvaW1hZ2VzL3B1bHNjbXMvWW1FN01EQV8vNWMyODZhNWE2MTk2MmY4YzY3MTZmYWRlYWFjNTcyNDIuanBnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T14:33:45.000Z",
+      "updatedAt": "2026-12-31T14:33:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/ivan-mileusnic-o-uspehu-kluba/r2kl37n",
+          "publishedAt": "2026-12-31T14:33:45.000Z"
+        }
+      ],
+      "score": 0.02,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

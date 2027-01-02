@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Region",
+  "categorySlug": "region",
+  "totalItems": 18,
+  "items": [
+    {
+      "id": "clu_924002595b5da471",
+      "title": "SAD i Izrael pokrenuli talas napada na Iran, Teheran uzvratio širom regiona – šta znamo do sada",
+      "snippet": "Amerika je saopštila da je na Iran bacila „majku svih bombi”, za koju se tvrdi da je njihovo najmoćnije nenuklearno ubojno sredstvo.",
+      "url": "https://www.bbc.com/serbian/articles/cmqll27dvywxo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F4ca7%2Flive%2F02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:12:52.000Z",
+      "updatedAt": "2027-01-02T14:12:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmqll27dvywxo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T14:12:52.000Z"
+        }
+      ],
+      "score": 3.3543,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_666ee94ab1058458",
+      "title": "Rudari iz Đurđevika blokirali isporuku uglja UKC-u Tuzla, ugrožen rad zdravstvene ustanove",
+      "snippet": "Univerzitetski klinički centar Tuzla uputio je apel svim nadležnim institucijama, rukovodstvu RMU Đurđevik, kao i zaposlenima u ovom rudniku, da zajedničkim naporima omoguće nesmetanu isporuku uglja neophodnog za funkcionisanje naše zdravstvene ustanove.",
+      "url": "https://www.klix.ba/vijesti/bih/rudari-iz-durdevika-blokirali-isporuku-uglja-ukc-u-tuzla-ugrozen-rad-zdravstvene-ustanove/270102158",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102158.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:35:00.000Z",
+      "updatedAt": "2027-01-02T13:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/rudari-iz-durdevika-blokirali-isporuku-uglja-ukc-u-tuzla-ugrozen-rad-zdravstvene-ustanove/270102158",
+          "publishedAt": "2027-01-02T13:35:00.000Z"
+        }
+      ],
+      "score": 1.8007,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b399bf364819c005",
+      "title": "Mladić iz okoline Zadra zadobio teške povrede nakon što je ubacio smesu za petarde u blender",
+      "snippet": "Mladić (19) teško je povređen prekjuče ujutru u porodičnoj kući na području Privlake, nakon što je u električnom blenderu mešao smesu iz više petardi, pri čemu je došlo do eksplozije, saopštila je juče zadarska policijska uprava.",
+      "url": "https://www.danas.rs/svet/mladic-iz-okoline-zadra-zadobio-teske-povrede-nakon-sto-je-ubacio-smesu-za-petarde-u-blender/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F06%2Fshutterstock_1816568594-e1718106880633-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:38:24.000Z",
+      "updatedAt": "2027-01-01T14:03:53.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/mladic-kod-zadra-mijesao-smjesu-iz-petardi-u-blenderu-tesko-povrijeden-u-eksploziji/261230237",
+          "publishedAt": "2026-12-30T15:18:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/mladic-iz-okoline-zadra-zadobio-teske-povrede-nakon-sto-je-ubacio-smesu-za-petarde-u-blender/",
+          "publishedAt": "2026-12-31T21:38:24.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6119297/mladic-iz-zadra-ubacio-petarde-u-blender-ostao-bez-obe-sake.html",
+          "publishedAt": "2027-01-01T14:03:53.000Z"
+        }
+      ],
+      "score": 0.0819,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5de60ce508dd28d5",
+      "title": "Dete preminulo tokom noćnog skijanja na Jahorini",
+      "snippet": "Petnaestogodišnje dete, koje je bilo na noćnom skijanju sa roditeljima na Jahorini, preminulo je usled srčanog udara, rečeno je za Srnu iz Olimpijskog centra \"Jahorina\".",
+      "url": "https://www.rts.rs/vesti/region/6119276/dete-preminulo-tokom-nocnog-skijanja-na-jahorini.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F11%2F40%2F137%2F6245500%2Fthumbs%2F14922640%2FJahorina.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:31:37.000Z",
+      "updatedAt": "2027-01-01T10:43:00.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/petnaestogodisnje-dete-preminulo-tokom-nocnog-skijanja-na-jahorini/",
+          "publishedAt": "2027-01-01T10:19:49.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6119276/dete-preminulo-tokom-nocnog-skijanja-na-jahorini.html",
+          "publishedAt": "2027-01-01T10:31:37.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/detalji-tragedije-na-jahorini-preminuo-djecak-iz-hrvatske-uzrok-smrti-se-utvrduje/270101080",
+          "publishedAt": "2027-01-01T10:43:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/jahorina-tragedija-dete",
+          "publishedAt": "2027-01-01T11:18:24.665Z"
+        }
+      ],
+      "score": 0.0809,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6571e48ffdfcf28d",
+      "title": "Objavljen novi snimak Ane Brnabić iz studija Informera: Čini se da je popila mnogo više nego što je smjela",
+      "snippet": "Ponašanje generalne sekretarke SNS-a Ane Brnabić u novogodišnjem programu televizije Informer izazvalo je brojne reakcije na društvenim mrežama.",
+      "url": "https://www.klix.ba/vijesti/regija/objavljen-novi-snimak-ane-brnabic-iz-studija-informera-cini-se-da-je-popila-mnogo-vise-nego-sto-je-smjela/270101127",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101127.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:37:00.000Z",
+      "updatedAt": "2027-01-01T18:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/objavljen-novi-snimak-ane-brnabic-iz-studija-informera-cini-se-da-je-popila-mnogo-vise-nego-sto-je-smjela/270101127",
+          "publishedAt": "2027-01-01T18:37:00.000Z"
+        }
+      ],
+      "score": 0.0793,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b067ef518027c7fb",
+      "title": "U 2026. godini dobili smo fotografije Zemlje kakve nismo ni sanjali: Jednom je NASA čestitala Novu godinu",
+      "snippet": "Američka svemirska agencija NASA novogodišnju čestitku objavila je uz fotografiju na kojoj se iznad kraterima izbrazdane površine Mjeseca vidi još samo vrh Zemlje. Prizor je iz aprila 2026.",
+      "url": "https://www.klix.ba/scitech/nauka/u-2026-godini-dobili-smo-fotografije-zemlje-kakve-nismo-ni-sanjali-jednom-je-nasa-cestitala-novu-godinu/270101153",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101153.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:28:00.000Z",
+      "updatedAt": "2027-01-01T17:28:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/nauka/u-2026-godini-dobili-smo-fotografije-zemlje-kakve-nismo-ni-sanjali-jednom-je-nasa-cestitala-novu-godinu/270101153",
+          "publishedAt": "2027-01-01T17:28:00.000Z"
+        }
+      ],
+      "score": 0.0734,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_636000a4ffe8bec3",
+      "title": "Skupština usvojila zakon o zabrani korišćenja društvenih mreža deci mlađoj od 13 godina u Crnoj Gori",
+      "snippet": "Skupština Crne Gore usvojila je danas Zakon o zaštiti dece u digitalnom prostoru, kojim je predviđena zabrana korišćenja društvenih mreža za decu mlađ",
+      "url": "https://nova.rs/vesti/svet/skupstina-usvojila-zakon-o-zabrani-koriscenja-drustvenih-mreza-deci-mladjoj-od-13-godina-u-crnoj-gori/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763734884_1712759522-shutterstock_1480538345.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:07:20.000Z",
+      "updatedAt": "2026-12-31T21:31:00.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/skupstina-usvojila-zakon-o-zabrani-koriscenja-drustvenih-mreza-deci-mladjoj-od-13-godina-u-crnoj-gori/",
+          "publishedAt": "2026-12-31T16:07:20.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/skupstina-usvojila-zakon-o-zabrani-koriscenja-drustvenih-mreza-deci-mladjoj-od-13/f8271gj",
+          "publishedAt": "2026-12-31T16:58:39.966Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/region/6119178/zakon-deca-drustvene-mreze-zabrana-crna-gora.html",
+          "publishedAt": "2026-12-31T18:19:29.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/skupstina-crne-gore-izglasala-zabranu-drustvenih-mreza-djeci-mladoj-od-13-godina/261231287",
+          "publishedAt": "2026-12-31T21:31:00.000Z"
+        }
+      ],
+      "score": 0.0429,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a0bbe9934b06295b",
+      "title": "Hitna pomoć u Sarajevu imala 100 intervencija u novogodišnjoj noći, među pacijentima puno pijanih mladih",
+      "snippet": "Zavod za hitnu medicinsku pomoć Kantona Sarajevo je za doček Nove 2027. godine, uz osam redovnih, angažovao još pet medicinskih ekipa.",
+      "url": "https://www.klix.ba/vijesti/bih/hitna-pomoc-u-sarajevu-imala-100-intervencija-u-novogodisnjoj-noci-medu-pacijentima-puno-pijanih-mladih/270101073",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101073.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:36:00.000Z",
+      "updatedAt": "2027-01-01T10:36:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/hitna-pomoc-u-sarajevu-imala-100-intervencija-u-novogodisnjoj-noci-medu-pacijentima-puno-pijanih-mladih/270101073",
+          "publishedAt": "2027-01-01T10:36:00.000Z"
+        }
+      ],
+      "score": 0.0495,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_564f50fed010182b",
+      "title": "Lamborghini Diablo GT izvučen iz garaže u kojoj je stajao 20 godina",
+      "snippet": "Rijetki narandžasti Lamborghini Diablo GT iz 2000. godine više od dvije decenije stajao je u garaži u selu Madonna del Sasso na sjeveru Italije.",
+      "url": "https://www.klix.ba/auto/lamborghini-diablo-gt-izvucen-iz-garaze-u-kojoj-je-stajao-20-godina/270101069",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101069.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:17:00.000Z",
+      "updatedAt": "2027-01-01T10:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/lamborghini-diablo-gt-izvucen-iz-garaze-u-kojoj-je-stajao-20-godina/270101069",
+          "publishedAt": "2027-01-01T10:17:00.000Z"
+        }
+      ],
+      "score": 0.0487,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_74e062966a5d0334",
+      "title": "Sretna nova 2027. godina! Klix.ba vam želi puno zdravlja, mira i više dobrih vijesti",
+      "snippet": "Klix.ba svim čitateljima, u Bosni i Hercegovini i širom svijeta, želi sretnu novu 2027. godinu. Neka vam donese zdravlje, mir u kući i što više razloga za slavlje, a onima kojima je godina iza nas bila teška, neka nova bude blaža.",
+      "url": "https://www.klix.ba/vijesti/bih/sretna-nova-2027-godina-klixba-vam-zeli-puno-zdravlja-mira-i-vise-dobrih-vijesti/261231081",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231081.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "updatedAt": "2026-12-31T23:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/sretna-nova-2027-godina-klixba-vam-zeli-puno-zdravlja-mira-i-vise-dobrih-vijesti/261231081",
+          "publishedAt": "2026-12-31T23:00:00.000Z"
+        }
+      ],
+      "score": 0.0302,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_170e7885eda3d495",
+      "title": "Od sutra nova pravila za iznajmljivače apartmana i soba u Hrvatskoj: Predviđene kazne od 2.000 do 6.000 eura",
+      "snippet": "U Hrvatskoj 1. januara stupa na snagu novi Zakon o ugostiteljskoj djelatnosti, koji mijenja pravila za iznajmljivače soba, apartmana i kuća za odmor. Od maja će za oglašavanje na platformama trebati registracijski broj, a građanima bez njega prijete kazne do 6.600 eura.",
+      "url": "https://www.klix.ba/vijesti/regija/od-sutra-nova-pravila-za-iznajmljivace-apartmana-i-soba-u-hrvatskoj-predvidene-kazne-od-2000-do-6000-eura/261231220",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231220.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T22:30:00.000Z",
+      "updatedAt": "2026-12-31T22:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/od-sutra-nova-pravila-za-iznajmljivace-apartmana-i-soba-u-hrvatskoj-predvidene-kazne-od-2000-do-6000-eura/261231220",
+          "publishedAt": "2026-12-31T22:30:00.000Z"
+        }
+      ],
+      "score": 0.0296,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_71fa1f315e52bc51",
+      "title": "BIA odgovorila studentima: Rasformiranje agencije ugrozilo bi nacionalnu sigurnost Srbije",
+      "snippet": "Eventualno rasformiranje Bezbjednosno-informativne agencije (BIA) ozbiljno bi ugrozilo nacionalnu sigurnost i ostavilo nesagledive posljedice po državu i građane, poručili su iz te službe za Tanjug povodom prijedloga Studentskog pokreta da se ona rasformira.",
+      "url": "https://www.klix.ba/vijesti/regija/bia-odgovorila-studentima-rasformiranje-agencije-ugrozilo-bi-nacionalnu-sigurnost-srbije/261231247",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231247.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T22:27:00.000Z",
+      "updatedAt": "2026-12-31T22:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/bia-odgovorila-studentima-rasformiranje-agencije-ugrozilo-bi-nacionalnu-sigurnost-srbije/261231247",
+          "publishedAt": "2026-12-31T22:27:00.000Z"
+        }
+      ],
+      "score": 0.0296,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9f7506a6606feb20",
+      "title": "Dom zdravlja Lukavac dobio kardiomobil vrijedan 200.000 KM",
+      "snippet": "Dom zdravlja Lukavac dobio je novi kardiomobil vrijedan 200.000 KM, nabavljen sredstvima Vlade Tuzlanskog kantona.",
+      "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-lukavac-dobio-kardiomobil-vrijedan-200000-km/261231258",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231258.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T22:16:00.000Z",
+      "updatedAt": "2026-12-31T22:16:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/dom-zdravlja-lukavac-dobio-kardiomobil-vrijedan-200000-km/261231258",
+          "publishedAt": "2026-12-31T22:16:00.000Z"
+        }
+      ],
+      "score": 0.0294,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_47ebd4ee0e355bbf",
+      "title": "Katolički vjernici misama zahvalnicama ispraćaju staru godinu u Mostaru i cijeloj BiH",
+      "snippet": "Misa zahvalnica povodom završetka građanske godine slavljena je u crkvi Krista Dobrog Pastira u mostarskom naselju Cim.",
+      "url": "https://www.klix.ba/vijesti/bih/katolicki-vjernici-misama-zahvalnicama-ispracaju-staru-godinu-u-mostaru-i-cijeloj-bih/261231263",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231263.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:29:00.000Z",
+      "updatedAt": "2026-12-31T21:29:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/katolicki-vjernici-misama-zahvalnicama-ispracaju-staru-godinu-u-mostaru-i-cijeloj-bih/261231263",
+          "publishedAt": "2026-12-31T21:29:00.000Z"
+        }
+      ],
+      "score": 0.0286,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d19c6379257797fd",
+      "title": "Husein-ef. Kavazović dobitnik priznanja za doprinos izučavanju Kur'ana",
+      "snippet": "Reisu-l-ulema Islamske zajednice u BiH u mandatu od 2012. do 2026. godine Husein-ef.",
+      "url": "https://www.klix.ba/vijesti/bih/husein-ef-kavazovic-dobitnik-priznanja-za-doprinos-izucavanju-kurana/261231275",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231275.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:05:00.000Z",
+      "updatedAt": "2026-12-31T21:05:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/husein-ef-kavazovic-dobitnik-priznanja-za-doprinos-izucavanju-kurana/261231275",
+          "publishedAt": "2026-12-31T21:05:00.000Z"
+        }
+      ],
+      "score": 0.0282,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5251940e639e2427",
+      "title": "Ambasadorica Italije Sarah Eti Castellani čestitala Novu godinu građanima BiH: Vaša bliskost i podrška mnogo nam znače",
+      "snippet": "Ambasadorica Italije u Bosni i Hercegovini Sarah Eti Castellani osvrnula se na aktivnosti Ambasade Italije u 2026. godini te je građanima čestitala Novu godinu.",
+      "url": "https://www.klix.ba/vijesti/bih/ambasadorica-italije-sarah-eti-castellani-cestitala-novu-godinu-gradanima-bih-vasa-bliskost-i-podrska-mnogo-nam-znace/261231285",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231285.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:01:00.000Z",
+      "updatedAt": "2026-12-31T21:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/ambasadorica-italije-sarah-eti-castellani-cestitala-novu-godinu-gradanima-bih-vasa-bliskost-i-podrska-mnogo-nam-znace/261231285",
+          "publishedAt": "2026-12-31T21:01:00.000Z"
+        }
+      ],
+      "score": 0.0281,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ff7a00974842ddad",
+      "title": "Od Audija A1 do VW Tourana: Ovo su popularni modeli koji nestaju iz prodajnih salona",
+      "snippet": "Audi A1, Fiat Tipo, VW Touran i Touareg među poznatim su imenima čija je proizvodnja završena 2026. godine. Većina neće dobiti direktnog nasljednika, a mjesto im uglavnom preuzimaju SUV i električni modeli.",
+      "url": "https://www.klix.ba/auto/od-audija-a1-do-vw-tourana-ovo-su-popularni-modeli-koji-nestaju-iz-prodajnih-salona/261231225",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231225.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:55:00.000Z",
+      "updatedAt": "2026-12-31T16:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/auto/od-audija-a1-do-vw-tourana-ovo-su-popularni-modeli-koji-nestaju-iz-prodajnih-salona/261231225",
+          "publishedAt": "2026-12-31T16:55:00.000Z"
+        }
+      ],
+      "score": 0.0245,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7044f8539d8c10da",
+      "title": "Beogradsko porodilište majkama dalo tuđe bebe, pa poručilo da su one žurile kući i potvrdile podatke",
+      "snippet": "Dvije majke otpuštene su 28. decembra iz Ginekološko-akušerske klinike \"Narodni front\" u Beogradu s bebama koje nisu njihove. Klinika je potvrdila zamjenu, ali odgovornost prebacuje na majke, navodeći da su prije odlaska potvrdile podatke o djeci.",
+      "url": "https://www.klix.ba/vijesti/regija/beogradsko-porodiliste-majkama-dalo-tude-bebe-pa-porucilo-da-su-one-zurile-kuci-i-potvrdile-podatke/261231187",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_261231187.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:46:00.000Z",
+      "updatedAt": "2026-12-31T16:46:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/beogradsko-porodiliste-majkama-dalo-tude-bebe-pa-porucilo-da-su-one-zurile-kuci-i-potvrdile-podatke/261231187",
+          "publishedAt": "2026-12-31T16:46:00.000Z"
+        }
+      ],
+      "score": 0.0244,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

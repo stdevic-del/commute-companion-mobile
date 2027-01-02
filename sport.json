@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Sport",
+  "categorySlug": "sport",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_19bc1acb6bedfa12",
+      "title": "Dejan Stanković novi trener Pize",
+      "snippet": "Srpski fudbalski stručnjak Dejan Stanković, novi je trener italijanske Pize, objavili su mediji na Apeninima.",
+      "url": "https://www.danas.rs/sport/dejan-stankovic-novi-trener-pize/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F05%2Fzvezda-vojvodina-finale-3425799-e1798891470788-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:27:43.000Z",
+      "updatedAt": "2027-01-02T14:05:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/dejan-stankovic-novi-trener-pize/",
+          "publishedAt": "2027-01-02T12:27:43.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/zvanicno-dejan-stankovic-novi-trener-pise-debituje-protiv-neste/270102170",
+          "publishedAt": "2027-01-02T14:05:00.000Z"
+        }
+      ],
+      "score": 3.0593,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de27da80f1549bd3",
+      "title": "Novak Đoković uputio novogodišnju poruku navijačima: Sanjajte velike snove",
+      "snippet": "Srpski teniser Novak Đoković poželeo je srećne novogodošnje praznike svojim pratiocima na društvenoj mreži Instagram.",
+      "url": "https://www.danas.rs/sport/novak-djokovic-nova-godina-cestitke/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2F14329017-e1790773511727-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:59:09.000Z",
+      "updatedAt": "2027-01-02T12:59:09.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/novogodisnja-poruka-djokovica-koju-morate-da-cujete-sanjajte-sve-je-moguce-video/",
+          "publishedAt": "2027-01-02T12:23:24.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/novak-djokovic-nova-godina-cestitke/",
+          "publishedAt": "2027-01-02T12:59:09.000Z"
+        }
+      ],
+      "score": 1.6681,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b2573018048371c",
+      "title": "Šta je potrebno da Jokić i Dončić igraju zajedno? Insajder sve otkrio",
+      "snippet": "NBA insajder Jovan Buha ocenio je da bi potencijalno udruživanje Nikole Jokića i Luke Dončića u Los Anđeles Lejkersima bilo ostvarivo isključivo ako b",
+      "url": "https://nova.rs/sport/kosarka/sta-je-potrebno-da-jokic-i-doncic-igraju-zajedno-insajder-sve-otkrio/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F3%2F1773560866_profimedia-1083077133.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:15:00.000Z",
+      "updatedAt": "2027-01-02T14:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sta-je-potrebno-da-jokic-i-doncic-igraju-zajedno-insajder-sve-otkrio/",
+          "publishedAt": "2027-01-02T14:15:00.000Z"
+        }
+      ],
+      "score": 3.0983,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_048f3899adc3c4ec",
+      "title": "Deket: Poziv u reprezentaciju Bosne i Hercegovine je kruna karijere",
+      "snippet": "Napadač Borca Matej Deket izjavio je za RTRS da je poziv u reprezentaciju Bosne i Hercegovine kruna karijere. Zahvalio je selektoru i ljudima iz Saveza, a s banjalučkim klubom želi osvojiti duplu krunu.",
+      "url": "https://www.klix.ba/sport/nogomet/deket-poziv-u-reprezentaciju-bosne-i-hercegovine-je-kruna-karijere/270102162",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102162.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:40:00.000Z",
+      "updatedAt": "2027-01-02T13:40:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/deket-poziv-u-reprezentaciju-bosne-i-hercegovine-je-kruna-karijere/270102162",
+          "publishedAt": "2027-01-02T13:40:00.000Z"
+        }
+      ],
+      "score": 1.8873,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bcbaf52f67b49f27",
+      "title": "Bosna dovela novo važno pojačanje, potpisao Royce Hamm Jr.",
+      "snippet": "Američki krilni centar Royce Hamm Jr. novi je košarkaš KK Bosna BH Telecom, saopćeno je iz kluba.",
+      "url": "https://www.klix.ba/sport/kosarka/bosna-dovela-novo-vazno-pojacanje-potpisao-royce-hamm-jr/270102161",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102161.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:37:00.000Z",
+      "updatedAt": "2027-01-02T13:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/bosna-dovela-novo-vazno-pojacanje-potpisao-royce-hamm-jr/270102161",
+          "publishedAt": "2027-01-02T13:37:00.000Z"
+        }
+      ],
+      "score": 1.8345,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b1132d573de4b76b",
+      "title": "Brazilski fudbaler Artur Sales preminuo u 25. godini",
+      "snippet": "Brazilski fudbaler Artur Sales umro je danas u 25. godini, nakon što je u decembru doživeo tešku povredu glave tokom treninga, saopštio je njegov klub iz Južne Afrike Mamelodi Sandauns.",
+      "url": "https://www.danas.rs/sport/brazilski-fudbaler-artur-sales-umro-u-25-godini/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FArtur-Sales-300x227.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:11:42.000Z",
+      "updatedAt": "2027-01-01T20:11:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/uzasna-vest-potresla-fudbal-preminuo-fudbaler-ciju-sudbinu-je-pratio-citav-svet/",
+          "publishedAt": "2027-01-01T16:31:01.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/brazilski-fudbaler-artur-sales-umro-u-25-godini/",
+          "publishedAt": "2027-01-01T20:11:42.000Z"
+        }
+      ],
+      "score": 0.111,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_db43e7f286a9f8be",
+      "title": "Rafael Benitez novi trener fudbalera Ipsviča",
+      "snippet": "Španski fudbalski stručnjak Rafael Benitez novi je trener Ipsviča, saopštio je engleski klub.",
+      "url": "https://www.danas.rs/sport/rafael-benitez-ipsvic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2F14278459-e1798896183759-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:15:57.000Z",
+      "updatedAt": "2027-01-02T14:15:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/rafael-benitez-ipsvic/",
+          "publishedAt": "2027-01-02T14:15:57.000Z"
+        }
+      ],
+      "score": 3.1348,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d8bad7f127082b5",
+      "title": "Micić i saigrači hitno evakuisani usred noći, novi haos u Izraelu",
+      "snippet": "Košarkaški klub Hapoel Tel Aviv sproveo je vanrednu evakuaciju stranih igrača i stručnog štaba tokom noći između 1. i 2. januara, nakon novih napada S",
+      "url": "https://nova.rs/sport/evroliga/micic-i-saigraci-hitno-evakuisani-usred-noci-novi-haos-u-izraelu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F12%2F1794524761_profimedia-1144044093.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:15:52.000Z",
+      "updatedAt": "2027-01-02T13:15:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/micic-i-saigraci-hitno-evakuisani-usred-noci-novi-haos-u-izraelu/",
+          "publishedAt": "2027-01-02T13:15:52.000Z"
+        }
+      ],
+      "score": 1.7137,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fe64f7bd9689ed2f",
+      "title": "Predsednik Košarkaškog saveza Srbije Nebojša Čović sumirao košarkašku 2026. godinu",
+      "snippet": "Predsednik Košarkaškog saveza Srbije Nebojša Čović sumirao je košarkašku 2026. godinu, osvrnuo se na rezultate reprezentativnih selekcija i istakao prioritete i očekivanja u 2027.",
+      "url": "https://www.danas.rs/sport/nebojsa-covic-kosarkaska-2026-godina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fserbia-italy-78423926-e1796743598497-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:41:56.000Z",
+      "updatedAt": "2027-01-02T13:41:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/nebojsa-covic-kosarkaska-2026-godina/",
+          "publishedAt": "2027-01-02T13:41:56.000Z"
+        }
+      ],
+      "score": 2.163,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f985ad70675b8ae",
+      "title": "Diego Orecchioni s 13. mjesta stigao do prve pobjede u Svjetskom kupu u Kranjskoj Gori",
+      "snippet": "Francuski skijaš Diego Orecchioni pobjednik je veleslaloma Svjetskog kupa u Kranjskoj Gori, a ovo mu je prvi trijumf u tom takmičenju.",
+      "url": "https://www.klix.ba/sport/skijanje/diego-orecchioni-s-13-mjesta-stigao-do-prve-pobjede-u-svjetskom-kupu-u-kranjskoj-gori/270102152",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102152.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:25:00.000Z",
+      "updatedAt": "2027-01-02T13:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/skijanje/diego-orecchioni-s-13-mjesta-stigao-do-prve-pobjede-u-svjetskom-kupu-u-kranjskoj-gori/270102152",
+          "publishedAt": "2027-01-02T13:25:00.000Z"
+        }
+      ],
+      "score": 1.6461,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1cf0a5c436afd611",
+      "title": "Bh. niželigašu vandali uništavali stadion: \"Tri godine smo šutjeli i gradili, više ne možemo\"",
+      "snippet": "Nogometni klub Jedinstvo iz Žeravice kod Bosanske Gradiške objavio je fotografije uništenih stolica na svom stadionu \"Drago Kovačević\". Klub poručuje da više nema novca za popravke i traži pomoć u obnovi.",
+      "url": "https://www.klix.ba/sport/nogomet/bh-nizeligasu-vandali-unistavali-stadion-tri-godine-smo-sutjeli-i-gradili-vise-ne-mozemo/270102157",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102157.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:14:00.000Z",
+      "updatedAt": "2027-01-02T13:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/bh-nizeligasu-vandali-unistavali-stadion-tri-godine-smo-sutjeli-i-gradili-vise-ne-mozemo/270102157",
+          "publishedAt": "2027-01-02T13:14:00.000Z"
+        }
+      ],
+      "score": 1.5,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a603cb71b920d494",
+      "title": "Juventus ne može da nađe zamenu za Vlahovića, ovo im se nije dogodilo 26 godina",
+      "snippet": "Tokom 2026. godine za Juventus su u Seriji A golove postigla čak 22 različita fudbalera, ali nijedan od njih nije dostigao dvocifren učinak.",
+      "url": "https://nova.rs/sport/fudbal/juventus-ne-moze-da-nadje-zamenu-za-vlahovica-ovo-im-se-nije-dogodilo-26-godina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F6%2F4%2F1780568455_profimedia-1105620932.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:18:18.000Z",
+      "updatedAt": "2027-01-02T12:18:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/juventus-ne-moze-da-nadje-zamenu-za-vlahovica-ovo-im-se-nije-dogodilo-26-godina/",
+          "publishedAt": "2027-01-02T12:18:18.000Z"
+        }
+      ],
+      "score": 1.1331,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f862cdab0e52acd0",
+      "title": "Italijani: PSG krenuo po Yildiza, nasljednik bi bio Alajbegović",
+      "snippet": "Paris Saint-Germain želi Kenana Yildiza još u januaru, a njegov odlazak iz Juventusa mogao bi otvoriti prostor Kerimu Alajbegoviću. Prva, usmena ponuda iznosi 60 miliona eura plus bonuse, piše Corriere dello Sport.",
+      "url": "https://www.klix.ba/sport/nogomet/italijani-psg-krenuo-po-yildiza-nasljednik-bi-bio-alajbegovic/270102147",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102147.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:09:00.000Z",
+      "updatedAt": "2027-01-02T13:09:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/italijani-psg-krenuo-po-yildiza-nasljednik-bi-bio-alajbegovic/270102147",
+          "publishedAt": "2027-01-02T13:09:00.000Z"
+        }
+      ],
+      "score": 1.4406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_628a8d72478ad691",
+      "title": "Mourinho o kiksevima Reala: Sve utakmice smo izgubili zbog grešaka sudije ili VAR-a",
+      "snippet": "Trener Real Madrida Jose Mourinho odustao je od izraza \"crna ruka\", kojim je u decembru objašnjavao izgubljene bodove svog tima, ali ne i od kritika na račun suđenja. Za poraze i dalje krivi sudije i VAR.",
+      "url": "https://www.klix.ba/sport/nogomet/mourinho-o-kiksevima-reala-sve-utakmice-smo-izgubili-zbog-gresaka-sudije-ili-var-a/270102154",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102154.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "updatedAt": "2027-01-02T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/mourinho-o-kiksevima-reala-sve-utakmice-smo-izgubili-zbog-gresaka-sudije-ili-var-a/270102154",
+          "publishedAt": "2027-01-02T13:00:00.000Z"
+        }
+      ],
+      "score": 1.3431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b2c48175b78823c6",
+      "title": "Tragedija: Ubijena supruga reprezentativca Ekvadora",
+      "snippet": "Hejlin Martinez, supruga ekvadorskog fudbalskog reprezentativca Hordija Alsivara, ubijena je u petak u gradu Manti.",
+      "url": "https://nova.rs/sport/fudbal/tragedija-ubijena-supruga-reprezentativca-ekvadora/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762946771_1627770735-shutterstock_1678141738-scaled.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:04:32.000Z",
+      "updatedAt": "2027-01-02T12:04:32.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/tragedija-ubijena-supruga-reprezentativca-ekvadora/",
+          "publishedAt": "2027-01-02T12:04:32.000Z"
+        }
+      ],
+      "score": 1.0418,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f1887a0ba42fdf3",
+      "title": "Ponovo upitne domaće utakmice košarkaša Dubaija nakon napada Irana na Emirate",
+      "snippet": "Domaće utakmice Dubaija, za koji igra bh. reprezentativac Džanan Musa, pod znakom su pitanja nakon iranskih napada na Ujedinjene Arapske Emirate.",
+      "url": "https://www.klix.ba/sport/kosarka/ponovo-upitne-domace-utakmice-kosarkasa-dubaija-nakon-napada-irana-na-emirate/270102122",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102122.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:50:00.000Z",
+      "updatedAt": "2027-01-02T12:50:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/ponovo-upitne-domace-utakmice-kosarkasa-dubaija-nakon-napada-irana-na-emirate/270102122",
+          "publishedAt": "2027-01-02T12:50:00.000Z"
+        }
+      ],
+      "score": 1.2471,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c7443456b486d5ae",
+      "title": "Srbina će trenirati legenda, promena pravo niotkuda u Premijer ligi",
+      "snippet": "Španski stručnjak Rafa Benitez imenovan je za novog menadžera Ipsvič tauna, potvrdio je klub u subotu.",
+      "url": "https://nova.rs/sport/fudbal/srbina-ce-trenirati-legenda-promena-pravo-niotkuda-u-premijer-ligi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F8%2F22%2F1787414918_profimedia-1125016014.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:56:47.000Z",
+      "updatedAt": "2027-01-02T11:56:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/srbina-ce-trenirati-legenda-promena-pravo-niotkuda-u-premijer-ligi/",
+          "publishedAt": "2027-01-02T11:56:47.000Z"
+        }
+      ],
+      "score": 0.9956,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f30f5f9d15505716",
+      "title": "Durent besan, Hjuston ima problem: \"Ne želim da vidim da se iko smeje\"",
+      "snippet": "Košarkaši Hjuston Roketsa pretrpeli su četvrti vezani poraz, izgubivši od Dalas Meveriksa koji su zbog povreda nastupili bez čitave standardne startne",
+      "url": "https://nova.rs/sport/kosarka/durent-besan-hjuston-ima-problem-ne-zelim-da-vidim-da-se-iko-smeje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768863323_1765862767-profimedia-1059609285.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:53:33.000Z",
+      "updatedAt": "2027-01-02T11:53:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/durent-besan-hjuston-ima-problem-ne-zelim-da-vidim-da-se-iko-smeje/",
+          "publishedAt": "2027-01-02T11:53:33.000Z"
+        }
+      ],
+      "score": 0.9773,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7bbfd6cf39c13840",
+      "title": "Raspored Crvene zvezde u Evroligi u januaru: Dva spektakla u “Areni” za najprefinjenije ljubitelje košarke",
+      "snippet": "Košarkaši Crvene zvezde su na savršen način završili 2026. godinu, pogotovo u Evroligi.",
+      "url": "https://www.danas.rs/sport/raspored-crvene-zvezde-u-evroligi-u-januaru/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fzvezda-besiktas-324792-300x191.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:35:16.000Z",
+      "updatedAt": "2027-01-02T11:35:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/raspored-crvene-zvezde-u-evroligi-u-januaru/",
+          "publishedAt": "2027-01-02T11:35:16.000Z"
+        }
+      ],
+      "score": 0.8838,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e6dc38bfad297928",
+      "title": "Žoao Pedro: Čovek koji je srušio kletvu devetke u Čelsiju",
+      "snippet": "Od dečaka koji je sanjao da zaigra fudbal sa ocem, ali nije mogao jer je on završio u zatvoru, preko titule svetskog klupskog prvaka, do uloge u Madoninom spotu - priča o Žoao Pedru.",
+      "url": "https://www.bbc.com/serbian/articles/cmwyye8j0xzvo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fecd5%2Flive%2Fd4d423b0-043f-11f2-867a-3f6d23f2a099.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T08:47:47.000Z",
+      "updatedAt": "2027-01-02T08:47:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmwyye8j0xzvo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T08:47:47.000Z"
+        }
+      ],
+      "score": 0.4879,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d902f713b19f475a",
+      "title": "Od očaravajućeg pomračenja sunca do posrnulog robota sportiste: 15 najupečatljivijih fotografija iz 2026.",
+      "snippet": "Vodič istoričarke umetnosti kroz neke od najupečatljivijih fotografija godine – i kako se one nadovezuju na remek-dela iz prošlosti.",
+      "url": "https://www.bbc.com/serbian/articles/c30rr5nwgnx8o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F523b%2Flive%2F4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T07:49:08.000Z",
+      "updatedAt": "2027-01-02T07:49:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c30rr5nwgnx8o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T07:49:08.000Z"
+        }
+      ],
+      "score": 0.4059,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5ad6a3176a64998e",
+      "title": "Ubijena supruga nogometaša Jordyja Alcivara, nasred ulice u nju ispucano devet metaka",
+      "snippet": "Georka Heilyn Martinez, supruga nogometaša Independientea del Vallea Jordyja Alcivara, ubijena je u petak navečer u oružanom napadu u ekvadorskom gradu Manta. Imala je 24 godine.",
+      "url": "https://www.klix.ba/sport/nogomet/ubijena-supruga-nogometasa-jordyja-alcivara-nasred-ulice-u-nju-ispucano-devet-metaka/270102037",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102037.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:53:00.000Z",
+      "updatedAt": "2027-01-02T06:53:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/ubijena-supruga-nogometasa-jordyja-alcivara-nasred-ulice-u-nju-ispucano-devet-metaka/270102037",
+          "publishedAt": "2027-01-02T06:53:00.000Z"
+        }
+      ],
+      "score": 0.2775,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f3cfbd9b79152c0e",
+      "title": "Miralem Pjanić pokrenuo menadžersku agenciju i dao joj naziv po sinovima Edinu i Ajlanu",
+      "snippet": "Bivši reprezentativac Bosne i Hercegovine Miralem Pjanić pokrenuo je vlastitu nogometnu menadžersku agenciju EDAJ Sport Agency, što je potvrdio i objavom na svom Instagram profilu.",
+      "url": "https://www.klix.ba/sport/nogomet/miralem-pjanic-pokrenuo-menadzersku-agenciju-i-dao-joj-naziv-po-sinovima-edinu-i-ajlanu/270102035",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102035.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:34:00.000Z",
+      "updatedAt": "2027-01-02T06:34:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/miralem-pjanic-pokrenuo-menadzersku-agenciju-i-dao-joj-naziv-po-sinovima-edinu-i-ajlanu/270102035",
+          "publishedAt": "2027-01-02T06:34:00.000Z"
+        }
+      ],
+      "score": 0.264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_375f931214337a79",
+      "title": "Čuvena Amerikanka teško povređena, udario je automobil",
+      "snippet": "Lisa Stoun (64), trenerka ženske košarkaške ekipe Univerziteta Vašington iz Sent Luisa, hospitalizovana je sa povredama opasnim po život nakon što je",
+      "url": "https://nova.rs/sport/kosarka/cuvena-amerikanka-tesko-povredjena-udario-je-automobil/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798835352_profimedia-0666042754.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:57:00.000Z",
+      "updatedAt": "2027-01-01T22:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/cuvena-amerikanka-tesko-povredjena-udario-je-automobil/",
+          "publishedAt": "2027-01-01T22:57:00.000Z"
+        }
+      ],
+      "score": 0.1247,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b44e5883ab3d3037",
+      "title": "Littler i Humphries slavili u sjajnoj londonskoj večeri i zakazali klasik u polufinalu Svjetskog prvenstva",
+      "snippet": "Luke Littler i Luke Humphries sastaju se večeras u polufinalu Svjetskog prvenstva u pikadu u Londonu. To je repriza finala iz 2024.",
+      "url": "https://www.klix.ba/sport/ostali-sportovi/littler-i-humphries-slavili-u-sjajnoj-londonskoj-veceri-i-zakazali-klasik-u-polufinalu-svjetskog-prvenstva/270102034",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102034.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:31:00.000Z",
+      "updatedAt": "2027-01-02T06:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/ostali-sportovi/littler-i-humphries-slavili-u-sjajnoj-londonskoj-veceri-i-zakazali-klasik-u-polufinalu-svjetskog-prvenstva/270102034",
+          "publishedAt": "2027-01-02T06:31:00.000Z"
+        }
+      ],
+      "score": 0.262,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_618746a38c5fde0f",
+      "title": "Curry teško podnosi odlazak velikog prijatelja nakon 15 godina: \"Utrnuo sam od stvarnosti\"",
+      "snippet": "Stephen Curry govorio je u San Franciscu o odlasku dugogodišnjeg saigrača i prijatelja Draymonda Greena iz Golden State Warriorsa, nakon razmjene za Anthonyja Davisa.",
+      "url": "https://www.klix.ba/sport/kosarka/curry-tesko-podnosi-odlazak-velikog-prijatelja-nakon-15-godina-utrnuo-sam-od-stvarnosti/270102024",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102024.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:21:00.000Z",
+      "updatedAt": "2027-01-02T06:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/curry-tesko-podnosi-odlazak-velikog-prijatelja-nakon-15-godina-utrnuo-sam-od-stvarnosti/270102024",
+          "publishedAt": "2027-01-02T06:21:00.000Z"
+        }
+      ],
+      "score": 0.2554,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_846728e363823925",
+      "title": "Čudan kraj takmičenja i debakl čuvenog Slovenca",
+      "snippet": "Švajcarski ski skakač Gregor Dešvanden pobedio je na drugoj stanici 75. Novogodišnje turneje četiri skakaonice u Garmiš-Partenkirhenu, pošto je zbog j",
+      "url": "https://nova.rs/sport/sport-ostalo/cudan-kraj-takmicenja-i-debakl-cuvenog-slovenca/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798839744_profimedia-1163293966.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "updatedAt": "2027-01-01T22:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/cudan-kraj-takmicenja-i-debakl-cuvenog-slovenca/",
+          "publishedAt": "2027-01-01T22:00:00.000Z"
+        }
+      ],
+      "score": 0.1151,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d22ec0c63476a536",
+      "title": "Zbog ovoga ga vole: Pogledajte kako je Muharemović preko pola terena namjestio gol-šansu za Leeds",
+      "snippet": "Bh. reprezentativac Tarik Muharemović sjajnom loptom preko pola terena izbacio je Dominica Calvert-Lewina u izglednu priliku u pobjedi Leedsa nad Evertonom 3:1. Asistenciju mu je uskratio golman Jordan Pickford.",
+      "url": "https://www.klix.ba/sport/nogomet/zbog-ovoga-ga-vole-pogledajte-kako-je-muharemovic-preko-pola-terena-namjestio-gol-sansu-za-leeds/270102023",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102023.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:19:00.000Z",
+      "updatedAt": "2027-01-02T06:19:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/zbog-ovoga-ga-vole-pogledajte-kako-je-muharemovic-preko-pola-terena-namjestio-gol-sansu-za-leeds/270102023",
+          "publishedAt": "2027-01-02T06:19:00.000Z"
+        }
+      ],
+      "score": 0.2542,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4e528d3adb4de67a",
+      "title": "Garza ubacio 11 poena u 14. uzastopnoj pobjedi Bostona",
+      "snippet": "Boston Celticsi su u gostima savladali Utah Jazz 121:107, a bh. reprezentativac Luka Garza postigao je 11 poena za 14 minuta.",
+      "url": "https://www.klix.ba/sport/kosarka/garza-ubacio-11-poena-u-14-uzastopnoj-pobjedi-bostona/270102018",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102018.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:08:00.000Z",
+      "updatedAt": "2027-01-02T06:08:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/garza-ubacio-11-poena-u-14-uzastopnoj-pobjedi-bostona/270102018",
+          "publishedAt": "2027-01-02T06:08:00.000Z"
+        }
+      ],
+      "score": 0.2473,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f58ecb423c83379b",
+      "title": "Sergej i Al-Hilal srušili Al-Nasr u velikom derbiju i zaustavili Ronaldov pohod ka rekordu",
+      "snippet": "Al Hilal je pobedio Al Nasr rezultatom 1:0 u najvećem derbiju saudijskog fudbala i tako preuzeo još čvršću kontrolu nad trkom za titulu. Jedini pogoda",
+      "url": "https://nova.rs/sport/fudbal/sergej-i-al-hilal-srusili-al-nasr-u-velikom-derbiju-i-zaustavili-ronaldov-pohod-ka-rekordu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798834678_profimedia-1163278682.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:23:00.000Z",
+      "updatedAt": "2027-01-01T21:23:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/sergej-i-al-hilal-srusili-al-nasr-u-velikom-derbiju-i-zaustavili-ronaldov-pohod-ka-rekordu/",
+          "publishedAt": "2027-01-01T21:23:00.000Z"
+        }
+      ],
+      "score": 0.1095,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_530e3549fdb484a3",
+      "title": "Haosu u Panatinaikosu nema kraja: Željko se žalio tokom celog meča\"",
+      "snippet": "Ibrahim Kutlaj, nekadašnji košarkaš Panatinaikosa, oštro je kritikovao Silvana Fransiska zbog njegovog nastupa u porazu atinskog kluba od Fenerbahčea",
+      "url": "https://nova.rs/sport/evroliga/haosu-u-panatinaikosu-nema-kraja-zeljko-se-zalio-tokom-celog-meca/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798834248_profimedia-1162628251_1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:58:00.000Z",
+      "updatedAt": "2027-01-01T20:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/haosu-u-panatinaikosu-nema-kraja-zeljko-se-zalio-tokom-celog-meca/",
+          "publishedAt": "2027-01-01T20:58:00.000Z"
+        }
+      ],
+      "score": 0.106,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7e69d163e9507e45",
+      "title": "Muharemović i Leeds za poluvrijeme riješili Everton i ušli među četiri najbolja",
+      "snippet": "Leeds Tarika Muharemovića savladao je Everton 3:1 u 19. kolu Premier lige i skočio na četvrto mjesto. Domaći su sve riješili u prvom poluvremenu, a treći gol postigao je bivši napadač Evertona Dominic Calvert-Lewin.",
+      "url": "https://www.klix.ba/sport/nogomet/muharemovic-i-leeds-za-poluvrijeme-rijesili-everton-i-usli-medu-cetiri-najbolja/270101200",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:55:00.000Z",
+      "updatedAt": "2027-01-01T21:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/muharemovic-od-prve-minute-protiv-evertona-leeds-pobjedom-moze-medu-cetiri-najbolja/270101173",
+          "publishedAt": "2027-01-01T18:51:00.000Z"
+        }
+      ],
+      "score": 0.1016,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e89c72ca4fc6e97",
+      "title": "Sprema se nova NBA bomba, nekadašnji prvi pik na draftu bi mogao da bude trejdovan",
+      "snippet": "Orlando Medžik razmatrao je mogućnost da trejduje svoju najveću zvezdu Paola Bankera, a među klubovima koji su pokazali interesovanje za prvog pika sa",
+      "url": "https://nova.rs/sport/kosarka/sprema-se-nova-nba-bomba-nekadasnji-prvi-pik-na-draftu-bi-mogao-da-bude-trejdovan/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1762944588_1751966573-12990242.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:27:00.000Z",
+      "updatedAt": "2027-01-01T20:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sprema-se-nova-nba-bomba-nekadasnji-prvi-pik-na-draftu-bi-mogao-da-bude-trejdovan/",
+          "publishedAt": "2027-01-01T20:27:00.000Z"
+        }
+      ],
+      "score": 0.1019,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2f977fc27e1e1e29",
+      "title": "Sportska 2027. – godina kada će van terena biti važno koliko i na njemu",
+      "snippet": "Kada je u pitanju sport, 2027. godina mogla bi da bude jedna od najzanimljivijih kada su takmičenja u pitanju, ali i najvažnijih kada govorimo o buduć",
+      "url": "https://nova.rs/sport/kosarka/sportska-2027-godina-kada-ce-van-terena-biti-vazno-koliko-i-na-njemu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798832941_profimedia-1129042009.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:00:00.000Z",
+      "updatedAt": "2027-01-01T20:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sportska-2027-godina-kada-ce-van-terena-biti-vazno-koliko-i-na-njemu/",
+          "publishedAt": "2027-01-01T20:00:00.000Z"
+        }
+      ],
+      "score": 0.0985,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7f9ddbe48418de2d",
+      "title": "Navijači tražili odlazak Mostarca Marina Pušića, on u autobusu pjevušio njihovu pjesmu",
+      "snippet": "Trener Al-Ahlija rođen u Mostaru Marino Pušić pjevušio je u autobusu pjesmu kojom su navijači tražili njegov odlazak. Saudijski klub osudio je njegovo ponašanje i najavio mjere, a ekipa je potom ispustila pobjedu u 96. minuti.",
+      "url": "https://www.klix.ba/sport/nogomet/navijaci-trazili-odlazak-mostarca-marina-pusica-on-u-autobusu-pjevusio-njihovu-pjesmu/270101169",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:22:00.000Z",
+      "updatedAt": "2027-01-01T18:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/navijaci-trazili-odlazak-mostarca-marina-pusica-on-u-autobusu-pjevusio-njihovu-pjesmu/270101169",
+          "publishedAt": "2027-01-01T18:22:00.000Z"
+        }
+      ],
+      "score": 0.078,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b0faabfc56c60760",
+      "title": "Da li smo prvog dana 2027. dobili najvećeg baksuza godine: Košmaran dan za fudbalera kog Srbi dobro znaju - i to na rođendan VIDEO",
+      "snippet": "Jorgos Masuras imao je nesvakidašnje iskustvo na prvi dan 2027. godine, kada je proslavio 33. rođendan.",
+      "url": "https://nova.rs/sport/fudbal/da-li-smo-prvog-dana-2027-dobili-najveceg-baksuza-godine-kosmaran-dan-za-fudbalera-kog-srbi-dobro-znaju-i-to-na-rodjendan-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798831732_profimedia-1152419029.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:45:00.000Z",
+      "updatedAt": "2027-01-01T19:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/da-li-smo-prvog-dana-2027-dobili-najveceg-baksuza-godine-kosmaran-dan-za-fudbalera-kog-srbi-dobro-znaju-i-to-na-rodjendan-video/",
+          "publishedAt": "2027-01-01T19:45:00.000Z"
+        }
+      ],
+      "score": 0.0967,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b103b94e24e34b89",
+      "title": "Šek izazvao haos: \"Čuo sam da Jokić ide\" VIDEO",
+      "snippet": "Šakil O'Nil izazvao je veliku pažnju izjavom o mogućnosti da Nikola Jokić i Luka Dončić zaigraju zajedno u Los Anđeles Lejkersima, pošto je otkrio da",
+      "url": "https://nova.rs/sport/kosarka/sek-izazvao-haos-cuo-sam-da-jokic-ide-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764266758_h_56267334-1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:19:51.000Z",
+      "updatedAt": "2027-01-01T19:19:51.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sek-izazvao-haos-cuo-sam-da-jokic-ide-video/",
+          "publishedAt": "2027-01-01T19:19:51.000Z"
+        }
+      ],
+      "score": 0.0938,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_851d22f8277dd8f0",
+      "title": "Održana samo jedna serija u Garmišu: Slavio Dešvanden, veliki podbačaj Domena Prevca",
+      "snippet": "Drugo takmičenje novogodišnje turneje \"Četiri skakaonice\" održano je u Garmiš-Partenkirhenu.",
+      "url": "https://www.danas.rs/sport/odrzana-samo-jedna-serija-u-garmisu-slavio-desvanden-veliki-pobacaj-domena-prevca/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2F14551238-e1798820860162-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:29:16.000Z",
+      "updatedAt": "2027-01-01T16:29:16.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/odrzana-samo-jedna-serija-u-garmisu-slavio-desvanden-veliki-pobacaj-domena-prevca/",
+          "publishedAt": "2027-01-01T16:29:16.000Z"
+        }
+      ],
+      "score": 0.0775,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5217fc01aec5fae8",
+      "title": "Zaveo je Merilin Monro, a njihova ljubav trajala je kraće od jedne sezone: Život američke ikone obeležila je jedna veza",
+      "snippet": "Džozef Pol Dimađo, poznatiji kao Džo Dimađo (1914–1999), bio je jedan od najvećih igrača u istoriji bejzbola i istinska američka pop-kulturna ikona, č",
+      "url": "https://nova.rs/sport/sport-ostalo/zaveo-je-merilin-monro-a-njihova-ljubav-trajala-je-krace-od-jedne-sezone-zivot-americke-ikone-obelezila-je-jedna-veza/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798824106_profimedia-0941921282.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "updatedAt": "2027-01-01T18:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/sport-ostalo/zaveo-je-merilin-monro-a-njihova-ljubav-trajala-je-krace-od-jedne-sezone-zivot-americke-ikone-obelezila-je-jedna-veza/",
+          "publishedAt": "2027-01-01T18:00:00.000Z"
+        }
+      ],
+      "score": 0.0855,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4ddf5db0f2a1f8ba",
+      "title": "Otkriven plan Studentske liste za Zvezdu i Partizan u prvim mesecima nove vlasti",
+      "snippet": "Tanja Petrović Ropret, slavna reprezentativka Srbije u karateu i narodna poslanica iz redova Studentske liste, govorila je o budućnosti Crvene zvezde",
+      "url": "https://nova.rs/sport/fudbal/otkriven-plan-studentske-liste-za-zvezdu-i-partizan-u-prvi-mmesecima-nove-vlasti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F1%2F1798822747_PARTIZAN-ZVEZDA_42.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:16:25.000Z",
+      "updatedAt": "2027-01-01T17:16:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/otkriven-plan-studentske-liste-za-zvezdu-i-partizan-u-prvi-mmesecima-nove-vlasti/",
+          "publishedAt": "2027-01-01T17:16:25.000Z"
+        }
+      ],
+      "score": 0.0815,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

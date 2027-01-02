@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Društvo",
+  "categorySlug": "drustvo",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_44b02483283ad3df",
+      "title": "Srećna Nova godina!",
+      "snippet": "Internet portal Radio-televizije Srbije želi vam srećnu i uspešnu novu 2027. godinu.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119089/nova-godina-cestitka-rts-sajt-portal-2027.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F31%2F16%2F24%2F721%2F6244232%2Fthumbs%2F14918990%2F2027-t-01.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:16:23.000Z",
+      "updatedAt": "2027-01-01T17:55:59.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/dragi-citaoci-srecna-vam-nova-godina-mi-znamo-ko-stoji-iza-nas/",
+          "publishedAt": "2026-12-31T22:56:44.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/srecna-nova-2027-godina/",
+          "publishedAt": "2026-12-31T23:00:01.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/novogodisnja-cestitka-blica-srecna-nova-2027-godina/gy4x19r",
+          "publishedAt": "2026-12-31T23:00:21.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119089/nova-godina-cestitka-rts-sajt-portal-2027.html",
+          "publishedAt": "2026-12-31T23:16:23.000Z"
+        }
+      ],
+      "score": 0.123,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_91d4576e77e86914",
+      "title": "Ministarstvo: General Janković obišao jedinice Vojske u Kopnenoj zoni bezbednosti",
+      "snippet": "Zastupnik načelnika Generalštaba Vojske Srbije general-potpukovnik Tiosav Janković obišao je danas snage Vojske Srbije u Kopnenoj zoni bezbednosti, u odseku odgovornosti baze \"Golema čuka\" kod Bujanovca.",
+      "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2Fana_0655_1798892375-e1798897997450-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:54:04.000Z",
+      "updatedAt": "2027-01-02T13:54:04.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti/",
+          "publishedAt": "2027-01-02T13:54:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/general-jankovic-obisao-snage-vojske-srbije-u-kopnenoj-zoni-bezbednosti-video/0d379v8",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        }
+      ],
+      "score": 2.987,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9b35fccc942e8680",
+      "title": "V. d. glavnog urednika Informativnog programa RTS Milan Srdić: Pogrešno ukidati javni medijski servis",
+      "snippet": "Vršilac dužnosti glavnog urednika Informativnog programa Radio-televizije Srbije (RTS) Milan Srdić danas je u novogodišnjoj čestitki istakao da ideje",
+      "url": "https://nova.rs/vesti/drustvo/v-d-glavnog-urednika-informativnig-programa-rts-milan-srdic-pogresno-ukidati-javni-medijski-servis/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F28%2F1793219704_Milan_Srdic.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:59:32.000Z",
+      "updatedAt": "2027-01-01T15:59:32.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/milan-srdic-rts-pogresno-ukidati-javni-medijski-servis/",
+          "publishedAt": "2027-01-01T15:20:42.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119342/milan-srdic-rts.html",
+          "publishedAt": "2027-01-01T15:26:01.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/v-d-glavnog-urednika-informativnig-programa-rts-milan-srdic-pogresno-ukidati-javni-medijski-servis/",
+          "publishedAt": "2027-01-01T15:59:32.000Z"
+        }
+      ],
+      "score": 0.0919,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7ce6c6e7f5fcb4ee",
+      "title": "Beogradski Zavod za javno zdravlje: Voda u Bariču nije za piće",
+      "snippet": "Gradski zavod za javno zdravlje objavio je danas da se voda iz obrenovačkog vodovoda, sa pogona u Zabrežju, doprema i u deo naselja Barič, preko cevov",
+      "url": "https://nova.rs/vesti/drustvo/beogradski-zavod-za-javno-zdravlje-voda-u-baricu-nije-za-pice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764192574_profimedia-0456772715.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:15:13.000Z",
+      "updatedAt": "2027-01-02T13:51:49.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/beogradski-zavod-za-javno-zdravlje-voda-u-baricu-nije-za-pice/",
+          "publishedAt": "2027-01-02T12:15:13.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/upozorenje-gradskog-zavoda-voda-u-baricu-nije-za-pice-samo-je-za-tehnicku-upotrebu/nbry5qw",
+          "publishedAt": "2027-01-02T13:51:49.000Z"
+        }
+      ],
+      "score": 2.6526,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d15d7bd1828ca6a",
+      "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+      "snippet": "Putevi Srbije su danas apelovali na učesnike u saobraćaju da budu oprezni i da brzinu kretanja prilagode uslovima na putu, jer su prognozirane, za nedelju i ponedeljak, 3. i 4. januar, mestimično i obilne padavine kao i sneg.",
+      "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1000047265_b-e1795879073326-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:03:56.000Z",
+      "updatedAt": "2027-01-02T11:03:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+          "publishedAt": "2027-01-02T11:03:56.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        }
+      ],
+      "score": 0.8384,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c06781f0a724afcf",
+      "title": "Ulica otvorenog srca u slikama (FOTO)",
+      "snippet": "Novogodišnja dečja manifestacija \"Ulica otvorenog srca\" održana je danas, 1. januara, tradicionalno, u Makedonskoj i Svetogorskoj ulici u centru Beograda. Manifestacija je okupila veliki broj dece i odraslih, a imala je i humanitarni karakter za pomoć meštanima Bariča.",
+      "url": "https://www.danas.rs/vesti/drustvo/ulica-otvorenog-srca-u-slikama-foto/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FBeta-lxfdb1vveb-scaled-e1798817969297-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:57:41.000Z",
+      "updatedAt": "2027-01-01T18:36:34.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ulica-otvorenog-srca-u-slikama-foto/",
+          "publishedAt": "2027-01-01T15:57:41.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119284/ulica-otvorenog-srca-u-znaku-solidarnosti-sa-stanovnicima-barica.html",
+          "publishedAt": "2027-01-01T18:36:34.000Z"
+        }
+      ],
+      "score": 0.0991,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f48ac68cb73dd768",
+      "title": "Putevi Srbije: Smanjena vidljivost zbog magle u zemlji",
+      "snippet": "U zonama tunela Munjino Brdo i Laz, kao i Bancarevo, smanjena je danas vidljivost zbog pojave magle, saopštilo je preduzeće \"Putevi Srbije\".",
+      "url": "https://nova.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zemlji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F2%2F1770555225_Beta-ffn008jpwx.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:26:31.000Z",
+      "updatedAt": "2027-01-01T17:26:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zonama-tunela-munjino-brdo-laz-i-bancarevo/",
+          "publishedAt": "2027-01-01T17:26:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zemlji/",
+          "publishedAt": "2027-01-01T17:26:31.000Z"
+        }
+      ],
+      "score": 0.0916,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c972074702ba4300",
+      "title": "Još jedna Nova godina bez snega: U Nišu i Novom Sadu ovo je 12. uzastopni doček bez „zimskih čarolija“",
+      "snippet": "Ove godine, za novogodišnji doček temperature širom Srbije bile su znatno iznad nule, pa van planinskih krajeva snega nije bilo ni u tragovima. Kada posmatramo unazad, sneg i zimske čarolije za Novu godinu bile su daleko češća pojava nego poslednjih godina.",
+      "url": "https://www.danas.rs/vesti/drustvo/nova-godina-2027-sneg/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FBeta-84iqb0f4da-scaled-e1798828275181-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:32:12.000Z",
+      "updatedAt": "2027-01-01T18:32:12.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119047/decja-nova-godina-novi-sad-baloni-zelje.html",
+          "publishedAt": "2026-12-31T14:02:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/nova-godina-2027-sneg/",
+          "publishedAt": "2027-01-01T18:32:12.000Z"
+        }
+      ],
+      "score": 0.0986,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_75ca29373f17a0ae",
+      "title": "Policija u Valjevu uhapsila dvadesetogodišnjaka zbog sumnje da je bacio eksplozivnu napravu ispred ugostiteljskog objekta",
+      "snippet": "Policija je uhapsila L. Č. (20) zbog sumnje da je počinio krivično delo izazivanje opšte opasnosti i nedozvoljeno držanje i nošenje vatrenog oružja, municije i eksplozivnih materija, saopštila je Policijska uprava Valjevo.",
+      "url": "https://www.danas.rs/vesti/drustvo/policija-u-valjevu-uhapsila-dvadesetogodisnjaka-zbog-sumnje-da-je-bacio-eksplozivnu-napravu-ispred-ugostiteljskog-objekta/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F08%2FwEPHwmk6-e1761665324413-300x164.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:43:00.000Z",
+      "updatedAt": "2027-01-01T16:43:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapsen-mladic-zbog-bacanja-eksplozivne-naprave-na-hotel-u-ubu/",
+          "publishedAt": "2027-01-01T16:42:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/policija-u-valjevu-uhapsila-dvadesetogodisnjaka-zbog-sumnje-da-je-bacio-eksplozivnu-napravu-ispred-ugostiteljskog-objekta/",
+          "publishedAt": "2027-01-01T16:43:00.000Z"
+        }
+      ],
+      "score": 0.0874,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5188b638a226297c",
+      "title": "Pukla cev na Banjici, voda već mesec dana teče ulicom: Iz Vodovoda ne reaguju",
+      "snippet": "Voda iz napukle vodovodne cevi kod Pet solitera u beogradskom naselju Banjica već sedmicama se sliva niz ulicu i parking, a iako je kvar prijavljen u",
+      "url": "https://nova.rs/vesti/drustvo/pukla-cev-na-banjici-voda-vec-mesec-dana-tece-ulicom-iz-vodovoda-ne-reaguju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763733304_1726233217-shutterstock_2293508301-1024x683.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:24:37.000Z",
+      "updatedAt": "2027-01-02T13:24:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/pukla-cev-na-banjici-voda-vec-mesec-dana-tece-ulicom-iz-vodovoda-ne-reaguju/",
+          "publishedAt": "2027-01-02T13:24:37.000Z"
+        }
+      ],
+      "score": 1.8457,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ed9d56e8bcd21510",
+      "title": "Gradonačelnik Novog Sada: Struje i vode juče nije bilo zbog požara na trafostanicama",
+      "snippet": "Gradonačelnik Novog Sada Žarko Mićin izjavio je danas da direktor Vodovoda Uroš Lončar, niti bilo ko u tom javnom preduzeću, nisu krivi za nestanak vode u petak, 1. januara, već da je do toga došlo zbog nestanka struje prouzrokovanog požarom i havarijom na dve trafo stanice.",
+      "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-novog-sada-struje-i-vode-juce-nije-bilo-zbog-pozara-na-trafostanicama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F1-162-e1798899208670-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:14:26.000Z",
+      "updatedAt": "2027-01-02T14:14:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-novog-sada-struje-i-vode-juce-nije-bilo-zbog-pozara-na-trafostanicama/",
+          "publishedAt": "2027-01-02T14:14:26.000Z"
+        }
+      ],
+      "score": 3.0769,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a0bb3b33929a2046",
+      "title": "Podneta krivična prijava zbog hakovanja esDnevnika i prodaje podataka na dark webu",
+      "snippet": "Kompanija Medija-Networks iz Novog Sada saopštila je danas da je podnela Posebnom odeljenju za visokotehnološki kriminal (VTK) Višeg javnog tužilaštva u Beogradu krivičnu prijavu sa zahtevom za hitno procesuiranje odgovornih za \"hakerski proboj i iznošenje nacionalne baze…",
+      "url": "https://www.danas.rs/vesti/drustvo/krivicna-prijava-esdnevnik-hakovanje-dark-web/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F02%2FEs-dnevnik-pokrivalica-e1678979999307-1000x560-1-300x168.png&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:09:33.000Z",
+      "updatedAt": "2027-01-02T14:09:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/krivicna-prijava-esdnevnik-hakovanje-dark-web/",
+          "publishedAt": "2027-01-02T14:09:33.000Z"
+        }
+      ],
+      "score": 2.9019,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41d8539d2e2434ff",
+      "title": "Praznična euforija, januarsko trežnjenje – gde nam nestaje novac i kako se đavo krije u sitnim troškovima",
+      "snippet": "Pokloni, proslave, putovanja i praznične trpeze često nam isprazne novčanike mnogo pre naredne plate. Finansijski stručnjak Vladimir Vasić kaže za RTS da problem nije samo u visini primanja, već i u našim navikama.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119496/praznicna-euforija-januarsko-treznjenje--gde-nam-nestaje-novac-i-kako-se-djavo-krije-u-sitnim-troskovima.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F8%2F22%2F750%2F6246961%2Fthumbs%2F14926861%2FStednja-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:54:47.000Z",
+      "updatedAt": "2027-01-02T12:54:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119496/praznicna-euforija-januarsko-treznjenje--gde-nam-nestaje-novac-i-kako-se-djavo-krije-u-sitnim-troskovima.html",
+          "publishedAt": "2027-01-02T12:54:47.000Z"
+        }
+      ],
+      "score": 1.6144,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f48cfb41d2ebdc45",
+      "title": "Putevi Srbije: Čekanja na granicama po sat vremena",
+      "snippet": "Preduzeće \"Putevi Srbije\" saopštilo je danas da putnička vozila na graničnim prelazima Horgoš, Sremska Rača i Batrovci, na izlazu iz Srbije, čekaju po sat vremena.",
+      "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-cekanja-na-granicama-po-sat-vremena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F08%2Famss-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:59:40.000Z",
+      "updatedAt": "2027-01-02T13:59:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-na-granicnim-prelazima-nema-duzih-zadrzavanja-za-sve-kategorije-vozila/",
+          "publishedAt": "2027-01-01T18:14:07.000Z"
+        }
+      ],
+      "score": 2.5947,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_03fb89642b54a80a",
+      "title": "Vazduh danas bio loš u četiri grada, u Požegi – veoma zagađen",
+      "snippet": "Agencija za zaštitu životne sredine objavila je da je danas od 12.00 do 12.59 vazduh bio \"zagađen\" u Užicu, Kosjeriću, Pirotu i Sremskoj Mitrovici, a \"veoma zagađen\" u Požegi.",
+      "url": "https://www.danas.rs/vesti/drustvo/vazduh-danas-bio-zagazen-u-cetiri-grada-u-pozegi-veoma-zagadjen/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F03%2FUzice_Foto-Nenad-Kovacevic-e1616679571876-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:48:10.000Z",
+      "updatedAt": "2027-01-02T13:48:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vazduh-danas-bio-zagazen-u-cetiri-grada-u-pozegi-veoma-zagadjen/",
+          "publishedAt": "2027-01-02T13:48:10.000Z"
+        }
+      ],
+      "score": 2.3002,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09d91128bd072327",
+      "title": "Preminuo ugledni čačanski advokat i nekadašnji sudija Vitomir Ćalović",
+      "snippet": "Grad Čačak je ostao bez jednog od svojih uglednih advokata i nekadašnjeg sudije Vitomira Ćalovića, koji je preminuo u 87. godini života.",
+      "url": "https://www.blic.rs/vesti/drustvo/umro-advokat-vitomir-calovic-u-87-godini-ostace-upamcen-po-borbi-za-rehabilitaciju/jxw9rlb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FJQsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMGZhOWNkOTZmMThhYTBmMjk2OTY1Mzc1NTk1MTNlMC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:01:08.000Z",
+      "updatedAt": "2027-01-02T13:01:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/umro-advokat-vitomir-calovic-u-87-godini-ostace-upamcen-po-borbi-za-rehabilitaciju/jxw9rlb",
+          "publishedAt": "2027-01-02T13:01:08.000Z"
+        }
+      ],
+      "score": 1.1854,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a291077c09339a29",
+      "title": "Turistički vodiči pridružili se stanovnicima Starog grada, zatvaranjem Pariske nastaje haos",
+      "snippet": "Turistički vodiči u Beogradu upozorili su danas na niz negativnih posledica po turiste zbog najavljenih radova u Pariskoj ulici, od ponedeljka, 3. januara.",
+      "url": "https://www.danas.rs/vesti/drustvo/turisticki-vodici-pridruzili-se-stanovnicima-starog-grada-zatvaranjem-pariske-nastaje-haos/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F08%2Fradovi-gradiliste-beograd-zabranjeno-parkiranje-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:24:13.000Z",
+      "updatedAt": "2027-01-02T13:24:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/turisticki-vodici-pridruzili-se-stanovnicima-starog-grada-zatvaranjem-pariske-nastaje-haos/",
+          "publishedAt": "2027-01-02T13:24:13.000Z"
+        }
+      ],
+      "score": 1.8393,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2c4758c812e2dd1b",
+      "title": "Analiza: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice",
+      "snippet": "Bezbednost istraživačkih novinara u Srbiji tokom poslednjih nekoliko godina je na \"dnu lestvice\", saopštila je danas Asocijacija nezavisnih elektronskih medija (ANEM).",
+      "url": "https://www.danas.rs/vesti/drustvo/analiza-bezbednost-istrazivackih-novinara-u-srbiji-na-dnu-lestvice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F12%2Fshutterstock_1567784545-e1734365935903-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:23:43.000Z",
+      "updatedAt": "2027-01-02T12:23:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/analiza-bezbednost-istrazivackih-novinara-u-srbiji-na-dnu-lestvice/",
+          "publishedAt": "2027-01-02T12:23:43.000Z"
+        }
+      ],
+      "score": 1.1728,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e2558ef3c69ba1a6",
+      "title": "MSP Srbije: Građanima se ne preporučuju putovanja u 12 zemalja Bliskog istoka",
+      "snippet": "Ministarstvo spoljnih poslova Srbije preporučilo je građanima da do daljeg ne putuju u Iran, Izrael, Ujedinjene Arapske Emirate, Katar, Kuvajt, Bahrein, Saudijsku Arabiju, Jordan, Oman, Irak i Liban, za koje je na snazi crveni nivo upozorenja zbog eskalacije sukoba na Bliskom…",
+      "url": "https://www.rts.rs/vesti/drustvo/6119556/msp-srbije-gradjanima-se-ne-preporucuju-putovanja-u-12-zemalja-bliskog-istoka.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:37:10.000Z",
+      "updatedAt": "2027-01-02T11:37:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119556/msp-srbije-gradjanima-se-ne-preporucuju-putovanja-u-12-zemalja-bliskog-istoka.html",
+          "publishedAt": "2027-01-02T11:37:10.000Z"
+        }
+      ],
+      "score": 0.992,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6f95e931ec8866f0",
+      "title": "Crveni krst: Za Barič prikupljeno tri milijarde dinara, pomoć isplaćena za 525 domaćinstava",
+      "snippet": "Crveni krst Srbije objavio je da je iz donacija, na ime pomoći meštanima Barića, prikupljeno tri milijarde dinara, a da je, zaključno sa 1. januarom, za 525 domaćinstava isplaćeno 127.491.000 dinara.",
+      "url": "https://www.danas.rs/vesti/drustvo/crveni-krst-za-baric-prikupljeno-tri-milijarde-dinara-pomoc-isplacena-za-525-domacinstava/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F145192541-e1797338669763-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:00:38.000Z",
+      "updatedAt": "2027-01-02T12:00:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/crveni-krst-za-baric-prikupljeno-tri-milijarde-dinara-pomoc-isplacena-za-525-domacinstava/",
+          "publishedAt": "2027-01-02T12:00:38.000Z"
+        }
+      ],
+      "score": 1.0181,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f8ee0e7883b65224",
+      "title": "Mićin o prekidu vodosnabdevanja: Nije reč o sabotaži, već o havarijama na trafostanicama",
+      "snippet": "Gradonačelnik Novog Sada Žarko Mićin ističe da ljudi iz novosadskog Vodovoda nisu krivi za jučerašnji prekid vodosnabdevanja i odbacuje optužbe da je u pitanju sabotaža gradske vlasti, već su uzrok, kako tvrdi, požar i havarija na dve trafostanice.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119600/micin-o-prekidu-vodosnabdevanja-nije-rec-o-sabotazi-vec-o-havarijama-na-trafostanicama.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F12%2F49%2F968%2F6247513%2Fthumbs%2F14928193%2FVodovod-tt.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:30:43.000Z",
+      "updatedAt": "2027-01-02T11:30:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119600/micin-o-prekidu-vodosnabdevanja-nije-rec-o-sabotazi-vec-o-havarijama-na-trafostanicama.html",
+          "publishedAt": "2027-01-02T11:30:43.000Z"
+        }
+      ],
+      "score": 0.9587,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_579c68a6151168bb",
+      "title": "Pokret Bravo: Mićin i „Vodovod” da odgovore zašto Novi Sad i dalje nema rezervno napajanje Fabrike vode",
+      "snippet": "Građanski pokret Bravo zatražio je danas od gradonačelnika Novog Sada Žarka Mićina i rukovodstva JKP „Vodovod i kanalizacija” da javno saopšte od kada su upoznati sa problemom nedostatka rezervnog napajanja Fabrike vode i zbog čega on do danas nije rešen.",
+      "url": "https://www.danas.rs/vesti/drustvo/pokret-bravo-micin-i-vodovod-da-odgovore-zasto-novi-sad-i-dalje-nema-rezervno-napajanje-fabrike-vode/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F06%2Fviber_image_2023-08-01_15-05-05-297-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:48:01.000Z",
+      "updatedAt": "2027-01-02T11:48:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/pokret-bravo-micin-i-vodovod-da-odgovore-zasto-novi-sad-i-dalje-nema-rezervno-napajanje-fabrike-vode/",
+          "publishedAt": "2027-01-02T11:48:01.000Z"
+        }
+      ],
+      "score": 0.9474,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_33efa434c0bf0b48",
+      "title": "„Nisam rođen da bih živeo lako, već da bih postupao ispravno“: Danijel Sinani, dekan Filozofskog fakulteta Univerziteta u Beogradu, o godini za nama",
+      "snippet": "Godinu za nama obeležili su pritisci vlasti na univerzitet, a Filozofski fakultet u Beogradu našao se u samom središtu događaja, između ostalog i zbog tragedije u kojoj je stradala studentkinja tog fakulteta, a koju je režim grubo zloupotrebio za obračun sa studentskim pokretom…",
+      "url": "https://www.danas.rs/vesti/drustvo/danijel-sinani-dekan-filozofski-intervju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2019%2F10%2F0901foto-Miroslav-Dragojevic-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:01:22.000Z",
+      "updatedAt": "2027-01-02T11:01:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/danijel-sinani-dekan-filozofski-intervju/",
+          "publishedAt": "2027-01-02T11:01:22.000Z"
+        }
+      ],
+      "score": 0.7454,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_21f549de6ca2b08f",
+      "title": "U Bariču se nastavlja obnova domova",
+      "snippet": "Meštani Bariča uz pomoć volontera nastavljaju da raščišćavaju ruševine i tamo gde je to moguće, popravljaju vrata i prozore i pokrivaju krovove.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119395/baric-prva-iskra-eksplozija-sanacija.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T05:18:18.000Z",
+      "updatedAt": "2027-01-02T05:18:18.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119395/baric-prva-iskra-eksplozija-sanacija.html",
+          "publishedAt": "2027-01-02T05:18:18.000Z"
+        }
+      ],
+      "score": 0.2748,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1be40f46d7dbb424",
+      "title": "139 intervencija Hitne za samo jednu noć u Beogradu! Na javnim mestima ponovo intervenisali zbog alkohola, a OVI PACIJENTI su najviše tražili pomoć",
+      "snippet": "U Beogradu su se tokom noći dogodile dve saobraćajne nezgode, u kojima je jedna osoba lakše povređena, rečeno je u Hitnoj pomoći.",
+      "url": "https://www.blic.rs/vesti/beograd/izvestaj-hitne-pomoci-u-beogradu-dva-udesa-najvise-poziva-hronicnih-bolesnika/e5pwy29",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fj1hk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83NzlkN2U5ZDQzYmJlYTQxZDJlYTBjY2FlNWYyNDRiYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:40:03.000Z",
+      "updatedAt": "2027-01-02T06:40:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/izvestaj-hitne-pomoci-u-beogradu-dva-udesa-najvise-poziva-hronicnih-bolesnika/e5pwy29",
+          "publishedAt": "2027-01-02T06:40:03.000Z"
+        }
+      ],
+      "score": 0.2347,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3856ebb65dfb34eb",
+      "title": "\"Da mi je jedan dan da prespavam alarm... Mada, sve dobija smisao kada sam na vodi!\": Andrej (15) o putu bez prečica do zlata - ovako izgleda život posvećenog mladog sportiste",
+      "snippet": "\"U ovom sportu nema prečica. Niko ne može da izvesla kilometre koje ti nisi izveslao.",
+      "url": "https://www.blic.rs/vesti/beograd/andrej-biljic-erski-veslac-partizana-o-zlatu-i-srebru-niko-ne-moze-da-izvesla-umesto/n2qlclr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fnkhk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wYzdhYWI2OGI0NDZjOGI4ZDE1MDQ1MDdhYjljZjkzNC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:57:00.000Z",
+      "updatedAt": "2027-01-02T04:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/andrej-biljic-erski-veslac-partizana-o-zlatu-i-srebru-niko-ne-moze-da-izvesla-umesto/n2qlclr",
+          "publishedAt": "2027-01-02T04:57:00.000Z"
+        }
+      ],
+      "score": 0.1834,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f31cff653764b0d9",
+      "title": "Decembarska krnja objašnjenja, ili: treba nam još više transparentnosti",
+      "snippet": "Dugačko, ali gorko",
+      "url": "https://radar.nova.rs/drustvo/dajic-bakic-tanko-cupic-transparentnost/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F10%2FPobeda-zove-skup-studenti-Slavija-221026-foto-Filip-Kraincanic-Nova-rs-66-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:01:00.000Z",
+      "updatedAt": "2027-01-01T23:01:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/drustvo/dajic-bakic-tanko-cupic-transparentnost/",
+          "publishedAt": "2027-01-01T23:01:00.000Z"
+        }
+      ],
+      "score": 0.1254,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_babbd7b8acc40f3c",
+      "title": "MUP: Prošle godine podneto skoro 10.000 krivičnih prijava zbog narkotika",
+      "snippet": "Policija je, u periodu januar-novembar prošle godine podnela skoro 10.000 krivičnih prijava u vezi narkotika, rečeno je agenciji Beta u Ministarstvu unutrašnjih poslova (MUP).",
+      "url": "https://www.danas.rs/vesti/drustvo/mup-prosle-godine-podneto-skoro-10-000-krivicnih-prijava-zbog-narkotika/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F08%2FwEPHwmk6-e1761665324413-300x164.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:59:05.000Z",
+      "updatedAt": "2027-01-01T20:59:05.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/mup-prosle-godine-podneto-skoro-10-000-krivicnih-prijava-zbog-narkotika/",
+          "publishedAt": "2027-01-01T20:59:05.000Z"
+        }
+      ],
+      "score": 0.1061,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_301952bf423aedeb",
+      "title": "Od zgarišta do novih šuma – kako će se obnavljati Deliblatska peščara",
+      "snippet": "Požar koji je letos izbio u Deliblatskoj peščari, zahvatio je više od 12.000 hektara. Napravljen je plan sanacije, koji treba da prođe uvid javnosti i odobrenje Uprave za šume Ministarstva poljoprivrede.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119406/deliblatska-prescara-obnova.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F18%2F4%2F639%2F6246244%2Fthumbs%2F14924464%2FObnova_t.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:09:36.000Z",
+      "updatedAt": "2027-01-01T19:09:36.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119406/deliblatska-prescara-obnova.html",
+          "publishedAt": "2027-01-01T19:09:36.000Z"
+        }
+      ],
+      "score": 0.103,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b95fbf249f07e1b7",
+      "title": "Prve bebe u 2027. godini – dečaci u vođstvu, gradovi daruju novorođenčad",
+      "snippet": "U prvim sekundama 2027. godine u porodilištima širom Srbije rođene su prve bebe.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119410/prve-bebe-u-2027-godini--decaci-u-vodjstvu-gradovi-daruju-novorodjencad.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F18%2F33%2F545%2F6246262%2Fthumbs%2F14924548%2FBebe_t.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:44:09.000Z",
+      "updatedAt": "2027-01-01T18:44:09.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119410/prve-bebe-u-2027-godini--decaci-u-vodjstvu-gradovi-daruju-novorodjencad.html",
+          "publishedAt": "2027-01-01T18:44:09.000Z"
+        }
+      ],
+      "score": 0.1,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_608de9c98ceb4850",
+      "title": "(Foto) Gust smog prekrio Zaječar, vazduh izuzetno zagađen: Apel vozačima, a ovim grupama se savetuje da ne izlaze napolje",
+      "snippet": "Prema podacima mreže \"Klimerko\", kvalitet vazduha u Zaječaru prvog dana 2027. godine ocenjen je kao ekstremno zagađen, a prizori sa ulica svedoče o trenutnom stanju.",
+      "url": "https://www.blic.rs/vesti/drustvo/vazduh-u-zajecaru-izuzetno-zagadjen/1nymmw1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F-BCk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iN2Y0NzQwNTZlODBjMjFmZGJjZDdiYWUwMDU2ZDUwNC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:57:00.000Z",
+      "updatedAt": "2027-01-01T22:57:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/vazduh-u-zajecaru-izuzetno-zagadjen/1nymmw1",
+          "publishedAt": "2027-01-01T22:57:00.000Z"
+        }
+      ],
+      "score": 0.097,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c5a7e553a6948da5",
+      "title": "Normalizuje se snabdevanje strujom i vodom u Novom Sadu",
+      "snippet": "Iz novosadskog JKP \"Vodovod i kanalizacija\" saopšteno je da je, nakon jutrošnjeg zastoja, u fabrici vode \"Štrand\" uspostavljeno napajanje električnom energijom i da se vodosnabdevanje normalizuje.",
+      "url": "https://www.rts.rs/vesti/servisne-informacije/6119328/normalizuje-se-snabdevanje-strujom-i-vodom-u-novom-sadu.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:43:40.000Z",
+      "updatedAt": "2027-01-01T18:43:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/servisne-informacije/6119328/normalizuje-se-snabdevanje-strujom-i-vodom-u-novom-sadu.html",
+          "publishedAt": "2027-01-01T18:43:40.000Z"
+        }
+      ],
+      "score": 0.0999,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7adcc3d2ff4a68a7",
+      "title": "Dnevnik - Cela emisija - 31.12.2026.",
+      "snippet": "Pogledajte najnoviji Dnevnik koji se emituje na televiziji Nova, svake večeri od 19.30 sati.",
+      "url": "https://nova.rs/emisije/dnevnik-cela-emisija-31122026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F8%2F10%2F1786358485_dnevnik_9_8.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:30:00.000Z",
+      "updatedAt": "2027-01-01T19:30:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/emisije/dnevnik-cela-emisija-29122026/",
+          "publishedAt": "2026-12-30T19:30:00.000Z"
+        }
+      ],
+      "score": 0.095,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f2180790deaffd3d",
+      "title": "Advokat Savić: Nova vlast da ispuni obavezu države u slučaju ubistva gardista, nastavljamo borbu za istinu",
+      "snippet": "Punomoćnik porodica gardista Dražena Milovanovića i Dragana Jakovljevića, ubijenih pre 22 godine u Topčideru, advokat Predrag Savić izrazio je nadu da će nova vlast u Srbiji ozbiljnije pristupiti rasvetljavanju tog slučaja jer ni posle više od dve decenije nema ni osumnjičenih…",
+      "url": "https://www.rts.rs/vesti/drustvo/6119369/advokat-savic-nova-vlast-da-ispuni-obavezu-drzave-u-slucaju-ubistva-gardista-nastavljamo-borbu-za-istinu.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:14:06.000Z",
+      "updatedAt": "2027-01-01T16:14:06.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119369/advokat-savic-nova-vlast-da-ispuni-obavezu-drzave-u-slucaju-ubistva-gardista-nastavljamo-borbu-za-istinu.html",
+          "publishedAt": "2027-01-01T16:14:06.000Z"
+        }
+      ],
+      "score": 0.0848,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0dae8beeafb91477",
+      "title": "(Video) Ne vidi se prst pred okom! Gusta magla okovala auto-put između Beograda i Novog Sada: Saobraćaj otežan",
+      "snippet": "Na deonici autoputa između Beograda i Novog Sada večeras je prisutna izrazito gusta magla koja znatno otežava odvijanje saobraćaja.",
+      "url": "https://www.blic.rs/vesti/drustvo/gusta-magla-na-autoputu-beogradnovi-sad-smanjena-vidljivost-apel-vozacima/69cmdmv",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FfWik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85Mjc1MGNlNTQyN2VlNTc3YjBlOWVlN2EzNDZhM2IzNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:18:37.000Z",
+      "updatedAt": "2027-01-01T21:18:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/gusta-magla-na-autoputu-beogradnovi-sad-smanjena-vidljivost-apel-vozacima/69cmdmv",
+          "publishedAt": "2027-01-01T21:18:37.000Z"
+        }
+      ],
+      "score": 0.0847,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d87954b9e35bfce1",
+      "title": "Noć kada je Srbija prodisala: Kako smo dočekali poraz Aleksandra Vučića?",
+      "snippet": "„Želim da vas obavestim da, na osnovu uzorka, stratifikovanog, jasno je da smo mi ove izbore izgubili.",
+      "url": "https://www.danas.rs/vesti/drustvo/aleksandar-vucic-poraz-srbija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F2-103-e1795608033182-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:00:08.000Z",
+      "updatedAt": "2027-01-01T17:00:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/aleksandar-vucic-poraz-srbija/",
+          "publishedAt": "2027-01-01T17:00:08.000Z"
+        }
+      ],
+      "score": 0.0801,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7953fe9568479608",
+      "title": "Šta u psihološkom smislu znači početak Nove godine?",
+      "snippet": "Početak godine mnogi doživljavaju kao priliku da promene navike, ostvare želje i ostave iza sebe ono čime su nezadovoljni.",
+      "url": "https://www.danas.rs/vesti/drustvo/sta-u-psiholoskom-smislu-znaci-pocetak-nove-godine/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-fb4a848e37e360f3f2e23237cb0d5cc3-V_b-e1798748259567-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:36:04.000Z",
+      "updatedAt": "2027-01-01T16:36:04.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/sta-u-psiholoskom-smislu-znaci-pocetak-nove-godine/",
+          "publishedAt": "2027-01-01T16:36:04.000Z"
+        }
+      ],
+      "score": 0.0781,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a3e1f9a4faf7afde",
+      "title": "U Novom Sadu 17 minuta tišine za nastradale u tragedijama u Novom Sadu i Bariču",
+      "snippet": "Deo Novosađana okupio se na raskrsnici kod Železničke stanice, gde su, povodom 26 meseci od pada nadstrešnice, zatražili pravdu za nastradale i povređene.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119330/u-novom-sadu-17-minuta-tisine-za-nastradale-u-tragedijama-u-novom-sadu-i-baricu.html",
+      "imageUrl": null,
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T13:49:59.000Z",
+      "updatedAt": "2027-01-01T13:49:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119330/u-novom-sadu-17-minuta-tisine-za-nastradale-u-tragedijama-u-novom-sadu-i-baricu.html",
+          "publishedAt": "2027-01-01T13:49:59.000Z"
+        }
+      ],
+      "score": 0.0735,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5610c74fabf7ee5c",
+      "title": "U beogradskom porodilištu Narodni front prva beba rođena 30 sekundi posle ponoći",
+      "snippet": "Prva beba u 2027. godini u Ginkološko-akušerskoj klinici (GAK) \"Narodni front\" u Beogradu rođena je trideset sekundi nakon ponoći.",
+      "url": "https://www.danas.rs/vesti/drustvo/u-beogradskom-porodilistu-narodni-front-prva-beba-rodjena-30-sekundi-posle-ponoci/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F07%2Fbaby-1867222_1280-e1721210437118-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:53:15.000Z",
+      "updatedAt": "2027-01-01T11:17:21.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/ovo-su-novi-detalji-o-zameni-beba-u-gak-narodni-front/",
+          "publishedAt": "2026-12-31T14:14:26.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/u-beogradskom-porodilistu-narodni-front-prva-beba-rodjena-30-sekundi-posle-ponoci/",
+          "publishedAt": "2026-12-31T23:53:15.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/rodjene-prve-bebe-u-2027-godini-decak-i-devojcica-stigli-na-svet-u-prvih-30-sekundi/mgljeb2",
+          "publishedAt": "2027-01-01T00:30:18.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119209/beba.html",
+          "publishedAt": "2027-01-01T09:31:13.000Z"
+        }
+      ],
+      "score": 0.0769,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ee81a29f356bc7f2",
+      "title": "Srbija ulazi u Novu godinu, bez dočeka na trgovima – šta su spremili Beograd, Zlatibor i Novi Pazar",
+      "snippet": "Nova 2027. godina dočekuje se po restoranima, klubovima i kod kuće. Ima i gostiju iz inostranstva.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119113/nova-godina-srbija-noc-proslava-zlatibor-beograd.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-fb4a848e37e360f3f2e23237cb0d5cc3-V_b-e1798748259567-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T18:50:07.000Z",
+      "updatedAt": "2027-01-01T09:50:29.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119113/nova-godina-srbija-noc-proslava-zlatibor-beograd.html",
+          "publishedAt": "2026-12-31T18:50:07.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/bez-doceka-nove-godine-na-trgovima-sta-su-spremili-beograd-zlatibor-i-novi-pazar",
+          "publishedAt": "2026-12-31T22:33:16.358Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/slavlje-sirom-srbije-gradjani-i-docekali-novu-2027-godinu/wqrb5bk",
+          "publishedAt": "2026-12-31T23:45:32.000Z"
+        }
+      ],
+      "score": 0.0714,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

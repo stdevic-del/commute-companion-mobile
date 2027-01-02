@@ -1,0 +1,2366 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "global",
+  "category": null,
+  "categorySlug": null,
+  "totalItems": 80,
+  "items": [
+    {
+      "id": "clu_526f1ee6ded944fe",
+      "title": "SAD i Izrael izveli nove udare na Iran, uzbuna u Izraelu; Tramp: Ako Teheran napadne, biće zbrisani",
+      "snippet": "SAD i Izrael obnovili zajedničke udare na Iran, potvrdio visoki američki zvaničnik. Eksplozije u Teheranu, Mašhadu, Bandar Abasu, aktivirana iranska PVO.",
+      "url": "https://www.rts.rs/vesti/svet/6119456/iran-novi-napad-sad-izrael-idf-teheran-bandar-abas-mashad-modztaba-hamenei-donald-tramp-bliski-istok.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F0%2F3%2F838%2F6246439%2Fthumbs%2F14925343%2Fteheran.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T00:19:48.000Z",
+      "updatedAt": "2027-01-02T13:50:50.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/tri-eksplozije-odjeknule-u-iranskom-gradu-mashhadu-nema-potvrde-o-potencijalnom-americkom-udaru/270101202",
+          "publishedAt": "2027-01-01T22:33:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/eksplozije-u-teheranu-i-mashadu-nakon-trampovih-pretnji-iranu/",
+          "publishedAt": "2027-01-01T23:09:58.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119456/iran-novi-napad-sad-izrael-idf-teheran-bandar-abas-mashad-modztaba-hamenei-donald-tramp-bliski-istok.html",
+          "publishedAt": "2027-01-02T00:19:48.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sad-izrael-napadi-iran/",
+          "publishedAt": "2027-01-02T13:20:29.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/amerikanci-bacili-majku-svih-bombi-iran-uzvraca-tramp-otvorio-vrata-pakla-evakuacija/04ne6ks",
+          "publishedAt": "2027-01-02T13:50:50.000Z"
+        }
+      ],
+      "score": 3.6763,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_44b02483283ad3df",
+      "title": "Srećna Nova godina!",
+      "snippet": "Internet portal Radio-televizije Srbije želi vam srećnu i uspešnu novu 2027. godinu.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119089/nova-godina-cestitka-rts-sajt-portal-2027.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F31%2F16%2F24%2F721%2F6244232%2Fthumbs%2F14918990%2F2027-t-01.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:16:23.000Z",
+      "updatedAt": "2027-01-01T17:55:59.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/dragi-citaoci-srecna-vam-nova-godina-mi-znamo-ko-stoji-iza-nas/",
+          "publishedAt": "2026-12-31T22:56:44.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/srecna-nova-2027-godina/",
+          "publishedAt": "2026-12-31T23:00:01.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/novogodisnja-cestitka-blica-srecna-nova-2027-godina/gy4x19r",
+          "publishedAt": "2026-12-31T23:00:21.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119089/nova-godina-cestitka-rts-sajt-portal-2027.html",
+          "publishedAt": "2026-12-31T23:16:23.000Z"
+        }
+      ],
+      "score": 0.123,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_91d4576e77e86914",
+      "title": "Ministarstvo: General Janković obišao jedinice Vojske u Kopnenoj zoni bezbednosti",
+      "snippet": "Zastupnik načelnika Generalštaba Vojske Srbije general-potpukovnik Tiosav Janković obišao je danas snage Vojske Srbije u Kopnenoj zoni bezbednosti, u odseku odgovornosti baze \"Golema čuka\" kod Bujanovca.",
+      "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2Fana_0655_1798892375-e1798897997450-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:54:04.000Z",
+      "updatedAt": "2027-01-02T13:54:04.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti/",
+          "publishedAt": "2027-01-02T13:54:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/general-jankovic-obisao-jedinice-vojske-u-kopnenoj-zoni-bezbednosti",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/general-jankovic-obisao-snage-vojske-srbije-u-kopnenoj-zoni-bezbednosti-video/0d379v8",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        }
+      ],
+      "score": 2.987,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3ab7ceb0cb211021",
+      "title": "Preminula Dragana Žarevac",
+      "snippet": "Vizuelna umetnica Dragana Žarevac preminula je 1. januara u 68. godini.",
+      "url": "https://nova.rs/kultura/preminula-dragana-zarevac/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F2%2F1798897383_DRAGANA_ZAREVAC_kolor_FOTO_Ana_Meletijevic.width-1200.jpg02.jpg02.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:52:30.000Z",
+      "updatedAt": "2027-01-02T13:52:30.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/sudbine/umrla-dragana-zarevac-u-68-godini-saopstena-tuzna-vest/195gryx",
+          "publishedAt": "2027-01-02T13:26:46.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/umrla-dragana-zarevac/",
+          "publishedAt": "2027-01-02T13:36:28.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/kultura/preminula-dragana-zarevac/",
+          "publishedAt": "2027-01-02T13:52:30.000Z"
+        }
+      ],
+      "score": 2.9386,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdbf8d1cc66c98b5",
+      "title": "Tramp potvrdio napad na Iran: \"Ovo je moralo da bude urađeno mnogo ranije, Iran nikada neće imati nuklearno oružje\"",
+      "snippet": "Američki predsednik Donald Tramp potvrdio je da su Sjedinjene Američke Države pokrenule nove vojne napade na Iran, navodeći da je izvedena velika oper",
+      "url": "https://nova.rs/vesti/svet/predsednik-sad-donald-tramp-potvrdio-napad-na-iran/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F1%2F1796156906_Donalad_Tramp.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:32:03.000Z",
+      "updatedAt": "2027-01-01T23:40:22.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-potvrdio-americke-napade-na-iran-zaprijetio-teheranu-ako-napadnete-energetiku-regije-bit-cete-unisteni/270102004",
+          "publishedAt": "2027-01-01T23:27:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/predsednik-sad-donald-tramp-potvrdio-napad-na-iran/",
+          "publishedAt": "2027-01-01T23:32:03.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/donald-tramp-potvrdio-da-su-amerika-i-izrael-izveli-napade-na-iran/8d0e9hf",
+          "publishedAt": "2027-01-01T23:40:22.000Z"
+        }
+      ],
+      "score": 0.1624,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_63197e833e5474d5",
+      "title": "Isteklo novogodišnje primirje u Ukrajini",
+      "snippet": "Rat u Ukrajini – 1774. dan. Novogodišnje primirje isteklo je uz međusobne optužbe Moskve i Kijeva za brojna kršenja prekida vatre.",
+      "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6119454/rat-ukrajina-rusija-primirje-zelenski-putin-napadi.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F20%2F7%2F889%2F6246433%2Fthumbs%2F14925301%2Fprimirje.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:37:03.000Z",
+      "updatedAt": "2027-01-02T04:37:03.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/rusija-proglasila-prekid-vatre-u-ukrajini-primirje-traje-od-31-decembra-do-2-januara/t0z1v0q",
+          "publishedAt": "2026-12-30T22:49:17.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/rusija-tvrdi-ukrajinske-oruzane-snage-prekrsile-primirje-4007-puta/",
+          "publishedAt": "2027-01-01T10:26:45.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6119454/rat-ukrajina-rusija-primirje-zelenski-putin-napadi.html",
+          "publishedAt": "2027-01-02T04:37:03.000Z"
+        }
+      ],
+      "score": 0.3011,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_939043f8ac18cde8",
+      "title": "Američki obaveštajci izvestili Kongres, ne pominju da su kubanski dronovi bili pretnja po SAD",
+      "snippet": "Američke obaveštajne agencije pismom su danas izvestile Kongres da je Kuba pravila dronove najranije od 2023. godine a da je u tome postala užurbanija od prošle godine, kako bi se odbranila od potencijalnog vojnog napada SAD.",
+      "url": "https://www.danas.rs/svet/amerika-obavestajci-izvestaj-kuba/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14547302-e1798627055811-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:59:05.000Z",
+      "updatedAt": "2027-01-01T21:57:00.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/trampova-prica-o-kubanskoj-pretnji-se-raspada-sta-su-americki-obavestajci-znali-pre-bombardovanja-havane/",
+          "publishedAt": "2026-12-31T20:50:17.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/amerika-obavestajci-izvestaj-kuba/",
+          "publishedAt": "2027-01-01T16:59:05.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/americki-obavestajci-nisu-procenili-da-kuba-predstavlja-pretnju-sad-trampove-tvrdnje/xekr2ck",
+          "publishedAt": "2027-01-01T21:57:00.000Z"
+        }
+      ],
+      "score": 0.1401,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1576e0b6ff266713",
+      "title": "Vremenska prognoza za ceo januar",
+      "snippet": "Sam početak januara 2027. godine donosi prolećne temperature i do 16 stepeni, uz slabu kišu, ali se već oko 4. januara vreme u Srbiji menja, pokazuje mesečna prognoza Republičkog hidrometeorološkog zavoda (RHMZ).",
+      "url": "https://www.danas.rs/vesti/drustvo/prognoza-vreme-januar-2027-rhmz/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F01%2F1-89-e1798742768529-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T19:30:14.000Z",
+      "updatedAt": "2027-01-01T18:27:23.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6118068/vremenska-prognoza-31-decembar-2026.html",
+          "publishedAt": "2026-12-30T18:01:37.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/prognoza-vreme-januar-2027-rhmz/",
+          "publishedAt": "2026-12-31T19:30:14.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/detaljna-vremenska-prognoza-za-januar-nas-meteorolog-otkrio-vracaju-se-ledeni-dani/1xknply",
+          "publishedAt": "2026-12-31T20:44:48.000Z"
+        }
+      ],
+      "score": 0.1079,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9b35fccc942e8680",
+      "title": "V. d. glavnog urednika Informativnog programa RTS Milan Srdić: Pogrešno ukidati javni medijski servis",
+      "snippet": "Vršilac dužnosti glavnog urednika Informativnog programa Radio-televizije Srbije (RTS) Milan Srdić danas je u novogodišnjoj čestitki istakao da ideje",
+      "url": "https://nova.rs/vesti/drustvo/v-d-glavnog-urednika-informativnig-programa-rts-milan-srdic-pogresno-ukidati-javni-medijski-servis/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F28%2F1793219704_Milan_Srdic.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:59:32.000Z",
+      "updatedAt": "2027-01-01T15:59:32.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/milan-srdic-rts-pogresno-ukidati-javni-medijski-servis/",
+          "publishedAt": "2027-01-01T15:20:42.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119342/milan-srdic-rts.html",
+          "publishedAt": "2027-01-01T15:26:01.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/v-d-glavnog-urednika-informativnig-programa-rts-milan-srdic-pogresno-ukidati-javni-medijski-servis/",
+          "publishedAt": "2027-01-01T15:59:32.000Z"
+        }
+      ],
+      "score": 0.0919,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_818ce0c4ae9ca1aa",
+      "title": "SAD zvanično izašle iz UNESCO",
+      "snippet": "Sjedinjene Američke Države (SAD) povukle su se iz Organizacije Ujedinjenih nacija za obrazovanje, nauku i kulturu (UNESCO), čime ta agencija UN ostaje sa neizmirenim dugom od 757,1 milion dolara.",
+      "url": "https://www.danas.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F13406908-e1798721180489-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:13:41.000Z",
+      "updatedAt": "2027-01-02T14:13:41.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/sjedinjene-americke-drzave-zvanicno-izasle-iz-unesco/",
+          "publishedAt": "2027-01-02T14:02:08.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+          "publishedAt": "2027-01-02T14:13:41.000Z"
+        }
+      ],
+      "score": 3.3876,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_19bc1acb6bedfa12",
+      "title": "Dejan Stanković novi trener Pize",
+      "snippet": "Srpski fudbalski stručnjak Dejan Stanković, novi je trener italijanske Pize, objavili su mediji na Apeninima.",
+      "url": "https://www.danas.rs/sport/dejan-stankovic-novi-trener-pize/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F05%2Fzvezda-vojvodina-finale-3425799-e1798891470788-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:27:43.000Z",
+      "updatedAt": "2027-01-02T14:05:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/dejan-stankovic-novi-trener-pize/",
+          "publishedAt": "2027-01-02T12:27:43.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/zvanicno-dejan-stankovic-novi-trener-pise-debituje-protiv-neste/270102170",
+          "publishedAt": "2027-01-02T14:05:00.000Z"
+        }
+      ],
+      "score": 3.0593,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7ce6c6e7f5fcb4ee",
+      "title": "Beogradski Zavod za javno zdravlje: Voda u Bariču nije za piće",
+      "snippet": "Gradski zavod za javno zdravlje objavio je danas da se voda iz obrenovačkog vodovoda, sa pogona u Zabrežju, doprema i u deo naselja Barič, preko cevov",
+      "url": "https://nova.rs/vesti/drustvo/beogradski-zavod-za-javno-zdravlje-voda-u-baricu-nije-za-pice/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764192574_profimedia-0456772715.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:15:13.000Z",
+      "updatedAt": "2027-01-02T13:51:49.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/beogradski-zavod-za-javno-zdravlje-voda-u-baricu-nije-za-pice/",
+          "publishedAt": "2027-01-02T12:15:13.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/beograd/upozorenje-gradskog-zavoda-voda-u-baricu-nije-za-pice-samo-je-za-tehnicku-upotrebu/nbry5qw",
+          "publishedAt": "2027-01-02T13:51:49.000Z"
+        }
+      ],
+      "score": 2.6526,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de27da80f1549bd3",
+      "title": "Novak Đoković uputio novogodišnju poruku navijačima: Sanjajte velike snove",
+      "snippet": "Srpski teniser Novak Đoković poželeo je srećne novogodošnje praznike svojim pratiocima na društvenoj mreži Instagram.",
+      "url": "https://www.danas.rs/sport/novak-djokovic-nova-godina-cestitke/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2F14329017-e1790773511727-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:59:09.000Z",
+      "updatedAt": "2027-01-02T12:59:09.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/tenis/novogodisnja-poruka-djokovica-koju-morate-da-cujete-sanjajte-sve-je-moguce-video/",
+          "publishedAt": "2027-01-02T12:23:24.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/novak-djokovic-nova-godina-cestitke/",
+          "publishedAt": "2027-01-02T12:59:09.000Z"
+        }
+      ],
+      "score": 1.6681,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_96b2af76b44ddbee",
+      "title": "Finansijski reset posle praznika: Kako da januar ne postane najskuplji mesec?",
+      "snippet": "Praznična kupovina, pokloni, putovanja, restorani i proslave često ostave trag na kućnom budžetu i nakon što se praznična atmosfera završi.",
+      "url": "https://bizlife.rs/finansijski-reset-posle-praznika-kako-da-januar-ne-postane-najskuplji-mesec/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fbizlife.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F2148780586.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "bizlife",
+      "sourceName": "BizLife",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T10:30:00.000Z",
+      "updatedAt": "2027-01-02T13:11:44.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bizlife",
+          "name": "BizLife",
+          "url": "https://bizlife.rs/finansijski-reset-posle-praznika-kako-da-januar-ne-postane-najskuplji-mesec/",
+          "publishedAt": "2027-01-02T10:30:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/stednja-posle-praznika-6-saveta-kako-pregurati-januar/ll7rd53",
+          "publishedAt": "2027-01-02T13:11:44.000Z"
+        }
+      ],
+      "score": 1.6567,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d15d7bd1828ca6a",
+      "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+      "snippet": "Putevi Srbije su danas apelovali na učesnike u saobraćaju da budu oprezni i da brzinu kretanja prilagode uslovima na putu, jer su prognozirane, za nedelju i ponedeljak, 3. i 4. januar, mestimično i obilne padavine kao i sneg.",
+      "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1000047265_b-e1795879073326-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T11:03:56.000Z",
+      "updatedAt": "2027-01-02T11:03:56.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+          "publishedAt": "2027-01-02T11:03:56.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina",
+          "publishedAt": "2027-01-02T14:17:09.076Z"
+        }
+      ],
+      "score": 0.8384,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09a69c6a679957bc",
+      "title": "Šta je \"majka svih bombi“ koju su SAD bacile na Iran",
+      "snippet": "U novom talasu napada na Iran američke snage upotrebile su avio-bombu GBU-43/B, jedno od najmoćnijih konvencionalnih oružja u svom arsenalu. Bomba teška gotovo deset tona razvijena je 2003., a prvi put je korišćena tokom prvog mandata Donalda Trampa - u borbenim operacijama 2017.",
+      "url": "https://www.rts.rs/vesti/svet/6119465/sad-iran-majka-svih-bombi-moab-avganistan.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F6%2F11%2F988%2F6246523%2Fthumbs%2F14925595%2FMajka_svih_bombi.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:35:36.000Z",
+      "updatedAt": "2027-01-02T06:35:36.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/amerika-na-iran-bacila-majku-svih-bombi-ima-ih-samo-desetak-a-prije-ovoga-je-upotrijebljena-jednom/270102013",
+          "publishedAt": "2027-01-02T06:14:00.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119465/sad-iran-majka-svih-bombi-moab-avganistan.html",
+          "publishedAt": "2027-01-02T06:35:36.000Z"
+        }
+      ],
+      "score": 0.3645,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22a05bfdf0e8fe61",
+      "title": "Aksios: Izrael pokušao da ubije novog iranskog vrhovnog vođu Modžtabu Hamneija u napadu na Mašhad",
+      "snippet": "Izrael je pokušao da izvrši atentat na novog iranskog vrhovnog vođu Modžtabu Hamneija u gradu Mašhadu, na severoistoku Irana, tvrde tri izvora upoznat",
+      "url": "https://nova.rs/vesti/svet/izrael-pokusao-da-ubije-novog-iranskog-vrhovnog-vodju-modztabu-hamneija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F29%2F1795962901_14323957.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:19:22.000Z",
+      "updatedAt": "2027-01-01T23:19:22.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/amerika-i-izrael-pokrenuli-napad-na-iran-odjekuju-eksplozije-u-nekoliko-gradova/jjqglc4",
+          "publishedAt": "2027-01-01T23:11:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/izrael-pokusao-da-ubije-novog-iranskog-vrhovnog-vodju-modztabu-hamneija/",
+          "publishedAt": "2027-01-01T23:19:22.000Z"
+        }
+      ],
+      "score": 0.1431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_087f50573c17a891",
+      "title": "Izraelsko-američki udari na Iran mogli bi potrajati danima: Trump odluku donio još 22. decembra",
+      "snippet": "Donald Trump je odluku o obnovi velikih udara na Iran donio u četvrtak navečer, iste večeri kad je novinarima govorio da napad ne predstoji. Izraelski izvori tvrde da je operacija dogovorena još 22. decembra, na njegovom sastanku s premijerom Gadijem Eisenkotom.",
+      "url": "https://www.klix.ba/vijesti/svijet/izraelsko-americki-udari-na-iran-mogli-bi-potrajati-danima-trump-odluku-donio-jos-22-decembra/270102011",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102011.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T00:17:00.000Z",
+      "updatedAt": "2027-01-02T00:17:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-razmatra-da-obnovi-napade-na-iran-izrael-u-visokoj-pripravnosti/v7426kt",
+          "publishedAt": "2026-12-31T08:52:18.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/izrael-u-punoj-pripravnosti-dok-se-ocekuje-trumpova-odluka-o-napadu-na-iran/270101172",
+          "publishedAt": "2027-01-01T18:50:00.000Z"
+        }
+      ],
+      "score": 0.1406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2ad61a3f2eb525bb",
+      "title": "Mađarski premijer upozorio da bi EU bez promena mogla da izgubi globalni uticaj",
+      "snippet": "Mađarski premijer Peter Mađar ocenio je u novogodišnjoj poruci da je Evropskoj uniji (EU) potrebna obnova, jer u suprotnom rizikuje da izgubi nekadašnji značaj i sposobnost da utiče na globalne procese i sopstvenu budućnost, prenosi danas Ria novosti.",
+      "url": "https://www.danas.rs/svet/madjarski-premijer-upozorio-da-bi-eu-bez-promena-mogla-da-izgubi-globalni-uticaj/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2F1301foto-EPA-BOGLARKA-BODNAR-HUNGARY-OUTHUNGARY-OUT-e1777559141759-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:42:08.000Z",
+      "updatedAt": "2027-01-01T22:42:08.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/novogodisnja-poruka-petera-madjara-eu-mora-da-se-obnovi/8wvnb8p",
+          "publishedAt": "2027-01-01T22:21:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/madjarski-premijer-upozorio-da-bi-eu-bez-promena-mogla-da-izgubi-globalni-uticaj/",
+          "publishedAt": "2027-01-01T22:42:08.000Z"
+        }
+      ],
+      "score": 0.1356,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_843b8e6f22289f71",
+      "title": "Aik banka odgovorila na navode o sajber napadima: Sve digitalne usluge dostupne klijentima",
+      "snippet": "Aik banka demantovala je danas da je zaključala svoje digitalno bankarstvo, navodeći da su usluge elektronskog i mobilnog bankarstva za građane i privredu, kao i mogućnost onlajn otvaranja računa, dostupne i funkcionišu neometano.",
+      "url": "https://www.danas.rs/vesti/ekonomija/aik-banka-odgovorila-na-navode-o-sajber-napadima-sve-digitalne-usluge-dostupne-klijentima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F01%2F1-136-e1769434196949-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:56:24.000Z",
+      "updatedAt": "2027-01-01T21:56:24.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/biznis/sajber-napadi-na-banke-u-srbiji/",
+          "publishedAt": "2027-01-01T16:08:57.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/aik-banka-odgovorila-na-navode-o-sajber-napadima-sve-digitalne-usluge-dostupne-klijentima/",
+          "publishedAt": "2027-01-01T21:56:24.000Z"
+        }
+      ],
+      "score": 0.1273,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ddeac56c7cab5009",
+      "title": "Prve fotografije eksplozije kamiona na Menhetnu: Razneta prikolica, najmanje osmoro povređenih FOTO",
+      "snippet": "Najmanje osam osoba povređeno je u eksploziji malog kamiona na Menhetnu u Njujorku, a prve fotografije sa mesta incidenta pokazuju razmere oštećenja n",
+      "url": "https://nova.rs/vesti/svet/pogledajte-prve-fotografije-sa-mesta-eksplozije-kamiona-na-menhetnu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763980061_h_56143088.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:39:52.000Z",
+      "updatedAt": "2027-01-01T21:39:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/mali-kamion-eksplodirao-na-menhetnu-osmoro-povredjenih/",
+          "publishedAt": "2027-01-01T21:24:45.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/pogledajte-prve-fotografije-sa-mesta-eksplozije-kamiona-na-menhetnu/",
+          "publishedAt": "2027-01-01T21:39:52.000Z"
+        }
+      ],
+      "score": 0.1244,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fca2feab6a1044f9",
+      "title": "'La Bamba': Preminuo Lui Peres, jedan od osnivača grupe Los Lobos",
+      "snippet": "Američki kantautor i gitarista bio je jedan od osnivača benda koji je pre četiri decenije, verzijom čuvene meksičke narodne pesme, stekao planetarnu popularnost.",
+      "url": "https://www.bbc.com/serbian/articles/c62kkqg55n3ko/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fa784%2Flive%2Fb840a050-05d6-11f2-8284-810c579fb08b.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:23:53.000Z",
+      "updatedAt": "2027-01-01T19:42:20.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c62kkqg55n3ko/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T18:23:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/preminuo-lui-perez-jedan-od-osnivaca-grupe-los-lobos/",
+          "publishedAt": "2027-01-01T19:42:20.000Z"
+        }
+      ],
+      "score": 0.1178,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b1132d573de4b76b",
+      "title": "Brazilski fudbaler Artur Sales preminuo u 25. godini",
+      "snippet": "Brazilski fudbaler Artur Sales umro je danas u 25. godini, nakon što je u decembru doživeo tešku povredu glave tokom treninga, saopštio je njegov klub iz Južne Afrike Mamelodi Sandauns.",
+      "url": "https://www.danas.rs/sport/brazilski-fudbaler-artur-sales-umro-u-25-godini/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FArtur-Sales-300x227.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:11:42.000Z",
+      "updatedAt": "2027-01-01T20:11:42.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/fudbal/uzasna-vest-potresla-fudbal-preminuo-fudbaler-ciju-sudbinu-je-pratio-citav-svet/",
+          "publishedAt": "2027-01-01T16:31:01.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/brazilski-fudbaler-artur-sales-umro-u-25-godini/",
+          "publishedAt": "2027-01-01T20:11:42.000Z"
+        }
+      ],
+      "score": 0.111,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_82887ed9bc9b8988",
+      "title": "U saudijskom vazdušnom napadu na Jemen ubijeno 11 osoba, 17 povređenih",
+      "snippet": "Najmanje 11 osoba danas je ubijeno, a 17 ranjeno u saudijskom vazdušnom napadu na stambene objekte u krugu fabrike cementa severno od glavnog grada Je",
+      "url": "https://nova.rs/vesti/svet/u-saudijskom-vazdusnom-napadu-na-jemen-ubijeno-11-osoba/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768867790_1746539542-13019669.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:37:55.000Z",
+      "updatedAt": "2027-01-01T19:37:55.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/televizija-al-masira-najmanje-11-poginulih-u-saudijskom-napadu-na-stambene-objekte-u-jemenu/",
+          "publishedAt": "2027-01-01T19:17:34.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/u-saudijskom-vazdusnom-napadu-na-jemen-ubijeno-11-osoba/",
+          "publishedAt": "2027-01-01T19:37:55.000Z"
+        }
+      ],
+      "score": 0.1065,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7bdd465704281e6b",
+      "title": "Dečak (10) iz Bora petarda eksplodirala u ruci: Ima povrede leve šake i svih prstiju",
+      "snippet": "Dečak (10) iz Bora primljen je u Klinički centar Niš nakon što mu je petarda eksplodirala u ruci.",
+      "url": "https://nova.rs/vesti/hronika/decak-10-iz-bora-petarda-eksplodirala-u-ruci/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763974748_1671702554-shutterstock_1887436240.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:39:04.000Z",
+      "updatedAt": "2027-01-01T18:39:04.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/decaku-10-iz-bora-eksplodirala-petarda-u-ruci-hitno-operisan/w60zex1",
+          "publishedAt": "2027-01-01T18:26:20.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/decak-10-iz-bora-petarda-eksplodirala-u-ruci/",
+          "publishedAt": "2027-01-01T18:39:04.000Z"
+        }
+      ],
+      "score": 0.0994,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c06781f0a724afcf",
+      "title": "Ulica otvorenog srca u slikama (FOTO)",
+      "snippet": "Novogodišnja dečja manifestacija \"Ulica otvorenog srca\" održana je danas, 1. januara, tradicionalno, u Makedonskoj i Svetogorskoj ulici u centru Beograda. Manifestacija je okupila veliki broj dece i odraslih, a imala je i humanitarni karakter za pomoć meštanima Bariča.",
+      "url": "https://www.danas.rs/vesti/drustvo/ulica-otvorenog-srca-u-slikama-foto/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FBeta-lxfdb1vveb-scaled-e1798817969297-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:57:41.000Z",
+      "updatedAt": "2027-01-01T18:36:34.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/ulica-otvorenog-srca-u-slikama-foto/",
+          "publishedAt": "2027-01-01T15:57:41.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119284/ulica-otvorenog-srca-u-znaku-solidarnosti-sa-stanovnicima-barica.html",
+          "publishedAt": "2027-01-01T18:36:34.000Z"
+        }
+      ],
+      "score": 0.0991,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c972074702ba4300",
+      "title": "Još jedna Nova godina bez snega: U Nišu i Novom Sadu ovo je 12. uzastopni doček bez „zimskih čarolija“",
+      "snippet": "Ove godine, za novogodišnji doček temperature širom Srbije bile su znatno iznad nule, pa van planinskih krajeva snega nije bilo ni u tragovima. Kada posmatramo unazad, sneg i zimske čarolije za Novu godinu bile su daleko češća pojava nego poslednjih godina.",
+      "url": "https://www.danas.rs/vesti/drustvo/nova-godina-2027-sneg/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2FBeta-84iqb0f4da-scaled-e1798828275181-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:32:12.000Z",
+      "updatedAt": "2027-01-01T18:32:12.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119047/decja-nova-godina-novi-sad-baloni-zelje.html",
+          "publishedAt": "2026-12-31T14:02:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/nova-godina-2027-sneg/",
+          "publishedAt": "2027-01-01T18:32:12.000Z"
+        }
+      ],
+      "score": 0.0986,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a2dc26807010b985",
+      "title": "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nesreći u Resniku",
+      "snippet": "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nezgodi koja se danas dogodila u Resniku, kada je automobil sleteo sa puta.",
+      "url": "https://nova.rs/vesti/hronika/cetiri-osobe-medju-kojima-i-dvoje-dece-povredjene-su-u-saobracajnoj-nesreci-u-resniku/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F21%2F1797850227_arh_jc2fa_Beta-ia034t8xkq.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:26:46.000Z",
+      "updatedAt": "2027-01-01T17:26:46.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/teska-saobracajna-nesreca-u-resniku-ima-povredjenih-vatrogasci-sekli-vozilo-da-ih/cx6mvtg",
+          "publishedAt": "2027-01-01T16:55:24.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/cetiri-osobe-medju-kojima-i-dvoje-dece-povredjene-su-u-saobracajnoj-nesreci-u-resniku/",
+          "publishedAt": "2027-01-01T17:26:46.000Z"
+        }
+      ],
+      "score": 0.0916,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e986c0bfd8b682e",
+      "title": "Zelenski očekuje ubrzanje pregovora o pristupanju Ukrajine EU tokom predsedavanja Litvanije",
+      "snippet": "Predsednik Ukrajine Volodimir Zelenski razgovarao je sa predsednikom Litvanije Gitanasom Nausedom o mogućnostima ubrzanja ukrajinskog procesa evropskih integracija tokom litvanskog predsedavanja Savetom Evropske unije, koje je počelo danas.",
+      "url": "https://www.danas.rs/svet/zelenski-ocekuje-ubrzanje-pregovora-o-pristupanju-ukrajine-eu-tokom-predsedavanja-litvanije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2F14313288-1-e1790598241531-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:26:50.000Z",
+      "updatedAt": "2027-01-01T18:26:50.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119119/litvanija-predsedavanje-eu.html",
+          "publishedAt": "2027-01-01T11:02:41.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/zelenski-ocekuje-ubrzanje-pregovora-o-pristupanju-ukrajine-eu-tokom-predsedavanja-litvanije/",
+          "publishedAt": "2027-01-01T18:26:50.000Z"
+        }
+      ],
+      "score": 0.098,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f48ac68cb73dd768",
+      "title": "Putevi Srbije: Smanjena vidljivost zbog magle u zemlji",
+      "snippet": "U zonama tunela Munjino Brdo i Laz, kao i Bancarevo, smanjena je danas vidljivost zbog pojave magle, saopštilo je preduzeće \"Putevi Srbije\".",
+      "url": "https://nova.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zemlji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F2%2F1770555225_Beta-ffn008jpwx.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:26:31.000Z",
+      "updatedAt": "2027-01-01T17:26:31.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zonama-tunela-munjino-brdo-laz-i-bancarevo/",
+          "publishedAt": "2027-01-01T17:26:07.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zemlji/",
+          "publishedAt": "2027-01-01T17:26:31.000Z"
+        }
+      ],
+      "score": 0.0916,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_66e0d20e099f4933",
+      "title": "Studentska lista: Protiv studenata se vode zlonamerne medijske kampanje",
+      "snippet": "Studentska lista saopštila je danas da su studenti izloženi pretnjama i da se njihova imena i fotografije \"zloupotrebljavaju u medijima\".",
+      "url": "https://www.danas.rs/vesti/politika/studentska-lista-protiv-studenata-se-vode-zlonamerne-medijske-kampanje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1-161-e1795173107288-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:44:17.000Z",
+      "updatedAt": "2027-01-01T16:48:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/studentska-lista-protiv-studenata-se-vode-zlonamerne-medijske-kampanje/",
+          "publishedAt": "2027-01-01T15:44:17.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6119386/studentska-lista-nedopustivo-da-studenti-budu-izlozeni-progonu-i-strahuju-za-bezbednost.html",
+          "publishedAt": "2027-01-01T16:48:21.000Z"
+        }
+      ],
+      "score": 0.0879,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_75ca29373f17a0ae",
+      "title": "Policija u Valjevu uhapsila dvadesetogodišnjaka zbog sumnje da je bacio eksplozivnu napravu ispred ugostiteljskog objekta",
+      "snippet": "Policija je uhapsila L. Č. (20) zbog sumnje da je počinio krivično delo izazivanje opšte opasnosti i nedozvoljeno držanje i nošenje vatrenog oružja, municije i eksplozivnih materija, saopštila je Policijska uprava Valjevo.",
+      "url": "https://www.danas.rs/vesti/drustvo/policija-u-valjevu-uhapsila-dvadesetogodisnjaka-zbog-sumnje-da-je-bacio-eksplozivnu-napravu-ispred-ugostiteljskog-objekta/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F08%2FwEPHwmk6-e1761665324413-300x164.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:43:00.000Z",
+      "updatedAt": "2027-01-01T16:43:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/uhapsen-mladic-zbog-bacanja-eksplozivne-naprave-na-hotel-u-ubu/",
+          "publishedAt": "2027-01-01T16:42:13.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/policija-u-valjevu-uhapsila-dvadesetogodisnjaka-zbog-sumnje-da-je-bacio-eksplozivnu-napravu-ispred-ugostiteljskog-objekta/",
+          "publishedAt": "2027-01-01T16:43:00.000Z"
+        }
+      ],
+      "score": 0.0874,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ca89d278aa579839",
+      "title": "Trojica mladića povređena nožem kod Merošine, uhapšena dvojica osumnjičenih",
+      "snippet": "Dvojica muškaraca uhapšena zbog sumnje da su noćas, ispred jednog ugostiteljskog objekta u okolini Merošine, nožem naneli povrede trojici mladića. Povređeni mladići su nakon ukazane lekarske pomoći u Nišu otpušteni na kućno lečenje.",
+      "url": "https://www.rts.rs/vesti/hronika/6119354/merosina-mladici-povrede-.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T14:45:40.000Z",
+      "updatedAt": "2027-01-01T14:45:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119354/merosina-mladici-povrede-.html",
+          "publishedAt": "2027-01-01T14:45:40.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/trojica-mladica-povredjena-nozem-kod-merosine-uhapsena-dvojica-osumnjicenih",
+          "publishedAt": "2027-01-01T18:55:47.250Z"
+        }
+      ],
+      "score": 0.0853,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d726fe14c9f2d273",
+      "title": "U Srbiji od danas veća cena putarina na auto-putevima",
+      "snippet": "Putarine na auto-putevima u Srbiji od danas su veće za oko četiri odsto, određeno je novim cenovnikom Puteva Srbije.Putevi Srbije su, prema zakonu, korigovali cene zbog redovnog godišnjeg usklađivanja naknada za korišćenje javnih dobara.",
+      "url": "https://www.danas.rs/vesti/ekonomija/u-srbiji-od-danas-veca-cena-putarina-na-auto-putevima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F06%2Fshutterstock_1918255733-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:41:45.000Z",
+      "updatedAt": "2027-01-01T14:51:39.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/ekonomija/u-srbiji-od-danas-veca-cena-putarina-na-auto-putevima/",
+          "publishedAt": "2027-01-01T09:41:45.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ekonomija/6119315/vece-cene-putarina-na-auto-putevima-u-srbiji.html",
+          "publishedAt": "2027-01-01T14:51:39.000Z"
+        }
+      ],
+      "score": 0.078,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_924002595b5da471",
+      "title": "SAD i Izrael pokrenuli talas napada na Iran, Teheran uzvratio širom regiona – šta znamo do sada",
+      "snippet": "Amerika je saopštila da je na Iran bacila „majku svih bombi”, za koju se tvrdi da je njihovo najmoćnije nenuklearno ubojno sredstvo.",
+      "url": "https://www.bbc.com/serbian/articles/cmqll27dvywxo/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F4ca7%2Flive%2F02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:12:52.000Z",
+      "updatedAt": "2027-01-02T14:12:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmqll27dvywxo/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T14:12:52.000Z"
+        }
+      ],
+      "score": 3.3543,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_db43e7f286a9f8be",
+      "title": "Rafael Benitez novi trener fudbalera Ipsviča",
+      "snippet": "Španski fudbalski stručnjak Rafael Benitez novi je trener Ipsviča, saopštio je engleski klub.",
+      "url": "https://www.danas.rs/sport/rafael-benitez-ipsvic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2F14278459-e1798896183759-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:15:57.000Z",
+      "updatedAt": "2027-01-02T14:15:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/rafael-benitez-ipsvic/",
+          "publishedAt": "2027-01-02T14:15:57.000Z"
+        }
+      ],
+      "score": 3.1348,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b2573018048371c",
+      "title": "Šta je potrebno da Jokić i Dončić igraju zajedno? Insajder sve otkrio",
+      "snippet": "NBA insajder Jovan Buha ocenio je da bi potencijalno udruživanje Nikole Jokića i Luke Dončića u Los Anđeles Lejkersima bilo ostvarivo isključivo ako b",
+      "url": "https://nova.rs/sport/kosarka/sta-je-potrebno-da-jokic-i-doncic-igraju-zajedno-insajder-sve-otkrio/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F3%2F1773560866_profimedia-1083077133.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:15:00.000Z",
+      "updatedAt": "2027-01-02T14:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/kosarka/sta-je-potrebno-da-jokic-i-doncic-igraju-zajedno-insajder-sve-otkrio/",
+          "publishedAt": "2027-01-02T14:15:00.000Z"
+        }
+      ],
+      "score": 3.0983,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ed9d56e8bcd21510",
+      "title": "Gradonačelnik Novog Sada: Struje i vode juče nije bilo zbog požara na trafostanicama",
+      "snippet": "Gradonačelnik Novog Sada Žarko Mićin izjavio je danas da direktor Vodovoda Uroš Lončar, niti bilo ko u tom javnom preduzeću, nisu krivi za nestanak vode u petak, 1. januara, već da je do toga došlo zbog nestanka struje prouzrokovanog požarom i havarijom na dve trafo stanice.",
+      "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-novog-sada-struje-i-vode-juce-nije-bilo-zbog-pozara-na-trafostanicama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F1-162-e1798899208670-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:14:26.000Z",
+      "updatedAt": "2027-01-02T14:14:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-novog-sada-struje-i-vode-juce-nije-bilo-zbog-pozara-na-trafostanicama/",
+          "publishedAt": "2027-01-02T14:14:26.000Z"
+        }
+      ],
+      "score": 3.0769,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a0bb3b33929a2046",
+      "title": "Podneta krivična prijava zbog hakovanja esDnevnika i prodaje podataka na dark webu",
+      "snippet": "Kompanija Medija-Networks iz Novog Sada saopštila je danas da je podnela Posebnom odeljenju za visokotehnološki kriminal (VTK) Višeg javnog tužilaštva u Beogradu krivičnu prijavu sa zahtevom za hitno procesuiranje odgovornih za \"hakerski proboj i iznošenje nacionalne baze…",
+      "url": "https://www.danas.rs/vesti/drustvo/krivicna-prijava-esdnevnik-hakovanje-dark-web/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F02%2FEs-dnevnik-pokrivalica-e1678979999307-1000x560-1-300x168.png&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:09:33.000Z",
+      "updatedAt": "2027-01-02T14:09:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/krivicna-prijava-esdnevnik-hakovanje-dark-web/",
+          "publishedAt": "2027-01-02T14:09:33.000Z"
+        }
+      ],
+      "score": 2.9019,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3e2df4f4e3edaf79",
+      "title": "Uz Jalilija ubijen i Bagheri Kani: Jedna noć Iranu odnijela dvojicu nuklearnih pregovarača",
+      "snippet": "Godinama je bio desna ruka Saeeda Jalilija, a onda je i sam sjeo na njegovo mjesto za pregovaračkim stolom. Ali Bagheri Kani (59), zamjenik sekretara iranskog Vrhovnog vijeća za nacionalnu sigurnost, ubijen je u istim američko-izraelskim udarima kao i Jalili.",
+      "url": "https://www.klix.ba/vijesti/svijet/uz-jalilija-ubijen-i-bagheri-kani-jedna-noc-iranu-odnijela-dvojicu-nuklearnih-pregovaraca/270102129",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102129.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:02:00.000Z",
+      "updatedAt": "2027-01-02T14:02:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/uz-jalilija-ubijen-i-bagheri-kani-jedna-noc-iranu-odnijela-dvojicu-nuklearnih-pregovaraca/270102129",
+          "publishedAt": "2027-01-02T14:02:00.000Z"
+        }
+      ],
+      "score": 2.3664,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f48cfb41d2ebdc45",
+      "title": "Putevi Srbije: Čekanja na granicama po sat vremena",
+      "snippet": "Preduzeće \"Putevi Srbije\" saopštilo je danas da putnička vozila na graničnim prelazima Horgoš, Sremska Rača i Batrovci, na izlazu iz Srbije, čekaju po sat vremena.",
+      "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-cekanja-na-granicama-po-sat-vremena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F08%2Famss-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:59:40.000Z",
+      "updatedAt": "2027-01-02T13:59:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-na-granicnim-prelazima-nema-duzih-zadrzavanja-za-sve-kategorije-vozila/",
+          "publishedAt": "2027-01-01T18:14:07.000Z"
+        }
+      ],
+      "score": 2.5947,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c13ae9273a44e62d",
+      "title": "INTERVJU Kokan Mladenović: Dužni smo studentima da ne prokockamo i njihovu pobedu",
+      "snippet": "Poželeo bih nam da u Novoj 2027. prestanemo da budemo narod koji neprestano živi u nekim istorijskim vremenima, na nekim istorijskim raskršćima, pred nekim istorijskim odlukama.",
+      "url": "https://www.danas.rs/kultura/intervju-kokan-mladenovic-reditelj-studenti-pobeda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F05%2FKokan-Mladenovic-foto-Vesna-Lalic-Radar-300x168.webp&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:55:38.000Z",
+      "updatedAt": "2027-01-02T13:55:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/intervju-kokan-mladenovic-reditelj-studenti-pobeda/",
+          "publishedAt": "2027-01-02T13:55:38.000Z"
+        }
+      ],
+      "score": 2.4846,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f69b8f5fa995348c",
+      "title": "Prvi voz na vodonik u Rusiji spreman: Bez štetnih gasova, evo kada kreće",
+      "snippet": "Prvi putnički voz na vodonik trebalo bi da se pojavi u Rusiji ove godine, a planirano je da 2027. dobije sertifikat o usaglašenosti i bude pušten u probni rad, saopštile su danas Ruske železnice.",
+      "url": "https://www.blic.rs/biznis/prvi-voz-na-vodonik-u-rusiji-bez-stetnih-gasova-evo-kada-krece/h28jgg9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Flekk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MjY4NjY1MDdjYjNkMDQ1ZmNmMTQ2N2JhYWNkZDlkZS5qcGVnkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:12:58.000Z",
+      "updatedAt": "2027-01-02T14:12:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/prvi-voz-na-vodonik-u-rusiji-bez-stetnih-gasova-evo-kada-krece/h28jgg9",
+          "publishedAt": "2027-01-02T14:12:58.000Z"
+        }
+      ],
+      "score": 2.3508,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ad11f8309fa1bbcf",
+      "title": "Amerikanci objavili snimak današnjih napada na Iran",
+      "snippet": "Američka vojska objavila je videosnimak na kojem se, prema njenoj tvrdnji, vide novi napadi na Iran. Sjedinjene Američke Države i Izrael su danas, nakon višemjesečnog zatišja, ponovo napali Iran, a Teheran je uzvratio raketama i dronovima širom Bliskog istoka.",
+      "url": "https://www.klix.ba/vijesti/svijet/amerikanci-objavili-snimak-danasnjih-napada-na-iran/270102165",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102165.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:00:00.000Z",
+      "updatedAt": "2027-01-02T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/izraelska-vojska-objavila-sta-su-ciljevi-napada-u-iranu-gadali-vojne-komandante-raketne-lansere-i-pvo/270102006",
+          "publishedAt": "2027-01-01T23:36:00.000Z"
+        }
+      ],
+      "score": 2.3148,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_03fb89642b54a80a",
+      "title": "Vazduh danas bio loš u četiri grada, u Požegi – veoma zagađen",
+      "snippet": "Agencija za zaštitu životne sredine objavila je da je danas od 12.00 do 12.59 vazduh bio \"zagađen\" u Užicu, Kosjeriću, Pirotu i Sremskoj Mitrovici, a \"veoma zagađen\" u Požegi.",
+      "url": "https://www.danas.rs/vesti/drustvo/vazduh-danas-bio-zagazen-u-cetiri-grada-u-pozegi-veoma-zagadjen/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2021%2F03%2FUzice_Foto-Nenad-Kovacevic-e1616679571876-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:48:10.000Z",
+      "updatedAt": "2027-01-02T13:48:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/vazduh-danas-bio-zagazen-u-cetiri-grada-u-pozegi-veoma-zagadjen/",
+          "publishedAt": "2027-01-02T13:48:10.000Z"
+        }
+      ],
+      "score": 2.3002,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c849471feeb8f753",
+      "title": "\"Sirena je aktivirana u 1:23, za nama je neprospavana noć\" Počasni konzul Srbije u Izraelu: 134 osobe su povređene na putu ka skloništu",
+      "snippet": "Počasni konzul Srbije u Izraelu Aleksandar Nikolić izjavio je danas da tokom iranskih protivnapada na izraelske i američke vojne ciljeve nije bilo direktnih udara na stambene objekte, ali da su dve osobe teže, a jedna lakše povređene.",
+      "url": "https://www.blic.rs/vesti/politika/pocasni-konzul-srbije-u-izraelu-sirena-je-aktivirana-u-123-za-nama-je-neprospavana/73wpl4h",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FwOmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MTUzOTQ0ODA4ODE0MGMzNjM1ZDBhNDllOWQ2OTc3ZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:10:58.000Z",
+      "updatedAt": "2027-01-02T14:10:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/pocasni-konzul-srbije-u-izraelu-sirena-je-aktivirana-u-123-za-nama-je-neprospavana/73wpl4h",
+          "publishedAt": "2027-01-02T14:10:58.000Z"
+        }
+      ],
+      "score": 2.2952,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_691a44e69ede5be4",
+      "title": "El-Sayed će položiti zakletvu uz 220 godina staro izdanje Kur'ana, a Flanagan na Bibliji na jeziku Ojibwe",
+      "snippet": "Novoizabrani američki senatori Abdul El-Sayed iz Michigana i Peggy Flanagan iz Minnesote položit će u nedjelju svečane zakletve uz rijetke vjerske tekstove.",
+      "url": "https://www.klix.ba/vijesti/svijet/el-sayed-ce-poloziti-zakletvu-uz-220-godina-staro-izdanje-kurana-a-flanagan-na-bibliji-na-jeziku-ojibwe/270102167",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102167.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:58:00.000Z",
+      "updatedAt": "2027-01-02T13:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/el-sayed-ce-poloziti-zakletvu-uz-220-godina-staro-izdanje-kurana-a-flanagan-na-bibliji-na-jeziku-ojibwe/270102167",
+          "publishedAt": "2027-01-02T13:58:00.000Z"
+        }
+      ],
+      "score": 2.2651,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fe64f7bd9689ed2f",
+      "title": "Predsednik Košarkaškog saveza Srbije Nebojša Čović sumirao košarkašku 2026. godinu",
+      "snippet": "Predsednik Košarkaškog saveza Srbije Nebojša Čović sumirao je košarkašku 2026. godinu, osvrnuo se na rezultate reprezentativnih selekcija i istakao prioritete i očekivanja u 2027.",
+      "url": "https://www.danas.rs/sport/nebojsa-covic-kosarkaska-2026-godina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fserbia-italy-78423926-e1796743598497-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:41:56.000Z",
+      "updatedAt": "2027-01-02T13:41:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/sport/nebojsa-covic-kosarkaska-2026-godina/",
+          "publishedAt": "2027-01-02T13:41:56.000Z"
+        }
+      ],
+      "score": 2.163,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_cdddf34d3a3c4d71",
+      "title": "Kakav otac, takav sin: Rasel Krou dobio pojačanje u novom naučnofantastičnom trileru",
+      "snippet": "Tenison Krou pridružuje se glumačkoj ekipi naučnofantastičnog trilera „Bluefly“, u kojem glavnu ulogu tumači njegov otac Rasel Krou. Očekuje se da će film biti dostupan na platformi Amazon Prime Video tokom ove godine.",
+      "url": "https://www.blic.rs/kultura/kakav-otac-takav-sin-rasel-krou-dobio-pojacanje-u-novom-naucnofantasticnom-trileru/jrfzdht",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FN0fk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iYmM1YTVlYzQ1YmI0NTYyMzU1MGFjNjlhZGNjMTc0Ny5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:00:00.000Z",
+      "updatedAt": "2027-01-02T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/kultura/kakav-otac-takav-sin-rasel-krou-dobio-pojacanje-u-novom-naucnofantasticnom-trileru/jrfzdht",
+          "publishedAt": "2027-01-02T14:00:00.000Z"
+        }
+      ],
+      "score": 2.0255,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f0d99d6ff609f5d9",
+      "title": "Nasleđena kuća ili stan: Šta morate znati pre prodaje svog dela, advokat objašnjava šta kaže zakon",
+      "snippet": "Kada više naslednika nasledi kuću ili stan, često se postavlja pitanje da li jedan od njih može da proda svoj deo nekretnine ako ostali to ne žele.",
+      "url": "https://www.blic.rs/biznis/nekretnine/nasledjena-kuca-ili-stan-sta-morate-znati-pre-prodaje-svog-dela/lxbrclr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Filvk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80NjNlZDFlOGUzY2FmZGRhNDQ1NTM4MzkwMjM5M2RjNi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:58:01.000Z",
+      "updatedAt": "2027-01-02T13:58:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/nekretnine/nasledjena-kuca-ili-stan-sta-morate-znati-pre-prodaje-svog-dela/lxbrclr",
+          "publishedAt": "2027-01-02T13:58:01.000Z"
+        }
+      ],
+      "score": 1.9823,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f1363767c763e29",
+      "title": "Neobična nesreća u Bugojnu: Vozač automobilom uletio u prodavnicu voća i povrća",
+      "snippet": "U bugojanskoj prodavnici voća i povrća \"Oki\" zabilježena je neobična saobraćajna nesreća kada je vozač automobilom probio ulaz i završio u unutrašnjosti objekta.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/neobicna-nesreca-u-bugojnu-vozac-automobilom-uletio-u-prodavnicu-voca-i-povrca/270102149",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102149.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:45:00.000Z",
+      "updatedAt": "2027-01-02T13:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/neobicna-nesreca-u-bugojnu-vozac-automobilom-uletio-u-prodavnicu-voca-i-povrca/270102149",
+          "publishedAt": "2027-01-02T13:45:00.000Z"
+        }
+      ],
+      "score": 1.9811,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_048f3899adc3c4ec",
+      "title": "Deket: Poziv u reprezentaciju Bosne i Hercegovine je kruna karijere",
+      "snippet": "Napadač Borca Matej Deket izjavio je za RTRS da je poziv u reprezentaciju Bosne i Hercegovine kruna karijere. Zahvalio je selektoru i ljudima iz Saveza, a s banjalučkim klubom želi osvojiti duplu krunu.",
+      "url": "https://www.klix.ba/sport/nogomet/deket-poziv-u-reprezentaciju-bosne-i-hercegovine-je-kruna-karijere/270102162",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102162.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:40:00.000Z",
+      "updatedAt": "2027-01-02T13:40:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/deket-poziv-u-reprezentaciju-bosne-i-hercegovine-je-kruna-karijere/270102162",
+          "publishedAt": "2027-01-02T13:40:00.000Z"
+        }
+      ],
+      "score": 1.8873,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5188b638a226297c",
+      "title": "Pukla cev na Banjici, voda već mesec dana teče ulicom: Iz Vodovoda ne reaguju",
+      "snippet": "Voda iz napukle vodovodne cevi kod Pet solitera u beogradskom naselju Banjica već sedmicama se sliva niz ulicu i parking, a iako je kvar prijavljen u",
+      "url": "https://nova.rs/vesti/drustvo/pukla-cev-na-banjici-voda-vec-mesec-dana-tece-ulicom-iz-vodovoda-ne-reaguju/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763733304_1726233217-shutterstock_2293508301-1024x683.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:24:37.000Z",
+      "updatedAt": "2027-01-02T13:24:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/drustvo/pukla-cev-na-banjici-voda-vec-mesec-dana-tece-ulicom-iz-vodovoda-ne-reaguju/",
+          "publishedAt": "2027-01-02T13:24:37.000Z"
+        }
+      ],
+      "score": 1.8457,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a291077c09339a29",
+      "title": "Turistički vodiči pridružili se stanovnicima Starog grada, zatvaranjem Pariske nastaje haos",
+      "snippet": "Turistički vodiči u Beogradu upozorili su danas na niz negativnih posledica po turiste zbog najavljenih radova u Pariskoj ulici, od ponedeljka, 3. januara.",
+      "url": "https://www.danas.rs/vesti/drustvo/turisticki-vodici-pridruzili-se-stanovnicima-starog-grada-zatvaranjem-pariske-nastaje-haos/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F08%2Fradovi-gradiliste-beograd-zabranjeno-parkiranje-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:24:13.000Z",
+      "updatedAt": "2027-01-02T13:24:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/turisticki-vodici-pridruzili-se-stanovnicima-starog-grada-zatvaranjem-pariske-nastaje-haos/",
+          "publishedAt": "2027-01-02T13:24:13.000Z"
+        }
+      ],
+      "score": 1.8393,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bcbaf52f67b49f27",
+      "title": "Bosna dovela novo važno pojačanje, potpisao Royce Hamm Jr.",
+      "snippet": "Američki krilni centar Royce Hamm Jr. novi je košarkaš KK Bosna BH Telecom, saopćeno je iz kluba.",
+      "url": "https://www.klix.ba/sport/kosarka/bosna-dovela-novo-vazno-pojacanje-potpisao-royce-hamm-jr/270102161",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102161.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:37:00.000Z",
+      "updatedAt": "2027-01-02T13:37:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/bosna-dovela-novo-vazno-pojacanje-potpisao-royce-hamm-jr/270102161",
+          "publishedAt": "2027-01-02T13:37:00.000Z"
+        }
+      ],
+      "score": 1.8345,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_666ee94ab1058458",
+      "title": "Rudari iz Đurđevika blokirali isporuku uglja UKC-u Tuzla, ugrožen rad zdravstvene ustanove",
+      "snippet": "Univerzitetski klinički centar Tuzla uputio je apel svim nadležnim institucijama, rukovodstvu RMU Đurđevik, kao i zaposlenima u ovom rudniku, da zajedničkim naporima omoguće nesmetanu isporuku uglja neophodnog za funkcionisanje naše zdravstvene ustanove.",
+      "url": "https://www.klix.ba/vijesti/bih/rudari-iz-durdevika-blokirali-isporuku-uglja-ukc-u-tuzla-ugrozen-rad-zdravstvene-ustanove/270102158",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102158.jpg&w=640&output=webp&q=80&we",
+      "category": "Region",
+      "categorySlug": "region",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:35:00.000Z",
+      "updatedAt": "2027-01-02T13:35:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/bih/rudari-iz-durdevika-blokirali-isporuku-uglja-ukc-u-tuzla-ugrozen-rad-zdravstvene-ustanove/270102158",
+          "publishedAt": "2027-01-02T13:35:00.000Z"
+        }
+      ],
+      "score": 1.8007,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_43520aa4b636b678",
+      "title": "Saičić snimljen kako vozi rolere u Beogradu: Izabrani predsednik Srbije pozdravio građane (Video)",
+      "snippet": "Radomir Saičić, izabrani predsednik Srbije, snimljen je kako vozi rolere u svom kraju.",
+      "url": "https://www.blic.rs/vesti/politika/radomir-saicic-snimljen-kako-vozi-rolere-u-beogradu-video/pkxry32",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FQh0k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MWZkNjM0YWMxZmU2ZTNmNTZlYWEyZjJlNzFiYTlhYi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:46:22.000Z",
+      "updatedAt": "2027-01-02T13:46:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/radomir-saicic-snimljen-kako-vozi-rolere-u-beogradu-video/pkxry32",
+          "publishedAt": "2027-01-02T13:46:22.000Z"
+        }
+      ],
+      "score": 1.7571,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8f2b1ef843a0674a",
+      "title": "BLOG Dramatični prizori iz Irana: Broje se mrtvi i povređeni, Amerika upotrebila najmoćnije nenuklearno oružje koje poseduje FOTO, VIDEO",
+      "snippet": "Sjedinjene Američke Države i Izrael pokrenuli su rano jutros novi talas napada na Iran, a Teheran je uzvratio napadima na američke vojne baze i druge",
+      "url": "https://nova.rs/vesti/svet/blog-dramaticni-prizori-iz-irana-eksplozije-odjeknule-u-nekoliko-gradova-broje-se-mrtvi-i-povredjeni-amerika-upotrebila-najmocnije-nenuklearno-oruzje-koje-poseduje-foto-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F2%2F1798891083_iran_kombo02.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:18:48.000Z",
+      "updatedAt": "2027-01-02T13:18:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/blog-dramaticni-prizori-iz-irana-eksplozije-odjeknule-u-nekoliko-gradova-broje-se-mrtvi-i-povredjeni-amerika-upotrebila-najmocnije-nenuklearno-oruzje-koje-poseduje-foto-video/",
+          "publishedAt": "2027-01-02T13:18:48.000Z"
+        }
+      ],
+      "score": 1.7561,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6d8bad7f127082b5",
+      "title": "Micić i saigrači hitno evakuisani usred noći, novi haos u Izraelu",
+      "snippet": "Košarkaški klub Hapoel Tel Aviv sproveo je vanrednu evakuaciju stranih igrača i stručnog štaba tokom noći između 1. i 2. januara, nakon novih napada S",
+      "url": "https://nova.rs/sport/evroliga/micic-i-saigraci-hitno-evakuisani-usred-noci-novi-haos-u-izraelu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F12%2F1794524761_profimedia-1144044093.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:15:52.000Z",
+      "updatedAt": "2027-01-02T13:15:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/sport/evroliga/micic-i-saigraci-hitno-evakuisani-usred-noci-novi-haos-u-izraelu/",
+          "publishedAt": "2027-01-02T13:15:52.000Z"
+        }
+      ],
+      "score": 1.7137,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4c3335d5c8b4afab",
+      "title": "Promene za pecaroše od 2027: Nove cene dozvola i periodi lovostaja",
+      "snippet": "Od 1. januara važe nove cene dozvola za rekreativni ribolov, dok ribolovce tokom narednih meseci očekuje lovostaj za više vrsta riba.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/od-nove-godine-vaze-nove-cene-dozvola-za-pecanje/86778ct",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fa42k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xZjRjMTUyMzI1NDRlYjc2NzYyNjMzYTI1YjY0MmJhNi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:41:25.000Z",
+      "updatedAt": "2027-01-02T13:41:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/od-nove-godine-vaze-nove-cene-dozvola-za-pecanje/86778ct",
+          "publishedAt": "2027-01-02T13:41:25.000Z"
+        }
+      ],
+      "score": 1.674,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_96d648a4e29aa8a4",
+      "title": "Haos na Bliskom istoku: U toku žestoka odmazda Irana, udari na 3 američke ambasade, ima mrtvih",
+      "snippet": "U jeku obnovljenih američko-izraelskih napada na Iran, dronovima su u jednom danu napadnute tri američke ambasade: u Bagdadu, Rijadu i Dohi.",
+      "url": "https://www.blic.rs/vesti/svet/napadnute-3-ambasade-sad-na-bliskom-istoku/t34n7ll",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FTnck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mNzc5Mjk5Y2ZkNWNjMWQ0MDMwN2ZjNjRjMzE5NDlhYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:40:00.000Z",
+      "updatedAt": "2027-01-02T13:40:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/napadnute-3-ambasade-sad-na-bliskom-istoku/t34n7ll",
+          "publishedAt": "2027-01-02T13:40:00.000Z"
+        }
+      ],
+      "score": 1.6514,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f985ad70675b8ae",
+      "title": "Diego Orecchioni s 13. mjesta stigao do prve pobjede u Svjetskom kupu u Kranjskoj Gori",
+      "snippet": "Francuski skijaš Diego Orecchioni pobjednik je veleslaloma Svjetskog kupa u Kranjskoj Gori, a ovo mu je prvi trijumf u tom takmičenju.",
+      "url": "https://www.klix.ba/sport/skijanje/diego-orecchioni-s-13-mjesta-stigao-do-prve-pobjede-u-svjetskom-kupu-u-kranjskoj-gori/270102152",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102152.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:25:00.000Z",
+      "updatedAt": "2027-01-02T13:25:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/skijanje/diego-orecchioni-s-13-mjesta-stigao-do-prve-pobjede-u-svjetskom-kupu-u-kranjskoj-gori/270102152",
+          "publishedAt": "2027-01-02T13:25:00.000Z"
+        }
+      ],
+      "score": 1.6461,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_03c7d701d1fb57d2",
+      "title": "Dva su razloga zašto je Trump baš sada napao Iran: \"Znao je šta će se desiti, imao je sve manje vremena\"",
+      "snippet": "Novi američki napadi na Iran počeli su manje od 48 sati prije nego što demokrate preuzmu oba doma Kongresa.",
+      "url": "https://www.klix.ba/vijesti/svijet/dva-su-razloga-zasto-je-trump-bas-sada-napao-iran-znao-je-sta-ce-se-desiti-imao-je-sve-manje-vremena/270102064",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102064.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:23:00.000Z",
+      "updatedAt": "2027-01-02T13:23:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/dva-su-razloga-zasto-je-trump-bas-sada-napao-iran-znao-je-sta-ce-se-desiti-imao-je-sve-manje-vremena/270102064",
+          "publishedAt": "2027-01-02T13:23:00.000Z"
+        }
+      ],
+      "score": 1.6178,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_41d8539d2e2434ff",
+      "title": "Praznična euforija, januarsko trežnjenje – gde nam nestaje novac i kako se đavo krije u sitnim troškovima",
+      "snippet": "Pokloni, proslave, putovanja i praznične trpeze često nam isprazne novčanike mnogo pre naredne plate. Finansijski stručnjak Vladimir Vasić kaže za RTS da problem nije samo u visini primanja, već i u našim navikama.",
+      "url": "https://www.rts.rs/vesti/drustvo/6119496/praznicna-euforija-januarsko-treznjenje--gde-nam-nestaje-novac-i-kako-se-djavo-krije-u-sitnim-troskovima.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F8%2F22%2F750%2F6246961%2Fthumbs%2F14926861%2FStednja-t.jpg&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:54:47.000Z",
+      "updatedAt": "2027-01-02T12:54:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6119496/praznicna-euforija-januarsko-treznjenje--gde-nam-nestaje-novac-i-kako-se-djavo-krije-u-sitnim-troskovima.html",
+          "publishedAt": "2027-01-02T12:54:47.000Z"
+        }
+      ],
+      "score": 1.6144,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_98eedbf38559f8b4",
+      "title": "Macron: Pozivam Iran da dalje ne širi rat, operacije SAD-a i Izraela moraju što prije prestati",
+      "snippet": "Francuski predsjednik Emmanuel Macron poručio je da američko-izraelske vojne operacije protiv Irana povećavaju nestabilnost na Bliskom istoku i da moraju prestati što prije.",
+      "url": "https://www.klix.ba/vijesti/svijet/macron-pozivam-iran-da-dalje-ne-siri-rat-operacije-sad-a-i-izraela-moraju-sto-prije-prestati/270102143",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102143.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:22:00.000Z",
+      "updatedAt": "2027-01-02T13:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/macron-pozivam-iran-da-dalje-ne-siri-rat-operacije-sad-a-i-izraela-moraju-sto-prije-prestati/270102143",
+          "publishedAt": "2027-01-02T13:22:00.000Z"
+        }
+      ],
+      "score": 1.604,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_83c942c0f534aaf4",
+      "title": "Jedan „moskvič“ i „dve dačije“",
+      "snippet": "Duhovit klip koji je kružio ovih dana vezan za hrabrost profesora Jove Bakića koju je dokazao time što je dva puta kupio automobile marke Dačija, podsetio me da je moj pokojni ćale vozio Moskvič.",
+      "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/jedan-moskvic-i-dve-dacije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F02%2FKolumna-za-sajt-Bratislav-Markovic-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:57.000Z",
+      "updatedAt": "2027-01-02T13:00:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/jedan-moskvic-i-dve-dacije/",
+          "publishedAt": "2027-01-02T13:00:57.000Z"
+        }
+      ],
+      "score": 1.522,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_89e6604209180148",
+      "title": "(Video) Upozorenje nakon eksplozija u Bariču, pukovnik u penziji otkrio šta svaki građanin mora da ima u kući: \"Nismo spremni za katastrofe\"",
+      "snippet": "Više od decenije nakon katastrofalnih poplava u Obrenovcu, kada su spasilačke službe, suočene sa nedostatkom opreme i čamaca, danima izvlačile stanovništvo iz poplavljenih kuća, ovaj deo Beograda ponovo se našao pred velikim izazovom.",
+      "url": "https://www.blic.rs/vesti/hronika/upozorenje-nakon-eksplozija-u-baricu-pukovnik-u-penziji-otkrio-sta-svaki-gradjanin/2qw73c6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHjPk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iN2NkNzJkYzEwYzA3N2RlYjFlNmQzMWQ2MzBkYjFiZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:31:00.000Z",
+      "updatedAt": "2027-01-02T13:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/upozorenje-nakon-eksplozija-u-baricu-pukovnik-u-penziji-otkrio-sta-svaki-gradjanin/2qw73c6",
+          "publishedAt": "2027-01-02T13:31:00.000Z"
+        }
+      ],
+      "score": 1.519,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_076876bb00c700d9",
+      "title": "Sejo Sekson: Iz Srbije neki dobri vjetrovi pušu",
+      "snippet": "Davor Sučić, poznatiji kao Sejo Sekson, frontmen grupe Zabranjeno pušenje, gostujući u podkastu „Direktno sa Vildanom“ sarajevskog Oslobođenja, govorio je o nastupima u Srbiji, političkim podelama u regionu, ali i promenama koje mu ulivaju optimizam.",
+      "url": "https://www.danas.rs/kultura/sejo-sekson-o-promenama-u-srbiji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F05%2Fkul10foto-Dik-koncert-e1798880593600-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Kultura",
+      "categorySlug": "kultura",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:26.000Z",
+      "updatedAt": "2027-01-02T13:00:26.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/sejo-sekson-o-promenama-u-srbiji/",
+          "publishedAt": "2027-01-02T13:00:26.000Z"
+        }
+      ],
+      "score": 1.516,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c5972c4088705231",
+      "title": "Računica: Koliko vredi sat rada majstora? Ovo je 5 koraka da se odredi zarada",
+      "snippet": "Većina majstora cene radova određuje „napamet“ ili prema konkurenciji, zbog čega uprkos celodnevnom radu na kraju meseca zarada često jedva pokriva troškove. Suština realnog određivanja cene radnog sata svodi se na pet koraka:",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/racunica-koliko-vredi-sat-rada-majstora/g3dwmy6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F1-Zk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jY2UzZjkzYzM2YzI2YzE3N2RhNjE2MDg0OTlhMGI2OS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:29:41.000Z",
+      "updatedAt": "2027-01-02T13:29:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/racunica-koliko-vredi-sat-rada-majstora/g3dwmy6",
+          "publishedAt": "2027-01-02T13:29:41.000Z"
+        }
+      ],
+      "score": 1.5012,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1cf0a5c436afd611",
+      "title": "Bh. niželigašu vandali uništavali stadion: \"Tri godine smo šutjeli i gradili, više ne možemo\"",
+      "snippet": "Nogometni klub Jedinstvo iz Žeravice kod Bosanske Gradiške objavio je fotografije uništenih stolica na svom stadionu \"Drago Kovačević\". Klub poručuje da više nema novca za popravke i traži pomoć u obnovi.",
+      "url": "https://www.klix.ba/sport/nogomet/bh-nizeligasu-vandali-unistavali-stadion-tri-godine-smo-sutjeli-i-gradili-vise-ne-mozemo/270102157",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102157.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:14:00.000Z",
+      "updatedAt": "2027-01-02T13:14:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/bh-nizeligasu-vandali-unistavali-stadion-tri-godine-smo-sutjeli-i-gradili-vise-ne-mozemo/270102157",
+          "publishedAt": "2027-01-02T13:14:00.000Z"
+        }
+      ],
+      "score": 1.5,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59283515dc7d2060",
+      "title": "Danas sahrana osmomesečne bebe koja je poginula u stravičnoj nesreći kod Velike Plane: Majka u teškom stanju prevezena u Beograd",
+      "snippet": "Porodica i prijatelji danas se opraštaju od osmomesečne bebe koja je izgubila život u strašnoj saobraćajnoj nesreći u Velikom Orašju kod Velike Plane. Tužnu vest o vremenu i mestu sahrane objavila je njegova rođaka na društvenim mrežama, uz potresne reči posvećene dečaku.",
+      "url": "https://www.blic.rs/vesti/hronika/danas-sahrana-osmomesecne-bebe-koja-je-poginula-u-stravicnoj-nesreci-kod-velike-plane/r1h55j6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FEoXk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lNzkzZmExZDJiZDI3ZGQ3ZTIxMjA0ODJlMWMwMGZhYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:28:23.000Z",
+      "updatedAt": "2027-01-02T13:28:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/danas-sahrana-osmomesecne-bebe-koja-je-poginula-u-stravicnoj-nesreci-kod-velike-plane/r1h55j6",
+          "publishedAt": "2027-01-02T13:28:23.000Z"
+        }
+      ],
+      "score": 1.4838,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7d5af52a5d6a911",
+      "title": "Imovinska karta Milice Vasiljević Blagojević: Evo koliku platu prima i šta sve poseduje",
+      "snippet": "Milica Vasiljević Blagojević, poslanica Studentske liste (SL), prijavila je imovinu Agenciji za sprečavanje korupcije (ASK).",
+      "url": "https://www.blic.rs/vesti/politika/imovinska-karta-milice-vasiljevic-blagojevic/lz9blpg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FYHak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZGQyNjRhNWE5MzE4YmI5NjY0MjE3NGU1MjU3NWI3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:26:58.000Z",
+      "updatedAt": "2027-01-02T13:26:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/imovinska-karta-milice-vasiljevic-blagojevic/lz9blpg",
+          "publishedAt": "2027-01-02T13:26:58.000Z"
+        }
+      ],
+      "score": 1.4654,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f862cdab0e52acd0",
+      "title": "Italijani: PSG krenuo po Yildiza, nasljednik bi bio Alajbegović",
+      "snippet": "Paris Saint-Germain želi Kenana Yildiza još u januaru, a njegov odlazak iz Juventusa mogao bi otvoriti prostor Kerimu Alajbegoviću. Prva, usmena ponuda iznosi 60 miliona eura plus bonuse, piše Corriere dello Sport.",
+      "url": "https://www.klix.ba/sport/nogomet/italijani-psg-krenuo-po-yildiza-nasljednik-bi-bio-alajbegovic/270102147",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102147.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:09:00.000Z",
+      "updatedAt": "2027-01-02T13:09:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/italijani-psg-krenuo-po-yildiza-nasljednik-bi-bio-alajbegovic/270102147",
+          "publishedAt": "2027-01-02T13:09:00.000Z"
+        }
+      ],
+      "score": 1.4406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4ac4e541d9a2d6a7",
+      "title": "\"OTVORILA JE VRATA I PLAMEN JU JE ZAHVATIO!\" Jeziva ispovest Svetomira iz Bariča: Geleri im zapalili kuću, žena povređena, a on sada spava u slupanim kolima",
+      "snippet": "Dok većina oštećenih stanovnika Bariča noći provodi u privremenim i prinudnim smeštajima koje su morali da pronađu nakon katastrofe koja ih je zadesila, Svetomir Kovjanić (80) već više od dve nedelje spava u automobilu parkiranom ispred srušene kuće.",
+      "url": "https://www.blic.rs/vesti/hronika/zena-iz-barica-je-otvorila-vrata-i-plamen-ju-je-zahvatio-nakon-stravicnih-eksplozija/c49w73p",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FnCBk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNTk1ZTBjOGFkMWViNzFmNDZkNjEyNThkNjhjNmYzMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:23:48.000Z",
+      "updatedAt": "2027-01-02T13:23:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/zena-iz-barica-je-otvorila-vrata-i-plamen-ju-je-zahvatio-nakon-stravicnih-eksplozija/c49w73p",
+          "publishedAt": "2027-01-02T13:23:48.000Z"
+        }
+      ],
+      "score": 1.4254,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f8f5335a98bae503",
+      "title": "Analizirali su 395 miliona automobila i sve je jasno: Ovi modeli gaze 400.000 kilometara bez problema",
+      "snippet": "Koji automobili bez problema prelaze 400.000 kilometara, a koji teško izdrže toliku kilometražu?",
+      "url": "https://www.blic.rs/biznis/vesti/iznenadjenje-za-sve-koji-kritikuju-hibride-cak-tri-hibridna-vozila-usla-u-top-10/qw6y317",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Famsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YTE3ZjQwZDBkZGM5NzExZjUwMDhlZDI2M2VmNTI5MC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:21:15.000Z",
+      "updatedAt": "2027-01-02T13:21:15.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/vesti/iznenadjenje-za-sve-koji-kritikuju-hibride-cak-tri-hibridna-vozila-usla-u-top-10/qw6y317",
+          "publishedAt": "2027-01-02T13:21:15.000Z"
+        }
+      ],
+      "score": 1.3945,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_628a8d72478ad691",
+      "title": "Mourinho o kiksevima Reala: Sve utakmice smo izgubili zbog grešaka sudije ili VAR-a",
+      "snippet": "Trener Real Madrida Jose Mourinho odustao je od izraza \"crna ruka\", kojim je u decembru objašnjavao izgubljene bodove svog tima, ali ne i od kritika na račun suđenja. Za poraze i dalje krivi sudije i VAR.",
+      "url": "https://www.klix.ba/sport/nogomet/mourinho-o-kiksevima-reala-sve-utakmice-smo-izgubili-zbog-gresaka-sudije-ili-var-a/270102154",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102154.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "updatedAt": "2027-01-02T13:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/nogomet/mourinho-o-kiksevima-reala-sve-utakmice-smo-izgubili-zbog-gresaka-sudije-ili-var-a/270102154",
+          "publishedAt": "2027-01-02T13:00:00.000Z"
+        }
+      ],
+      "score": 1.3431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdaa038a87257f2b",
+      "title": "Iranska garda optužbe iz Amerike nazvala lažima: Dobit ćete historijski odgovor koji će Trumpa ostaviti u još većoj zamci",
+      "snippet": "Iranska Revolucionarna garda (IRGC) odbacila je optužbe američkog predsjednika Donalda Trumpa da Teheran razvija hemijsko oružje i planira atentate na američke zvaničnike, te zaprijetila odgovorom zbog kojeg će Washington zažaliti.",
+      "url": "https://www.klix.ba/vijesti/svijet/iranska-garda-optuzbe-iz-amerike-nazvala-lazima-dobit-cete-historijski-odgovor-koji-ce-trumpa-ostaviti-u-jos-vecoj-zamci/270102118",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102118.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:54:00.000Z",
+      "updatedAt": "2027-01-02T12:54:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/iranska-garda-optuzbe-iz-amerike-nazvala-lazima-dobit-cete-historijski-odgovor-koji-ce-trumpa-ostaviti-u-jos-vecoj-zamci/270102118",
+          "publishedAt": "2027-01-02T12:54:00.000Z"
+        }
+      ],
+      "score": 1.2841,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09d91128bd072327",
+      "title": "Preminuo ugledni čačanski advokat i nekadašnji sudija Vitomir Ćalović",
+      "snippet": "Grad Čačak je ostao bez jednog od svojih uglednih advokata i nekadašnjeg sudije Vitomira Ćalovića, koji je preminuo u 87. godini života.",
+      "url": "https://www.blic.rs/vesti/drustvo/umro-advokat-vitomir-calovic-u-87-godini-ostace-upamcen-po-borbi-za-rehabilitaciju/jxw9rlb",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FJQsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMGZhOWNkOTZmMThhYTBmMjk2OTY1Mzc1NTk1MTNlMC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Društvo",
+      "categorySlug": "drustvo",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:01:08.000Z",
+      "updatedAt": "2027-01-02T13:01:08.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/umro-advokat-vitomir-calovic-u-87-godini-ostace-upamcen-po-borbi-za-rehabilitaciju/jxw9rlb",
+          "publishedAt": "2027-01-02T13:01:08.000Z"
+        }
+      ],
+      "score": 1.1854,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f1887a0ba42fdf3",
+      "title": "Ponovo upitne domaće utakmice košarkaša Dubaija nakon napada Irana na Emirate",
+      "snippet": "Domaće utakmice Dubaija, za koji igra bh. reprezentativac Džanan Musa, pod znakom su pitanja nakon iranskih napada na Ujedinjene Arapske Emirate.",
+      "url": "https://www.klix.ba/sport/kosarka/ponovo-upitne-domace-utakmice-kosarkasa-dubaija-nakon-napada-irana-na-emirate/270102122",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102122.jpg&w=640&output=webp&q=80&we",
+      "category": "Sport",
+      "categorySlug": "sport",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:50:00.000Z",
+      "updatedAt": "2027-01-02T12:50:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/sport/kosarka/ponovo-upitne-domace-utakmice-kosarkasa-dubaija-nakon-napada-irana-na-emirate/270102122",
+          "publishedAt": "2027-01-02T12:50:00.000Z"
+        }
+      ],
+      "score": 1.2471,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_60cce3b87bca984a",
+      "title": "Skriveni troškovi: Ovo su greške zbog kojih vaša mašina za sudove troši više, naročito zimi",
+      "snippet": "Mašina za sudove mnogima je spas posle ručka ili večere. Umesto da stojimo pored sudopere, samo poređamo tanjire, čaše i pribor, ubacimo tabletu i uključimo uređaj.",
+      "url": "https://www.blic.rs/biznis/moj-novcanik/greske-zbog-kojih-masina-za-sudove-trosi-vise-zimi/f5w7ssr",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FkiDk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZDYyZTBhMmE5YTQ5Yzc2MjMyMTEzOTYyNzM0ZTMzNy5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Biznis i Finansije",
+      "categorySlug": "biznis-i-finansije",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:52.000Z",
+      "updatedAt": "2027-01-02T13:00:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/biznis/moj-novcanik/greske-zbog-kojih-masina-za-sudove-trosi-vise-zimi/f5w7ssr",
+          "publishedAt": "2027-01-02T13:00:52.000Z"
+        }
+      ],
+      "score": 1.183,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

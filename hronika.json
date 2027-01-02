@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Hronika",
+  "categorySlug": "hronika",
+  "totalItems": 33,
+  "items": [
+    {
+      "id": "clu_7bdd465704281e6b",
+      "title": "Dečak (10) iz Bora petarda eksplodirala u ruci: Ima povrede leve šake i svih prstiju",
+      "snippet": "Dečak (10) iz Bora primljen je u Klinički centar Niš nakon što mu je petarda eksplodirala u ruci.",
+      "url": "https://nova.rs/vesti/hronika/decak-10-iz-bora-petarda-eksplodirala-u-ruci/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763974748_1671702554-shutterstock_1887436240.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:39:04.000Z",
+      "updatedAt": "2027-01-01T18:39:04.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/drustvo/decaku-10-iz-bora-eksplodirala-petarda-u-ruci-hitno-operisan/w60zex1",
+          "publishedAt": "2027-01-01T18:26:20.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/decak-10-iz-bora-petarda-eksplodirala-u-ruci/",
+          "publishedAt": "2027-01-01T18:39:04.000Z"
+        }
+      ],
+      "score": 0.0994,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a2dc26807010b985",
+      "title": "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nesreći u Resniku",
+      "snippet": "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nezgodi koja se danas dogodila u Resniku, kada je automobil sleteo sa puta.",
+      "url": "https://nova.rs/vesti/hronika/cetiri-osobe-medju-kojima-i-dvoje-dece-povredjene-su-u-saobracajnoj-nesreci-u-resniku/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F21%2F1797850227_arh_jc2fa_Beta-ia034t8xkq.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:26:46.000Z",
+      "updatedAt": "2027-01-01T17:26:46.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/teska-saobracajna-nesreca-u-resniku-ima-povredjenih-vatrogasci-sekli-vozilo-da-ih/cx6mvtg",
+          "publishedAt": "2027-01-01T16:55:24.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/cetiri-osobe-medju-kojima-i-dvoje-dece-povredjene-su-u-saobracajnoj-nesreci-u-resniku/",
+          "publishedAt": "2027-01-01T17:26:46.000Z"
+        }
+      ],
+      "score": 0.0916,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ca89d278aa579839",
+      "title": "Trojica mladića povređena nožem kod Merošine, uhapšena dvojica osumnjičenih",
+      "snippet": "Dvojica muškaraca uhapšena zbog sumnje da su noćas, ispred jednog ugostiteljskog objekta u okolini Merošine, nožem naneli povrede trojici mladića. Povređeni mladići su nakon ukazane lekarske pomoći u Nišu otpušteni na kućno lečenje.",
+      "url": "https://www.rts.rs/vesti/hronika/6119354/merosina-mladici-povrede-.html",
+      "imageUrl": null,
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T14:45:40.000Z",
+      "updatedAt": "2027-01-01T14:45:40.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119354/merosina-mladici-povrede-.html",
+          "publishedAt": "2027-01-01T14:45:40.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/trojica-mladica-povredjena-nozem-kod-merosine-uhapsena-dvojica-osumnjicenih",
+          "publishedAt": "2027-01-01T18:55:47.250Z"
+        }
+      ],
+      "score": 0.0853,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0f1363767c763e29",
+      "title": "Neobična nesreća u Bugojnu: Vozač automobilom uletio u prodavnicu voća i povrća",
+      "snippet": "U bugojanskoj prodavnici voća i povrća \"Oki\" zabilježena je neobična saobraćajna nesreća kada je vozač automobilom probio ulaz i završio u unutrašnjosti objekta.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/neobicna-nesreca-u-bugojnu-vozac-automobilom-uletio-u-prodavnicu-voca-i-povrca/270102149",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102149.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:45:00.000Z",
+      "updatedAt": "2027-01-02T13:45:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/neobicna-nesreca-u-bugojnu-vozac-automobilom-uletio-u-prodavnicu-voca-i-povrca/270102149",
+          "publishedAt": "2027-01-02T13:45:00.000Z"
+        }
+      ],
+      "score": 1.9811,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_89e6604209180148",
+      "title": "(Video) Upozorenje nakon eksplozija u Bariču, pukovnik u penziji otkrio šta svaki građanin mora da ima u kući: \"Nismo spremni za katastrofe\"",
+      "snippet": "Više od decenije nakon katastrofalnih poplava u Obrenovcu, kada su spasilačke službe, suočene sa nedostatkom opreme i čamaca, danima izvlačile stanovništvo iz poplavljenih kuća, ovaj deo Beograda ponovo se našao pred velikim izazovom.",
+      "url": "https://www.blic.rs/vesti/hronika/upozorenje-nakon-eksplozija-u-baricu-pukovnik-u-penziji-otkrio-sta-svaki-gradjanin/2qw73c6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FHjPk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iN2NkNzJkYzEwYzA3N2RlYjFlNmQzMWQ2MzBkYjFiZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:31:00.000Z",
+      "updatedAt": "2027-01-02T13:31:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/upozorenje-nakon-eksplozija-u-baricu-pukovnik-u-penziji-otkrio-sta-svaki-gradjanin/2qw73c6",
+          "publishedAt": "2027-01-02T13:31:00.000Z"
+        }
+      ],
+      "score": 1.519,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_59283515dc7d2060",
+      "title": "Danas sahrana osmomesečne bebe koja je poginula u stravičnoj nesreći kod Velike Plane: Majka u teškom stanju prevezena u Beograd",
+      "snippet": "Porodica i prijatelji danas se opraštaju od osmomesečne bebe koja je izgubila život u strašnoj saobraćajnoj nesreći u Velikom Orašju kod Velike Plane. Tužnu vest o vremenu i mestu sahrane objavila je njegova rođaka na društvenim mrežama, uz potresne reči posvećene dečaku.",
+      "url": "https://www.blic.rs/vesti/hronika/danas-sahrana-osmomesecne-bebe-koja-je-poginula-u-stravicnoj-nesreci-kod-velike-plane/r1h55j6",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FEoXk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lNzkzZmExZDJiZDI3ZGQ3ZTIxMjA0ODJlMWMwMGZhYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:28:23.000Z",
+      "updatedAt": "2027-01-02T13:28:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/danas-sahrana-osmomesecne-bebe-koja-je-poginula-u-stravicnoj-nesreci-kod-velike-plane/r1h55j6",
+          "publishedAt": "2027-01-02T13:28:23.000Z"
+        }
+      ],
+      "score": 1.4838,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_966b7f2109ccdebe",
+      "title": "INTERVJU Tužiteljka Ivana Stojiljković Pomoriški o Mrdićevim zakonima: “Cilj je moje uklanjanje, ne isključujem ni pokušaj preuzimanja kontrole nad predmetima o EXPO”",
+      "snippet": "Glavna javna tužiteljka Trećeg osnovnog javnog tužilaštva u Beogradu Ivana Stojiljković Pomoriški u intervjuu za Nova.rs ocenjuje da je jedan od cilje",
+      "url": "https://nova.rs/vesti/hronika/intervju-tuiteljka-ivana-stojiljkovi-pomoriki-o-mrdievim-zakonima-cilj-je-moje-uklanjanje-ne-iskljuujem-ni-pokuaj-preuzimanja-kontrole-nad-predmetima-o-expo/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1798626292_Ivana_Stojiljkovic_Pomoriski_tuziteljka_intervju_29.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:59:29.000Z",
+      "updatedAt": "2027-01-01T19:59:29.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/intervju-tuiteljka-ivana-stojiljkovi-pomoriki-o-mrdievim-zakonima-cilj-je-moje-uklanjanje-ne-iskljuujem-ni-pokuaj-preuzimanja-kontrole-nad-predmetima-o-expo/",
+          "publishedAt": "2027-01-01T19:59:29.000Z"
+        }
+      ],
+      "score": 0.0984,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4ac4e541d9a2d6a7",
+      "title": "\"OTVORILA JE VRATA I PLAMEN JU JE ZAHVATIO!\" Jeziva ispovest Svetomira iz Bariča: Geleri im zapalili kuću, žena povređena, a on sada spava u slupanim kolima",
+      "snippet": "Dok većina oštećenih stanovnika Bariča noći provodi u privremenim i prinudnim smeštajima koje su morali da pronađu nakon katastrofe koja ih je zadesila, Svetomir Kovjanić (80) već više od dve nedelje spava u automobilu parkiranom ispred srušene kuće.",
+      "url": "https://www.blic.rs/vesti/hronika/zena-iz-barica-je-otvorila-vrata-i-plamen-ju-je-zahvatio-nakon-stravicnih-eksplozija/c49w73p",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FnCBk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNTk1ZTBjOGFkMWViNzFmNDZkNjEyNThkNjhjNmYzMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:23:48.000Z",
+      "updatedAt": "2027-01-02T13:23:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/zena-iz-barica-je-otvorila-vrata-i-plamen-ju-je-zahvatio-nakon-stravicnih-eksplozija/c49w73p",
+          "publishedAt": "2027-01-02T13:23:48.000Z"
+        }
+      ],
+      "score": 1.4254,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_43f13c30a2007a03",
+      "title": "Prišao policajcu ispred kafane i ISKASAPIO GA MAČETOM! Milana operisali 16 sati, srce mu 2 puta stalo: Napadač osuđen na samo 4 godine, očajna porodica poručila - \"Ponovo je osakaćen!\"",
+      "snippet": "\"Naš Milan je ponovo osakaćen, a vera u pravdu je ugašena\". Tim rečima članovi porodice policajca Milana Đokića iz Mionice, koji je u avgustu 2025.",
+      "url": "https://www.blic.rs/vesti/hronika/policajac-iz-mionice-iskasapljen-operisan-16-sati-srce-mu-dva-puta-stalo-napadac/4d46x1l",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Frmhk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mZGI4ZDBkZWMxYmE2ZDVkNmZmZmQ1MmI3MzI5YTdmYy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T05:28:00.000Z",
+      "updatedAt": "2027-01-02T05:28:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/policajac-iz-mionice-iskasapljen-operisan-16-sati-srce-mu-dva-puta-stalo-napadac/4d46x1l",
+          "publishedAt": "2027-01-02T05:28:00.000Z"
+        }
+      ],
+      "score": 0.1967,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f68bf1ad049e01e2",
+      "title": "Povređena deca širom Srbije zbog pirotehnike, u Institutu za majku i dete petoro operisano – ostali bez dela prsta",
+      "snippet": "U novogodišnjoj noći u Institutu za majku i dete u Beogradu pregledano je 11 dece zbog povreda od pirotehničkih sredstava. Petoro je zadržano na lečenju i operisano, a svako od njih izgubilo je deo prsta.",
+      "url": "https://www.rts.rs/vesti/hronika/6119267/povredjena-deca-sirom-srbije-zbog-pirotehnike-u-institutu-za-majku-i-dete-petoro-operisano--ostali-bez-dela-prsta.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F10%2F54%2F456%2F6245452%2Fthumbs%2F14922556%2Fsve_00_04_41_20_Still157.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:09:58.000Z",
+      "updatedAt": "2027-01-01T11:09:58.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/tokom-novogodisnje-noci-11-dece-povredjeno-zbog-upotrebe-pirotehnike-petoro-ostalo-bez-dela-prsta/",
+          "publishedAt": "2027-01-01T09:50:43.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119267/povredjena-deca-sirom-srbije-zbog-pirotehnike-u-institutu-za-majku-i-dete-petoro-operisano--ostali-bez-dela-prsta.html",
+          "publishedAt": "2027-01-01T11:09:58.000Z"
+        }
+      ],
+      "score": 0.07,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2fe31d00ea226e08",
+      "title": "Đorđe pronađen u rupi punoj vode i smeća! Za doček ubijen sekirom u Novom Sadu jer je hteo da se pomiri sa bivšom: Ona gledala zločin i ĆUTALA",
+      "snippet": "Sedam godina prošlo je od brutalnog ubistva Đorđa Jovanovića (23) iz Vilova kod Titela, čije je telo pronađeno u jami punoj vode i smeća na novosadskom Novom naselju. Mladić je ubijen 31. decembra 2019.",
+      "url": "https://www.blic.rs/vesti/hronika/djordje-je-pronadjen-u-rupi-punoj-vode-i-smeca-ubijen-jer-je-hteo-da-se-pomiri-sa/pj65908",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F5uEk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZDliMDU2ZTNkMzZjMTQ1MDY1YTBkMThjZjMxZjc5MS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:10:23.000Z",
+      "updatedAt": "2027-01-01T22:10:23.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/djordje-je-pronadjen-u-rupi-punoj-vode-i-smeca-ubijen-jer-je-hteo-da-se-pomiri-sa/pj65908",
+          "publishedAt": "2027-01-01T22:10:23.000Z"
+        }
+      ],
+      "score": 0.0908,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c39dfb3295b1e653",
+      "title": "Poginuo od mine dok je skupljao seno! Tragedija kod Velike Kladuše: Došao iz Slovenije da provede praznike sa porodicom, pa nastradao",
+      "snippet": "Jedan muškarac (48) poginuo je u naselju Kumarice kod Velike Kladuše u Bosni i Hercegovini, kada je prilikom prikupljanja bala sena aktivirana eksplozivna naprava, potvrđeno je danas iz Ministarstva unutrašnjih poslova Unsko-sanskog kantona.",
+      "url": "https://www.blic.rs/vesti/hronika/muskarac-poginuo-od-mine-dok-je-skupljao-bale-sena-kod-velike-kladuse/ef3wlm1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FlYJk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lZTE1OWYyOGVkNzAxYmQyMjI4OGQ2OTU1NGQ3MzcwZC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:55:25.000Z",
+      "updatedAt": "2027-01-01T20:55:25.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/muskarac-poginuo-od-mine-dok-je-skupljao-bale-sena-kod-velike-kladuse/ef3wlm1",
+          "publishedAt": "2027-01-01T20:55:25.000Z"
+        }
+      ],
+      "score": 0.0822,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_86feae2ace121858",
+      "title": "Mladić ubijen kod Šekovića hicima iz pištolja: Uhapšen njegov drug (18)",
+      "snippet": "Dvadesetjednogodišnji mladić ubijen je u selu u okolini Šekovića, u Republici Srpskoj (RS), hicima iz pištolja, a zbog sumnje da ga je ubio uhapšen je",
+      "url": "https://nova.rs/vesti/svet/mladic-ubijen-kod-sekovica-hicima-iz-pistolja-uhapsen-njegov-drug-18/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1763736033_1664487083-policija-mup-rs-republika-srpska-terenac-po.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:38:23.000Z",
+      "updatedAt": "2027-01-01T10:38:23.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/detalji-ubistva-kod-sekovica-mladic-18-pucao-u-druga-sestra-zlocin-pokusala-prijaviti-kao-samoranjavanje/270101070",
+          "publishedAt": "2027-01-01T10:18:00.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/krvava-nova-godina-u-sekovicima-mladic-18-dedinim-pistoljem-ubio-druga-21/0rpq274",
+          "publishedAt": "2027-01-01T10:32:11.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/mladic-ubijen-kod-sekovica-hicima-iz-pistolja-uhapsen-njegov-drug-18/",
+          "publishedAt": "2027-01-01T10:38:23.000Z"
+        }
+      ],
+      "score": 0.0681,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e80e48d41dfc608a",
+      "title": "Branko je u novogodišnjoj noći ušao u pun kafić i IZREŠETAO Ivanu i Predraga! Bolne reči porodice bračnog para iz Arilja slamaju i najtvrđa srca: \"Deca ustanu i kažu nam...\" (Video)",
+      "snippet": "\"Prvo mi nedostaju oni. Nedostaje mi njen osmeh, Peđine šale, nedostaje mi on kao zet.",
+      "url": "https://www.blic.rs/vesti/hronika/branko-usao-u-kafic-i-izresetao-ivanu-i-predraga-bolne-reci-porodice-para-slamaju/nrsmchq",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FIF9k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MDgwNmY0NmMzOWEyMWIwNGE2M2U5YTE2MmI0YzcxYS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:11:35.000Z",
+      "updatedAt": "2027-01-01T18:11:35.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/branko-usao-u-kafic-i-izresetao-ivanu-i-predraga-bolne-reci-porodice-para-slamaju/nrsmchq",
+          "publishedAt": "2027-01-01T18:11:35.000Z"
+        }
+      ],
+      "score": 0.0674,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e9bfbf9228eb031a",
+      "title": "Rukom razbijao staklo da bi izašao iz prevrnutog automobila: Teška nezgoda kod Zlatibora, devojka izgubila kontrolu nad volanom na izlazu iz tunela (Video)",
+      "snippet": "Tokom novogodišnje noći došlo je do teže saobraćajne nezgode na magistralnom putu Užice - Zatibor kada je vozač putničkog automobila, iz za sada nepoznatih razloga, izgubio kontrolu u krivini na izlazu iz tunela, a vozilo se prevrnulo.",
+      "url": "https://www.blic.rs/vesti/hronika/rukom-razbijao-staklo-da-bi-izasao-iz-prevrnutog-automobila-teska-nezgoda-kod/v0xyyfg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F9K6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wMWRmMDNmZjE5Yzk1ZmJmYmM1MGNmZTQ2ZWI4MDRhZi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:42:43.000Z",
+      "updatedAt": "2027-01-01T17:42:43.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/rukom-razbijao-staklo-da-bi-izasao-iz-prevrnutog-automobila-teska-nezgoda-kod/v0xyyfg",
+          "publishedAt": "2027-01-01T17:42:43.000Z"
+        }
+      ],
+      "score": 0.0653,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_31b522e9b564cdd7",
+      "title": "Dačić noćas bio u Bariču: Policija je tu, čuva kuće od mogućih provala, obezbeđuje prostor",
+      "snippet": "Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić noćas je bio u Bariču kako bi pokazao, i na taj način, da je policija tu, čuva kuće od mo",
+      "url": "https://nova.rs/vesti/hronika/dacic-nocas-bio-u-baricu-policija-je-tu-cuva-kuce-od-mogucih-provala-obezbedjuje-prostor/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1798796759_Ivica_Dacic_u_obilasku_pripadnika_MUP-a_Foto_MUP_Srbij.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:44:52.000Z",
+      "updatedAt": "2027-01-01T09:44:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/dacic-nocas-bio-u-baricu-policija-je-tu-cuva-kuce-od-mogucih-provala-obezbedjuje-prostor/",
+          "publishedAt": "2027-01-01T09:44:52.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/dacic-nocas-bio-u-baricu-policija-je-tu-cuva-kuce-od-mogucih-provala-obezbedjuje-prostor",
+          "publishedAt": "2027-01-01T11:18:24.665Z"
+        }
+      ],
+      "score": 0.0593,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8f040d0df5f1ab98",
+      "title": "Krenuo u pljačku, pa sam sebe upucao! Detalji drame na Voždovcu: Šetao gradom sa pištoljem u džepu",
+      "snippet": "S. Č. (50) primljen je sinoć u bolnicu u Beoradu sa prostrelnom ranom u predelu noge, rekavši da se sam upucao. Prema novim saznanjima, muškarac je pokušavao da počini razbojništvo na Voždovcu i tom prilikom sam sebe ranio.",
+      "url": "https://www.blic.rs/vesti/hronika/muskarac-krenuo-u-pljacku-pa-sam-sebe-upucao-detalji-drame-na-vozdovcu/enhhnmh",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FQpik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84ZTNiMTllZjJhMTFiZjNiM2MyYWQ4NjljN2JlY2ZkMC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T17:04:37.000Z",
+      "updatedAt": "2027-01-01T17:04:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/muskarac-krenuo-u-pljacku-pa-sam-sebe-upucao-detalji-drame-na-vozdovcu/enhhnmh",
+          "publishedAt": "2027-01-01T17:04:37.000Z"
+        }
+      ],
+      "score": 0.0626,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_9bd3ca0f51b3454b",
+      "title": "Ko je Marko Gašić, čije je puštanje iz pritvora obelodanio Vučić: Studente ostavio da na minusu spavaju napolju, građane nazvao \"majmunčićima\", hapšen i pre dolaska na vlast",
+      "snippet": "Bivši predsednik opštine Inđija i funkcioner Srpske napredne stranke (SNS) Marko Gašić, koji je, prema rečima bivšeg predsednika Aleksandra Vučića, pu",
+      "url": "https://nova.rs/vesti/hronika/ko-je-marko-gasic-cije-je-pustanje-iz-pritvora-obelodanio-vucic-studente-ostavio-da-na-minusu-spavaju-napolju-gradjane-nazvao-majmuncicima-hapsen-i-pre-dolaska-na-vlast/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1796653077_1780592351_Indija_Nikola_Selakovic_Marko_Gasic_foto_M.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:13:02.000Z",
+      "updatedAt": "2027-01-01T11:13:02.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ko-je-marko-gasic-cije-je-pustanje-iz-pritvora-obelodanio-vucic-studente-ostavio-da-na-minusu-spavaju-napolju-gradjane-nazvao-majmuncicima-hapsen-i-pre-dolaska-na-vlast/",
+          "publishedAt": "2027-01-01T11:13:02.000Z"
+        }
+      ],
+      "score": 0.0574,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_55634a72ee58ce03",
+      "title": "Misteriozni muškarac se umešao u tuču, izbo mladiće, pa nestao: Novi detalji krvavog obračuna na Dušanovcu",
+      "snippet": "Dvojica mladića, A. I. (28) i D.",
+      "url": "https://nova.rs/vesti/hronika/misteriozni-muskarac-se-umesao-u-tucu-izbo-mladice-pa-nestao-novi-detalji-krvavog-obracuna-na-dusanovcu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764200777_policija.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:07:19.000Z",
+      "updatedAt": "2027-01-01T11:07:19.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/misteriozni-muskarac-se-umesao-u-tucu-izbo-mladice-pa-nestao-novi-detalji-krvavog-obracuna-na-dusanovcu/",
+          "publishedAt": "2027-01-01T11:07:19.000Z"
+        }
+      ],
+      "score": 0.0571,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a323229aca068f91",
+      "title": "Na istoj lokaciji u Mostaru za nekoliko dana gorjeli kuća i automobil, pričinjena veća materijalna šteta",
+      "snippet": "Privatna kuća u mostarskom naselju Željuša gorjela je sinoć, samo nekoliko dana nakon što je ispred nje izgorio automobil. Zasad nije zvanično potvrđeno da su dva požara povezana.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/na-istoj-lokaciji-u-mostaru-za-nekoliko-dana-gorjeli-kuca-i-automobil-pricinjena-veca-materijalna-steta/270101082",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101082.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:11:00.000Z",
+      "updatedAt": "2027-01-01T11:11:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/na-istoj-lokaciji-u-mostaru-za-nekoliko-dana-gorjeli-kuca-i-automobil-pricinjena-veca-materijalna-steta/270101082",
+          "publishedAt": "2027-01-01T11:11:00.000Z"
+        }
+      ],
+      "score": 0.051,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fc550f3f6d0c4945",
+      "title": "Saudijci prijavili da ih je napao radnik obezbeđenja u Karađorđevoj: Muškarcu (32) pukle obe bubne opne",
+      "snippet": "Dvojica državljana Saudijske Arabije, N. A. (35) i K.",
+      "url": "https://nova.rs/vesti/hronika/saudijci-prijavili-da-ih-je-napao-radnik-obezbedjenja-u-karadjordjevoj-muskarcu-32-pukle-obe-bubne-opne/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769632252_1653853604-VEC_3791.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:44:01.000Z",
+      "updatedAt": "2027-01-01T09:44:01.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/saudijci-prijavili-da-ih-je-napao-radnik-obezbedjenja-u-karadjordjevoj-muskarcu-32-pukle-obe-bubne-opne/",
+          "publishedAt": "2027-01-01T09:44:01.000Z"
+        }
+      ],
+      "score": 0.0533,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_1d85ef30d2211273",
+      "title": "Napad nožem u restoranu na Starom gradu, policija pokrenula akciju \"Vihor\"",
+      "snippet": "Muškarac je uboden večeras u restoranu na Starom gradu. Policija je pokrenula akciju \"Vihor\" i traga za napadačem.",
+      "url": "https://www.rts.rs/vesti/hronika/6119202/novogodisnja-noc-napad-nozem.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F31%2F7%2F27%2F378%2F6242357%2Fthumbs%2F14921258%2FPolicija_docek_nova_godina_2027.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:18:02.000Z",
+      "updatedAt": "2026-12-31T23:18:02.000Z",
+      "mediaCount": 4,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/muskarac-izboden-u-poznatom-restoranu-u-beogradu-u-toku-potera-za-napadacem/lszbpxg",
+          "publishedAt": "2026-12-31T20:50:03.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/muskarac-izboden-u-restoranu-u-beogradu-pokrenuta-akcija-vihor/",
+          "publishedAt": "2026-12-31T21:34:41.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/napad-nozem-u-restoranu-vihor/",
+          "publishedAt": "2026-12-31T21:42:30.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119202/novogodisnja-noc-napad-nozem.html",
+          "publishedAt": "2026-12-31T23:18:02.000Z"
+        }
+      ],
+      "score": 0.0495,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_323b1e86d7f50c5b",
+      "title": "Krvav početak godine u Šekovićima kod Zvornika: Jedna osoba stradala od vatrenog oružja",
+      "snippet": "Prvi dan nove godine u Šekovićima obilježila je tragedija. Policijska uprava Zvornik potvrdila je Srni smrt jedne osobe, stradale od vatrenog oružja.",
+      "url": "https://www.klix.ba/vijesti/crna-hronika/krvav-pocetak-godine-u-sekovicima-kod-zvornika-jedna-osoba-stradala-od-vatrenog-oruzja/270101066",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101066.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:56:00.000Z",
+      "updatedAt": "2027-01-01T09:56:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/crna-hronika/krvav-pocetak-godine-u-sekovicima-kod-zvornika-jedna-osoba-stradala-od-vatrenog-oruzja/270101066",
+          "publishedAt": "2027-01-01T09:56:00.000Z"
+        }
+      ],
+      "score": 0.0478,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d2724ab354d8a7d9",
+      "title": "Ukinut pritvor bivšoj gradonačelnici Smedereva Jasmini Vojinović i još dvoje osumnjičenih",
+      "snippet": "Bivšoj gradonačelnici Smedereva Jasmini Vojinović, bivšoj načelnici Gradske uprave Ivani Stamenković i bivšem v. d. direktoru JKP \"Zelenilo i groblja\" Miroslavu Iliću ukinut je pritvor, potvrđeno je za RTS u Višem sudu u Smederevu.",
+      "url": "https://www.rts.rs/vesti/hronika/6119072/pritvor-gradonacelnica-smedereva-divlja-deponija.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F31%2F15%2F21%2F36%2F6244178%2Fthumbs%2F14918864%2Fsd.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:42:08.000Z",
+      "updatedAt": "2026-12-31T15:42:08.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/rts-ukinut-pritvor-bivsoj-gradonacelnici-smedereva-uhapsenoj-u-vezi-nelegalne-deponije/",
+          "publishedAt": "2026-12-31T15:29:01.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119072/pritvor-gradonacelnica-smedereva-divlja-deponija.html",
+          "publishedAt": "2026-12-31T15:42:08.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/ukinut-pritvor-bivsoj-gradonacelnici-smedereva-jasmini-vojinovic",
+          "publishedAt": "2026-12-31T16:58:39.966Z"
+        }
+      ],
+      "score": 0.0354,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e151c36f4c8adcb7",
+      "title": "Ko je Jovan Ašanin, čija se firma pominje u izveštaju Komisije Vrhovnog tužilaštva: Amnestiran za pranje novca, napravio \"groblje\" traktora iz \"ćacilenda\"",
+      "snippet": "Pod lupom Komisije Vrhovnog javnog tužilaštva našla se i nagodba sa 11 okrivljenih iz slučaja \"Aman\", među kojima je bio i vlasnik firme \"M tehnix tea",
+      "url": "https://nova.rs/vesti/hronika/ko-je-jovan-asanin-cija-se-firma-pominje-u-izvestaju-komisije-vrhovnog-tuzilastva-amnestiran-za-pranje-novca-napravio-groblje-traktora-iz-cacilenda/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1762942368_1741941504-Traktori-oko-Predsednistva-140325-Foto-Vlad.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T19:46:06.000Z",
+      "updatedAt": "2026-12-31T19:46:06.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/drustvo/6117972/vjt-odbacilo-drugi-izvestaj-komisija-vjt.html",
+          "publishedAt": "2026-12-30T10:10:25.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/da-li-je-vise-javno-tuzilastvo-u-beogradu-zataskavalo-pogibiju-radnika-u-tent-predmet-u-fokusu-ponovo-nakon-pet-godina-zbog-izvestaja-vrhovnog-tuzilastva/",
+          "publishedAt": "2026-12-31T16:51:13.000Z"
+        }
+      ],
+      "score": 0.0337,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a17465b0b052bdb2",
+      "title": "\"Mazda\" prešla u suprotnu traku i direktno se sudarila sa kamionom: Detalji nesreće u kojoj je poginula beba, majka povređena",
+      "snippet": "Jedna beba je poginula, dok su dve osobe povređene u saobraćajnoj nezgodi koja se dogodila danas oko 10.05 časova na državnom putu u Velikom Orašju, k",
+      "url": "https://nova.rs/vesti/hronika/detalji-nesrece-u-kojoj-je-poginula-beba-majka-povredjena/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F21%2F1797846372_hitna_pomoc_ilustracija_2.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:04:30.000Z",
+      "updatedAt": "2026-12-31T15:04:30.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/poginula-beba-majka-zivotno-ugrozena-u-saobracajnoj-nesreci-kod-velike-plane/",
+          "publishedAt": "2026-12-31T13:51:37.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/hronika/6119027/velika-plana-beba-poginula.html",
+          "publishedAt": "2026-12-31T14:48:01.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/detalji-nesrece-u-kojoj-je-poginula-beba-majka-povredjena/",
+          "publishedAt": "2026-12-31T15:04:30.000Z"
+        }
+      ],
+      "score": 0.0319,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_45cd8d18ddf46e1e",
+      "title": "Turbulentan početak 2027. godine! Vatrogasci u Novom Sadu na prvu intervenciju krenuli samo minut nakon ponoći: Zapalila se novogodišnja jelka u stanu",
+      "snippet": "Novosadski vatrogasci imali su prvu intervenciju u 2027. godini samo minut nakon ponoći, kada je izbio požar u stanu u Ulici Bate Brkića na Novom naselju.",
+      "url": "https://www.blic.rs/vesti/hronika/prva-intervencija-vatrogasaca-pozar-u-stanu-u-novom-sadu-zapalila-se-novogodisnja/dmkx3ld",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FeiBk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mZGI2MDAwOWRjYjEyMmVmOWQyN2IxZjg3MWZmMDc4Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:53:02.000Z",
+      "updatedAt": "2026-12-31T23:53:02.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/prva-intervencija-vatrogasaca-pozar-u-stanu-u-novom-sadu-zapalila-se-novogodisnja/dmkx3ld",
+          "publishedAt": "2026-12-31T23:53:02.000Z"
+        }
+      ],
+      "score": 0.0273,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_23813edf8c56165e",
+      "title": "Otac i sin se ranije međusobno prijavljivali policiji zbog nasilja: Novi detalji ubistva u okolini Kučeva",
+      "snippet": "Muškarac Z. Z. (60) iz sela Neresnica kod Kučeva ubio je sina sekirom u porodičnoj kući.",
+      "url": "https://nova.rs/vesti/hronika/novi-detalji-ubistva-u-okolini-kuceva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1769617693_1708168541-1708168235315-scaled.width-1200.jpeg&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:08:51.000Z",
+      "updatedAt": "2026-12-31T15:08:51.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/ovo-je-motiv-stravicnog-ubistva-u-kucevu-sumnja-se-da-je-otac-60-sekirom-likvidirao/jc3skwb",
+          "publishedAt": "2026-12-31T14:51:14.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/hronika/novi-detalji-ubistva-u-okolini-kuceva/",
+          "publishedAt": "2026-12-31T15:08:51.000Z"
+        }
+      ],
+      "score": 0.029,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_da6bdc44343623de",
+      "title": "Muškarac ušetao u bolnicu sa prostrelnom ranom i rekao da se SLUČAJNO UPUCAO! Haos na Voždovcu: Policija pokrenula istragu",
+      "snippet": "Muškarac S. Č. (50) primljen je večeras u bolnicu u Beogradu sa prostrelnom ranom u predelu noge, nakon incidenta koji se dogodio oko 21 čas na Voždovcu.",
+      "url": "https://www.blic.rs/vesti/hronika/muskarac-dosao-u-bolnicu-i-rekao-da-se-slucajno-upucao-haos-na-vozdovcu/wn11d92",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FVrxk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zYmZlNTE3ZTAxYTczYWZhODQ1MzI4ZWRlYTk5N2UwMy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:41:22.000Z",
+      "updatedAt": "2026-12-31T21:41:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/muskarac-dosao-u-bolnicu-i-rekao-da-se-slucajno-upucao-haos-na-vozdovcu/wn11d92",
+          "publishedAt": "2026-12-31T21:41:22.000Z"
+        }
+      ],
+      "score": 0.0252,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_952dbd405636efca",
+      "title": "Dečak (8) zadobio potres mozga, noćima se budi u strahu! Detalji jezivog nasilja u Vrnjačkoj Banji: Maloletnici ga brutalno pretukli, otac hteo da osveti sina, pa završio u zatvoru",
+      "snippet": "Potres mozga, povraćanje, noćna buđenja i strah koji ne prolazi ni 40 dana nakon napada. To je svakodnevica osmogodišnjeg dečaka kojeg su dvojica maloletnika brutalno pretukla u Vrnjačkoj Banji, navodi izvor blizak porodici.",
+      "url": "https://www.blic.rs/vesti/hronika/detalji-jezivog-nasilja-u-vrnjackoj-banji-maloletnici-pretukli-decaka/yqf0p85",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Ffvbk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZmUxZWFhMWI0MmNkMGFiNWNmMDFlNTc4NWNjODQ0MC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:43:46.000Z",
+      "updatedAt": "2026-12-31T16:43:46.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/detalji-jezivog-nasilja-u-vrnjackoj-banji-maloletnici-pretukli-decaka/yqf0p85",
+          "publishedAt": "2026-12-31T16:43:46.000Z"
+        }
+      ],
+      "score": 0.0213,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_161de2b2d45c3692",
+      "title": "(Video) Vatra \"progutala\" ceo objekat! Veliki požar u Futogu: U ispomoć poslati i vatrogasci iz Novog Sada",
+      "snippet": "Veliki požar izbio je večeras na jednom objektu u Futogu.",
+      "url": "https://www.blic.rs/vesti/hronika/pozar-u-futogu-ceo-objekat-u-plamenu-u-ispomoc-poslati-i-vatrogasci-iz-novog-sada/14d82pm",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2Fi3Ak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yNGNiMjU1M2Y0MjBjODIxYzIyMzIzMzg2ZTUyOTc0ZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:30:49.000Z",
+      "updatedAt": "2026-12-31T16:30:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/pozar-u-futogu-ceo-objekat-u-plamenu-u-ispomoc-poslati-i-vatrogasci-iz-novog-sada/14d82pm",
+          "publishedAt": "2026-12-31T16:30:49.000Z"
+        }
+      ],
+      "score": 0.0212,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2add081b78bd42bc",
+      "title": "\"Napolju je sijao vatromet, a njoj je stalo srce\" Nikolinu (13) je bahati vozač pokosio na pešačkom prelazu u novogodišnjoj noći: Poslednje reči koje je izgovorila ocu KIDAJU DUŠU (FOTO)",
+      "snippet": "Novogodišnja noć za porodicu Janković zauvek će ostati najtužniji datum, kada je pre tačno četiri godine, u noći između 31. decembra 2022.",
+      "url": "https://www.blic.rs/vesti/hronika/nikolinu-13-je-bahati-vozac-pokosio-na-pesackom-prelazu-u-novogodisnjoj-noci/gyhse90",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FuPHk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wOTJmYzM0ZGUxN2JhYjhmNWI1MjdjODY1OTgyNzIzOC5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:24:41.000Z",
+      "updatedAt": "2026-12-31T15:24:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/nikolinu-13-je-bahati-vozac-pokosio-na-pesackom-prelazu-u-novogodisnjoj-noci/gyhse90",
+          "publishedAt": "2026-12-31T15:24:41.000Z"
+        }
+      ],
+      "score": 0.0205,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_359d4bb14b3b773b",
+      "title": "Lidija je krenula po telefon da javi mužu da je živa, usledio je PAKAO! Potresna ispovest radnice iz Bariča: \"Iskašljavala sam krv, zid se srušio preko mene\"",
+      "snippet": "\"Samo sam htela da uzmem telefon i javim mužu i deci da sam dobro. U tom trenutku usledila je najjača detonacija.",
+      "url": "https://www.blic.rs/vesti/hronika/potresna-ispovest-radnice-iz-barica-lidija-iskasljavala-krv-zid-se-srusio-preko-nje/05scj4s",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FH7Zk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MzhhNTg2NzAzYmE2YmQ5MTViZGFhOWQxOTRjYWFkOC5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Hronika",
+      "categorySlug": "hronika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T14:37:58.000Z",
+      "updatedAt": "2026-12-31T14:37:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/hronika/potresna-ispovest-radnice-iz-barica-lidija-iskasljavala-krv-zid-se-srusio-preko-nje/05scj4s",
+          "publishedAt": "2026-12-31T14:37:58.000Z"
+        }
+      ],
+      "score": 0.02,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

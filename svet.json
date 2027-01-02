@@ -1,0 +1,1164 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Svet",
+  "categorySlug": "svet",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_526f1ee6ded944fe",
+      "title": "SAD i Izrael izveli nove udare na Iran, uzbuna u Izraelu; Tramp: Ako Teheran napadne, biće zbrisani",
+      "snippet": "SAD i Izrael obnovili zajedničke udare na Iran, potvrdio visoki američki zvaničnik. Eksplozije u Teheranu, Mašhadu, Bandar Abasu, aktivirana iranska PVO.",
+      "url": "https://www.rts.rs/vesti/svet/6119456/iran-novi-napad-sad-izrael-idf-teheran-bandar-abas-mashad-modztaba-hamenei-donald-tramp-bliski-istok.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F0%2F3%2F838%2F6246439%2Fthumbs%2F14925343%2Fteheran.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T00:19:48.000Z",
+      "updatedAt": "2027-01-02T13:50:50.000Z",
+      "mediaCount": 5,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/tri-eksplozije-odjeknule-u-iranskom-gradu-mashhadu-nema-potvrde-o-potencijalnom-americkom-udaru/270101202",
+          "publishedAt": "2027-01-01T22:33:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/eksplozije-u-teheranu-i-mashadu-nakon-trampovih-pretnji-iranu/",
+          "publishedAt": "2027-01-01T23:09:58.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119456/iran-novi-napad-sad-izrael-idf-teheran-bandar-abas-mashad-modztaba-hamenei-donald-tramp-bliski-istok.html",
+          "publishedAt": "2027-01-02T00:19:48.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sad-izrael-napadi-iran/",
+          "publishedAt": "2027-01-02T13:20:29.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/amerikanci-bacili-majku-svih-bombi-iran-uzvraca-tramp-otvorio-vrata-pakla-evakuacija/04ne6ks",
+          "publishedAt": "2027-01-02T13:50:50.000Z"
+        }
+      ],
+      "score": 3.6763,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_63197e833e5474d5",
+      "title": "Isteklo novogodišnje primirje u Ukrajini",
+      "snippet": "Rat u Ukrajini – 1774. dan. Novogodišnje primirje isteklo je uz međusobne optužbe Moskve i Kijeva za brojna kršenja prekida vatre.",
+      "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6119454/rat-ukrajina-rusija-primirje-zelenski-putin-napadi.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F1%2F20%2F7%2F889%2F6246433%2Fthumbs%2F14925301%2Fprimirje.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:37:03.000Z",
+      "updatedAt": "2027-01-02T04:37:03.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/rusija-proglasila-prekid-vatre-u-ukrajini-primirje-traje-od-31-decembra-do-2-januara/t0z1v0q",
+          "publishedAt": "2026-12-30T22:49:17.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/rusija-tvrdi-ukrajinske-oruzane-snage-prekrsile-primirje-4007-puta/",
+          "publishedAt": "2027-01-01T10:26:45.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/ratu-u-ukrajini/6119454/rat-ukrajina-rusija-primirje-zelenski-putin-napadi.html",
+          "publishedAt": "2027-01-02T04:37:03.000Z"
+        }
+      ],
+      "score": 0.3011,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdbf8d1cc66c98b5",
+      "title": "Tramp potvrdio napad na Iran: \"Ovo je moralo da bude urađeno mnogo ranije, Iran nikada neće imati nuklearno oružje\"",
+      "snippet": "Američki predsednik Donald Tramp potvrdio je da su Sjedinjene Američke Države pokrenule nove vojne napade na Iran, navodeći da je izvedena velika oper",
+      "url": "https://nova.rs/vesti/svet/predsednik-sad-donald-tramp-potvrdio-napad-na-iran/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F1%2F1796156906_Donalad_Tramp.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:32:03.000Z",
+      "updatedAt": "2027-01-01T23:40:22.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-potvrdio-americke-napade-na-iran-zaprijetio-teheranu-ako-napadnete-energetiku-regije-bit-cete-unisteni/270102004",
+          "publishedAt": "2027-01-01T23:27:00.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/predsednik-sad-donald-tramp-potvrdio-napad-na-iran/",
+          "publishedAt": "2027-01-01T23:32:03.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/donald-tramp-potvrdio-da-su-amerika-i-izrael-izveli-napade-na-iran/8d0e9hf",
+          "publishedAt": "2027-01-01T23:40:22.000Z"
+        }
+      ],
+      "score": 0.1624,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_939043f8ac18cde8",
+      "title": "Američki obaveštajci izvestili Kongres, ne pominju da su kubanski dronovi bili pretnja po SAD",
+      "snippet": "Američke obaveštajne agencije pismom su danas izvestile Kongres da je Kuba pravila dronove najranije od 2023. godine a da je u tome postala užurbanija od prošle godine, kako bi se odbranila od potencijalnog vojnog napada SAD.",
+      "url": "https://www.danas.rs/svet/amerika-obavestajci-izvestaj-kuba/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F14547302-e1798627055811-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:59:05.000Z",
+      "updatedAt": "2027-01-01T21:57:00.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/trampova-prica-o-kubanskoj-pretnji-se-raspada-sta-su-americki-obavestajci-znali-pre-bombardovanja-havane/",
+          "publishedAt": "2026-12-31T20:50:17.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/amerika-obavestajci-izvestaj-kuba/",
+          "publishedAt": "2027-01-01T16:59:05.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/americki-obavestajci-nisu-procenili-da-kuba-predstavlja-pretnju-sad-trampove-tvrdnje/xekr2ck",
+          "publishedAt": "2027-01-01T21:57:00.000Z"
+        }
+      ],
+      "score": 0.1401,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_818ce0c4ae9ca1aa",
+      "title": "SAD zvanično izašle iz UNESCO",
+      "snippet": "Sjedinjene Američke Države (SAD) povukle su se iz Organizacije Ujedinjenih nacija za obrazovanje, nauku i kulturu (UNESCO), čime ta agencija UN ostaje sa neizmirenim dugom od 757,1 milion dolara.",
+      "url": "https://www.danas.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F12%2F13406908-e1798721180489-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:13:41.000Z",
+      "updatedAt": "2027-01-02T14:13:41.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/sjedinjene-americke-drzave-zvanicno-izasle-iz-unesco/",
+          "publishedAt": "2027-01-02T14:02:08.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+          "publishedAt": "2027-01-02T14:13:41.000Z"
+        }
+      ],
+      "score": 3.3876,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_09a69c6a679957bc",
+      "title": "Šta je \"majka svih bombi“ koju su SAD bacile na Iran",
+      "snippet": "U novom talasu napada na Iran američke snage upotrebile su avio-bombu GBU-43/B, jedno od najmoćnijih konvencionalnih oružja u svom arsenalu. Bomba teška gotovo deset tona razvijena je 2003., a prvi put je korišćena tokom prvog mandata Donalda Trampa - u borbenim operacijama 2017.",
+      "url": "https://www.rts.rs/vesti/svet/6119465/sad-iran-majka-svih-bombi-moab-avganistan.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2027%2F0%2F2%2F6%2F11%2F988%2F6246523%2Fthumbs%2F14925595%2FMajka_svih_bombi.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:35:36.000Z",
+      "updatedAt": "2027-01-02T06:35:36.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/amerika-na-iran-bacila-majku-svih-bombi-ima-ih-samo-desetak-a-prije-ovoga-je-upotrijebljena-jednom/270102013",
+          "publishedAt": "2027-01-02T06:14:00.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119465/sad-iran-majka-svih-bombi-moab-avganistan.html",
+          "publishedAt": "2027-01-02T06:35:36.000Z"
+        }
+      ],
+      "score": 0.3645,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22a05bfdf0e8fe61",
+      "title": "Aksios: Izrael pokušao da ubije novog iranskog vrhovnog vođu Modžtabu Hamneija u napadu na Mašhad",
+      "snippet": "Izrael je pokušao da izvrši atentat na novog iranskog vrhovnog vođu Modžtabu Hamneija u gradu Mašhadu, na severoistoku Irana, tvrde tri izvora upoznat",
+      "url": "https://nova.rs/vesti/svet/izrael-pokusao-da-ubije-novog-iranskog-vrhovnog-vodju-modztabu-hamneija/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F11%2F29%2F1795962901_14323957.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:19:22.000Z",
+      "updatedAt": "2027-01-01T23:19:22.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/amerika-i-izrael-pokrenuli-napad-na-iran-odjekuju-eksplozije-u-nekoliko-gradova/jjqglc4",
+          "publishedAt": "2027-01-01T23:11:04.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/izrael-pokusao-da-ubije-novog-iranskog-vrhovnog-vodju-modztabu-hamneija/",
+          "publishedAt": "2027-01-01T23:19:22.000Z"
+        }
+      ],
+      "score": 0.1431,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_087f50573c17a891",
+      "title": "Izraelsko-američki udari na Iran mogli bi potrajati danima: Trump odluku donio još 22. decembra",
+      "snippet": "Donald Trump je odluku o obnovi velikih udara na Iran donio u četvrtak navečer, iste večeri kad je novinarima govorio da napad ne predstoji. Izraelski izvori tvrde da je operacija dogovorena još 22. decembra, na njegovom sastanku s premijerom Gadijem Eisenkotom.",
+      "url": "https://www.klix.ba/vijesti/svijet/izraelsko-americki-udari-na-iran-mogli-bi-potrajati-danima-trump-odluku-donio-jos-22-decembra/270102011",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102011.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T00:17:00.000Z",
+      "updatedAt": "2027-01-02T00:17:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/tramp-razmatra-da-obnovi-napade-na-iran-izrael-u-visokoj-pripravnosti/v7426kt",
+          "publishedAt": "2026-12-31T08:52:18.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/izrael-u-punoj-pripravnosti-dok-se-ocekuje-trumpova-odluka-o-napadu-na-iran/270101172",
+          "publishedAt": "2027-01-01T18:50:00.000Z"
+        }
+      ],
+      "score": 0.1406,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2ad61a3f2eb525bb",
+      "title": "Mađarski premijer upozorio da bi EU bez promena mogla da izgubi globalni uticaj",
+      "snippet": "Mađarski premijer Peter Mađar ocenio je u novogodišnjoj poruci da je Evropskoj uniji (EU) potrebna obnova, jer u suprotnom rizikuje da izgubi nekadašnji značaj i sposobnost da utiče na globalne procese i sopstvenu budućnost, prenosi danas Ria novosti.",
+      "url": "https://www.danas.rs/svet/madjarski-premijer-upozorio-da-bi-eu-bez-promena-mogla-da-izgubi-globalni-uticaj/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F04%2F1301foto-EPA-BOGLARKA-BODNAR-HUNGARY-OUTHUNGARY-OUT-e1777559141759-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:42:08.000Z",
+      "updatedAt": "2027-01-01T22:42:08.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/novogodisnja-poruka-petera-madjara-eu-mora-da-se-obnovi/8wvnb8p",
+          "publishedAt": "2027-01-01T22:21:00.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/madjarski-premijer-upozorio-da-bi-eu-bez-promena-mogla-da-izgubi-globalni-uticaj/",
+          "publishedAt": "2027-01-01T22:42:08.000Z"
+        }
+      ],
+      "score": 0.1356,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ddeac56c7cab5009",
+      "title": "Prve fotografije eksplozije kamiona na Menhetnu: Razneta prikolica, najmanje osmoro povređenih FOTO",
+      "snippet": "Najmanje osam osoba povređeno je u eksploziji malog kamiona na Menhetnu u Njujorku, a prve fotografije sa mesta incidenta pokazuju razmere oštećenja n",
+      "url": "https://nova.rs/vesti/svet/pogledajte-prve-fotografije-sa-mesta-eksplozije-kamiona-na-menhetnu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763980061_h_56143088.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:39:52.000Z",
+      "updatedAt": "2027-01-01T21:39:52.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/mali-kamion-eksplodirao-na-menhetnu-osmoro-povredjenih/",
+          "publishedAt": "2027-01-01T21:24:45.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/pogledajte-prve-fotografije-sa-mesta-eksplozije-kamiona-na-menhetnu/",
+          "publishedAt": "2027-01-01T21:39:52.000Z"
+        }
+      ],
+      "score": 0.1244,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fca2feab6a1044f9",
+      "title": "'La Bamba': Preminuo Lui Peres, jedan od osnivača grupe Los Lobos",
+      "snippet": "Američki kantautor i gitarista bio je jedan od osnivača benda koji je pre četiri decenije, verzijom čuvene meksičke narodne pesme, stekao planetarnu popularnost.",
+      "url": "https://www.bbc.com/serbian/articles/c62kkqg55n3ko/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2Fa784%2Flive%2Fb840a050-05d6-11f2-8284-810c579fb08b.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:23:53.000Z",
+      "updatedAt": "2027-01-01T19:42:20.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/c62kkqg55n3ko/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T18:23:53.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kultura/preminuo-lui-perez-jedan-od-osnivaca-grupe-los-lobos/",
+          "publishedAt": "2027-01-01T19:42:20.000Z"
+        }
+      ],
+      "score": 0.1178,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_82887ed9bc9b8988",
+      "title": "U saudijskom vazdušnom napadu na Jemen ubijeno 11 osoba, 17 povređenih",
+      "snippet": "Najmanje 11 osoba danas je ubijeno, a 17 ranjeno u saudijskom vazdušnom napadu na stambene objekte u krugu fabrike cementa severno od glavnog grada Je",
+      "url": "https://nova.rs/vesti/svet/u-saudijskom-vazdusnom-napadu-na-jemen-ubijeno-11-osoba/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F1%2F1768867790_1746539542-13019669.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T19:37:55.000Z",
+      "updatedAt": "2027-01-01T19:37:55.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/televizija-al-masira-najmanje-11-poginulih-u-saudijskom-napadu-na-stambene-objekte-u-jemenu/",
+          "publishedAt": "2027-01-01T19:17:34.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/u-saudijskom-vazdusnom-napadu-na-jemen-ubijeno-11-osoba/",
+          "publishedAt": "2027-01-01T19:37:55.000Z"
+        }
+      ],
+      "score": 0.1065,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e986c0bfd8b682e",
+      "title": "Zelenski očekuje ubrzanje pregovora o pristupanju Ukrajine EU tokom predsedavanja Litvanije",
+      "snippet": "Predsednik Ukrajine Volodimir Zelenski razgovarao je sa predsednikom Litvanije Gitanasom Nausedom o mogućnostima ubrzanja ukrajinskog procesa evropskih integracija tokom litvanskog predsedavanja Savetom Evropske unije, koje je počelo danas.",
+      "url": "https://www.danas.rs/svet/zelenski-ocekuje-ubrzanje-pregovora-o-pristupanju-ukrajine-eu-tokom-predsedavanja-litvanije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F09%2F14313288-1-e1790598241531-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:26:50.000Z",
+      "updatedAt": "2027-01-01T18:26:50.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119119/litvanija-predsedavanje-eu.html",
+          "publishedAt": "2027-01-01T11:02:41.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/zelenski-ocekuje-ubrzanje-pregovora-o-pristupanju-ukrajine-eu-tokom-predsedavanja-litvanije/",
+          "publishedAt": "2027-01-01T18:26:50.000Z"
+        }
+      ],
+      "score": 0.098,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3e2df4f4e3edaf79",
+      "title": "Uz Jalilija ubijen i Bagheri Kani: Jedna noć Iranu odnijela dvojicu nuklearnih pregovarača",
+      "snippet": "Godinama je bio desna ruka Saeeda Jalilija, a onda je i sam sjeo na njegovo mjesto za pregovaračkim stolom. Ali Bagheri Kani (59), zamjenik sekretara iranskog Vrhovnog vijeća za nacionalnu sigurnost, ubijen je u istim američko-izraelskim udarima kao i Jalili.",
+      "url": "https://www.klix.ba/vijesti/svijet/uz-jalilija-ubijen-i-bagheri-kani-jedna-noc-iranu-odnijela-dvojicu-nuklearnih-pregovaraca/270102129",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102129.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:02:00.000Z",
+      "updatedAt": "2027-01-02T14:02:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/uz-jalilija-ubijen-i-bagheri-kani-jedna-noc-iranu-odnijela-dvojicu-nuklearnih-pregovaraca/270102129",
+          "publishedAt": "2027-01-02T14:02:00.000Z"
+        }
+      ],
+      "score": 2.3664,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ad11f8309fa1bbcf",
+      "title": "Amerikanci objavili snimak današnjih napada na Iran",
+      "snippet": "Američka vojska objavila je videosnimak na kojem se, prema njenoj tvrdnji, vide novi napadi na Iran. Sjedinjene Američke Države i Izrael su danas, nakon višemjesečnog zatišja, ponovo napali Iran, a Teheran je uzvratio raketama i dronovima širom Bliskog istoka.",
+      "url": "https://www.klix.ba/vijesti/svijet/amerikanci-objavili-snimak-danasnjih-napada-na-iran/270102165",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102165.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:00:00.000Z",
+      "updatedAt": "2027-01-02T14:00:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/izraelska-vojska-objavila-sta-su-ciljevi-napada-u-iranu-gadali-vojne-komandante-raketne-lansere-i-pvo/270102006",
+          "publishedAt": "2027-01-01T23:36:00.000Z"
+        }
+      ],
+      "score": 2.3148,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8f2b1ef843a0674a",
+      "title": "BLOG Dramatični prizori iz Irana: Broje se mrtvi i povređeni, Amerika upotrebila najmoćnije nenuklearno oružje koje poseduje FOTO, VIDEO",
+      "snippet": "Sjedinjene Američke Države i Izrael pokrenuli su rano jutros novi talas napada na Iran, a Teheran je uzvratio napadima na američke vojne baze i druge",
+      "url": "https://nova.rs/vesti/svet/blog-dramaticni-prizori-iz-irana-eksplozije-odjeknule-u-nekoliko-gradova-broje-se-mrtvi-i-povredjeni-amerika-upotrebila-najmocnije-nenuklearno-oruzje-koje-poseduje-foto-video/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2027%2F1%2F2%2F1798891083_iran_kombo02.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:18:48.000Z",
+      "updatedAt": "2027-01-02T13:18:48.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/blog-dramaticni-prizori-iz-irana-eksplozije-odjeknule-u-nekoliko-gradova-broje-se-mrtvi-i-povredjeni-amerika-upotrebila-najmocnije-nenuklearno-oruzje-koje-poseduje-foto-video/",
+          "publishedAt": "2027-01-02T13:18:48.000Z"
+        }
+      ],
+      "score": 1.7561,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_691a44e69ede5be4",
+      "title": "El-Sayed će položiti zakletvu uz 220 godina staro izdanje Kur'ana, a Flanagan na Bibliji na jeziku Ojibwe",
+      "snippet": "Novoizabrani američki senatori Abdul El-Sayed iz Michigana i Peggy Flanagan iz Minnesote položit će u nedjelju svečane zakletve uz rijetke vjerske tekstove.",
+      "url": "https://www.klix.ba/vijesti/svijet/el-sayed-ce-poloziti-zakletvu-uz-220-godina-staro-izdanje-kurana-a-flanagan-na-bibliji-na-jeziku-ojibwe/270102167",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102167.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:58:00.000Z",
+      "updatedAt": "2027-01-02T13:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/el-sayed-ce-poloziti-zakletvu-uz-220-godina-staro-izdanje-kurana-a-flanagan-na-bibliji-na-jeziku-ojibwe/270102167",
+          "publishedAt": "2027-01-02T13:58:00.000Z"
+        }
+      ],
+      "score": 2.2651,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_96d648a4e29aa8a4",
+      "title": "Haos na Bliskom istoku: U toku žestoka odmazda Irana, udari na 3 američke ambasade, ima mrtvih",
+      "snippet": "U jeku obnovljenih američko-izraelskih napada na Iran, dronovima su u jednom danu napadnute tri američke ambasade: u Bagdadu, Rijadu i Dohi.",
+      "url": "https://www.blic.rs/vesti/svet/napadnute-3-ambasade-sad-na-bliskom-istoku/t34n7ll",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FTnck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mNzc5Mjk5Y2ZkNWNjMWQ0MDMwN2ZjNjRjMzE5NDlhYi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:40:00.000Z",
+      "updatedAt": "2027-01-02T13:40:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/napadnute-3-ambasade-sad-na-bliskom-istoku/t34n7ll",
+          "publishedAt": "2027-01-02T13:40:00.000Z"
+        }
+      ],
+      "score": 1.6514,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_03c7d701d1fb57d2",
+      "title": "Dva su razloga zašto je Trump baš sada napao Iran: \"Znao je šta će se desiti, imao je sve manje vremena\"",
+      "snippet": "Novi američki napadi na Iran počeli su manje od 48 sati prije nego što demokrate preuzmu oba doma Kongresa.",
+      "url": "https://www.klix.ba/vijesti/svijet/dva-su-razloga-zasto-je-trump-bas-sada-napao-iran-znao-je-sta-ce-se-desiti-imao-je-sve-manje-vremena/270102064",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102064.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:23:00.000Z",
+      "updatedAt": "2027-01-02T13:23:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/dva-su-razloga-zasto-je-trump-bas-sada-napao-iran-znao-je-sta-ce-se-desiti-imao-je-sve-manje-vremena/270102064",
+          "publishedAt": "2027-01-02T13:23:00.000Z"
+        }
+      ],
+      "score": 1.6178,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_98eedbf38559f8b4",
+      "title": "Macron: Pozivam Iran da dalje ne širi rat, operacije SAD-a i Izraela moraju što prije prestati",
+      "snippet": "Francuski predsjednik Emmanuel Macron poručio je da američko-izraelske vojne operacije protiv Irana povećavaju nestabilnost na Bliskom istoku i da moraju prestati što prije.",
+      "url": "https://www.klix.ba/vijesti/svijet/macron-pozivam-iran-da-dalje-ne-siri-rat-operacije-sad-a-i-izraela-moraju-sto-prije-prestati/270102143",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102143.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:22:00.000Z",
+      "updatedAt": "2027-01-02T13:22:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/macron-pozivam-iran-da-dalje-ne-siri-rat-operacije-sad-a-i-izraela-moraju-sto-prije-prestati/270102143",
+          "publishedAt": "2027-01-02T13:22:00.000Z"
+        }
+      ],
+      "score": 1.604,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_83c942c0f534aaf4",
+      "title": "Jedan „moskvič“ i „dve dačije“",
+      "snippet": "Duhovit klip koji je kružio ovih dana vezan za hrabrost profesora Jove Bakića koju je dokazao time što je dva puta kupio automobile marke Dačija, podsetio me da je moj pokojni ćale vozio Moskvič.",
+      "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/jedan-moskvic-i-dve-dacije/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F02%2FKolumna-za-sajt-Bratislav-Markovic-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:00:57.000Z",
+      "updatedAt": "2027-01-02T13:00:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/kolumna/bratislav-braca-markovic/jedan-moskvic-i-dve-dacije/",
+          "publishedAt": "2027-01-02T13:00:57.000Z"
+        }
+      ],
+      "score": 1.522,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fdaa038a87257f2b",
+      "title": "Iranska garda optužbe iz Amerike nazvala lažima: Dobit ćete historijski odgovor koji će Trumpa ostaviti u još većoj zamci",
+      "snippet": "Iranska Revolucionarna garda (IRGC) odbacila je optužbe američkog predsjednika Donalda Trumpa da Teheran razvija hemijsko oružje i planira atentate na američke zvaničnike, te zaprijetila odgovorom zbog kojeg će Washington zažaliti.",
+      "url": "https://www.klix.ba/vijesti/svijet/iranska-garda-optuzbe-iz-amerike-nazvala-lazima-dobit-cete-historijski-odgovor-koji-ce-trumpa-ostaviti-u-jos-vecoj-zamci/270102118",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102118.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:54:00.000Z",
+      "updatedAt": "2027-01-02T12:54:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/iranska-garda-optuzbe-iz-amerike-nazvala-lazima-dobit-cete-historijski-odgovor-koji-ce-trumpa-ostaviti-u-jos-vecoj-zamci/270102118",
+          "publishedAt": "2027-01-02T12:54:00.000Z"
+        }
+      ],
+      "score": 1.2841,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_22525192e9ff9fb9",
+      "title": "Trampovo zbogom Unesku – milionski dugovi i borba za globalni uticaj",
+      "snippet": "Sjedinjene Američke Države istupile su iz Organizacije Ujedinjenih nacija za obrazovanje, nauku i kulturu (Unesko), ostavljajući za sobom dug od 757,1 milion dolara.",
+      "url": "https://www.rts.rs/vesti/svet/6119537/trampovo-zbogom-unesku--milionski-dugovi-i-borba-za-globalni-uticaj.html",
+      "imageUrl": null,
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T08:58:14.000Z",
+      "updatedAt": "2027-01-02T08:58:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/svet/6119537/trampovo-zbogom-unesku--milionski-dugovi-i-borba-za-globalni-uticaj.html",
+          "publishedAt": "2027-01-02T08:58:14.000Z"
+        }
+      ],
+      "score": 0.5054,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_413635f668dfdf59",
+      "title": "Trump je više od 50 puta proglasio pobjedu nad Iranom, a rat se nastavlja",
+      "snippet": "Američka televizija MS NOW objavila je jednominutni video u kojem je spojila 54 isječka u kojima Donald Trump govori o pobjedi u ratu s Iranom. Rat je počeo 28. februara prošle godine, a sinoć su izvedeni novi američko-izraelski udari.",
+      "url": "https://www.klix.ba/vijesti/svijet/trump-je-vise-od-50-puta-proglasio-pobjedu-nad-iranom-a-rat-se-nastavlja/270102041",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102041.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:48:00.000Z",
+      "updatedAt": "2027-01-02T06:48:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-je-vise-od-50-puta-proglasio-pobjedu-nad-iranom-a-rat-se-nastavlja/270102041",
+          "publishedAt": "2027-01-02T06:48:00.000Z"
+        }
+      ],
+      "score": 0.2738,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d707d971cb45c841",
+      "title": "Araghchi se javio uživo u program: Odgovorili smo 10 minuta nakon napada, iranski narod se neće pokoriti",
+      "snippet": "Iranski ministar vanjskih poslova Abbas Araghchi izjavio je da su oružane snage odmah nakon američko-izraelskog napada počele uzvraćati i da će nastaviti dokle god bude potrebno. Poručio je da se Iranci ni pod kojim uslovima neće pokoriti pritisku neprijatelja.",
+      "url": "https://www.klix.ba/vijesti/svijet/araghchi-se-javio-uzivo-u-program-odgovorili-smo-10-minuta-nakon-napada-iranski-narod-se-nece-pokoriti/270102027",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102027.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:33:00.000Z",
+      "updatedAt": "2027-01-02T06:33:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/araghchi-se-javio-uzivo-u-program-odgovorili-smo-10-minuta-nakon-napada-iranski-narod-se-nece-pokoriti/270102027",
+          "publishedAt": "2027-01-02T06:33:00.000Z"
+        }
+      ],
+      "score": 0.2633,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7875d63827e6eb21",
+      "title": "(VIDEO) AMERIKANCI BACILI \"MAJKU SVIH BOMBI\" Krvav početak Nove godine za Iran, geleri leteli na sve strane: Zgrada sravnjena sa zemljom, ajatolah bio glavna meta",
+      "snippet": "Informaciju o upotrebi ovog oružja objavio je novinar američkog Aksiosa Barak Ravid, pozivajući se na vojne izvore, dok je jedan američki zvaničnik potvrdio napad i za Si-En-En.",
+      "url": "https://www.blic.rs/vesti/svet/amerikanci-bacili-majku-svih-bombi-krvav-pocetak-nove-godine-za-iran/04ne6ks",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FE9zk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hZTBhNTdiMGUxNjY3NWU4MDNmZjkzOGVhZGQ2ZTdjMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:50:40.000Z",
+      "updatedAt": "2027-01-02T06:50:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/amerikanci-bacili-majku-svih-bombi-krvav-pocetak-nove-godine-za-iran/04ne6ks",
+          "publishedAt": "2027-01-02T06:50:40.000Z"
+        }
+      ],
+      "score": 0.2413,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b8cbe22cf081101e",
+      "title": "Rakete prizemljile avione u Dubaiju: Emirates otkazao 23 leta, preusmjereno 78 aviona",
+      "snippet": "Emirates je jutros otkazao 23 leta iz Dubaija i obustavio prijavu putnika nakon što je dio zračnog prostora Ujedinjenih Arapskih Emirata zatvoren zbog raketne prijetnje. Putnicima poručuju da do daljnjeg ne dolaze na aerodrom.",
+      "url": "https://www.klix.ba/vijesti/svijet/rakete-prizemljile-avione-u-dubaiju-emirates-otkazao-23-leta-preusmjereno-78-aviona/270102025",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102025.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:27:00.000Z",
+      "updatedAt": "2027-01-02T06:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/rakete-prizemljile-avione-u-dubaiju-emirates-otkazao-23-leta-preusmjereno-78-aviona/270102025",
+          "publishedAt": "2027-01-02T06:27:00.000Z"
+        }
+      ],
+      "score": 0.2593,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_139fbfe8293a9cef",
+      "title": "Trump o sudbini Mojtabe Hamneija: \"Šanse da je ubijen su 50-50, možda 70-30\"",
+      "snippet": "Američki predsjednik Donald Trump kaže da još ne zna jesu li iranski vrhovni vođa Mojtaba Hamnei i komandant Revolucionarne garde preživjeli noćni napad. Odgovor očekuje za 24 do 48 sati, a pregovore s Teheranom više ne želi, rekao je za New York Times.",
+      "url": "https://www.klix.ba/vijesti/svijet/trump-o-sudbini-mojtabe-hamneija-sanse-da-je-ubijen-su-50-50-mozda-70-30/270102014",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102014.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:17:00.000Z",
+      "updatedAt": "2027-01-02T06:17:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/trump-o-sudbini-mojtabe-hamneija-sanse-da-je-ubijen-su-50-50-mozda-70-30/270102014",
+          "publishedAt": "2027-01-02T06:17:00.000Z"
+        }
+      ],
+      "score": 0.2529,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_78300972201fc75f",
+      "title": "(MAPA) RUSIJA NAPADA EVROPU U 2027? Putinov hibridni rat ulazi u OPASNU FAZU: Na udaru 8 zemalja - od sabotaža do napada sa MASOVNIM ŽRTVAMA!",
+      "snippet": "Hoće li Rusija napasti Evropu?",
+      "url": "https://www.blic.rs/vesti/svet/mapa-da-li-ce-rusija-napasti-evropu-u-2027-ovo-su-moguci-scenariji-i-glavne-mete/sm2hyry",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FbCbk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iNTQyNDk4ZTEwNjk3OGVhYzI5ODRmYzU2ZjE2ODFjYi53ZWJwkZMFzQJCzQGBgQAB&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T05:58:00.000Z",
+      "updatedAt": "2027-01-02T05:58:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/mapa-da-li-ce-rusija-napasti-evropu-u-2027-ovo-su-moguci-scenariji-i-glavne-mete/sm2hyry",
+          "publishedAt": "2027-01-02T05:58:00.000Z"
+        }
+      ],
+      "score": 0.2112,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_e6f9446841aad93b",
+      "title": "Iran u mraku: Internet pao sa 100 na osam posto, a državna TV javila da je ubijen Saeed Jalili",
+      "snippet": "Iran je u noći novih američko-izraelskih udara ostao gotovo potpuno bez interneta. Državna televizija javila je da je ubijen Saeed Jalili, a Donald Trump očekuje da će se za 24 do 48 sati znati je li ubijen i vrhovni vođa Mojtaba Hamenei.",
+      "url": "https://www.klix.ba/vijesti/svijet/iran-u-mraku-internet-pao-sa-100-na-osam-posto-a-drzavna-tv-javila-da-je-ubijen-saeed-jalili/270102016",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102016.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:15:00.000Z",
+      "updatedAt": "2027-01-02T06:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/iran-u-mraku-internet-pao-sa-100-na-osam-posto-a-drzavna-tv-javila-da-je-ubijen-saeed-jalili/270102016",
+          "publishedAt": "2027-01-02T06:15:00.000Z"
+        }
+      ],
+      "score": 0.2516,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0ab75e7c66d110d2",
+      "title": "Ušli su kao \"sirotinja\", a evo gde su danas: Srpske komšije posle dve decenije u Evropskoj uniji",
+      "snippet": "Bugarska i Rumunija ušle su u EU kao najsiromašnije članice. Dve decenije kasnije bliže su evropskom proseku, ali korupcija, iseljavanje i razlike između gradova i sela i dalje ih opterećuju.",
+      "url": "https://www.blic.rs/vesti/svet/srpske-komsije-posle-dve-decenije-u-evropskoj-uniji-bili-su-najsiromasniji-gde-su-sad/px1t102",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F7cbk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MjU0NGNhMzAwMDdhYTYwODNkZjE5YWVhM2RlOGRlMi5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T05:12:00.000Z",
+      "updatedAt": "2027-01-02T05:12:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/svet/srpske-komsije-posle-dve-decenije-u-evropskoj-uniji-bili-su-najsiromasniji-gde-su-sad/px1t102",
+          "publishedAt": "2027-01-02T05:12:00.000Z"
+        }
+      ],
+      "score": 0.1896,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0e3b27e32c69b985",
+      "title": "Iran ispalio balističke rakete na Izrael, sirene se oglasile u Tel Avivu i Haifi",
+      "snippet": "Iran je u noći na subotu ispalio balističke rakete na Izrael, nedugo nakon što su SAD i Izrael pokrenuli nove udare na tu zemlju. Lansiranje su potvrdile izraelska vojska (IDF) i iranska državna televizija.",
+      "url": "https://www.klix.ba/vijesti/svijet/iran-ispalio-balisticke-rakete-na-izrael-sirene-se-oglasile-u-tel-avivu-i-haifi/270102010",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102010.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:55:00.000Z",
+      "updatedAt": "2027-01-01T23:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/iran-najavio-odmazdu-za-napade-sirene-za-uzbunu-se-oglasile-sirom-izraela/270102001",
+          "publishedAt": "2027-01-01T23:06:00.000Z"
+        }
+      ],
+      "score": 0.1208,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ac6bf55c89068731",
+      "title": "Britanski premijer Andy Burnham pokušao odgovoriti Trumpa od napada na Iran, htio razmotriti alternative",
+      "snippet": "Britanski premijer Andy Burnham razgovarao je u petak navečer s američkim predsjednikom Donaldom Trumpom i založio se da se razmotre \"sve alternative vojnoj akciji\" na Bliskom istoku, saopćio je Downing Street. Nedugo zatim počeli su novi napadi na Iran.",
+      "url": "https://www.klix.ba/vijesti/svijet/britanski-premijer-andy-burnham-pokusao-odgovoriti-trumpa-od-napada-na-iran-htio-razmotriti-alternative/270102008",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102008.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:48:00.000Z",
+      "updatedAt": "2027-01-01T23:48:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/britanski-premijer-andy-burnham-pokusao-odgovoriti-trumpa-od-napada-na-iran-htio-razmotriti-alternative/270102008",
+          "publishedAt": "2027-01-01T23:48:00.000Z"
+        }
+      ],
+      "score": 0.1195,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_bee6c59a89b07d62",
+      "title": "Serija lavina u indijskom delu Kašmira usmrtila 72 ljudi, od čega 47 samo u jednom selu",
+      "snippet": "U seriji lavina koje su 27. decembra pogodile dolinu Gurez u indijskom delu Kašmira poginulo je 72 ljudi a samo u selu Dži Dži Šeik život je izgubilo 47, dok se 10 ljudi vodi kao nestalo, prenosi danas Bi-Bi-Si (BBC), pozivajući se na tamošnju policiju.",
+      "url": "https://www.danas.rs/svet/serija-lavina-u-indijskom-delu-kasmira-usmrtila-72-ljudi-od-cega-47-samo-u-jednom-selu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2027%2F01%2F14551079-300x236.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:24:58.000Z",
+      "updatedAt": "2027-01-01T22:24:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/svet/serija-lavina-u-indijskom-delu-kasmira-usmrtila-72-ljudi-od-cega-47-samo-u-jednom-selu/",
+          "publishedAt": "2027-01-01T22:24:58.000Z"
+        }
+      ],
+      "score": 0.1191,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3e0728c40fd9af04",
+      "title": "Demokrate bijesne na Trumpa zbog napada na Iran: \"Zaustavit ćemo rat svim raspoloživim alatima već naredne sedmice\"",
+      "snippet": "Lider demokrata u Predstavničkom domu Kongresa SAD-a Hakeem Jeffries najavio je da će ta stranka početkom sljedeće sedmice pokrenuti obavezujući zakon kojim želi okončati rat u Iranu.",
+      "url": "https://www.klix.ba/vijesti/svijet/demokrate-bijesne-na-trumpa-zbog-napada-na-iran-zaustavit-cemo-rat-svim-raspolozivim-alatima-vec-naredne-sedmice/270102007",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102007.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:44:00.000Z",
+      "updatedAt": "2027-01-01T23:44:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/demokrate-bijesne-na-trumpa-zbog-napada-na-iran-zaustavit-cemo-rat-svim-raspolozivim-alatima-vec-naredne-sedmice/270102007",
+          "publishedAt": "2027-01-01T23:44:00.000Z"
+        }
+      ],
+      "score": 0.1188,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_83420218d785c4f8",
+      "title": "Napad na Iran nazvan \"Pravi savez\": Izraelci i Amerikanci ciljali visokorangirane iranske zvaničnike",
+      "snippet": "Izraelski zvaničnici potvrdili su da Izrael i SAD zajedno napadaju Iran, a operacija nosi naziv \"Pravi savez\". Jedna od meta u Mashhadu bio je vrhovni vođa Mojtaba Khamenei, saznaje Axios od tri upućena izvora.",
+      "url": "https://www.klix.ba/vijesti/svijet/napad-na-iran-nazvan-pravi-savez-izraelci-i-amerikanci-ciljali-visokorangirane-iranske-zvanicnike/270102003",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270102003.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:21:00.000Z",
+      "updatedAt": "2027-01-01T23:21:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/napad-na-iran-nazvan-pravi-savez-izraelci-i-amerikanci-ciljali-visokorangirane-iranske-zvanicnike/270102003",
+          "publishedAt": "2027-01-01T23:21:00.000Z"
+        }
+      ],
+      "score": 0.1148,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_05d07875eb347da1",
+      "title": "NVO o ubistvu romske devojčice u Mađarskoj: Očekujemo temeljnu istragu zločina, uključujući i njegov mogući rasni motiv",
+      "snippet": "Nevladina organizacija Manjinska inicijativa izrazila je tugu, užas i zabrinutost zbog ubistva devetogodišnje romske devojčice Barbare u Mađarskoj, ko",
+      "url": "https://nova.rs/vesti/svet/nvo-o-ubistvu-romske-devojcice-u-madjarskoj/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F31%2F1798721244_profimedia-0303224508.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T21:26:47.000Z",
+      "updatedAt": "2027-01-01T21:26:47.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/nvo-o-ubistvu-romske-devojcice-u-madjarskoj/",
+          "publishedAt": "2027-01-01T21:26:47.000Z"
+        }
+      ],
+      "score": 0.1101,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_4999d10787b313d0",
+      "title": "Tanka većina HDZ-a: Kakvi će biti odnosi sa Beogradom?",
+      "snippet": "Hrvatska ulazi u predizbornu godinu s presloženom većinom HDZ-a i dogovorenom koalicijom SDP-a i Možemo. Odnose sa susedima opterećuju pitanje nestali",
+      "url": "https://nova.rs/vesti/svet/tanka-vecina-hdz-a-kakvi-ce-biti-odnosi-sa-beogradom/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F6%2F18%2F1781796274_14078524.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:49:00.000Z",
+      "updatedAt": "2027-01-01T20:49:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/tanka-vecina-hdz-a-kakvi-ce-biti-odnosi-sa-beogradom/",
+          "publishedAt": "2027-01-01T20:49:00.000Z"
+        }
+      ],
+      "score": 0.1048,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f36bae0315edb683",
+      "title": "U porodičnom nasilju u Španiji tokom prošle godine ubijene 52 žene",
+      "snippet": "U Španiji su tokom 2026. godine 52 žene ubili sadašnji ili bivši partneri, što je najgori godišnji bilans rodno zasnovanog nasilja u posljednje tri godine.",
+      "url": "https://www.klix.ba/vijesti/svijet/u-porodicnom-nasilju-u-spaniji-tokom-prosle-godine-ubijene-52-zene/270101129",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101129.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:15:00.000Z",
+      "updatedAt": "2027-01-01T22:15:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/u-porodicnom-nasilju-u-spaniji-tokom-prosle-godine-ubijene-52-zene/270101129",
+          "publishedAt": "2027-01-01T22:15:00.000Z"
+        }
+      ],
+      "score": 0.1044,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d3680d405ab80b51",
+      "title": "Nizozemska mirnije ušla u Novu godinu nakon zabrane vatrometa za građane",
+      "snippet": "Nizozemska policija saopćila je u petak da je tokom novogodišnjih proslava zabilježeno znatno manje incidenata i poziva hitnim službama nakon nove zabrane vatrometa.",
+      "url": "https://www.klix.ba/vijesti/svijet/nizozemska-mirnije-usla-u-novu-godinu-nakon-zabrane-vatrometa-za-gradane/270101142",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101142.jpg&w=640&output=webp&q=80&we",
+      "category": "Svet",
+      "categorySlug": "svet",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:05:00.000Z",
+      "updatedAt": "2027-01-01T22:05:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/svijet/nizozemska-mirnije-usla-u-novu-godinu-nakon-zabrane-vatrometa-za-gradane/270101142",
+          "publishedAt": "2027-01-01T22:05:00.000Z"
+        }
+      ],
+      "score": 0.103,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

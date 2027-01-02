@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Politika",
+  "categorySlug": "politika",
+  "totalItems": 40,
+  "items": [
+    {
+      "id": "clu_66e0d20e099f4933",
+      "title": "Studentska lista: Protiv studenata se vode zlonamerne medijske kampanje",
+      "snippet": "Studentska lista saopštila je danas da su studenti izloženi pretnjama i da se njihova imena i fotografije \"zloupotrebljavaju u medijima\".",
+      "url": "https://www.danas.rs/vesti/politika/studentska-lista-protiv-studenata-se-vode-zlonamerne-medijske-kampanje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F11%2F1-161-e1795173107288-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T15:44:17.000Z",
+      "updatedAt": "2027-01-01T16:48:21.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/studentska-lista-protiv-studenata-se-vode-zlonamerne-medijske-kampanje/",
+          "publishedAt": "2027-01-01T15:44:17.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6119386/studentska-lista-nedopustivo-da-studenti-budu-izlozeni-progonu-i-strahuju-za-bezbednost.html",
+          "publishedAt": "2027-01-01T16:48:21.000Z"
+        }
+      ],
+      "score": 0.0879,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c849471feeb8f753",
+      "title": "\"Sirena je aktivirana u 1:23, za nama je neprospavana noć\" Počasni konzul Srbije u Izraelu: 134 osobe su povređene na putu ka skloništu",
+      "snippet": "Počasni konzul Srbije u Izraelu Aleksandar Nikolić izjavio je danas da tokom iranskih protivnapada na izraelske i američke vojne ciljeve nije bilo direktnih udara na stambene objekte, ali da su dve osobe teže, a jedna lakše povređene.",
+      "url": "https://www.blic.rs/vesti/politika/pocasni-konzul-srbije-u-izraelu-sirena-je-aktivirana-u-123-za-nama-je-neprospavana/73wpl4h",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FwOmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MTUzOTQ0ODA4ODE0MGMzNjM1ZDBhNDllOWQ2OTc3ZS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T14:10:58.000Z",
+      "updatedAt": "2027-01-02T14:10:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/pocasni-konzul-srbije-u-izraelu-sirena-je-aktivirana-u-123-za-nama-je-neprospavana/73wpl4h",
+          "publishedAt": "2027-01-02T14:10:58.000Z"
+        }
+      ],
+      "score": 2.2952,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_43520aa4b636b678",
+      "title": "Saičić snimljen kako vozi rolere u Beogradu: Izabrani predsednik Srbije pozdravio građane (Video)",
+      "snippet": "Radomir Saičić, izabrani predsednik Srbije, snimljen je kako vozi rolere u svom kraju.",
+      "url": "https://www.blic.rs/vesti/politika/radomir-saicic-snimljen-kako-vozi-rolere-u-beogradu-video/pkxry32",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FQh0k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MWZkNjM0YWMxZmU2ZTNmNTZlYWEyZjJlNzFiYTlhYi5wbmeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:46:22.000Z",
+      "updatedAt": "2027-01-02T13:46:22.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/radomir-saicic-snimljen-kako-vozi-rolere-u-beogradu-video/pkxry32",
+          "publishedAt": "2027-01-02T13:46:22.000Z"
+        }
+      ],
+      "score": 1.7571,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_698693a0d03ebaf7",
+      "title": "Gogić: Vlada će morati da bude kao hobotnica – sada je vreme za najteže reforme",
+      "snippet": "Izbor nove vlade do kraja januara je dostižan, ali ne po cenu skraćivanja parlamentarnih procedura, kaže za RTS politikolog Ognjen Gogić.",
+      "url": "https://www.rts.rs/vesti/politika/6119479/gogic-vlada-ce-morati-da-bude-kao-hobotnica--sada-je-vreme-za-najteze-reforme.html",
+      "imageUrl": null,
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:05:59.000Z",
+      "updatedAt": "2027-01-02T12:05:59.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6119479/gogic-vlada-ce-morati-da-bude-kao-hobotnica--sada-je-vreme-za-najteze-reforme.html",
+          "publishedAt": "2027-01-02T12:05:59.000Z"
+        }
+      ],
+      "score": 1.1676,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c6056c5b1d91fd32",
+      "title": "Predsednik Evropske demokratske partije poziva Evrou da pruži podršku novoj većini u Srbiji",
+      "snippet": "Generalni sekretar Evropske demokratske partije Sandro Goci pozvao je danas Evropu da pruži podršku novoj parlamentarnoj većini u Srbiji koja je ostva",
+      "url": "https://nova.rs/vesti/politika/predsednik-evropske-demokratske-partije-poziva-evrou-da-pruzi-podrsku-novoj-vecini-u-srbiji/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1795515812_Skupstina_Srbije_Nastavak_konstitutivne_sednice_Skup.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:18:52.000Z",
+      "updatedAt": "2027-01-02T12:18:52.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/predsednik-evropske-demokratske-partije-poziva-evrou-da-pruzi-podrsku-novoj-vecini-u-srbiji/",
+          "publishedAt": "2027-01-02T12:18:52.000Z"
+        }
+      ],
+      "score": 1.1372,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b7d5af52a5d6a911",
+      "title": "Imovinska karta Milice Vasiljević Blagojević: Evo koliku platu prima i šta sve poseduje",
+      "snippet": "Milica Vasiljević Blagojević, poslanica Studentske liste (SL), prijavila je imovinu Agenciji za sprečavanje korupcije (ASK).",
+      "url": "https://www.blic.rs/vesti/politika/imovinska-karta-milice-vasiljevic-blagojevic/lz9blpg",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FYHak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iZGQyNjRhNWE5MzE4YmI5NjY0MjE3NGU1MjU3NWI3Yy5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T13:26:58.000Z",
+      "updatedAt": "2027-01-02T13:26:58.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/imovinska-karta-milice-vasiljevic-blagojevic/lz9blpg",
+          "publishedAt": "2027-01-02T13:26:58.000Z"
+        }
+      ],
+      "score": 1.4654,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_d2d7d031900ad0ed",
+      "title": "\"Kad popijem malo više – i to sam ja\": Brnabić priznala da je preterala s pićem u novogodišnjem programu Informera, pa se obrušila na predstavnika Studentske liste",
+      "snippet": "Ana Brnabić, bivša premijerka i predsednica Narodne skupštine Srbije, oglasila se na društvenoj mreži Iks povodom svog gostovanja na televiziji Inform",
+      "url": "https://nova.rs/vesti/politika/kad-popijem-malo-vise-i-to-sam-ja-brnabic-priznala-da-je-preterala-s-picem-u-novogodisnjem-programu-informera-pa-se-obrusila-na-predstavnika-studentske-liste/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F21%2F1797858504_sns_kzn_21122026_0013.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T12:06:54.000Z",
+      "updatedAt": "2027-01-02T12:06:54.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/kad-popijem-malo-vise-i-to-sam-ja-brnabic-priznala-da-je-preterala-s-picem-u-novogodisnjem-programu-informera-pa-se-obrusila-na-predstavnika-studentske-liste/",
+          "publishedAt": "2027-01-02T12:06:54.000Z"
+        }
+      ],
+      "score": 1.0566,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7f34568a72d19982",
+      "title": "INTERVJU Dušan Vučićević: Biće mnogo testova jedinstva poslanika, plenuma i vlade",
+      "snippet": "Moram da priznam da je meni najveći utisak u godini koja odlazi slavlje u noći 25. oktobra na ulicama srpskih gradova.",
+      "url": "https://www.danas.rs/vesti/politika/intervju-dusan-vucicevic-studenti-plenum-poslanici/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F12%2F0401foto-medija-centar-e1776420761766-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:50:13.000Z",
+      "updatedAt": "2027-01-02T06:50:13.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/intervju-dusan-vucicevic-studenti-plenum-poslanici/",
+          "publishedAt": "2027-01-02T06:50:13.000Z"
+        }
+      ],
+      "score": 0.3099,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8d3a6ba65f597ace",
+      "title": "\"REANIMACIJA IZ POLITIČKE KOME\" Izbori ozbiljno promešali karte: Da li je Dačić izašao iz Vučićeve senke, zašto se Karić kandidovao i koja je računica SNS (VIDEO)",
+      "snippet": "Izbori u nedelju su možda dali novog predsednika, ali su istovremeno promešali karte na političkoj sceni. Nakon pobede Radomira Saičića sa Studentske liste, prava politička drama odigravala se u drugom planu.",
+      "url": "https://www.blic.rs/vesti/politika/izborna-racunica-da-li-je-dacic-izasao-iz-vuciceve-senke-i-zasto-se-karic-kandidovao/8d7gjmz",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FCkQk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wYmI3NmM0NTkwYzJjZTIxYTFkOTk3MmM5MTVkZjQ1NS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:13:00.000Z",
+      "updatedAt": "2027-01-02T06:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/izborna-racunica-da-li-je-dacic-izasao-iz-vuciceve-senke-i-zasto-se-karic-kandidovao/8d7gjmz",
+          "publishedAt": "2027-01-02T06:13:00.000Z"
+        }
+      ],
+      "score": 0.2191,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_362244e66167c206",
+      "title": "Milioni koje je Ursula obećala stižu u Srbiju, pitanje je DANA! Evo kakvi uslovi će se postaviti pred nas na samom početku godine",
+      "snippet": "Nakon što je predsednica Evropske komisije Ursula fon der Lajen tokom boravka u Beogradu poslala pozitivne poruke, a Brisel najavio oslobađanje značajnih sredstava za Srbiju već u januaru, postavlja se ključno pitanje: da li će 2027.",
+      "url": "https://www.blic.rs/vesti/politika/odnos-srbije-i-eu-u-2027-brisel-salje-milione-ali-ce-traziti-i-ispunjenje-uslova/j3jevr1",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FFQgk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84MzFhOWFiODk2Y2E5NDkzOWNmMTE4MWIwNWU3YzY1OS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T05:43:00.000Z",
+      "updatedAt": "2027-01-02T05:43:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/odnos-srbije-i-eu-u-2027-brisel-salje-milione-ali-ce-traziti-i-ispunjenje-uslova/j3jevr1",
+          "publishedAt": "2027-01-02T05:43:00.000Z"
+        }
+      ],
+      "score": 0.2037,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_20e0b8a633bd31ea",
+      "title": "Džet leg utiče na san i do dve nedelje ako se leti na istok",
+      "snippet": "Džet leg često remeti početak ili završetak odmora, ali nova studija pokazuje da to koliko će putovanje uticati na organizam u velikoj meri zavisi od pravca u kojem putujemo, ali i od toga da li smo ranoranioci ili noćne ptice.",
+      "url": "https://www.danas.rs/zivot/zdravlje/dzet-leg-utice-na-san-i-do-dve-nedelje-ako-se-leti-na-istok/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2020%2F08%2Faircraft-1362586_1920-e1597581811258-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:04:19.000Z",
+      "updatedAt": "2027-01-01T23:04:19.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/zivot/zdravlje/dzet-leg-utice-na-san-i-do-dve-nedelje-ako-se-leti-na-istok/",
+          "publishedAt": "2027-01-01T23:04:19.000Z"
+        }
+      ],
+      "score": 0.126,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_f279eb5b81f3f757",
+      "title": "Šta god da slaže u 2027, više neće biti naš problem",
+      "snippet": "Deset i još po koja od najvećih Vučićevih laži u 2026.",
+      "url": "https://radar.nova.rs/politika/vuciceve-lazi-sandra-petrusic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F06%2F6a07648a2f5d49b5af14c3aabf14d1e6-0-c69a0d8ec38843d7a2458252be8dffe7-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T23:03:00.000Z",
+      "updatedAt": "2027-01-01T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/politika/vuciceve-lazi-sandra-petrusic/",
+          "publishedAt": "2027-01-01T23:03:00.000Z"
+        }
+      ],
+      "score": 0.1258,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_7b9f767518cf86f1",
+      "title": "(Bez)Ličnost godine: Plenumi",
+      "snippet": "Veliki kolegijum, da ne kažemo plenum redakcije Danasa, kao ličnost, a zapravo bezličnost godine, izabrao je – plenume. Studentske, dabome.",
+      "url": "https://www.danas.rs/vesti/politika/danas-licnost-godine-plenumi/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F01%2Fviber_image_2025-01-16_13-51-04-093-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:30:56.000Z",
+      "updatedAt": "2027-01-01T20:30:56.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/danas-licnost-godine-plenumi/",
+          "publishedAt": "2027-01-01T20:30:56.000Z"
+        }
+      ],
+      "score": 0.1024,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_ad59fd41d4a87325",
+      "title": "Kakva klimatska budućnost očekuje Srbiju i Balkan do sredine veka?",
+      "snippet": "Za nama je još jedna godina temperaturnih rekorda. Naučnici upozoravaju da se sa promenom klime menjaju i mogućnosti da se zaštitimo od njenih posledica.",
+      "url": "https://www.danas.rs/vesti/klimatske-promene/kakva-klimatska-buducnost-ocekuje-srbiju-i-balkan-do-sredine-veka/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F07%2F1-261-e1798833670952-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T20:01:40.000Z",
+      "updatedAt": "2027-01-01T20:01:40.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/klimatske-promene/kakva-klimatska-buducnost-ocekuje-srbiju-i-balkan-do-sredine-veka/",
+          "publishedAt": "2027-01-01T20:01:40.000Z"
+        }
+      ],
+      "score": 0.0987,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_2e55dbe03931bfb5",
+      "title": "Snimci sa sednica Skupštine Srbije zbog kojih su građani pisali \"za ovo smo glasali\"",
+      "snippet": "Opomene, verbalni sukobi Jova Bakića i Aleksandra Vučića, burne reakcije poslanika SNS, isključivanje mikrofona i napuštanje skupštinske sale – neki s",
+      "url": "https://nova.rs/vesti/politika/snimci-sa-sednica-skupstine-srbije-zbog-kojih-su-gradjani-pisali-za-ovo-smo-glasali/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1795515797_Skupstina_Srbije_Nastavak_konstitutivne_sednice_Skup.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T18:15:38.000Z",
+      "updatedAt": "2027-01-01T18:15:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/snimci-sa-sednica-skupstine-srbije-zbog-kojih-su-gradjani-pisali-za-ovo-smo-glasali/",
+          "publishedAt": "2027-01-01T18:15:38.000Z"
+        }
+      ],
+      "score": 0.0871,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_75dcb9572d18cf19",
+      "title": "Kurti očekuje podršku Litvanije u unapređenju zahteva za članstvo u EU",
+      "snippet": "Premijer Kosova Albin Kurti izrazio je danas očekivanja da će litvansko predsedavanje Savetom Evropske unije (EU) pomoći u unapređenju zahteva Kosov",
+      "url": "https://nova.rs/vesti/politika/kurti-ocekuje-podrsku-litvanije-u-unapredjenju-zahteva-za-clanstvo-u-eu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F10%2F22%2F1792666865_samit_berlinskog_procesa_22102026_0030.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:44:14.000Z",
+      "updatedAt": "2027-01-01T16:44:14.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/kurti-ocekuje-podrsku-litvanije-u-unapredjenju-zahteva-za-clanstvo-u-eu/",
+          "publishedAt": "2027-01-01T16:44:14.000Z"
+        }
+      ],
+      "score": 0.0788,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3810c63ea7a91668",
+      "title": "Srbija od 1. januara na privremenom finansiranju",
+      "snippet": "Vlada u tehičkom mandatu donela je uredbu kojom je omogućila normalno funkcionisanje države u prvom kvartlu naredne godine.",
+      "url": "https://www.bbc.com/serbian/articles/cmx22xdqx5q2o/lat?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F240%2Fcpsprodpb%2F543c%2Flive%2F78c770c0-fc6c-11f1-b462-6bbda1ac84cb.png&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "bbc-srpski",
+      "sourceName": "BBC na srpskom",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:45:37.000Z",
+      "updatedAt": "2027-01-01T09:45:37.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "bbc-srpski",
+          "name": "BBC na srpskom",
+          "url": "https://www.bbc.com/serbian/articles/cmx22xdqx5q2o/lat?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T09:45:37.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/bbc-news-serbian/srbija-od-1-januara-na-privremenom-finansiranju",
+          "publishedAt": "2027-01-01T11:18:24.665Z"
+        }
+      ],
+      "score": 0.0652,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8aa5e40c61495079",
+      "title": "SRCE: EMS tužbama i krivičnim prijavama odgovarao na kritike o nezakonitom i nesigurnom radu prenosnog sistema",
+      "snippet": "Elektromreža Srbije (EMS) pokrenula je više sudskih i tužilačkih postupaka protiv pojedinaca koji su javno kritikovali rad tog preduzeća i upozoravali",
+      "url": "https://nova.rs/vesti/politika/srce-ems-tuzbama-i-krivicnim-prijavama-odgovarao-na-kritike/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763977115_1661857553-Screenshot_3.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T16:03:41.000Z",
+      "updatedAt": "2027-01-01T16:03:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/srce-ems-tuzbama-i-krivicnim-prijavama-odgovarao-na-kritike/",
+          "publishedAt": "2027-01-01T16:03:41.000Z"
+        }
+      ],
+      "score": 0.0755,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_37d6318ad8eeb126",
+      "title": "Stefan SImić (PSG): Ove godine najverovatnije slede promene u Beogradu",
+      "snippet": "Stefan Simić, odbornik iz PSG, kaže da misli da će 2027. godina biti godina promena u Beogradu, ističući da što pre dođe do promena, pre će doći i do oporavka grada.",
+      "url": "https://www.danas.rs/vesti/politika/stefan-simic-psg-ove-godine-najverovatnije-slede-promene-u-beogradu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F02%2Fstefan-simic-psg-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:18:05.000Z",
+      "updatedAt": "2027-01-01T11:18:05.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/stefan-simic-psg-ove-godine-najverovatnije-slede-promene-u-beogradu/",
+          "publishedAt": "2027-01-01T11:18:05.000Z"
+        }
+      ],
+      "score": 0.0577,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_0a513b61fa7994ba",
+      "title": "Biljana Đorđević (ZLF): Za što skorije lokalne i izbore za Skupštinu Vojvodine",
+      "snippet": "Kopredsednica Zeleno levog fronta (ZLF) Biljana Đorđević izjavila je da se ta stranka zalaže za što skorije održavanje izbora u svim jedinicama lokalne samouprave i za Skupštinu Vojvodine, te da se teritorijalne organizacije ZLF za to pripremaju.",
+      "url": "https://www.danas.rs/vesti/politika/biljana-djordjevic-zlf-za-sto-skorije-lokalne-i-izbore-za-skupstinu-vojvodine/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F03%2F1-255-300x174.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:07:31.000Z",
+      "updatedAt": "2027-01-01T11:07:31.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/biljana-djordjevic-zlf-za-sto-skorije-lokalne-i-izbore-za-skupstinu-vojvodine/",
+          "publishedAt": "2027-01-01T11:07:31.000Z"
+        }
+      ],
+      "score": 0.0572,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a42e8825b9f825dd",
+      "title": "\"Šta pričaš bre ti? Jesi li pila nešto?\": Bizaran telefonski razgovor Ane Brnabić i Vučića u programu uživo, njen odgovor ga je iznenadio",
+      "snippet": "Bivša premijerka i generalna sekretarka Srpske napredne stranke Ana Brnabić prisustvovala je novogodišnjoj proslavi televizije Informer, a u jednom tr",
+      "url": "https://nova.rs/vesti/politika/sta-pricas-bre-ti-jesi-li-pila-nesto-bizaran-telefonski-razgovor-ane-brnabic-i-vucica-u-programu-uzivo-njen-odgovor-ga-je-iznenadio/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1763541911_1724683178-sednica_vlade_04042024_0054.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:11:45.000Z",
+      "updatedAt": "2027-01-01T10:11:45.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/sta-pricas-bre-ti-jesi-li-pila-nesto-bizaran-telefonski-razgovor-ane-brnabic-i-vucica-u-programu-uzivo-njen-odgovor-ga-je-iznenadio/",
+          "publishedAt": "2027-01-01T10:11:45.000Z"
+        }
+      ],
+      "score": 0.0545,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b544ee5492ddba1b",
+      "title": "Šta se sve prošle godine dešavalo na Kosovu?",
+      "snippet": "Institucionalna kriza, vanredni parlamentarni izbori i presuda bivšim vođama \"Oslobodilačke vojske Kosova\" za ratne zločine pred Specijalizovanim većem u Hagu, obeležili su proteklu godinu na Kosovu.",
+      "url": "https://www.danas.rs/vesti/politika/kosovo-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F2-36-e1792760393208-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:32:03.000Z",
+      "updatedAt": "2027-01-01T10:32:03.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/kosovo-2026/",
+          "publishedAt": "2027-01-01T10:32:03.000Z"
+        }
+      ],
+      "score": 0.0555,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_21dcee79cdd404d8",
+      "title": "Srđan Milivojević predviđa veliki posao u ovoj godini: Zabrana SNS na prvom mestu",
+      "snippet": "Srđan Milivojević, lider DS, u ovoj godini predviđa veliki posao kako bi ojačali krila slobode.",
+      "url": "https://www.danas.rs/vesti/politika/srdjan-milivojevic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F12%2F4-16-e1767427673452-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T09:25:57.000Z",
+      "updatedAt": "2027-01-01T09:25:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/srdjan-milivojevic/",
+          "publishedAt": "2027-01-01T09:25:57.000Z"
+        }
+      ],
+      "score": 0.0525,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a206de644274a9b8",
+      "title": "Saičić na novogodišnje jutro posetio građane u Bariču: \"Radićemo na tome da se što pre pomogne ljudima\"",
+      "snippet": "Novoizabrani predsednik Srbije Radomir Saičić boravio je danas u Bariču, gde je razgovarao sa meštanima i obišao naselje u kojem se povodom novogodišnjih praznika održava podela paketića.",
+      "url": "https://www.blic.rs/vesti/politika/radomir-saicic-posetio-gradjane-u-baricu/y1rwpqs",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FXEpk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lMTIwYjczMGZkODAzYjdkMzkwMDhiZDgyZmU1ZmExNS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:16:07.000Z",
+      "updatedAt": "2027-01-01T11:16:07.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/radomir-saicic-posetio-gradjane-u-baricu/y1rwpqs",
+          "publishedAt": "2027-01-01T11:16:07.000Z"
+        }
+      ],
+      "score": 0.0448,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_fe5efa1eeff5247d",
+      "title": "Kako su Srbi na Kosovu dočekali 2027? Strah i neizvesnost, zdravstvo i prosveta ostaju ključna pitanja",
+      "snippet": "Godina na izmaku nije donela smanjenje institucionalnog pritiska na Srbe na Kosovu, niti je otklonila neizvesnost u vezi sa budućnošću prosvetnih i zdravstvenih ustanova koje funkcionišu u sistemu Srbije.",
+      "url": "https://www.blic.rs/vesti/politika/kako-su-srbi-na-kosovu-docekali-2027/mnn381v",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F04lk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81YjY5NWY1OTkxYTBiYzZjNjNiYzYyMjkzZjUzY2I0YS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:11:10.000Z",
+      "updatedAt": "2027-01-01T11:11:10.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/kako-su-srbi-na-kosovu-docekali-2027/mnn381v",
+          "publishedAt": "2027-01-01T11:11:10.000Z"
+        }
+      ],
+      "score": 0.0446,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_312e13f4bbafae29",
+      "title": "Godina u kojoj smo Vučiću videli leđa",
+      "snippet": "Fotografije godine",
+      "url": "https://radar.nova.rs/radar-kolaz/fotografije-godine-2026/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F12%2Fprofimedia-1146629254-300x200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:03:00.000Z",
+      "updatedAt": "2026-12-31T23:03:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/vucic-cestitao-novu-godinu-zelim-vam-mir-i-stabilnost-jer-ce-nam-to-biti-vaznije-od/ekcjynt",
+          "publishedAt": "2026-12-31T20:34:55.000Z"
+        },
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/radar-kolaz/fotografije-godine-2026/",
+          "publishedAt": "2026-12-31T23:03:00.000Z"
+        }
+      ],
+      "score": 0.0378,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_c89d39a376b99adb",
+      "title": "Maje Gojković je imovinu prijavila 2024. godine: Od dve do 40 nepokretnosti za deset godina, evo kako je stečen najveći deo",
+      "snippet": "Prijava imovine koju je Maja Gojković podnela Agenciji za sprečavanje korupcije datira od 17. juna 2024. godine. Prema podacima iz javnog registra, u njoj je navedeno ukupno 40 nepokretnosti, četiri akcije i udela, dok vozila nisu prijavljena.",
+      "url": "https://www.blic.rs/vesti/politika/sta-sve-ima-maja-gojkovic-od-dve-do-40-nepokretnosti-za-deset-godina/bnvdb8m",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2FxMuk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lMTExNzI1ZTdmY2ZiZjA1NDUxZWMzZGZmMmUwZDE5YS5qcGeRkwXNAkLNAYGBAAE&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T10:14:33.000Z",
+      "updatedAt": "2027-01-01T10:14:33.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vesti/politika/sta-sve-ima-maja-gojkovic-od-dve-do-40-nepokretnosti-za-deset-godina/bnvdb8m",
+          "publishedAt": "2027-01-01T10:14:33.000Z"
+        }
+      ],
+      "score": 0.0425,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6b441348ee60b0d8",
+      "title": "Kosovo: Podignuta optužnica protiv tri osobe za ratni zločin protiv civilnog stanovništva",
+      "snippet": "Specijalno tužilaštvo Kosova saopštilo je danas da je podiglo optužnicu za krivično delo ratni zločin protiv civilnog stanovništva, uz predlog da se suđenje održi u odsustvu, protiv trojice optuženih - S.D, K.V. i V.J.",
+      "url": "https://www.danas.rs/vesti/politika/kosovo-podignuta-optuznica-protiv-tri-osobe-za-ratni-zlocin-protiv-civilnog-stanovnistva/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2025%2F01%2F0201foto-EPA-EFE-GEORGI-LICOVSKI-e1738173322886-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-30T19:05:15.000Z",
+      "updatedAt": "2026-12-31T22:49:00.000Z",
+      "mediaCount": 2,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/kosovo-podignuta-optuznica-protiv-tri-osobe-za-ratni-zlocin-protiv-civilnog-stanovnistva/",
+          "publishedAt": "2026-12-30T19:05:15.000Z"
+        },
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/vijesti/regija/specijalno-tuzilastvo-kosova-podiglo-optuznicu-protiv-tri-osobe-za-ratni-zlocin-u-klini/261231240",
+          "publishedAt": "2026-12-31T22:49:00.000Z"
+        }
+      ],
+      "score": 0.0374,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b780ddeed4627263",
+      "title": "Predsednik Izraela čestitao Saičiću pobedu na predsedničkim izborima",
+      "snippet": "Predsednik Izraela Isak Hercog čestitao je Radomiru Saičiću pobedu na predsedničkim izborima u Srbiji, saopštila je danas izraelska ambasada u Srbiji.",
+      "url": "https://nova.rs/vesti/svet/predsednik-izraela-cestitao-saicicu-pobedu-na-predsednickim-izborima/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1763727988_1726044974-poseta-izraelskog-predsednika-srbiji-foto-am.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-30T14:09:19.000Z",
+      "updatedAt": "2026-12-31T18:47:49.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/svet/predsednik-izraela-cestitao-saicicu-pobedu-na-predsednickim-izborima/",
+          "publishedAt": "2026-12-30T14:09:19.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/saicic-svi-jednaki-pred-zakonom/",
+          "publishedAt": "2026-12-30T19:24:48.000Z"
+        },
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6118580/radomir-saicic-rts-pobeda-izbori-predsednicki-2026.html",
+          "publishedAt": "2026-12-30T19:41:11.000Z"
+        }
+      ],
+      "score": 0.0359,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_3bf125abf0f1ee0c",
+      "title": "Šta su nama studenti – sada",
+      "snippet": "Bespartijska vlast",
+      "url": "https://radar.nova.rs/misljenja/gorcin-stojanovic-studenti-sada/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fradar.nova.rs%2Fwp-content%2Fuploads%2F2026%2F11%2FPravni-fakultet-Foto-Tamara-Peric-Nova-rs-1-300x225.jpeg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "radar",
+      "sourceName": "Radar",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T23:03:00.000Z",
+      "updatedAt": "2026-12-31T23:03:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "radar",
+          "name": "Radar",
+          "url": "https://radar.nova.rs/misljenja/gorcin-stojanovic-studenti-sada/",
+          "publishedAt": "2026-12-31T23:03:00.000Z"
+        }
+      ],
+      "score": 0.034,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_93d1cb3b1c9be9b5",
+      "title": "Nova vlada u novoj godini – šta građani očekuju od novih lica u Nemanjinoj 11",
+      "snippet": "U januaru će, kako se očekuje, Srbija dobiti novu vladu. Pitali smo građane šta poručuju novim ministrima i šta od njih očekuju.",
+      "url": "https://www.rts.rs/vesti/politika/6119150/nova-vlada-srbije-ocekivanja-nemanjina.html",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.rts.rs%2Fupload%2F%2Fmedia%2F2026%2F11%2F31%2F18%2F22%2F11%2F6244601%2Fthumbs%2F14919959%2FSequence_21_00_01_29_16_Still090.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T19:01:38.000Z",
+      "updatedAt": "2026-12-31T19:01:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6119150/nova-vlada-srbije-ocekivanja-nemanjina.html",
+          "publishedAt": "2026-12-31T19:01:38.000Z"
+        }
+      ],
+      "score": 0.0328,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_38ed0e7bec071d6b",
+      "title": "„Zlo se ne reformiše“: Zašto studenti i opozicija traže „Glogov kolac“ za BIA?",
+      "snippet": "Rasformiranje Bezbednosno-informativne agencije, a ne njena reforma, jedini je način da se prekine kontinuitet političkih zloupotreba i nadzora građana, smatraju sagovornici Danasa, koji podržavaju inicijativu Studentskog pokreta „Glogov kolac“.",
+      "url": "https://www.danas.rs/vesti/politika/studenti-bia-raspustanje/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2022%2F03%2Fshutterstock_1090711199-e1648571310938-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-30T20:22:44.000Z",
+      "updatedAt": "2026-12-31T15:20:45.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/studenti-bia-raspustanje/",
+          "publishedAt": "2026-12-30T20:22:44.000Z"
+        },
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/branko-ruzic-podrzao-rasformiranje-bia-i-osnivanje-nove-sluzbe/",
+          "publishedAt": "2026-12-31T15:20:45.000Z"
+        }
+      ],
+      "score": 0.0321,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_8ae6410bfd1cad22",
+      "title": "Kosovska ministarka najavljuje nova rušenja na Gazivodama",
+      "snippet": "Poslednjeg dana godine kosovska ministarka životne sredine i prostornog planiranja Fitore Pacoli-Dalipi saopštila je da je tokom 2026. godine na Gazivodama srušeno 36 objekata, najavljujući nastavak akcije sve do, kako je kazala, „potpunog oslobađanja područja“.",
+      "url": "https://www.danas.rs/vesti/politika/kosovska-ministarka-najavljuje-nova-rusenja-na-gazivodama/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F07%2Fvikendicerusenje-e1784627437194-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T21:25:37.000Z",
+      "updatedAt": "2026-12-31T21:25:37.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/kosovska-ministarka-najavljuje-nova-rusenja-na-gazivodama/",
+          "publishedAt": "2026-12-31T21:25:37.000Z"
+        }
+      ],
+      "score": 0.0321,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_807509949f1cdfe0",
+      "title": "Vlada Srbije: Predlozi ministra Tončeva za dnevni red sednice nisu ispunjavali proceduralne uslove",
+      "snippet": "Vlada Srbije u tehničkom mandatu saopštila je da predlozi, koje je ministar bez portfelja zadužen za oblast unapređenja razvoja nedovoljno razvijenih",
+      "url": "https://nova.rs/vesti/politika/vlada-srbije-predlozi-ministra-tonceva-za-dnevni-red-sednice-nisu-ispunjavali-proceduralne-uslove/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2025%2F11%2F1764256063_novica-toncev-2-foto-n1.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T18:40:19.000Z",
+      "updatedAt": "2026-12-31T18:40:19.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/vlada-srbije-predlozi-ministra-tonceva-za-dnevni-red-sednice-nisu-ispunjavali-proceduralne-uslove/",
+          "publishedAt": "2026-12-31T18:40:19.000Z"
+        }
+      ],
+      "score": 0.0292,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6234e522e64534d0",
+      "title": "Godina koju ispraćamo promenila je Srbiju: Šta sagovornici Danasa očekuju od one koja dolazi?",
+      "snippet": "Pred sam kraj ove, 2026. godine, teške, turbulentne i ispunjene događajima koji će, mnogi se nadaju, našem društvu doneti dugo iščekivane korenite promene, čini se da su očekivanja od ove 2027, pred čijim smo pragom, velika i opravdana, ali i ispunjena optimizmom.",
+      "url": "https://www.danas.rs/dijalog/nova-godina-ocekivanja-promene-2027-godina/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2F4-62-e1793097767514-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T20:18:17.000Z",
+      "updatedAt": "2026-12-31T20:18:17.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/dijalog/nova-godina-ocekivanja-promene-2027-godina/",
+          "publishedAt": "2026-12-31T20:18:17.000Z"
+        }
+      ],
+      "score": 0.0309,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6fcde614f91e62a0",
+      "title": "Donika Grvala poziva na bojkot srpskih proizvoda",
+      "snippet": "Ministarka pravde u Prištini, Donika Grvala, pozvala je potrošače da bojkotuju i ne kupuju srpske proizvode, čak ni u noći dočeka nove godine, već da po njoj, treba kupovati robu lokalnih proizvođača.",
+      "url": "https://www.rts.rs/vesti/politika/6119066/kosovo-bojkot-srpska-roba.html",
+      "imageUrl": null,
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T14:36:49.000Z",
+      "updatedAt": "2026-12-31T14:36:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/politika/6119066/kosovo-bojkot-srpska-roba.html",
+          "publishedAt": "2026-12-31T14:36:49.000Z"
+        }
+      ],
+      "score": 0.0286,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_6befe688d5457486",
+      "title": "Poslednji dan godine i jedno pitanje - kad će Vlada? Evo šta je o tome rekao Ilija Srdanović",
+      "snippet": "Ovu vrlo turbulentnu godine, u kojoj je studenstski pokret uspeo da svrgne režim SNS posle 14 godina, završavamo sa samo jednim pitanjem z apobednike",
+      "url": "https://nova.rs/vesti/politika/poslednji-dan-godine-i-jedno-pitanje-kad-ce-vlada-evo-sta-je-o-tome-rekao-ilija-srdanovic/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F1798553278_Katarina_Stankovic_Lidija_Dimitrijevic_i_Ilija_Srdan.width-1200.JPG&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T16:10:38.000Z",
+      "updatedAt": "2026-12-31T16:10:38.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/poslednji-dan-godine-i-jedno-pitanje-kad-ce-vlada-evo-sta-je-o-tome-rekao-ilija-srdanovic/",
+          "publishedAt": "2026-12-31T16:10:38.000Z"
+        }
+      ],
+      "score": 0.027,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_b069868b5f8160cb",
+      "title": "Vergori sa verskim velikodostojnicima: KFOR posvećen miru",
+      "snippet": "Posvećenost NATO stabilnosti i bezbednosti na Zapadnom Balkanu je nepokolebljiva, poručio je danas komandat Kfora Roberto Vergori u razgovoru sa predstavnicima institucija i verskim velikodostojnicima na Kosovu.",
+      "url": "https://www.danas.rs/vesti/politika/vergori-sa-verskim-velikodostojnicima-kfor-posvecen-miru/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2026%2F10%2Fvergoriteodosije-e1792065761786-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:30:57.000Z",
+      "updatedAt": "2026-12-31T15:30:57.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/vergori-sa-verskim-velikodostojnicima-kfor-posvecen-miru/",
+          "publishedAt": "2026-12-31T15:30:57.000Z"
+        }
+      ],
+      "score": 0.0264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_24cfec6480d67ed4",
+      "title": "Glumica Eva Ras postala počasni član SNS (VIDEO)",
+      "snippet": "Poznata glumica Eva Ras postala je počasni član Srpske napredne stranke, objavio je lider SNS Aleksandar Vučić danas na Instagram nalogu.",
+      "url": "https://www.danas.rs/vesti/politika/eva-ras-sns-vucic-clanica/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2023%2F05%2Fviber_image_2023-05-27_11-48-14-591-e1697698504446-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:27:12.000Z",
+      "updatedAt": "2026-12-31T15:27:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/eva-ras-sns-vucic-clanica/",
+          "publishedAt": "2026-12-31T15:27:12.000Z"
+        }
+      ],
+      "score": 0.0264,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_309833a0a566210a",
+      "title": "Od spirale nasilja do građanske mobilizacije: Pavle Dimitrijević o izborima koji su obeležili godinu",
+      "snippet": "Pavle Dimitrijević iz Crte kaže da mu se čini da su \"oktobarski izbori bili kulminacija i konačna pobeda u tom smislu građanskog aktivizma. Sve nedel",
+      "url": "https://nova.rs/vesti/politika/od-spirale-nasilja-do-gradjanske-mobilizacije-pavle-dimitrijevic-o-izborima-koji-su-obelezili-godinu/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fnova.rs%2Fmedia%2Fimages%2F2026%2F12%2F23%2F1798032753_image00002_9542_b_copy.width-1200.jpg&w=640&output=webp&q=80&we",
+      "category": "Politika",
+      "categorySlug": "politika",
+      "sourceId": "nova",
+      "sourceName": "Nova.rs",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T15:25:12.000Z",
+      "updatedAt": "2026-12-31T15:25:12.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "nova",
+          "name": "Nova.rs",
+          "url": "https://nova.rs/vesti/politika/od-spirale-nasilja-do-gradjanske-mobilizacije-pavle-dimitrijevic-o-izborima-koji-su-obelezili-godinu/",
+          "publishedAt": "2026-12-31T15:25:12.000Z"
+        }
+      ],
+      "score": 0.0263,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

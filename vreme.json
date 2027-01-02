@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Vreme",
+  "categorySlug": "vreme",
+  "totalItems": 5,
+  "items": [
+    {
+      "id": "clu_1576e0b6ff266713",
+      "title": "Vremenska prognoza za ceo januar",
+      "snippet": "Sam početak januara 2027. godine donosi prolećne temperature i do 16 stepeni, uz slabu kišu, ali se već oko 4. januara vreme u Srbiji menja, pokazuje mesečna prognoza Republičkog hidrometeorološkog zavoda (RHMZ).",
+      "url": "https://www.danas.rs/vesti/drustvo/prognoza-vreme-januar-2027-rhmz/",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.danas.rs%2Fwp-content%2Fuploads%2F2024%2F01%2F1-89-e1798742768529-300x169.jpg&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "danas",
+      "sourceName": "Danas",
+      "paywall": "none",
+      "publishedAt": "2026-12-31T19:30:14.000Z",
+      "updatedAt": "2027-01-01T18:27:23.000Z",
+      "mediaCount": 3,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6118068/vremenska-prognoza-31-decembar-2026.html",
+          "publishedAt": "2026-12-30T18:01:37.000Z"
+        },
+        {
+          "id": "danas",
+          "name": "Danas",
+          "url": "https://www.danas.rs/vesti/drustvo/prognoza-vreme-januar-2027-rhmz/",
+          "publishedAt": "2026-12-31T19:30:14.000Z"
+        },
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/detaljna-vremenska-prognoza-za-januar-nas-meteorolog-otkrio-vracaju-se-ledeni-dani/1xknply",
+          "publishedAt": "2026-12-31T20:44:48.000Z"
+        }
+      ],
+      "score": 0.1079,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_a6da1677526beb71",
+      "title": "Oblačno, toplo i vetrovito - temperatura do 18 stepeni",
+      "snippet": "Danas umereno do potpuno oblačno, mestimično s kišom, a na istoku i jugoistoku sa sunčanim intervalima. Na planinama južni vetar povremeno sa olujnim udarima.",
+      "url": "https://www.rts.rs/vesti/vreme/6119420/vremenska-prognoza.html",
+      "imageUrl": null,
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T04:37:41.000Z",
+      "updatedAt": "2027-01-02T04:37:41.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6119420/vremenska-prognoza.html",
+          "publishedAt": "2027-01-02T04:37:41.000Z"
+        }
+      ],
+      "score": 0.2512,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_de4df6bf0a2ea3ff",
+      "title": "Stiže snežni udar pred Božić: Upaljen meteoalarm, u ovim delovima Srbije biće i do 20 centimetara snega, a evo koliko će padati u Beogradu",
+      "snippet": "Posle relativno toplog početka godine, Srbiju već početkom naredne sedmice očekuje ozbiljan vremenski preokret. Meteorolozi upozoravaju na obilne snežne padavine i formiranje snežnog pokrivača, dok će se temperature u predelima sa snegom spustiti oko nule.",
+      "url": "https://www.blic.rs/vremenska-prognoza/snezni-udar-pred-bozic-na-snazi-crveno-upozorenje-ove-opstine-su-najugrozenije/2l0vfh9",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Focdn.eu%2Fpulscms-transforms%2F1%2F0URk9lMaHR0cDovL29jZG4uZXUvaW1hZ2VzL3B1bHNjbXMvTURVN01EQV8vYTI3ZTUyYTQyMzY2M2RlMzdmOWYxNjE4YzY1OTg0OWEuanBlZ5GTBc0CQs0BgYEAAQ&w=640&output=webp&q=80&we",
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "blic",
+      "sourceName": "Blic",
+      "paywall": "none",
+      "publishedAt": "2027-01-02T06:27:00.000Z",
+      "updatedAt": "2027-01-02T06:27:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "blic",
+          "name": "Blic",
+          "url": "https://www.blic.rs/vremenska-prognoza/snezni-udar-pred-bozic-na-snazi-crveno-upozorenje-ove-opstine-su-najugrozenije/2l0vfh9",
+          "publishedAt": "2027-01-02T06:27:00.000Z"
+        }
+      ],
+      "score": 0.2269,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_5e1181f3edef3c5f",
+      "title": "RHMZ izdao upozorenje – snežne padavine u ponedeljak i utorak",
+      "snippet": "Republički hidrometeorološki zavod saopštio je da se u većem delu Srbije u noći između nedelje i ponedeljka, kao i u ponedeljak i utorak, očekuje oblačno vreme sa snegom uz formiranje snežnog pokrivača i u nižim predelima. Sneg se očekuje i u Beogradu.",
+      "url": "https://www.rts.rs/vesti/vreme/6119336/rhmz-izdao-upozorenje--snezne-padavine-u-ponedeljak-i-utorak.html",
+      "imageUrl": null,
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T14:47:30.000Z",
+      "updatedAt": "2027-01-01T14:47:30.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6119336/rhmz-izdao-upozorenje--snezne-padavine-u-ponedeljak-i-utorak.html",
+          "publishedAt": "2027-01-01T14:47:30.000Z"
+        }
+      ],
+      "score": 0.0777,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_926b96a5f7e7d026",
+      "title": "Kišovit početak godine, najviša temperatura do 13 stepeni",
+      "snippet": "U Srbiji se očekuje prolazno naoblačenje sa kišom koje će se sa severa i zapada tokom prepodneva proširiti na centralne, a sredinom dana i na ostale predele, uz istovremeno razvedravanje sa severozapada.",
+      "url": "https://www.rts.rs/vesti/vreme/6119160/vremenska-prognoza-1-januar.html",
+      "imageUrl": null,
+      "category": "Vreme",
+      "categorySlug": "vreme",
+      "sourceId": "rts",
+      "sourceName": "RTS",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T06:56:49.000Z",
+      "updatedAt": "2027-01-01T06:56:49.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "rts",
+          "name": "RTS",
+          "url": "https://www.rts.rs/vesti/vreme/6119160/vremenska-prognoza-1-januar.html",
+          "publishedAt": "2027-01-01T06:56:49.000Z"
+        }
+      ],
+      "score": 0.0519,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}

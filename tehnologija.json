@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T14:17:09.076Z",
+  "feedType": "category",
+  "category": "Tehnologija",
+  "categorySlug": "tehnologija",
+  "totalItems": 2,
+  "items": [
+    {
+      "id": "clu_520a58271e5d2a95",
+      "title": "Google povećao cijene telefona Pixel 11, skuplji su i za 350 dolara",
+      "snippet": "Google je na početku 2027. godine povećao cijene većine telefona iz serije Pixel 11, nešto više od četiri mjeseca nakon početka prodaje.",
+      "url": "https://www.klix.ba/scitech/tehnologija/google-povecao-cijene-telefona-pixel-11-skuplji-su-i-za-350-dolara/270101170",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101170.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T22:55:00.000Z",
+      "updatedAt": "2027-01-01T22:55:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/google-povecao-cijene-telefona-pixel-11-skuplji-su-i-za-350-dolara/270101170",
+          "publishedAt": "2027-01-01T22:55:00.000Z"
+        }
+      ],
+      "score": 0.1105,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    },
+    {
+      "id": "clu_952b7075debdf5e5",
+      "title": "Galaxy S27 Ultra bi mogao biti skuplji za pedesetak eura: Procurile cijene i veliko iznenađenje u ponudi",
+      "snippet": "Samsungova serija Galaxy S27 još nije predstavljena, ali grčki portal Techmaniacs tvrdi da zna koliko će koštati. Osnovni model u Grčkoj bi stajao 1.149 eura (oko 2.247 KM), a Ultra oko 1.650 eura (oko 3.227 KM).",
+      "url": "https://www.klix.ba/scitech/tehnologija/galaxy-s27-ultra-bi-mogao-biti-skuplji-za-pedesetak-eura-procurile-cijene-i-veliko-iznenadenje-u-ponudi/270101017",
+      "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2Fimg32_270101017.jpg&w=640&output=webp&q=80&we",
+      "category": "Tehnologija",
+      "categorySlug": "tehnologija",
+      "sourceId": "klix",
+      "sourceName": "Klix.ba",
+      "paywall": "none",
+      "publishedAt": "2027-01-01T11:13:00.000Z",
+      "updatedAt": "2027-01-01T11:13:00.000Z",
+      "mediaCount": 1,
+      "sources": [
+        {
+          "id": "klix",
+          "name": "Klix.ba",
+          "url": "https://www.klix.ba/scitech/tehnologija/galaxy-s27-ultra-bi-mogao-biti-skuplji-za-pedesetak-eura-procurile-cijene-i-veliko-iznenadenje-u-ponudi/270101017",
+          "publishedAt": "2027-01-01T11:13:00.000Z"
+        }
+      ],
+      "score": 0.051,
+      "aiBriefing": null,
+      "aiBriefingSources": []
+    }
+  ]
+}
